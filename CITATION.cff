@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "koten-honkoku: 国立国会図書館デジタルコレクションの画像から起こした日本古典の本文"
+message: "このデータを使ったときは、できれば次のように引用してください (義務ではありません)。"
+type: dataset
+authors:
+  - name: onihei
+license: CC0-1.0
+repository-code: "https://github.com/onihei/koten-honkoku"
+url: "https://susipero.com/yomipoyo/"
+keywords:
+  - 翻刻
+  - 日本古典
+  - OCR
+  - NDLOCR
+  - LLM
+  - 国立国会図書館
+date-released: 2026-12-18

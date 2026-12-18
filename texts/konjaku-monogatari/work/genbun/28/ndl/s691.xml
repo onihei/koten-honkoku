@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s691.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="本文" X="3267" Y="474" WIDTH="40" HEIGHT="211" CONF="0.527" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="夫、一木作爪" />
+    <SHAPE><POLYGON POINTS="3267,473,3267,686,3307,686,3307,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="キャプション" X="3852" Y="932" WIDTH="40" HEIGHT="1360" CONF="0.596" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿八木寺基増依物皆付異名語第八千三百十二" />
+    <SHAPE><POLYGON POINTS="3852,933,3852,2292,3891,2292,3891,933" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="3745" Y="793" WIDTH="53" HEIGHT="1707" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔、一條ノ攝政殿ノ住給クル桃薗ハ今ノ世尊寺也。其ニテ攝政季ノ御請經被行" />
+    <LINE TYPE="本文" X="3676" Y="801" WIDTH="52" HEIGHT="1686" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ケル時ニ。山三井寺奈良ノ止事无キ學生其ヲ撰デ破請タリケレバ。皆參タリケル" />
+    <LINE TYPE="本文" X="3606" Y="806" WIDTH="51" HEIGHT="1694" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ニ夕座ヲ待ツ程ニ。僧共居並テ或ハ經ヲ讀ミ或ハ物語ナドメナム居タリクル。寢殿" />
+    <LINE TYPE="本文" X="3537" Y="806" WIDTH="53" HEIGHT="1696" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ南面テヲ御讀經所ニ□タリクレバ。其ノ御讀經所ニ居並デ有ル程ニ。南面ノ山地" />
+    <LINE TYPE="本文" X="3467" Y="801" WIDTH="52" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ナドノ極ク盡キヲ見テ。由階寺ノ僧中算ガ云ク。哀レ此ノ殿ノ本立ハ異所ニハ不似" />
+    <LINE TYPE="本文" X="3397" Y="800" WIDTH="54" HEIGHT="1695" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ズカシト云クルヲ。傍ニ本寺ノ基増ト云フ僧居テ此ヲ聞クマヽニ。奈良ノ法師コソ" />
+  <LINE TYPE="本文" X="3329" Y="796" WIDTH="52" HEIGHT="1699" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="尚疎キ者ハ有シ。物云ハ賤キ者カナ。本立トコソ云ヘ。本立ト云フラムヨナ。後目タ" />
+    <LINE TYPE="本文" X="3258" Y="798" WIDTH="53" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="旡キノ言ヤト云フ。夫ヲハタヽトス。中算此ク被ニ云テ惡ク申シテクリ。然ラバ御前" />
+    <LINE TYPE="本文" X="3192" Y="804" WIDTH="52" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲバ小寺ノ小僧ト コソ可」申カリケレト云クレバ。有ト有ル僧共皆此レヲ聞テ。音" />
+    <LINE TYPE="本文" X="3120" Y="806" WIDTH="54" HEIGHT="1695" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ放テ愕タヾシク咲ヒタリ。其ノ時ニ攝政殿此ノ咲フ音ヲ開給テ。何事ヲ咲フゾト" />
+    <LINE TYPE="本文" X="3049" Y="798" WIDTH="53" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="問ハセ給ヒケレバ。僧共有ノマヽニ申シケレバ。殿此レハ中算ガ此ク云ハムトテ。基" />
+    <LINE TYPE="本文" X="2976" Y="797" WIDTH="54" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="增ガ前ニテ云ヒ出シタル事ヲ。何デカ心ヲ不得ズシテ 基增ガ案ニ落テ此ク被云" />
+    <LINE TYPE="本文" X="2906" Y="803" WIDTH="54" HEIGHT="1691" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="タルコソ弊クレト仰セ給ケレバ。僧共彌ヨ咲テ。其ヨリ後小寺ノ小僧ト云フ異名ハ" />
+    <LINE TYPE="本文" X="2837" Y="797" WIDTH="52" HEIGHT="1708" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="付タル也タリ。无端ク物咎メシテ異名付タルトテナム基増悔シカリケル。此ノ基" />
+    <LINE TYPE="本文" X="2766" Y="798" WIDTH="53" HEIGHT="1704" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="増ハ□ノ僧也。木寺ニ住ケルニ依テ木寺ノ基増トハ云フ也。中算ハ止事无キ學生" />
+    <LINE TYPE="本文" X="2699" Y="800" WIDTH="51" HEIGHT="1420" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="也ケルニ。亦此ク物云ヒナム可咲カリケルトナム語リ傳ヘタルトヤ。" />
+    <SHAPE><POLYGON POINTS="2698,797,2698,2505,3801,2505,3801,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2168" Y="841" WIDTH="55" HEIGHT="680" CONF="0.876" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="禪林寺上塵助泥缺破子語第九。" />
+  <LINE TYPE="本文" X="2089" Y="793" WIDTH="68" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="今昔。禪林寺ノ僧正ト申ス人御クリ。名ヲハ深禪トゾ申ケル。此レハ九條殿ノ御子" />
+    <LINE TYPE="本文" X="2019" Y="792" WIDTH="69" HEIGHT="1694" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="也。極て止事无カリケル行人也。其弟子ニ德大寺ノ賢尊僧都ト云フ人有クリ。其ノ" />
+    <LINE TYPE="本文" X="1946" Y="794" WIDTH="71" HEIGHT="1702" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="人未ダ若クシテ東寺ノ入寺ニ成テ拜堂シクルニ。大破子ノ多ク入ケレバ。師ノ僧正" />
+    <LINE TYPE="本文" X="1877" Y="792" WIDTH="68" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="破子卅荷許而テ造ラムト思給ケルニ。禪林寺ノ上座ニテ助泥ト云フ僧有ケリ。僧正" />
+    <LINE TYPE="本文" X="1807" Y="792" WIDTH="68" HEIGHT="1695" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="其ノ助泥ヲ召シテ。然ミノ新ニ破子卅荷ナム可レ入キヲ。人々ニ云テ催ト宣ヒケレ" />
+    <LINE TYPE="本文" X="1738" Y="797" WIDTH="66" HEIGHT="1686" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="バ。助泥十五人ヲ書立テ。各一荷ヲ宛テ令催ム。僧正今十五荷ノ破子ハ誰ニ宛テム" />
+    <LINE TYPE="本文" X="1670" Y="803" WIDTH="65" HEIGHT="1682" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ト爲ルゾト宣ヒクレバ。助泥ガ申サク。助泥ガ候コソハ破子候ヨ。皆モ可仕ケレド" />
+    <LINE TYPE="本文" X="1600" Y="801" WIDTH="66" HEIGHT="1692" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="モ催セト候ヘバ半ヲバ催シテ。今半ヲバ助泥ガ仕ラムズル也ト。僧正此ヲ聞テ糸喜" />
+    <LINE TYPE="本文" X="1529" Y="795" WIDTH="68" HEIGHT="1698" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="キ事也。然ラバ疾ク調ヘテ來レト宣ヒツ。助泥然ラバ然許ノ事不爲ス貧完ヤハ有" />
+    <LINE TYPE="本文" X="1458" Y="793" WIDTH="71" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ル。穴糸惜ト云テ立テ去ヌ。其ノ日ニ成テ人々ニ催タル十五荷ノ破子皆持來ヌ。助" />
+    <LINE TYPE="本文" X="1389" Y="788" WIDTH="70" HEIGHT="1704" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="泥ガ破子未タ不見エズ。僧正怪シク助泥ガ破子ノ遲カナト思給ケル程ニ。助泥袴" />
+    <LINE TYPE="本文" X="1317" Y="795" WIDTH="69" HEIGHT="1696" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ノ抉ヲ上テ扇ヲ開キ仕ヒテ。シタリ顏ニテ出來タリ。僧正此ヲ見給テ。破子ノ主此" />
+    <LINE TYPE="本文" X="1248" Y="797" WIDTH="68" HEIGHT="1692" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ來ニタリ。極クシタリ顏ニチモ來ルカナト宜ヒクルニ。助泥御所ニ參テ頸ヲ持立" />
+    <LINE TYPE="本文" X="1176" Y="793" WIDTH="71" HEIGHT="1698" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ候フ。僧正何ゾト問ヒ給ヘバ。助泥其ノ事ニ候フ。破子五ツ否借リ不得候「ス也" />
+    <LINE TYPE="本文" X="1108" Y="792" WIDTH="66" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="トシタリ顏ニ申ス。僧正然テト宣ヘバ。音ヲ少シ短ク成シテ。今五ハ入物ノ不候ス" />
+    <SHAPE><POLYGON POINTS="1109,788,1109,2497,2221,2497,2221,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.771">
+    <LINE TYPE="本文" X="1016" Y="921" WIDTH="54" HEIGHT="1372" CONF="0.531" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷廿八 禪林寺上座助泥缺破子語第九千三百十三" />
+    <SHAPE><POLYGON POINTS="1017,922,1017,2292,1069,2292,1069,922" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1016" Y="921" WIDTH="54" HEIGHT="1372" CONF="0.445" />
+  <BLOCK TYPE="ルビ" X="3519" Y="2086" WIDTH="20" HEIGHT="82" CONF="0.518" />
+  <BLOCK TYPE="ルビ" X="3381" Y="1554" WIDTH="19" HEIGHT="88" CONF="0.365" />
+</PAGE>
+
+</OCRDATASET>

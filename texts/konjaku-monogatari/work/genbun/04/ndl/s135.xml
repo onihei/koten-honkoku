@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s135.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="タイトル本文" X="3683" Y="923" WIDTH="49" HEIGHT="1292" CONF="0.488" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷四護法清弁二菩薩空有評語第廿七二百四" />
+  <SHAPE><POLYGON POINTS="3683,923,3683,2215,3732,2215,3732,923" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3575" Y="795" WIDTH="67" HEIGHT="1694" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ブ。我レ汝ニ此法ヲ教ヘント思ヘリ。汝ヂ速ニ舌ヲ切ル事無クシテ此ヲ可習シ。舌" />
+    <LINE TYPE="本文" X="3503" Y="792" WIDTH="69" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ヲ切ルハ悔ルニ非ズ。昔ハ舌ヲ以テ大乘ヲ謗レリ。今ハ舌ヲ以テ大乘ヲ讃ヨト宣" />
+    <LINE TYPE="本文" X="3436" Y="789" WIDTH="67" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ。掻消ヲ樣ニ失セ給ヒス。世親此ノ哀ヲ聞テ。無若ノ教へニ隨テ舌ヲ不切シテ歡" />
+    <LINE TYPE="本文" X="3367" Y="786" WIDTH="66" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="喜ス。其後無若ノ御許ニ行テ。思ヲ深クシテ始テ大乘ノ教法ヲ受ケ習フ吏。終ニ瓶" />
+    <LINE TYPE="本文" X="3291" Y="792" WIDTH="70" HEIGHT="1693" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ノ水ヲ寫ガ如シ。兄ノ無着菩薩ノ敎化不思議也。世報其ノ後百余部ノ大乘論ヲ造リ" />
+    <LINE TYPE="本文" X="3224" Y="790" WIDTH="67" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ世ニ弘メ給フ。名ヲ世親菩薩ト申ス此レ也。專ニ世ニ被」蒙レ給フ人也トナシ。爾" />
+    <LINE TYPE="本文" X="3173" Y="785" WIDTH="45" HEIGHT="352" CONF="0.846" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3095" Y="829" WIDTH="54" HEIGHT="685" CONF="0.849" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="護法清弁二菩薩空有諍語第廿七。" />
+    <LINE TYPE="本文" X="3010" Y="779" WIDTH="71" HEIGHT="1711" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔。天竺ノ摩訶多國ニ護法菩薩ト申ス聖人御ケリ。此ハ世報菩薩ノ弟子也。敎法" />
+    <LINE TYPE="本文" X="2946" Y="780" WIDTH="66" HEIGHT="1711" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ弘メ智惠甚深ナル支人ニ勝レ給ヘリ。然レバ其ノ門徒極テ多シ。亦其ノ時ニ清弁" />
+    <LINE TYPE="本文" X="2874" Y="781" WIDTH="70" HEIGHT="1710" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="菩薩ト申ス聖人御ケリ。此レハ提婆菩薩ノ弟子也。此ノ人モ亦智惠甚深也。門徒亦" />
+    <LINE TYPE="本文" X="2807" Y="776" WIDTH="67" HEIGHT="1715" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="多シ。其レニ清弁ハ諸法ハ空也ト立ツ。護法ハ有也ト立ツ。此ニ依テ互ニ我ガ立ル所" />
+    <LINE TYPE="本文" X="2732" Y="789" WIDTH="74" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ゾ實ナルト諍フ。護法菩薩宣ハク。此ノ克ノ諍ヒ誰カ此ノ實否ヲ可キ判。然レバ彌勒" />
+    <LINE TYPE="本文" X="2662" Y="790" WIDTH="71" HEIGHT="1692" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ニ可ニ問奉 キ也。速ニ共ニ兜學天ニ昇テ可奉シト。淸井菩薩ノ宣ハク。彌勒ハ" />
+    <LINE TYPE="本文" X="2592" Y="781" WIDTH="71" HEIGHT="1710" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="未ダ苦薩ノ位ニ在サバ猶一念ノ思有リ。然レバ不 可ニ間答 ズ。今成道ノ時ニ可シ間" />
+    <LINE TYPE="本文" X="2523" Y="780" WIDTH="67" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="奉シトテ其ノ淨不止ズ。其ノ後清弁觀世音ノ像ノ前ニシテ水ヲ浴ミ穀ヲ斷テ。隨" />
+    <SHAPE><POLYGON POINTS="2524,773,2524,2494,3642,2494,3642,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="2084" Y="779" WIDTH="78" HEIGHT="1703" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="心隨羅尼ヲ而シテ誓ヲ申シテ申サク。我レ此ノ乍身留テ彌勒ノ出世ニ値奉ラツ" />
+    <LINE TYPE="本文" X="2012" Y="783" WIDTH="83" HEIGHT="1707" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ト。三ケ年ノ間祈念ス。其ノ時ニ觀世音自ラ身ヲ現ツテ。清井ニ告テ宣ハク。汝何叟" />
+    <LINE TYPE="本文" X="1942" Y="783" WIDTH="84" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヲ思ヒ願ゾト。清弁答テ云ク。我レ願クハ此ノ身ヲ留メテ彌勒ヲ待奉ラント思フ" />
+    <LINE TYPE="本文" X="1873" Y="780" WIDTH="85" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ト。觀世音告テ宜ハク。人ノ身ハ徒ニシテ不」久ズ。然レバ善根ヲ修シテ兜聲天ニ生" />
+    <LINE TYPE="本文" X="1806" Y="783" WIDTH="79" HEIGHT="1700" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="レント可レ願シト。淸弁答テ云ク。我レ木ヨリ思フ所二ツ無シ。猶此ノ身ヲ留メテ" />
+    <LINE TYPE="本文" X="1733" Y="772" WIDTH="88" HEIGHT="1712" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="彌勒ヲ待奉ラント。觀世音ノ宜ハク。然ラバ汝ヂ脉那羯確迦國ノ城ノ山ノ巖ノ執金" />
+    <LINE TYPE="本文" X="1659" Y="771" WIDTH="86" HEIGHT="1714" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="剛神ノ所ニ行テ。誠ヲ至シテ執金剛陀羅尼ヲ誦シテ祈蔽バ其ノ願ハ遂ラント。清井" />
+    <LINE TYPE="本文" X="1593" Y="771" WIDTH="86" HEIGHT="1711" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="觀世音ノ教ヘニ隨テ其ノ所ニ行キ。咒ヲ誦シテ祈請スル支三ケ年也。其ノ時ニ執金" />
+    <LINE TYPE="本文" X="1518" Y="771" WIDTH="86" HEIGHT="1712" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="剛神現ジテ清弁ニ問テ云ク。汝何更ヲ願テ如ク爲ルゾト。清井答ヲ云ク。我レ願" />
+    <LINE TYPE="本文" X="1451" Y="776" WIDTH="82" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="フ所ハ此ノ乍身留テ彌勒ヲ待奉ラント思フニ。觀世音ノ示シ給ヘルニ依テ也ト。" />
+    <LINE TYPE="本文" X="1377" Y="770" WIDTH="87" HEIGHT="1709" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="執金剛神語テ云ク。此ノ巖ノ内ニ同索洛宮ト云フ所有リ。法ノ如ク祈諾セバ自然ラ" />
+    <LINE TYPE="本文" X="1308" Y="767" WIDTH="86" HEIGHT="1714" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="石ノ壁開ナン。其レニ入ルナラバ此ノ乍」身彌勒ヲ待奉テント。清井ノ云ク。穴ノ内" />
+    <LINE TYPE="本文" X="1235" Y="767" WIDTH="86" HEIGHT="1713" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="固クシテ見ル所無カラン。何シテカ佛ノ出給ハン疫ヲバ可レ如キト。執金剛神ノ云" />
+    <LINE TYPE="本文" X="1166" Y="769" WIDTH="88" HEIGHT="1707" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ク。彌勒世ニ出給ハヾ我レ來テ可告シト。淸井其ノ言ヲ得テ苦ニ祈請スル事亦三" />
+    <LINE TYPE="本文" X="1103" Y="769" WIDTH="81" HEIGHT="1705" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ケ年ヲ經ルニ。更ニ他ノ思ヒ無シ。芥子ヲ咒シテ其ノ石ノ面ヲ打ツ時ニ洞開タリ。" />
+  <LINE TYPE="本文" X="1032" Y="759" WIDTH="83" HEIGHT="1711" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="其ノ時ニ千万ノ人有ト云ドモ入ラン思ヒ無シ。清弁其ノ戸ニ跨リテ多ノ人ニ告テ" />
+    <SHAPE><POLYGON POINTS="1030,763,1030,2490,2161,2490,2161,763" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.636">
+    <LINE TYPE="本文" X="945" Y="897" WIDTH="57" HEIGHT="1299" CONF="0.452" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷四議法清弁空有諍語第廿七二百五" />
+    <SHAPE><POLYGON POINTS="945,896,945,2194,1002,2194,1002,896" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="945" Y="897" WIDTH="57" HEIGHT="1299" CONF="0.545" />
+  <BLOCK TYPE="柱" X="3683" Y="923" WIDTH="49" HEIGHT="1292" CONF="0.341" />
+  <BLOCK TYPE="ノンブル" X="944" Y="2092" WIDTH="34" HEIGHT="102" CONF="0.388" />
+  <BLOCK TYPE="ルビ" X="1725" Y="1840" WIDTH="22" HEIGHT="87" CONF="0.501" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s138.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.713">
+    <LINE TYPE="本文" X="3715" Y="922" WIDTH="39" HEIGHT="980" CONF="0.670" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷四 天竺國王擬殺耆婆語第卅一" />
+    <SHAPE><POLYGON POINTS="3716,922,3716,1901,3753,1901,3753,922" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.340">
+    <LINE TYPE="本文" X="3716" Y="2109" WIDTH="33" HEIGHT="109" ORDER="2" STRING="二百十" />
+  <SHAPE><POLYGON POINTS="3716,2109,3716,2218,3749,2218,3749,2109" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3608" Y="791" WIDTH="53" HEIGHT="1688" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ヲ進レリ。國王乳ヲ服シテ。極テ惡ク思エ給ケレバ。大キニ瞋ヲ成シテ。此レハ更ニ" />
+    <LINE TYPE="本文" X="3538" Y="784" WIDTH="56" HEIGHT="1697" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="藥ニ非ズ。極タル毒也ト云テ。多ノ醫師首被斬レニケリ。然レバ國王猶寢ヲ眠給フ" />
+  <LINE TYPE="本文" X="3469" Y="784" WIDTH="58" HEIGHT="1697" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="支彌ニ增テ愈ル支無シ。而ル間亦一人ノ止夏無キ醫師有リ。此ヲ召レテ被問ルヽ" />
+    <LINE TYPE="本文" X="3399" Y="790" WIDTH="58" HEIGHT="1696" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ニ。醫師ノ云ク。王生レ給ヒケン時母后何ナル吏カ在シケント。母后此ノ事ヲ聞テ。" />
+    <LINE TYPE="本文" X="3328" Y="786" WIDTH="58" HEIGHT="1702" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="我夢ニ大ナル蠅來テ我ヲ犯スト見テナン此ノ王ヲ懷姙シタリシト。醫師此支ヲ聞" />
+    <LINE TYPE="本文" X="3256" Y="789" WIDTH="58" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ心ノ内ニ思ハク。然レバ此王ハ軸ノ子ニテカク心トロメキテ。寢ヲモ眠リ給フ也" />
+    <LINE TYPE="本文" X="3185" Y="790" WIDTH="58" HEIGHT="1692" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ケリト心得テ。其藥ヲ思ヒ廻スニ。只乳ヨリ外ノ藥無シ。然レバ乳ヲ令服メ奉ラン" />
+    <LINE TYPE="本文" X="3115" Y="791" WIDTH="60" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ト思フエ。前々ノ醫師皆被 殺レバ極テ益無シ。然ドモ思ヒ煩テ乳ヲ非ヌ樣ニ合藥" />
+    <LINE TYPE="本文" X="3046" Y="791" WIDTH="59" HEIGHT="1696" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シ成シテ。他ノ藥ゾト云テ奉リツ。國王此レヲ服シ給フニ。猶乳ノ氣思ヘケレバ亦" />
+    <LINE TYPE="本文" X="2976" Y="785" WIDTH="60" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="大ニ瞋テ。此ノ藥奉テン醫師捕ヘテ可將參」ト。使行テ此レヲ捕ヘントスルニ。此" />
+    <LINE TYPE="本文" X="2907" Y="791" WIDTH="60" HEIGHT="1697" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ醫師定メテ如此キノ支有ランズラント兼テ知テ。藥ヲ奉テ後ニ速ニ疾キ馬ヲ儲" />
+    <LINE TYPE="本文" X="2836" Y="786" WIDTH="62" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ。其レニ乘テ迯クリ。使邊クスル由ヲ申スニ。慥ニ追テ可ヲ捕シト宣言有レバ。使" />
+    <LINE TYPE="本文" X="2768" Y="782" WIDTH="61" HEIGHT="1705" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="追テ行ク程ニ。遙ニ遠ク迯テ行クト云ヘドモ。三日ヲヘテ遂ニ捕ヘツ。然レバ將參" />
+    <LINE TYPE="本文" X="2698" Y="790" WIDTH="59" HEIGHT="1694" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ル間ニ醫師ノ思ハク。王然カ有ドモ。此ノ藥ヲ服シ給テハ。例ノ心ニ成リ給ヒヨラ" />
+    <LINE TYPE="本文" X="2627" Y="792" WIDTH="62" HEIGHT="1689" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ント思ヘドモ。亦若シ不直ラヌ事モ有ランニ。只今此ノ使ト共ニ參テ首ヲ被斬レ" />
+    <LINE TYPE="本文" X="2558" Y="791" WIDTH="60" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ン支極テ益無キ事ト思テ。必ズ死ヌル毒ノ草ヲ取テ。此ノ使ニ此レハ極タル美物也" />
+    <SHAPE><POLYGON POINTS="2559,782,2559,2491,3666,2491,3666,782" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2129" Y="777" WIDTH="59" HEIGHT="1694" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ト云テ。先醫師自ラ食ツ。此ノ使共醫師ノ食ヲ見テ。毒ト不知ズシテ取テ皆食ヒ" />
+    <LINE TYPE="本文" X="2060" Y="781" WIDTH="58" HEIGHT="1693" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ツ。其ノ後使即チ皆死ス。醫師ハ即チ不 死ス藥ヲ食テクレバ不 死ズ。使共ハ其ノ" />
+    <LINE TYPE="本文" X="1992" Y="754" WIDTH="58" HEIGHT="1728" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="不死藥ヲ不食ザレバ遂ニ死ス。其ノ時ニ醫師搆ヘ得タリト思テ。竊ニ王城ニ入" />
+    <LINE TYPE="本文" X="1922" Y="775" WIDTH="58" HEIGHT="1707" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ暫ク隱レテ有ル間ニ。國王藥ノ力ニ依テ例ノ心ニ直リ給ヒケレバ。喜テ其ノ醫" />
+    <LINE TYPE="本文" X="1852" Y="769" WIDTH="57" HEIGHT="1712" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="師ヲ尋ルニ乍恐レ出來ヌ。國王此レヲ召テ勅祿ヲ給ヒ。官位ヲ増シテ感ジ喜ビ給" />
+    <LINE TYPE="本文" X="1780" Y="774" WIDTH="58" HEIGHT="1704" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="クリ。世ノ人モ此レヲ聞テ。醫師ヲ習ル支無限シ。此レヨリ後國王ニ乳ヲ奉ル也ク" />
+    <LINE TYPE="本文" X="1714" Y="774" WIDTH="57" HEIGHT="1443" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="リ。此ノ國王ハ龍ノ子ニテ在シマシケル也トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1647" Y="816" WIDTH="52" HEIGHT="731" CONF="0.871" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="震旦國王前阿竭陀藥來語第三十二。" />
+    <LINE TYPE="本文" X="1570" Y="767" WIDTH="59" HEIGHT="1711" CONF="0.834" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。震旦ノ□代ニ國王在シケリ。一人ノ皇子有リ。形端正ニシテ心也。" />
+  <LINE TYPE="本文" X="1503" Y="768" WIDTH="55" HEIGHT="1713" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="然レバ □父ノ王。此ノ皇子ヲ悲ミ愛シ給フ支無限シ。而ルニ皇子身ニ重キ病" />
+    <LINE TYPE="本文" X="1434" Y="775" WIDTH="56" HEIGHT="1698" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ受ラ月來經ルニ。國王此ヲ歎キテ天ニ仰テ祈請シ。藥ヲ以テ療治スト云ヘドモ。" />
+    <LINE TYPE="本文" X="1364" Y="770" WIDTH="56" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="煩ア支彌ニ增テ愈ル支無シ。其ノ時ニ大臣トシテ止支無キ醫師有リ。而ルニ國王此" />
+    <LINE TYPE="本文" X="1294" Y="778" WIDTH="56" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ノ大臣ト極テ中惡クシテ歒ノ如シ。然レバ此ノ皇子ノ病ヲモ此ノ大臣ニハ不被" />
+    <LINE TYPE="本文" X="1224" Y="773" WIDTH="57" HEIGHT="1699" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="問ズ。然ト云ドモ。此ノ大臣醫道ニ極タルニ依テ。國王皇子ノ病問ムガ爲ニ。年來ノ" />
+    <LINE TYPE="本文" X="1155" Y="772" WIDTH="55" HEIGHT="1698" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="怨ヲ思ヒ弱リ給ヒテ忽ニ大臣ヲ召ス。大臣喜ヲ成シテ參ズ。國王大臣ニ出會テ語テ" />
+    <LINE TYPE="本文" X="1088" Y="768" WIDTH="53" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="宣ハク。年來互ニ怨ヲナシテ不親ズト云ドモ。皇子身ニ病ヲ受テ煩フニ。諸ノ醫師" />
+    <SHAPE><POLYGON POINTS="1088,762,1088,2486,2189,2486,2189,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="本文" X="993" Y="904" WIDTH="45" HEIGHT="1321" CONF="0.669" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷四 靈旦國王前竭阿陀藥來語第卅二 二百十一" />
+    <SHAPE><POLYGON POINTS="993,904,993,2224,1038,2224,1038,904" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3715" Y="922" WIDTH="39" HEIGHT="980" CONF="0.367" />
+  <BLOCK TYPE="ノンブル" X="3716" Y="2108" WIDTH="34" HEIGHT="110" CONF="0.651" />
+  <BLOCK TYPE="ルビ" X="3170" Y="2191" WIDTH="19" HEIGHT="58" CONF="0.457" />
+  <BLOCK TYPE="ルビ" X="1834" Y="1489" WIDTH="22" HEIGHT="58" CONF="0.400" />
+</PAGE>
+
+</OCRDATASET>

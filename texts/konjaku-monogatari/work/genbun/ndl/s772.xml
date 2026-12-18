@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s772.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="本文" X="3103" Y="457" WIDTH="42" HEIGHT="239" CONF="0.696" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="キミ、新古今作" />
+    <LINE TYPE="本文" X="3057" Y="457" WIDTH="40" HEIGHT="239" CONF="0.695" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="二八月二年ヨリ" />
+    <LINE TYPE="本文" X="3005" Y="460" WIDTH="34" HEIGHT="130" CONF="0.694" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ニコエヲ" />
+    <SHAPE><POLYGON POINTS="3005,456,3005,697,3147,697,3147,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="本文" X="3891" Y="911" WIDTH="42" HEIGHT="1399" CONF="0.652" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷三十 住丹波國者要讀和歌語第十二千四百八十四" />
+    <SHAPE><POLYGON POINTS="3890,911,3890,2310,3933,2310,3933,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.952">
+    <LINE TYPE="本文" X="3788" Y="819" WIDTH="51" HEIGHT="734" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="住丹波國者妻讀和歌語第十二。" />
+    <LINE TYPE="本文" X="3716" Y="770" WIDTH="56" HEIGHT="1700" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。丹波ノ國□ノ郡ニ住ム者アリ。田舍人デンドモ心ニ情有ル者也タリ。其レガ" />
+    <LINE TYPE="本文" X="3647" Y="771" WIDTH="54" HEIGHT="1699" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="妻ヲ二人持テ家ヲ並ベテナム住ケル。本ノ妻ハ其ノ國ノ人ニテナム有クル。其レヲ" />
+    <LINE TYPE="本文" X="3577" Y="777" WIDTH="56" HEIGHT="1699" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="バ靜ニ思ヒ。今ノ妻ハ京ヨリ迎ヘタル者ニテナム有ケル。其レヲバ思ヒ増タル樣也" />
+    <LINE TYPE="本文" X="3505" Y="777" WIDTH="58" HEIGHT="1699" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ケレバ。本ノ妻心疎シト思テゾ過ケル。而ル間秋北方ニ由郷ニテ有クレバ。後ノ由" />
+    <LINE TYPE="本文" X="3437" Y="781" WIDTH="55" HEIGHT="1690" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ノ方ニ糸哀レ氣ナル音ニテ鹿ノ鳴ケレバ。男今ノ妻ノ家ニ居タリケル時ニテ。妻ニ" />
+    <LINE TYPE="本文" X="3369" Y="769" WIDTH="56" HEIGHT="1703" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="此ハ何ガ開給フカト云クレバ。今ノ妻重物ニテモ甘シ燒物ニテモ美キ奴ゾカシト" />
+    <LINE TYPE="本文" X="3296" Y="770" WIDTH="57" HEIGHT="1708" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="云クレバ。男心ニ違ヒテ京ノ者ナレバ此樣ノ事ヲバ興ズラムトコソ思ヒタルニ。少" />
+    <LINE TYPE="本文" X="3226" Y="779" WIDTH="57" HEIGHT="1696" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="シ心月先シト思テ。只木ノ妻ノ家ニ行テ。男此ノ鳴ツル鹿ノ音ハ開給ヒツヤト云ケ" />
+    <LINE TYPE="本文" X="3161" Y="780" WIDTH="51" HEIGHT="559" CONF="0.846" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="レバ。本ノ妻此ナム云ケル。" />
+    <LINE TYPE="本文" X="3088" Y="856" WIDTH="51" HEIGHT="1472" CONF="0.844" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ソレモシカナキテゾキミニコヒラレシイマコソコエチヨソニノミキケ" />
+  <LINE TYPE="本文" X="3017" Y="776" WIDTH="56" HEIGHT="1692" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ト。男此ヲ開テ極ジク哀レト思テ。今ノ妻ノ云ツル哀思ヒ被合テ。今ノ妻ノ志失ニ" />
+    <LINE TYPE="本文" X="2948" Y="779" WIDTH="55" HEIGHT="1692" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ケレバ京ニ送テクリ。然テ本ノ妻トナム棲ケル。思ニ田舍人ナレドモ男モ女ノ心ヲ" />
+    <LINE TYPE="本文" X="2879" Y="775" WIDTH="55" HEIGHT="1696" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="思ヒ知テ此ナム有ケル。亦女モ心バヘ可咲カリケレバ。此ナム和歌ヲモ讀クルトナ" />
+    <LINE TYPE="本文" X="2816" Y="784" WIDTH="47" HEIGHT="444" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2741" Y="824" WIDTH="53" HEIGHT="707" CONF="0.856" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="夫死女人後不嫁他夫語第十三。" />
+    <SHAPE><POLYGON POINTS="2741,768,2741,2480,3845,2480,3845,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2223" Y="773" WIDTH="54" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。□ノ國ノ郡ニ住ケル人祖有テ娘ニ夫ヲ合セタリケルニ。其ノ夫失ニケ" />
+    <LINE TYPE="本文" X="2152" Y="782" WIDTH="56" HEIGHT="1703" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="レバ祖亦他ノ夫ヲ合セムト爲ルニ。娘此レヲ聞テ母ニ云ク。我レ男ニ具シテ可」有" />
+    <LINE TYPE="本文" X="2082" Y="780" WIDTH="54" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="キ宿世有ラマシカバ。前ノ男コソ不死ズ相具シテ有マシカ。男ニ不具マジキ報" />
+    <LINE TYPE="本文" X="2010" Y="782" WIDTH="56" HEIGHT="1698" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ノ有レバコソ彼レモ死タラメ。譬ヒ夫ヲ儲タリトモ身ノ報ナラバ亦モ死ナム。然レ" />
+  <LINE TYPE="本文" X="1941" Y="779" WIDTH="54" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="バ此ノ事可被止シト。母此レヲ聞大キニ驚テ。父ニ此ノ由ヲ語ケレバ。父ノ云ク。" />
+    <LINE TYPE="本文" X="1870" Y="774" WIDTH="55" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="我レ年既ニ老タリ。事近キニ有リ。汝ヂ其ノ後ハ何ニシテカ世ニハ有ラムト爲ルト" />
+    <LINE TYPE="本文" X="1800" Y="776" WIDTH="54" HEIGHT="1707" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ。尙合セムト爲ル。娘父母ニ云ク。然ラバ此ノ家ニ巢ヲ作テ子ヲ產メル鷺有リ。雄" />
+    <LINE TYPE="本文" X="1728" Y="771" WIDTH="54" HEIGHT="1714" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="鷲ヲ相具セリ。其ノ雄鷲ヲ取テ致シテ雌霧ニ注シヲ付テ放チ給ヘ。然テ明ケム年其" />
+    <LINE TYPE="本文" X="1658" Y="783" WIDTH="54" HEIGHT="1697" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ雌鶯他ノ雄鷲ヲ具シテ來タラム時ニ。其レヲ見テ我レニ夫ヲ合セ給ヘ。畜生ソラ" />
+    <LINE TYPE="本文" X="1589" Y="774" WIDTH="56" HEIGHT="1712" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="夫ヲ失ヒツレバ他ノ夫ヲ儲クル事无シ。况ヤ人ハ畜生ヨリモ心可有シト。父母現" />
+    <LINE TYPE="本文" X="1519" Y="786" WIDTH="56" HEIGHT="1687" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ然モ有ル事トテ。其ノ家ニ巢ヲ昨テ子ヲ産タル黨ヲ取テ。維當ヲ致シテ雌慘ニハ" />
+    <LINE TYPE="本文" X="1447" Y="775" WIDTH="55" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="頭ニ赤キ糸ヲ付テ放ツ。然テ明ル年ノ春鶯ヲ待ツニ。其ノ雌當他ノ雄爲ヲ不 具ズシ" />
+    <LINE TYPE="本文" X="1375" Y="778" WIDTH="53" HEIGHT="1707" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ頸ニ糸ハ付乍ラ來レリ。巣ヲ咋テ子ヲ産ム事无クシテ飛去ス。父母此レヲ見テ實" />
+    <LINE TYPE="本文" X="1306" Y="792" WIDTH="55" HEIGHT="1662" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ然ル事也ケリト云テ。娘ニ夫合セムノ心无クテ止ニタリ。然テ娘此ナム云ケル。" />
+    <LINE TYPE="本文" X="1237" Y="870" WIDTH="48" HEIGHT="1419" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="カゾイロハアハレトミラムツバメソラフタリハ人ニチギラスモノヲ" />
+    <LINE TYPE="本文" X="1163" Y="782" WIDTH="53" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="トゾ云ケル。此レヲ思フニ。昔ノ女ノ心ハ此ナム有ケル。近來ノ女ノ心ニハ不似ザ" />
+    <SHAPE><POLYGON POINTS="1160,771,1160,2485,2280,2485,2280,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.876">
+    <LINE TYPE="タイトル本文" X="1065" Y="913" WIDTH="42" HEIGHT="1403" CONF="0.669" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷三十夫死女人後不嫁他夫語第十三千四百八十五" />
+  <SHAPE><POLYGON POINTS="1066,914,1066,2316,1107,2316,1107,914" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3072" Y="1295" WIDTH="21" HEIGHT="863" CONF="0.380" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s647.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.829">
+    <LINE TYPE="本文" X="3446" Y="438" WIDTH="38" HEIGHT="205" CONF="0.541" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ハヘ、一本元" />
+    <SHAPE><POLYGON POINTS="3446,438,3446,643,3484,643,3484,438" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="本文" X="3822" Y="893" WIDTH="38" HEIGHT="1401" CONF="0.650" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿七冷泉院水情成人形被捕語第五千二百二十四" />
+    <SHAPE><POLYGON POINTS="3822,892,3822,2295,3860,2295,3860,892" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.740">
+    <LINE TYPE="本文" X="2639" Y="439" WIDTH="78" HEIGHT="244" CONF="0.602" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="一字一本作所" />
+    <SHAPE><POLYGON POINTS="2639,439,2639,682,2717,682,2717,439" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3717" Y="761" WIDTH="49" HEIGHT="1690" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ニ。彼ノ讃岐ノ守ノ家ニ宿直シケル兵也タル男ノ。此ノ單ノ飛行クヲ見テ。己ハシ" />
+    <LINE TYPE="本文" X="3645" Y="760" WIDTH="51" HEIGHT="1698" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="モ彼ノ單衣ヲバ射落シテムカシト云クレバ。此レヲ聞ク者共更ニ否不射ツト諍ヲ" />
+    <LINE TYPE="本文" X="3576" Y="758" WIDTH="50" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="シテ。彼ノ男ヲ勵マシ云クレバ。男必ズ射ムト諍ヒテ。夕暮方ニ彼ノ僧都殿ニ行テ。" />
+    <LINE TYPE="本文" X="3500" Y="754" WIDTH="57" HEIGHT="1707" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="南面ナル簀子ニ和ラ上テ待居タリケル程ニ。東ノ方ニ竹ノ少シ生タリケル中ヨリ。" />
+    <LINE TYPE="本文" X="3436" Y="756" WIDTH="51" HEIGHT="1704" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="此ノ赤單衣例ノ樣ニハヘ飛テ渡ケルヲ。男鴈勝ヲ弓ニ番テ強ク引テ射タリクレバ。" />
+    <LINE TYPE="本文" X="3367" Y="756" WIDTH="51" HEIGHT="1706" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="單衣ノ中ヲ射貫ヌクト思ケルニ。單衣ハ箭立乍ラ同樣ニ榎ノ木ノ末ニ登リニケリ。" />
+    <LINE TYPE="本文" X="3293" Y="754" WIDTH="52" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="其ノ箭ノ當リヌト見ル所ノ土ヲ見ケレバ血多ク泛タリケリ。男ハ木ノ讃岐ノ守ノ" />
+    <LINE TYPE="本文" X="3226" Y="754" WIDTH="51" HEIGHT="1699" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="家ニ返テ。諍ツル者共ニ會テ此ノ由ヲ語クレバ。諍フ者共極ク恐クリ。其ノ兵ハ" />
+    <LINE TYPE="本文" X="3153" Y="754" WIDTH="53" HEIGHT="1701" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="其ノ夜寢死ニナム死ニケリ。然レバ此ノ諍フ者共ヨリ始テ。此レヲ聞ク人皆盆无キ" />
+    <LINE TYPE="本文" X="3085" Y="756" WIDTH="51" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="態シテ死タル者カナトナム云ヒ謗ケル。實ニ人ハ命ニ増ス物ハ无キニ。由无ク猛キ" />
+    <LINE TYPE="本文" X="3014" Y="759" WIDTH="52" HEIGHT="1425" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="心ヲ見エムトテ死ヌル。極テ盆无キ事也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2947" Y="799" WIDTH="48" HEIGHT="715" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="冷泉院水精成人形被捕語第五。" />
+    <LINE TYPE="本文" X="2875" Y="754" WIDTH="52" HEIGHT="1704" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。陽成院ノ御マシケル所ハ。二條ヨリハ北ニ西ノ洞院ヨリハ西。大炊ノ御門ヨリ" />
+    <LINE TYPE="本文" X="2805" Y="766" WIDTH="51" HEIGHT="1701" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ハ南。油ノ小路ヨリハ東二町ニナム住セ給ケルニ。院ノ不御サデ後ニハ。其ノ冷泉" />
+    <LINE TYPE="本文" X="2733" Y="761" WIDTH="53" HEIGHT="1711" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="院ノ小路ヲバ開テ。北ノ町ハ人家共ニ成テ。南ノ町ニゾ池ナド少シ殘テ有ケル。其" />
+    <LINE TYPE="本文" X="2660" Y="764" WIDTH="54" HEIGHT="1706" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="レニモ人ノ住ケル時ニ。夏比西ノ臺ノ延ニ人ノ寢タリケルヲ。長三尺許有ル翁ノ來" />
+  <SHAPE><POLYGON POINTS="2657,754,2657,2473,3767,2473,3767,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2168" Y="768" WIDTH="50" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="テ寢タル人ノ顔ヲ捜ケレバ。惟ト思ケレドモ怖シクテ。何カニモ否不爲ズシテ虚" />
+    <LINE TYPE="本文" X="2098" Y="762" WIDTH="50" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="寢ヲシテ臥タリケレバ。翁和ヲ立返テ行クヲ。星月夜ニ見遣ケレバ。池ノ汀ニ行テ" />
+    <LINE TYPE="本文" X="2028" Y="763" WIDTH="55" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="搔消ツ樣ニ失ニケリ。池掃ツ世モ无クレバ薄呂蒲生繋テ。糸六倍氣ニテ怖シ氣也。" />
+    <LINE TYPE="本文" X="1958" Y="763" WIDTH="53" HEIGHT="1715" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="然レバ彌コ池ニ住ム者ニヤ有ラムト怖シク思ケルニ。其後夜〻來ツヽ搜ケレバ。此" />
+    <LINE TYPE="本文" X="1891" Y="772" WIDTH="52" HEIGHT="1696" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="レヲ聞ク人皆恐合タル程ニ。兵立タル者有テ。イデ己レ其ノ顏搜ルラム者必ズ捕ヘ" />
+    <LINE TYPE="本文" X="1820" Y="771" WIDTH="54" HEIGHT="1704" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ムト云テ。其ノ延ニ只獨リ苧繩ヲ具シテ。臥シテ終夜待ケルニ。宵ノ程不ニ見ユザ" />
+    <LINE TYPE="本文" X="1751" Y="770" WIDTH="52" HEIGHT="1707" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="リケリ。夜半ハ過ヤシスラント思フ程ニ。待カ子テ少シ□タリケルニ。面ニ物ノ氷" />
+    <LINE TYPE="本文" X="1678" Y="771" WIDTH="53" HEIGHT="1704" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヤカニ當リケレバ。心懸テ待ツ事ナレバ寢心ニ急ト思エテ。驚クマヽニ起上テ捕" />
+    <LINE TYPE="本文" X="1609" Y="773" WIDTH="51" HEIGHT="1704" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヘツ。苧繩ヲ以テ只縛リニ縛テ高欄ニ結付ツ。然テ人ニ告レバ人集テ火ヲ燈シテ見" />
+    <LINE TYPE="本文" X="1539" Y="772" WIDTH="53" HEIGHT="1705" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ケレバ。長三尺許ナル小翁ノ淺黄上下着タルガ。可死氣ナル縛リ被付テ目ヲ打叩" />
+    <LINE TYPE="本文" X="1468" Y="768" WIDTH="53" HEIGHT="1707" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ有リ。人物問ヘドモ答ヘモ不爲ズ。斬許有テ少シ咲テ。此彼見廻シテ細ク侘シ氣" />
+    <LINE TYPE="本文" X="1400" Y="771" WIDTH="52" HEIGHT="1707" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ナル音ニテ云ク。盥ニ水ヲ入レテ得ムヤト。然レバ大キナル盥ニ水ヲ入テ前ニ置" />
+    <LINE TYPE="本文" X="1328" Y="772" WIDTH="54" HEIGHT="1705" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="タレバ。翁頸ヲ延ベテ盥ニ向テ水影ヲ見テ。我レハ水ノ糖ゾト云テ水ニダブリト落" />
+  <LINE TYPE="本文" X="1259" Y="769" WIDTH="54" HEIGHT="1707" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="入ヌレバ。翁ハ不見ヱ」ズ成ヌ。然レバ盥ニ水多ク成テ釣ヨリ泛ル。縛タル繩ハ被シ" />
+    <LINE TYPE="本文" X="1185" Y="765" WIDTH="55" HEIGHT="1706" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="結乍ラ水ニ有リ。翁ハ水ニ成テ解ニケレバ失ヌ。人皆此レヲ見テ驚キ奇ケリ。其ノ" />
+    <LINE TYPE="本文" X="1117" Y="767" WIDTH="54" HEIGHT="1705" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="盥ノ水ヲハ不泛サズシテ掻テ池ニ入ニケリ。其ヨリ後翁來テ人ヲ搜ル事无カリケ" />
+    <SHAPE><POLYGON POINTS="1113,762,1113,2480,2217,2480,2217,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="本文" X="1021" Y="903" WIDTH="42" HEIGHT="1401" CONF="0.597" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷廿七冷泉院水精成人形被捕語第五千二百二十五" />
+    <SHAPE><POLYGON POINTS="1021,903,1021,2305,1062,2305,1062,903" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2640" Y="1505" WIDTH="28" HEIGHT="72" CONF="0.320" />
+</PAGE>
+
+</OCRDATASET>

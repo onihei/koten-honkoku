@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s290.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.630">
+    <LINE TYPE="本文" X="3381" Y="474" WIDTH="46" HEIGHT="256" CONF="0.502" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="此國ノ王ノ、恐" />
+    <SHAPE><POLYGON POINTS="3360,472,3360,731,3428,731,3428,472" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.789">
+    <LINE TYPE="本文" X="3815" Y="944" WIDTH="50" HEIGHT="1364" CONF="0.617" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十立生贄國王止此平國語第卅四五百十四" />
+    <SHAPE><POLYGON POINTS="3816,940,3816,2282,3865,2282,3865,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3710" Y="810" WIDTH="62" HEIGHT="1705" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="フニ。口吸ア人無キニ依テ不」擦ル也。只此ノ子ヲ嚴ミテ餅ヲ嚼テ呑スル男有ツト。" />
+    <LINE TYPE="本文" X="3640" Y="805" WIDTH="60" HEIGHT="1704" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="國王此レヲ聞テ。奇異ニ嫉ク思ヒ給フト云ヘドモッ今ハ可爲キ方無シテ止ス。其ノ" />
+    <LINE TYPE="本文" X="3571" Y="801" WIDTH="62" HEIGHT="1711" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="後半月ヲ經テ。隣ノ國ニ軍發ア。其ノ國ノ王ヲ討テ。ウカレタル人位ニ即スト聞キ" />
+    <LINE TYPE="本文" X="3501" Y="800" WIDTH="63" HEIGHT="1717" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="給フ。其ノ謀心モ不及思ヒ給フ間ニ。其ノ隣ノ隣ノ國ノ新キ王。此國ノ王ノ娘ヲ后ト爲" />
+    <LINE TYPE="本文" X="3430" Y="802" WIDTH="62" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ムト云ヒ送レリ。此ノ國ノ王速ニ此ノ事ヲ受ケツ。日ヲ定メテ會セ給フ。其ノ日ニ" />
+    <LINE TYPE="本文" X="3359" Y="801" WIDTH="62" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="成テ隣フ國ノ新キ王「此國ノ王ノ」只不知ヌ軍ヲ引將テ超ヘ來ル。此ノ國ニモ其ノ" />
+    <LINE TYPE="本文" X="3289" Y="796" WIDTH="63" HEIGHT="1719" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="營ミ無量シ。娘ヲ嚴ミ傅テ巳ニ會セ給ヒツ。三日ヲスポテ隣ノ王ル后ヲ具シテ本國" />
+    <LINE TYPE="本文" X="3219" Y="805" WIDTH="63" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ返リナムトスル時ニ。舅ノ王聟ノ王ニ會シテ物語ノ次ニ。舅ノ王居テ忍テ聟ノ" />
+    <LINE TYPE="本文" X="3151" Y="799" WIDTH="61" HEIGHT="1707" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="王ヲ云ク。君ハ先年ニ自ノ藏ニ入テ財取リ給ヒシ人カ。御心ノ程ヲ聞クニ然ナメリ" />
+    <LINE TYPE="本文" X="3080" Y="804" WIDTH="61" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ト思也。努々メ不可隱給」ト。聟ノ王此レヲ聞テ打チ類咲テ。然カサニ侍リ。舊事" />
+    <LINE TYPE="本文" X="3008" Y="798" WIDTH="63" HEIGHT="1703" CONF="0.866" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="被仰レ不出ソト云テ后ヲ具シテ本國ニ返テ住ケレバ。舅ノ王イミジキ者ノ心ニ" />
+    <LINE TYPE="本文" X="2940" Y="797" WIDTH="62" HEIGHT="1714" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="遂ニ負テ。娘ヲサヘ會セツル支ト思ヒ給ヒケレドモ。後々ニハ他ノ國ノ王ニモ不" />
+    <LINE TYPE="本文" X="2873" Y="798" WIDTH="59" HEIGHT="1359" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="憂シテゾ有ケル。其ノムコノ王ノ德也トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2807" Y="809" WIDTH="55" HEIGHT="821" CONF="0.851" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="立生贄國王止此平國語第三十四。" />
+    <LINE TYPE="本文" X="2728" Y="797" WIDTH="63" HEIGHT="1706" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。震旦ノ□代ニ□ト云フ人有ケリ。震旦ノ北ノ方ニ□ト云フ大ナル" />
+  <LINE TYPE="本文" X="2660" Y="797" WIDTH="61" HEIGHT="1710" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="國有リ。彼ノ人其ノ國ノ王ト成テ既ニ彼ノ國ニ行ク。國ノ境ニ入テ王國人ニ云フ。" />
+    <SHAPE><POLYGON POINTS="2660,795,2660,2523,3772,2523,3772,795" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2086" Y="785" WIDTH="53" HEIGHT="1700" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="此ノ國ニハ年ノ内ニ何ナル事カ有ル。亦何ゾ國ハ廣シト云ヘドモ民ハ少ク。亦所ハ" />
+    <LINE TYPE="本文" X="2016" Y="786" WIDTH="55" HEIGHT="1707" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="荒タルゾト。國ノ人答テ云ク。此ノ國ニ昔ヨリ今ニ至ルマデ。毎年ニ一度極メタル" />
+    <LINE TYPE="本文" X="1946" Y="788" WIDTH="54" HEIGHT="1709" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="大支アリ。此レニ依テ國ニ人少クシテ家モ空キ也ト。王ノ云ク。其レハ何支ゾト。國" />
+    <LINE TYPE="本文" X="1877" Y="797" WIDTH="54" HEIGHT="1698" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ人ノ云ク。此ノ國昔ヨリ神强クテ在マス。而ルニ毎年ニ一度祭リ有リ。其ノ祭ニ" />
+    <LINE TYPE="本文" X="1805" Y="797" WIDTH="55" HEIGHT="1696" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ハ國ノ内ニ家高ク身豐ナル人ノ娘ノ年十五六計ナルガ。形美麗ニシテ未ダ不嫁ヲ" />
+    <LINE TYPE="本文" X="1738" Y="790" WIDTH="53" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="撰ビ定メテ。今年ノ御祭ノ日ヨリ潔齋シテ。注速ヲ給リテ一年ノ間稍進ニシテ。明" />
+    <LINE TYPE="本文" X="1666" Y="792" WIDTH="55" HEIGHT="1710" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ル年ノ御祭ノ日ニ成テ。諸ノ神寳等ヲ相ヒ具シ。彼ノ女ヲ莊リ立テ輿ニ乘セテ。大" />
+    <LINE TYPE="本文" X="1599" Y="786" WIDTH="53" HEIGHT="1717" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="海ノ邊ニ將行テ。船ニ令乘メテ海ニ放チツレバ。即海ノ底ニ入ス。然レバ其レヲ神" />
+    <LINE TYPE="本文" X="1527" Y="791" WIDTH="54" HEIGHT="1703" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ノ御使人ニ奉テ。其レヲ神ノ御妻ニセシメ給フ也。然レバ國ノ人其ノ吏ニ侘テ國ニ" />
+    <LINE TYPE="本文" X="1457" Y="786" WIDTH="54" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="跡ヲ不 留。亦精進愚ナレバ其ノ家亡ビヌ。亦國ニ大水出テ人ヲ流シ里ヲ失ツ。然レ" />
+    <LINE TYPE="本文" X="1385" Y="794" WIDTH="54" HEIGHT="1706" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="バ民有付ク支難シト。王ノ云ク。然ラバ吉ク潔齋ヲ不怠シテ可祭キ也ト。國人此" />
+    <LINE TYPE="本文" X="1316" Y="794" WIDTH="53" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="レヲ聞テ彌ヨ恐デ迷フ支無限シ。其ノ後年日過テ亦ノ年ノ御祭ニ成ス。其ノ時ニ" />
+    <LINE TYPE="本文" X="1246" Y="792" WIDTH="54" HEIGHT="1709" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="王ノ云ク。此ノ御祭ニ自ラ可參シト。然レバ國ノ内弊留テ。錦ヲ張リ玉ノ瓔珞ヲ以" />
+    <LINE TYPE="本文" X="1176" Y="793" WIDTH="52" HEIGHT="1699" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ在レリ。王ノ御行文ノ初メニテ嚴キ事例ニ勝レタリ。諸ノ官不 闕皆仕レリ。國ノ" />
+    <LINE TYPE="本文" X="1108" Y="790" WIDTH="51" HEIGHT="1704" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="内擧テ此レヲ見ル。王見レバ王ノ舉ニ色々ノ錦ヲ張リテ。諸ノ財ヲ盡シテゾ荘レ" />
+    <LINE TYPE="本文" X="1038" Y="788" WIDTH="52" HEIGHT="1703" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ル多クノ人前後ニ繞リ立リ。喬ノ方ニハ現巫馬ニ乘テ。亦或ハ幡ヲ持チ。或ハ鉾ヲ" />
+    <SHAPE><POLYGON POINTS="1035,783,1035,2503,2140,2503,2140,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.765">
+    <LINE TYPE="本文" X="944" Y="925" WIDTH="44" HEIGHT="1338" CONF="0.601" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十 立生賛國王止此平國話第卅四五百十五" />
+    <SHAPE><POLYGON POINTS="944,926,944,2261,987,2261,987,926" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3815" Y="944" WIDTH="50" HEIGHT="1364" CONF="0.254" />
+  <BLOCK TYPE="ルビ" X="1294" Y="1855" WIDTH="23" HEIGHT="93" CONF="0.503" />
+  <BLOCK TYPE="ルビ" X="2987" Y="2434" WIDTH="22" HEIGHT="41" CONF="0.471" />
+  <BLOCK TYPE="ルビ" X="2929" Y="796" WIDTH="22" HEIGHT="44" CONF="0.398" />
+  <BLOCK TYPE="ルビ" X="1086" Y="1400" WIDTH="17" HEIGHT="89" CONF="0.298" />
+  <BLOCK TYPE="ルビ" X="3352" Y="473" WIDTH="34" HEIGHT="48" CONF="0.280" />
+  <BLOCK TYPE="ルビ" X="1028" Y="1411" WIDTH="29" HEIGHT="84" CONF="0.272" />
+</PAGE>
+
+</OCRDATASET>

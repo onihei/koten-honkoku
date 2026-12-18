@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s657.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.764">
+    <LINE TYPE="本文" X="3039" Y="486" WIDTH="36" HEIGHT="199" CONF="0.508" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ツ、一本作ケ" />
+    <SHAPE><POLYGON POINTS="3039,486,3039,685,3075,685,3075,486" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.749">
+    <LINE TYPE="本文" X="2690" Y="478" WIDTH="37" HEIGHT="204" CONF="0.490" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ヤ、一本作ゾ" />
+    <SHAPE><POLYGON POINTS="2690,478,2690,682,2727,682,2727,478" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.824">
+    <LINE TYPE="本文" X="3802" Y="946" WIDTH="60" HEIGHT="1400" CONF="0.544" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿七鬼現板來人家數人語第十八千二百四十四" />
+    <SHAPE><POLYGON POINTS="3802,945,3802,2345,3861,2345,3861,945" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.929">
+    <LINE TYPE="本文" X="3696" Y="806" WIDTH="72" HEIGHT="1711" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="不具ケルニ。此ノ放出ノ間ニ居タル二人ノ侍夜打チ深更ル程ニ見ケレバ。東ノ臺" />
+    <LINE TYPE="本文" X="3630" Y="813" WIDTH="68" HEIGHT="1692" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ノ棟ノ上ニ俄ニ板ノ指出タリケレバ。彼レハ何ゾ。彼ニ只今板ノ可指出キ樣コソ" />
+    <LINE TYPE="本文" X="3560" Y="805" WIDTH="71" HEIGHT="1697" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="旡ケレ。若シ人ナドノ火付タムト思テ屋ノ上ニ登ラムト爲ルニヤ。然ラバ下ヨリコ" />
+    <LINE TYPE="本文" X="3487" Y="809" WIDTH="72" HEIGHT="1695" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ソ板ヲ立テ可登キニ。此レハ上ヨリ板ノ指出タル不心得ヌ事カナト。二人シテ" />
+    <LINE TYPE="本文" X="3415" Y="804" WIDTH="72" HEIGHT="1709" CONF="0.829" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="忍ヤカニ云フ程ニ。此ノ板漸ク只指出ニ指出テ七八尺許指出ヌ。奇異ト見ル程ニ此" />
+    <LINE TYPE="本文" X="3347" Y="812" WIDTH="69" HEIGHT="1693" CONF="0.816" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ノ板儀ニヒラ〳〵ト飛テ。此ノ二人ノ侍ノ居タル方樣ニ來ル。然レバ此レハ鬼也ク" />
+    <LINE TYPE="本文" X="3280" Y="805" WIDTH="68" HEIGHT="1696" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="リト思テ。二人ノ侍大刀ヲ拔テ近ク來ハ切ラムト思テ。各突跪テ大刀ヲ取直シテ" />
+    <LINE TYPE="本文" X="3207" Y="803" WIDTH="72" HEIGHT="1692" CONF="0.815" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="居タリケレバ。其ヘハ否不來ズシテ傍ナル蒔子ノ通ノ塵許有ケルヨリ。此ノ板コ" />
+    <LINE TYPE="本文" X="3139" Y="803" WIDTH="67" HEIGHT="1696" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ソ〳〵トシテ入ヌ。此ク入ヌト見ル程ニ其ノ内ハ出居ノ方ナレバ。彼ノ寢タリツル" />
+    <LINE TYPE="本文" X="3067" Y="801" WIDTH="74" HEIGHT="1707" CONF="0.796" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="五位侍物ニ被厭タル人ノ樣ニ。二三度許ウメキテ亦音モ不爲ザリクレバ。此ノ侍" />
+    <LINE TYPE="本文" X="2996" Y="797" WIDTH="73" HEIGHT="1708" CONF="0.820" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="共驚キ騷テ走リ廻テ。人ヲ起シテ然ミノ事ナム有ツルト告ケレバ。其ノ時人〻起" />
+    <LINE TYPE="本文" X="2925" Y="800" WIDTH="74" HEIGHT="1698" CONF="0.776" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="テ火ヲ燃シテ寄テ見ケレバ。其ノ五位侍ヲコソ眞平ニ□致シテ置タリ。板外ヘ" />
+    <LINE TYPE="本文" X="2855" Y="795" WIDTH="74" HEIGHT="1709" CONF="0.815" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="出トモ不見エズ。亦内ニモ不見ザリケリ。人々皆此レヲ見テ恐ヂ怖ルヽ事无限" />
+    <LINE TYPE="本文" X="2789" Y="802" WIDTH="67" HEIGHT="1699" CONF="0.746" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="シ。五位ヲバ即チ搔出ニケリ。此レヲ思フニ此ノ二人ノ侍ハ大刀ヲ持テ切ラムトシ" />
+    <LINE TYPE="本文" X="2718" Y="802" WIDTH="69" HEIGHT="1693" CONF="0.788" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ケレバ。否不寄デ内ニ入テ。刀モ不持ズ緩テ寢入タル五位ヲ□毀シテケルニコソ" />
+    <LINE TYPE="本文" X="2646" Y="799" WIDTH="71" HEIGHT="1697" CONF="0.719" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ハ有ラメ。其レヨリ後ニヤ其ノ家ニ此ル鬼有ケリトハ知ケム。亦木ヨリ然ル所ニテ" />
+  <SHAPE><POLYGON POINTS="2642,794,2642,2519,3771,2519,3771,794" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.765">
+    <LINE TYPE="本文" X="1282" Y="451" WIDTH="42" HEIGHT="206" CONF="0.409" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="ヌ、一本作ケ" />
+    <SHAPE><POLYGON POINTS="1282,450,1282,657,1324,657,1324,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.916">
+    <LINE TYPE="本文" X="2142" Y="777" WIDTH="78" HEIGHT="1696" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="有ケルニヤ委ク不知ズ。然レバ男ト成ナム者ハ尚大刀刀ハ身ニ可具キ物也。此レ" />
+    <LINE TYPE="本文" X="2076" Y="787" WIDTH="77" HEIGHT="1652" CONF="0.803" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ニ依テ其ノ時ノ人皆此ノ事ヲ聞テ。大刀刀ヲ具シケリトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2020" Y="822" WIDTH="59" HEIGHT="609" CONF="0.812" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="鬼現油瓶形 人語第十九。" />
+    <LINE TYPE="本文" X="1926" Y="771" WIDTH="82" HEIGHT="1711" CONF="0.834" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。小野ノ宮ノ右大臣ト申ケル人御ケリ。御名ヲハ實資トゾ申ケル。身ノ才微妙" />
+    <LINE TYPE="本文" X="1860" Y="781" WIDTH="79" HEIGHT="1700" CONF="0.823" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ク心賢ク御ケレバ。世ノ人賢人ノ右ノ大臣トゾ名付タリシ。其ノ人内ニ參テ罷出ト" />
+    <LINE TYPE="本文" X="1792" Y="779" WIDTH="78" HEIGHT="1703" CONF="0.806" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="テ大宮ヲ下ニ御ケルニ。車ノ前ニ少サキ油瓶ノ踊ツヽ行ケレバ。大臣此ヲ見テ糸笹" />
+    <LINE TYPE="本文" X="1721" Y="779" WIDTH="79" HEIGHT="1699" CONF="0.769" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="キ事カナ。此ハ何物ニカ有ラム。此ハ物ノ氣ナドニコソ有メレト思給テ御ケレニ。" />
+    <LINE TYPE="本文" X="1650" Y="771" WIDTH="80" HEIGHT="1713" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="大宮ヨリハ西□ヨリハ□ニ有ケル人ノ家ノ門ハ被閑タリケルニ。此ノ油瓶其ノ門" />
+    <LINE TYPE="本文" X="1584" Y="779" WIDTH="77" HEIGHT="1695" CONF="0.780" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ノ許トニ踊リ至テ。戶ハ開タレバ舘ノ穴ノ有ヨリ入ラム入ラムト度々踊リ上リケ" />
+    <LINE TYPE="本文" X="1510" Y="777" WIDTH="79" HEIGHT="1689" CONF="0.820" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ルニ。旡期ニ否踊リ上リ不得ズ有ケル程ニ。遂ニ踊リ上リ付テ鑑ノ穴ヨリ入ニケ" />
+    <LINE TYPE="本文" X="1445" Y="773" WIDTH="78" HEIGHT="1697" CONF="0.753" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="リ。大臣ハ此ク見置テ返リ給テ後ニ。人ヲ教ヘテ其〻ニ有ツル家ニ行テ。然氣无ク" />
+  <LINE TYPE="本文" X="1372" Y="772" WIDTH="80" HEIGHT="1704" CONF="0.798" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="テ其ノ家ニ何事カ有ルト聞テ返レトテ遣タリケレバ。使行テ即チ返リ來テ云ク。" />
+    <LINE TYPE="本文" X="1304" Y="768" WIDTH="84" HEIGHT="1705" CONF="0.773" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="彼ノ家ニハ若キ娘ノ候ケルガ。日來煩テ此ノ晝方既ニ失候ニクリト云ケレバ。大臣" />
+    <LINE TYPE="本文" X="1233" Y="764" WIDTH="82" HEIGHT="1715" CONF="0.775" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="有ツル油瓶ハ。然レバコソ物ノ氣ニテ有ケル也ケリ。其レガ鑑ノ穴ヨリ入スレバ殺" />
+    <LINE TYPE="本文" X="1163" Y="759" WIDTH="82" HEIGHT="1712" CONF="0.794" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="シテケル也ケリトゾ思給ケル。其レヲ見給クム大臣モ糸只人ニハ不御ザリケリ。" />
+    <LINE TYPE="本文" X="1096" Y="760" WIDTH="79" HEIGHT="1706" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="然レバ此ル物ノ氣ハ樣々ノ物ノ形ト現シテ有ル也ケリ。此レヲ思フニ怨ヲ恨ケル" />
+    <SHAPE><POLYGON POINTS="1086,761,1086,2504,2225,2504,2225,761" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.614">
+    <LINE TYPE="本文" X="999" Y="902" WIDTH="66" HEIGHT="1397" CONF="0.660" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷廿七鬼現油鋼形效人語第十九千二百四十五" />
+    <SHAPE><POLYGON POINTS="999,903,999,2298,1065,2298,1065,903" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="999" Y="2087" WIDTH="42" HEIGHT="213" CONF="0.277" />
+</PAGE>
+
+</OCRDATASET>

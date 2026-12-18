@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s186.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.762">
+    <LINE TYPE="本文" X="2599" Y="480" WIDTH="40" HEIGHT="187" CONF="0.466" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ト、或當作リ" />
+    <SHAPE><POLYGON POINTS="2599,479,2599,667,2639,667,2639,479" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.811">
+    <LINE TYPE="キャプション" X="3648" Y="949" WIDTH="51" HEIGHT="1300" CONF="0.603" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷六不空三藏涌仁王児現驗語第九三頁六" />
+    <SHAPE><POLYGON POINTS="3648,948,3648,2248,3699,2248,3699,948" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="3535" Y="818" WIDTH="67" HEIGHT="1702" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="テ宣旨ヲ下シテ軍ヲ發ス。其數二万餘人有リ。軍日來ヲ經テ安西城ニ至リ近ヅク。" />
+    <LINE TYPE="本文" X="3464" Y="807" WIDTH="71" HEIGHT="1712" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="其時ニ一人ノ大臣有テ王ニ申サク。暫ク詔シテ此ノ事ヲ不空三藏ニ問奉リ可シ給" />
+    <LINE TYPE="本文" X="3391" Y="814" WIDTH="73" HEIGHT="1705" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ト。此レニ依玄宗三藏ヲ宮ノ内ニ請ジ入レ給テ。玄宗自ラ香爐ヲ取テ持念シテ三藏" />
+    <LINE TYPE="本文" X="3321" Y="815" WIDTH="72" HEIGHT="1704" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ニ申シ給ハク。願ハ大師毗沙門天ヲ請ジ奉リ給ヒテ此難ヲ救給ヘト。其時ニ三藏仁" />
+    <LINE TYPE="本文" X="3250" Y="806" WIDTH="72" HEIGHT="1714" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="王護國經ノ陀羅尼二七反ヲ誦シ給フ。其ノ後玄宗常ニ氣高ク器量ノ人ヲ見給フ。其" />
+    <LINE TYPE="本文" X="3181" Y="801" WIDTH="73" HEIGHT="1712" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="數五百人計也。甲ヲ着鉾ヲ捧テ殿ノ前ニ有リ。玄宗此ヲ見テ驚キ怪ムデ不空ニ問テ" />
+    <LINE TYPE="本文" X="3110" Y="801" WIDTH="77" HEIGHT="1712" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="宣ハク。我見所此レ誰人等ゾヤト。不空答テ宣ハク。此レ毗沙門天ノ第二ノ子獨健。" />
+    <LINE TYPE="本文" X="3041" Y="799" WIDTH="72" HEIGHT="1720" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="數ノ兵ヲ随テ來テ陛下ニ力ヲ副ル也。又安西城ニ行テ其難ヲ救ハムガ爲ノ故ニ來" />
+    <LINE TYPE="本文" X="2971" Y="810" WIDTH="71" HEIGHT="1707" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="レル也。王速ニ食ヲ儲テ供シ可給ト。其後四月ニ成ス。安西城ヨリ奏シテ云ク。去" />
+    <LINE TYPE="本文" X="2900" Y="806" WIDTH="73" HEIGHT="1710" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ヌル二月十一日ヨリ後城ノ東北三十里ガ程。雲霧ノ冥キ中ニ多クノ人有リ。長一丈" />
+    <LINE TYPE="本文" X="2832" Y="797" WIDTH="74" HEIGHT="1714" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="餘計。皆金ノ甲ヲ着タリ。西ノ時ニ至テ鼓打チ笛ヲ吹ク。其音三百餘里振テ地動キ" />
+    <LINE TYPE="本文" X="2759" Y="798" WIDTH="75" HEIGHT="1716" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="山響二日ヲ經タリ。此レニ依テ大石康等ノ五國ノ軍皆迯散ヌ。亦諸ノ帳幕ノ内ニ金" />
+    <LINE TYPE="本文" X="2692" Y="798" WIDTH="74" HEIGHT="1702" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="色ナル鼠俄ニ出來テ弓ノ弦ヲ食切。及器仗モ悉ク用ニ不 稱セ。亦此間城ノ樓上ニ" />
+    <LINE TYPE="本文" X="2618" Y="797" WIDTH="76" HEIGHT="1713" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="光明有リ。人怪テ此レヲ見バ毘沙門天形ヲ現ジ玉フ。城ノ内ニ此ヲ不見者無シ。然" />
+    <LINE TYPE="本文" X="2549" Y="804" WIDTH="74" HEIGHT="1710" CONF="0.813" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="レバ謹敬テ天王ノ形ヲ寫シテ王ニ奉ルト。王此ヲ聞テ喜ビ給フ支無限トテ。宣旨" />
+    <LINE TYPE="本文" X="2481" Y="804" WIDTH="72" HEIGHT="1705" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ヲ下シテ。道ノ辻若ハ州府ノ城ノ西北又角ニ。各毗沙門天ノ像ヲ置テ令供養ヒ。亦" />
+  <SHAPE><POLYGON POINTS="2481,797,2481,2530,3608,2530,3608,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.835">
+    <LINE TYPE="タイトル本文" X="1372" Y="453" WIDTH="50" HEIGHT="243" CONF="0.318" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ、以下恐有脱" />
+    <LINE TYPE="タイトル本文" X="1304" Y="449" WIDTH="51" HEIGHT="247" CONF="0.291" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="可、原作不、今意" />
+  <SHAPE><POLYGON POINTS="1258,442,1258,698,1424,698,1424,442" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="2099" Y="793" WIDTH="87" HEIGHT="1704" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="詣ノ寺ニ勅シテ院毎ニ天王ノ像ヲ安置シ奉チ。月ノ前日ニ至ツ。州府皆香花飮食捧" />
+    <LINE TYPE="本文" X="2031" Y="792" WIDTH="91" HEIGHT="1701" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="次脈紐ヲ問ヘテ專ニ供養シ可奉ト宣旨ヲ被下。其後此夜險ヲ勤ム。然レバ諸ノ" />
+    <LINE TYPE="本文" X="1968" Y="787" WIDTH="84" HEIGHT="1691" CONF="0.834" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="城ノ門ニ天王ノ像ヲ安置シ奉ル文ハ。此レヨリ始マルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1914" Y="829" WIDTH="67" HEIGHT="726" CONF="0.759" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="佛陀波利尊勝眞言渡且語第十。" />
+  <LINE TYPE="本文" X="1820" Y="781" WIDTH="91" HEIGHT="1711" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。北天竺ノ罰質國ニ佛陀教利ト云聖人有タリ。府ニハ其名ヲ覺護ト云フ。心疑" />
+    <LINE TYPE="本文" X="1750" Y="788" WIDTH="89" HEIGHT="1699" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="シテ道ヲ求ム。而ルニ文殊淸凉山ニ在マスト遙ニ傳ヘ聞テ。輙ク可無道ニ非ズト" />
+    <LINE TYPE="本文" X="1682" Y="782" WIDTH="95" HEIGHT="1701" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="云ヘザル。流沙ヲ渡テ雲旦ニ至レリ。清凉山ニ詣デヽ禮拜恭敬シテ。文殊實ノ形ヲ" />
+    <LINE TYPE="本文" X="1607" Y="779" WIDTH="94" HEIGHT="1707" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="見奉ラズト願フ。其時ニ山ノ中ヨリ一人ノ老翁出來テ。佛陀波利ニ起テ云ク。法師" />
+    <LINE TYPE="本文" X="1543" Y="773" WIDTH="93" HEIGHT="1712" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="彼ノ國ヨリ佛取尊勝陀羅尼ヲ持來レリヤ否ヤ。此土ノ衆生ハ多ク諸ノ罪ヲ造ル。出" />
+    <LINE TYPE="本文" X="1468" Y="771" WIDTH="96" HEIGHT="1712" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="家セル輩モ亦犯ス所多。佛願尊勝眞言ハ諸ノ罪ヲ除ク利法也。法師若シ彼經ヲ不" />
+    <LINE TYPE="本文" X="1399" Y="770" WIDTH="96" HEIGHT="1713" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="持ブバ。來レルモ何ノ益カ有ン。變文殊ヲ見奉ルト云ドモ此土ニ可ニ流布」ニ非ト。佛" />
+    <LINE TYPE="本文" X="1329" Y="768" WIDTH="94" HEIGHT="1713" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="陀波利此言ヲヽ何ゾ萎悟ル吏ヲ得ムヤ。法師道ニ西國ニ返て。彼荘ヲ取テ遣來テ此" />
+    <LINE TYPE="本文" X="1259" Y="777" WIDTH="91" HEIGHT="1698" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ノ土ニ可シ洗布」ト。佛陀波利此ノ言ヲ聞果テ。喜テ尊勝眞(言可ニ持來」由ヲ答ヘント" />
+    <LINE TYPE="本文" X="1186" Y="770" WIDTH="91" HEIGHT="1710" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="思フ程ニ。老翁後悄樣ニ失ス。佛隨利驚キ怖シテ忽ニ本國ニ返ス。彼經ヲ取テ其道" />
+    <LINE TYPE="本文" X="1120" Y="769" WIDTH="94" HEIGHT="1702" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="遠クシテ難堪シト云ヘドモ。本意ヲ遂ムガ爲ニ。遂ニ亦翼旦ニ還リ來テ五臺山ニ" />
+    <LINE TYPE="本文" X="1049" Y="771" WIDTH="91" HEIGHT="1703" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="入ヌ。其後出ル事無シ。然レバ其有樣ヲ語リ傳フル人無。尊勝眞言ノ震旦ニ渡リ始" />
+    <SHAPE><POLYGON POINTS="1038,765,1038,2500,2189,2500,2189,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.705">
+    <LINE TYPE="本文" X="965" Y="901" WIDTH="69" HEIGHT="1303" CONF="0.534" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷六佛陀波利尊勝眞言渡露且語第十三百七" />
+    <SHAPE><POLYGON POINTS="966,901,966,2203,1034,2203,1034,901" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="965" Y="901" WIDTH="69" HEIGHT="1303" CONF="0.383" />
+  <BLOCK TYPE="ルビ" X="2745" Y="2010" WIDTH="24" HEIGHT="57" CONF="0.321" />
+  <BLOCK TYPE="ルビ" X="1025" Y="2235" WIDTH="29" HEIGHT="82" CONF="0.311" />
+  <BLOCK TYPE="ルビ" X="3590" Y="2271" WIDTH="28" HEIGHT="72" CONF="0.298" />
+</PAGE>
+
+</OCRDATASET>

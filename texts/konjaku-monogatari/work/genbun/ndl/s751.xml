@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s751.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.796">
+    <LINE TYPE="割注" X="3337" Y="442" WIDTH="37" HEIGHT="244" CONF="0.810" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="和ラ、原作知テ" />
+    <LINE TYPE="割注" X="3297" Y="445" WIDTH="38" HEIGHT="122" CONF="0.768" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今意改" />
+  <SHAPE><POLYGON POINTS="3297,435,3297,686,3374,686,3374,435" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.885">
+    <LINE TYPE="本文" X="3864" Y="909" WIDTH="55" HEIGHT="1385" CONF="0.633" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿九鐵西猿打鷲爲報恩與女語第卅五千四百四十二" />
+    <SHAPE><POLYGON POINTS="3864,909,3864,2294,3919,2294,3919,909" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3759" Y="771" WIDTH="65" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="來ルニ。只ハ底樣ニ堀入ル。今暫シ有テハ鹽滿テ海ニ入ベキ程ニ。此ノ女共此レテ" />
+    <LINE TYPE="本文" X="3692" Y="772" WIDTH="65" HEIGHT="1693" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="見テ咲ヒ際ルニ。一人ノ女此ノ猿ヲ打殺サムトテ大キナル石ヲ取テ欝ムト爲ルヲ。" />
+    <LINE TYPE="本文" X="3621" Y="771" WIDTH="67" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今一人ノ子負タリツル女。ユヽシキ態爲ル御許カナ。糸情氣ニト云テ罸ムト爲ル石" />
+    <LINE TYPE="本文" X="3553" Y="781" WIDTH="65" HEIGHT="1694" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ヲ奪ヘバ。罸タムトスル女此ル次ゾニ此奴タ打殺シテ。家ニ持行テ燒テ食ハムト思" />
+    <LINE TYPE="本文" X="3483" Y="781" WIDTH="64" HEIGHT="1690" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="フハト云クレドモ。此ノ女强ニ乞請テ。木ヲ以テ貝ノ口ニ差入レテ□クレバ。少シ" />
+    <LINE TYPE="本文" X="3412" Y="771" WIDTH="67" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="排タレバ猿ノ手ヲバ引出デツ。然テ猿ヲ助クムトテ只フ可殺キニ非ズト云テ。異" />
+    <LINE TYPE="本文" X="3340" Y="775" WIDTH="68" HEIGHT="1703" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="貝共ナバ拾フ心ナレドモ其ノ貝ヲバ和ラ引拔テ沙ニ搔埋テクリ。然テ猿ハ手ヲ引" />
+    <LINE TYPE="本文" X="3271" Y="772" WIDTH="66" HEIGHT="1700" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="拔テ走リ去テ。此ノ女ニ向テ事吉氣顏造テ□居クレバ。女己ヨ人ノ打殺サント" />
+    <LINE TYPE="本文" X="3201" Y="781" WIDTH="67" HEIGHT="1689" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="シツルヲ强ニ乞請テ免スハ。□ノ志ニモ非ズ。獸也トモ思ヒ知レト云テ。猿此レ" />
+    <LINE TYPE="本文" X="3130" Y="784" WIDTH="66" HEIGHT="1689" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ聞顏ニテ山樣ニ走リ行クルガ。此ノ女ノ子居タル石ノ方樣ニ走リ懸リテ行クレ" />
+    <LINE TYPE="本文" X="3063" Y="785" WIDTH="64" HEIGHT="1697" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="バ。女恠ト思フ程ニ猿其ノ子ヲ掻抱テ山樣ニ迯テ行クレバ。付テ置タリツル小童此" />
+    <LINE TYPE="本文" X="2997" Y="787" WIDTH="58" HEIGHT="1692" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ見テ愕泣クルヲ。母聞付テ見ヤリカルニ。猿我ガ子ヲ抱テ山樣ニ走リ入レバ。女" />
+  <LINE TYPE="本文" X="2926" Y="777" WIDTH="65" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="彼ノ猿ノ我ガ子ヲ取テ行クハ物思ヒ不知ザリクル奴カナト云ヘバ。打殺サムトシ" />
+    <LINE TYPE="本文" X="2858" Y="783" WIDTH="61" HEIGHT="1689" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ツル女ハ。然テコソヨ和御許面ニ毛有ル者ハ物ノ恩知ル者カハ。打殺タラマシカバ" />
+    <LINE TYPE="本文" X="2787" Y="779" WIDTH="66" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="我レ所得シタル者ノ。和御許ノ子ハ不被取ザラマシ然テモ妬キ奴カナヽド云テ。" />
+    <LINE TYPE="本文" X="2717" Y="779" WIDTH="63" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="女二人乍ヲ走リ懸リテ迫ヘバ。猿迯レドモ□ニ遠クハ不ニ迯去ズシテ山ヘ入ル" />
+    <SHAPE><POLYGON POINTS="2718,770,2718,2480,3824,2480,3824,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.676">
+    <LINE TYPE="本文" X="2136" Y="442" WIDTH="34" HEIGHT="226" CONF="0.495" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="*、一本作タ" />
+    <SHAPE><POLYGON POINTS="2136,447,2136,668,2171,668,2171,447" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="2248" Y="800" WIDTH="52" HEIGHT="1685" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ。女共痛ク走リ追ヘバ。其レニ隨テ猿モ走ル。女其靜ニ歩ベバ猿モ靜ニ歩ビ去ツ" />
+    <LINE TYPE="本文" X="2181" Y="803" WIDTH="50" HEIGHT="1685" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヽ。一回許ヲ隔テ山深ク入レバ「後ニハ女其不」走ズシテ猿ニ向テ心疎カリクル猿" />
+    <LINE TYPE="本文" X="2111" Y="794" WIDTH="49" HEIGHT="1690" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ガナ。己ガ命ノ失スベカリツルヲ助ケスルヲ。其レヲ喜ト思ハムコトゾ難カラメ。" />
+    <LINE TYPE="本文" X="2041" Y="788" WIDTH="50" HEIGHT="1695" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="我ガ悲ト思フ子ヲ取テ行クハ何カニ思フゾ。譬ヒ其ノ子ヲ食ハムト思フトモ命ヲ" />
+    <LINE TYPE="本文" X="1971" Y="785" WIDTH="52" HEIGHT="1699" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="生ツル代ニ。我レニ其ノ子ヲ得サセヨト云フ程ニ。猿山深ク入テ大キナル木ノ有ル" />
+    <LINE TYPE="本文" X="1899" Y="792" WIDTH="54" HEIGHT="1694" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ子ヲ抱キ乍ラ遙カニ登ス。母ハ木ノ本ニ寄テ異キ態カナト思テ見上テ立テレバ。" />
+    <LINE TYPE="本文" X="1830" Y="786" WIDTH="52" HEIGHT="1691" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="猿木ノ末ニ大キナル勝ノ有ルニ子ヲ抱テ居リ。一人ノ女ハ家ニ返テ和御許ノ主ニ" />
+    <LINE TYPE="本文" X="1757" Y="787" WIDTH="53" HEIGHT="1692" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="告ムト云テ走返テ行ヌ。母ハ木ノ本ニ留テ見上テ泣居タレバ。猿木ノ枝ノ大キナル" />
+    <LINE TYPE="本文" X="1688" Y="791" WIDTH="53" HEIGHT="1694" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヲ引撓テ持テ。子ヲバ脇ニ挾テ子ヲ動カセバ。子音ヲ高クシテ泣ク。泣止レバ亦泣" />
+    <LINE TYPE="本文" X="1618" Y="789" WIDTH="54" HEIGHT="1696" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="カセ爲ル程ニ。驚其音ヲ聞テ取ラムト思テ。疾ク飛テ來ル也クリ。母此レヲ見テ何" />
+    <LINE TYPE="本文" X="1547" Y="783" WIDTH="54" HEIGHT="1703" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="樣ニテモ我ガ子ハ被取ナムズルニコシ有ケレ。猿不取ズトモ此ノ慾ニ必ズ被取" />
+    <LINE TYPE="本文" X="1478" Y="791" WIDTH="52" HEIGHT="1695" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ナムトスト思テ泣居ル程ニ。猿此ノ引續タル。枝ヲ今少シ引換テ。鷲ノ飛デ來ルニ合" />
+  <LINE TYPE="本文" X="1407" Y="792" WIDTH="52" HEIGHT="1688" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="セヲ放タレバ。鷲ノ頭ニ當テ逆樣ニ打落シツ。其ノ後猿尚其枝ヲ引撓テ子ヲ泣セク" />
+    <LINE TYPE="本文" X="1339" Y="789" WIDTH="54" HEIGHT="1683" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="レバ亦糞飛來タルヲ前ノ如クシテ打落シツ。其ノ時ニハ母心得ケル。早ウ此ノ猿ハ" />
+    <LINE TYPE="本文" X="1269" Y="784" WIDTH="50" HEIGHT="1688" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="子ヲ取ラムトスハ非ザリタリ。我レニ恩ヲ酬ムトテ驚ヲ打致シテ我レニ得サセム" />
+    <LINE TYPE="本文" X="1197" Y="788" WIDTH="51" HEIGHT="1685" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ト爲ル也クリト思テ。彼ノ猿ヨ志ノ程ハ見ツ。然許ニテ只我ガ子ヲ平カニテ得サセ" />
+    <SHAPE><POLYGON POINTS="1197,783,1197,2485,2302,2485,2302,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.851">
+    <LINE TYPE="本文" X="1102" Y="920" WIDTH="41" HEIGHT="1389" CONF="0.614" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿九鎭四猿打殺鷲爲報恩典女語第卅五千四百四十三" />
+    <SHAPE><POLYGON POINTS="1102,920,1102,2309,1143,2309,1143,920" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

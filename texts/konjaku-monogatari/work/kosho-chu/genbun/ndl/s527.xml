@@ -1,0 +1,77 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s527.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.819">
+    <LINE TYPE="本文" X="2528" Y="333" WIDTH="54" HEIGHT="138" CONF="0.308" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="10000000000000000000000" />
+    <SHAPE><POLYGON POINTS="2527,332,2527,472,2582,472,2582,332" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.834">
+    <LINE TYPE="割注" X="2233" Y="345" WIDTH="30" HEIGHT="142" CONF="0.819" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="味ノ上一本" />
+    <LINE TYPE="割注" X="2203" Y="347" WIDTH="31" HEIGHT="113" CONF="0.816" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="百字アリ" />
+  <SHAPE><POLYGON POINTS="2203,345,2203,487,2263,487,2263,345" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="3277" Y="626" WIDTH="50" HEIGHT="1362" CONF="0.410" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語集 卷二十 一〇四六" />
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="3203" Y="587" WIDTH="58" HEIGHT="1684" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="彼耆櫃。功徳之中割自身宍。施他救命最上之行。今我所作稱彼功徳。家口應語析分飯而養。彼家口中有一" />
+    <LINE TYPE="本文" X="3133" Y="587" WIDTH="54" HEIGHT="1696" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="使人。不隨主語厭於耆姥。漸諸使人又厭不施。家室竊掃分飯而養。常憾之人讒長公曰。缺使人分育耆嫗。故" />
+  <LINE TYPE="本文" X="3057" Y="588" WIDTH="59" HEIGHT="1695" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="嗽飯尠少。飢疲之者不能營農。令懈産業。讒之不輟猶送於養。讒之家口副置釣人。入海經釣之繩。喋着鰊十" />
+    <LINE TYPE="本文" X="2981" Y="588" WIDTH="59" HEIGHT="1697" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="具而上。誂釣主曰。此難欲贖。釣主不免。叮々至心教化之言。能人作寺何甚不脱。乃脱之言。宛十具直欲米" />
+    <LINE TYPE="本文" X="2907" Y="585" WIDTH="56" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="五斗。如乞而贖。勸請法師。令咒願放之於海。放生之人與使人倶入山。拾薪登于枯松。脫之落死。託卜者曰。" />
+    <LINE TYPE="本文" X="2835" Y="590" WIDTH="55" HEIGHT="1699" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="我身莫燒七日置之。隨卜者語。自山荷出置之於外。唯待期日。七日乃蘇語妻子言。法師五人有前而行。優婆" />
+    <LINE TYPE="本文" X="2759" Y="589" WIDTH="58" HEIGHT="1698" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="塞五人有後而行。行路廣平直如墨繩。其路左右立列寶幡。前有金宮。問之何宮。優婆塞師譯噫曰。斯汝家室" />
+    <LINE TYPE="本文" X="2683" Y="589" WIDTH="58" HEIGHT="1701" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="將生之宮。養於耆嫗。因此功德爲作是宮。汝知我耶。答不知也。敎曰。當知十人法師優婆塞者。汝贖放之棘" />
+    <LINE TYPE="本文" X="2607" Y="592" WIDTH="56" HEIGHT="1699" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="十具也。宮門左右有額生一角之人。捧大刀爲兼於吾頸。法師優婆塞諫之不令戮。門左右備蘭餘饌。諸人樂" />
+    <LINE TYPE="本文" X="2530" Y="592" WIDTH="58" HEIGHT="1696" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="食。吾居于中七日。飢渇自口出焔。然言。汝不施飢耆嫗。而厭罪報也。法師優婆塞將吾而還。纔見乃蘇。是人" />
+    <LINE TYPE="本文" X="2453" Y="590" WIDTH="53" HEIGHT="1320" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="觀之涅然好施。放生贖命之報者返救翼。不施之報者返令飢渇矣。非无善惡之報也。" />
+    <SHAPE><POLYGON POINTS="2452,582,2452,2290,3290,2290,3290,582" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.941">
+    <LINE TYPE="タイトル本文" X="2342" Y="704" WIDTH="58" HEIGHT="1103" CONF="0.942" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="讃岐國女行冥途其魂還付他身語第十八" />
+  <SHAPE><POLYGON POINTS="2342,704,2342,1807,2400,1807,2400,704" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.926">
+    <LINE TYPE="本文" X="2229" Y="553" WIDTH="57" HEIGHT="1740" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="今昔讃岐ノ國山田ノ郡ニ一人ノ女有ケリ姓ハ布敷ノ氏此ノ女忽ニ身ニ重キ病ヲ受タリ然バ直シク□味ヲ備テ門ノ左" />
+    <LINE TYPE="本文" X="2152" Y="554" WIDTH="56" HEIGHT="1735" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="右ニ祭テ疫神ヲ 賂テ此レヲ饗ス而ル間閻魔王ノ使ノ鬼其ノ家ニ來テ此ノ病ヲ女ヲ召ス其ノ鬼走リ疲レテ此ノ祭ノ" />
+  <LINE TYPE="本文" X="2078" Y="555" WIDTH="56" HEIGHT="1731" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="膳ヲ見ルニ此レニ晒テ此ノ膳ヲ食ツ鬼既ニ女ヲ捕テ將行ク間鬼女ニ語テ云ク我レ汝ガ膳ヲ受ツ此ノ恩ヲ報シム思フ" />
+    <SHAPE><POLYGON POINTS="2077,553,2077,2294,2286,2294,2286,553" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.804">
+    <LINE TYPE="割注" X="1036" Y="346" WIDTH="29" HEIGHT="132" CONF="0.811" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="カヒナシト" />
+    <LINE TYPE="割注" X="1012" Y="344" WIDTH="29" HEIGHT="136" CONF="0.746" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="モノ六字諸" />
+    <LINE TYPE="割注" X="985" Y="345" WIDTH="27" HEIGHT="74" CONF="0.687" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="本ナシ" />
+  <SHAPE><POLYGON POINTS="985,344,985,480,1066,480,1066,344" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="1914" Y="549" WIDTH="44" HEIGHT="1738" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="若シ同名同姓ナル人有ヤト 女答テ云ク同ジ國ノ鵜足ノ郡ニ同名同姓ノ女有リト 鬼此レヲ聞テ此ノ女ヲ引テ彼ノ鵜足" />
+    <LINE TYPE="本文" X="1844" Y="553" WIDTH="43" HEIGHT="1738" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ノ郡ノ女ノ家ニ行テ 親リ其ノ女ニ向テ緋ノ嚢ヨリ一尺許ノ鑿ヲ取出シテ此ノ家ノ女ノ額ニ打立テ召テ將去ヌ彼ノ山" />
+    <LINE TYPE="本文" X="1768" Y="549" WIDTH="46" HEIGHT="1740" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="田ノ郡ノ女ヲバ免 恐々ヅ家ニ返ルト思フ程ニ活ス其ノ時ニ閻魔王此ノ鵜足ノ郡ノ女ヲ召テ來ル見テ宣ハタ" />
+    <LINE TYPE="本文" X="1691" Y="552" WIDTH="45" HEIGHT="1740" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="此レ召ス所ノ女ニ非ズ汝ヂ 錯 テ此レヲ召セリ然レバ暫ク此ノ女ヲ留テ彼ノ山田ノ郡ノ女ヲ可召シト鬼隱ス事不能" />
+    <LINE TYPE="本文" X="1614" Y="552" WIDTH="47" HEIGHT="1743" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ズシ遂ニ山田ノ郡ノ女ヲ召テ將來レリ閻魔王此レヲ見テ宣ハク當ニ此レ召ス女也彼ノ鵜足ノ郡ノ女ヲバ返シト然" />
+    <LINE TYPE="本文" X="1542" Y="559" WIDTH="46" HEIGHT="1737" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="レバ三日ヲ經テ鵜足ノ郡ノ女ノ身ヲ燒失ヒツ然レバ女ノ魂身无々シ返入ル事不能スシ返テ閻魔王ニ申サク我レ被" />
+    <LINE TYPE="本文" X="1468" Y="558" WIDTH="47" HEIGHT="1733" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="返タリ云體失セテ寄付ク所无シト其ノ時ニ王使ニ問テ宣ハク彼ノ山田ノ郡ノ女ノ體ハ未ダ有使答テ云ク未ダ" />
+    <LINE TYPE="本文" X="1396" Y="551" WIDTH="46" HEIGHT="1737" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="有リ王ノ宣ハク然ラバ其ノ山田ノ郡ノ女ノ身ヲ得テ汝ガ身ト可爲シト此レニ依テ鵜足ノ郡ノ女ノ魂山田ノ郡ノ女ノ" />
+    <LINE TYPE="本文" X="1319" Y="550" WIDTH="46" HEIGHT="1745" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="身ニ入ヌ活テ云ク此レ我ガ家ニハ非ズ我ガ家ハ鵜足ノ郡ニ有リト父母活レル事ヲ喜ビ悲ブ間ニ此レヲ聞テ云ク汝ハ我" />
+    <LINE TYPE="本文" X="1241" Y="554" WIDTH="47" HEIGHT="1741" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ガ子也何ノ故ニ此クハ云フゾ思ヒ忘女更ニ此レヲ不用ス獨リ家ヲ出デテ鵜足ノ郡ノ家ニ行ヌ其ノ家ノ父母不" />
+    <LINE TYPE="本文" X="1160" Y="557" WIDTH="50" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="知ヌ女來ルル見テ驚キ怪シム間ニ女ノ云ク此レ我ガ家也ト父母ノ云ク汝ハ我ガ子ニ非ズ我ガ子ハ早ウ燒失デキ其ノ時" />
+    <LINE TYPE="本文" X="1085" Y="559" WIDTH="47" HEIGHT="1739" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ニ女具ニ冥途閻魔王ノ宣ヒシ所ノ言ヲ語ルニ父母此レヲ聞テ泣キ悲テ生タリ時ノ事共ヲ問ヒ聞クニ答フル所一事" />
+    <LINE TYPE="本文" X="1010" Y="554" WIDTH="45" HEIGHT="1738" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="違フ事无シ然レバ體ニハ非ズト云魂現ニ其レ カヒナシトモ父母喜テ此レヲ哀ビ養フ事无限シ又彼ノ山田" />
+    <LINE TYPE="本文" X="940" Y="557" WIDTH="43" HEIGHT="1734" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ノ郡ノ父母此レヲ聞テ來テ見ルニ正シク我ガ子ノ體ナシ魂非ズト云ト形ヲ見テ悲ビ愛スル事无限シ然レバ共ニ此レヲ" />
+  <LINE TYPE="本文" X="867" Y="553" WIDTH="46" HEIGHT="1744" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="信ジテ同ジク養ナヒ二家ノ財ヲ以テ此ノ女獨リニ付囑シテ現ニ四人ノ父母ヲ持テ遂ニ二家ノ財ヲ領シ有ケル此レヲ" />
+    <LINE TYPE="本文" X="790" Y="551" WIDTH="50" HEIGHT="1745" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="思フニ饗ヲ備テ鬼ヲ賂フ此レ空シキ功ニ非ズ其レニ依テ此ク有ル事也又人死タリト葬スル事不可念ズ萬ガ一ニモ" />
+    <SHAPE><POLYGON POINTS="785,549,785,2302,1960,2302,1960,549" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="721" Y="635" WIDTH="33" HEIGHT="259" CONF="0.837" />
+  <BLOCK TYPE="柱" X="3277" Y="626" WIDTH="50" HEIGHT="1362" CONF="0.390" />
+  <BLOCK TYPE="ノンブル" X="725" Y="1894" WIDTH="33" HEIGHT="106" CONF="0.771" />
+  <BLOCK TYPE="ノンブル" X="3297" Y="1885" WIDTH="31" HEIGHT="102" CONF="0.682" />
+  <BLOCK TYPE="ルビ" X="1889" Y="847" WIDTH="21" HEIGHT="1332" CONF="0.608" />
+  <BLOCK TYPE="ルビ" X="2196" Y="793" WIDTH="28" HEIGHT="904" CONF="0.584" />
+  <BLOCK TYPE="ルビ" X="1735" Y="943" WIDTH="18" HEIGHT="77" CONF="0.572" />
+  <BLOCK TYPE="ルビ" X="1885" Y="846" WIDTH="18" HEIGHT="334" CONF="0.519" />
+  <BLOCK TYPE="ルビ" X="2116" Y="813" WIDTH="17" HEIGHT="67" CONF="0.515" />
+  <BLOCK TYPE="ルビ" X="1813" Y="1274" WIDTH="20" HEIGHT="83" CONF="0.454" />
+  <BLOCK TYPE="ルビ" X="2194" Y="792" WIDTH="18" HEIGHT="73" CONF="0.370" />
+  <BLOCK TYPE="ルビ" X="2128" Y="810" WIDTH="28" HEIGHT="1372" CONF="0.338" />
+  <BLOCK TYPE="ルビ" X="1893" Y="2154" WIDTH="21" HEIGHT="23" CONF="0.253" />
+</PAGE>
+
+</OCRDATASET>

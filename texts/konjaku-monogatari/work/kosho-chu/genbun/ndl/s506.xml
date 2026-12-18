@@ -1,0 +1,42 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s506.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.904">
+    <LINE TYPE="タイトル本文" X="1822" Y="568" WIDTH="72" HEIGHT="718" CONF="0.904" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="歌今昔物語集卷第二十" />
+  <SHAPE><POLYGON POINTS="1822,568,1822,1286,1894,1286,1894,568" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.929">
+    <LINE TYPE="タイトル本文" X="1658" Y="718" WIDTH="52" HEIGHT="899" CONF="0.905" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="天竺天狗聞海水音渡此朝語第一" />
+  <SHAPE><POLYGON POINTS="1658,718,1658,1617,1710,1617,1710,718" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="1530" Y="565" WIDTH="50" HEIGHT="1741" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="今昔天竺ニ天狗有ケリ天竺ヨリ震旦ニ渡ケル道ニ海ノ水一筋ニ「諸行无常。是生滅法。生滅々巳。寂滅爲樂ト鳴" />
+    <LINE TYPE="本文" X="1452" Y="571" WIDTH="50" HEIGHT="1734" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ケレバ天狗此レヲ開テ大ニ驚テ海ノ水何デカ止事无キ甚深ノ法文ヲバ可唱キソ怪ビ思テ此ノ水ノ本體ヲ知テ何デカ" />
+    <LINE TYPE="本文" X="1377" Y="568" WIDTH="47" HEIGHT="1738" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="不 妨デハ有ラム思ヲ水ノ音ニ付テ尋ネ來ルニ震旦ニ尋ネ來テ聞クニ猶同ジ樣ニ鳴ル然レバ震旦モ過テ日本ノ境ノ海" />
+    <LINE TYPE="本文" X="1299" Y="568" WIDTH="51" HEIGHT="1738" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="シ聞クニ猶同ジ樣ニ唱フ其ヨリ筑紫ノ波方ノ津ヲ過テ文字ノ關 聞クニ今少シ高ク唱フ天狗彌ヨ怪テ尋ネ來ル程" />
+    <LINE TYPE="本文" X="1224" Y="573" WIDTH="52" HEIGHT="1734" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ニ國々ヲ過テ河尻ニ尋ネ來ス其ヨリ淀河ニ尋ネ入ヌ今少シ增テ唱フ淀ヨリ宇治河ニ尋ネ入レバ其ニ彌ヨ增テ唱 レ河" />
+    <LINE TYPE="本文" X="1150" Y="564" WIDTH="50" HEIGHT="1743" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="上ニ尋ネ行クニ近江ノ湖ニ尋ネ入タ彌ヨ高ク唱レバ猶尋スル比叡山ノ橫河ヨリ出タル一ノ河ニ尋ネ入タル此ノ文ヲ" />
+  <LINE TYPE="本文" X="1076" Y="590" WIDTH="56" HEIGHT="1723" CONF="0.847" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="噪シク唱フ河ノ水ノ上ヲ見レバ四天王及ビ諸ノ護法此ノ水ヲ誹リ給フ天狗此レニ驚キ近クモ不寄ズシ此ノ事ノ不" />
+    <LINE TYPE="本文" X="1000" Y="564" WIDTH="55" HEIGHT="1746" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="審サニ隱レ居テ聞クニ怖ルヽ事无限シ暫許有テハ□中ニ劣ナル天童ノ近ク御スル天狗恐々ツ寄テ此ノ水ノ此ク止" />
+    <LINE TYPE="本文" X="922" Y="564" WIDTH="51" HEIGHT="1745" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="事无キ甚深ノ法文ヲ唱フル何ナル事ゾト問ヒ 天童答テ云ク此ノ河ハ比叡ノ山ニ學問スル多ノ僧ノ厠ノ尻也然レバ此" />
+    <LINE TYPE="本文" X="848" Y="567" WIDTH="49" HEIGHT="1738" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ク止事无キ法文ヲバ水モ唱フル也此レニ依テ此ク天童モ護リ給フ也ト天狗此レヲ聞テ妨ゲム思ツル心忽ニ失テ思ハク" />
+    <LINE TYPE="本文" X="772" Y="564" WIDTH="47" HEIGHT="1740" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="厠ノ尻ダニ猶此ク甚深ノ法文ヲ唱フ況ヤ此ノ山ノ僧ノ貴キ有樣ヲ思ヒ遣ルニ云ハム方无シ然レバ我レ此ノ山ノ僧ト成" />
+    <SHAPE><POLYGON POINTS="749,565,749,2311,1579,2311,1579,565" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="2017" Y="516" WIDTH="1358" HEIGHT="2083" CONF="0.260" />
+  <BLOCK TYPE="柱" X="706" Y="654" WIDTH="38" HEIGHT="1363" CONF="0.471" />
+  <BLOCK TYPE="柱" X="3262" Y="647" WIDTH="40" HEIGHT="1353" CONF="0.464" />
+  <BLOCK TYPE="ノンブル" X="3269" Y="1901" WIDTH="30" HEIGHT="106" CONF="0.729" />
+  <BLOCK TYPE="ノンブル" X="710" Y="1911" WIDTH="33" HEIGHT="105" CONF="0.694" />
+  <BLOCK TYPE="ルビ" X="1195" Y="583" WIDTH="23" HEIGHT="1132" CONF="0.554" />
+  <BLOCK TYPE="ルビ" X="1050" Y="1910" WIDTH="20" HEIGHT="42" CONF="0.473" />
+  <BLOCK TYPE="ルビ" X="1346" Y="1148" WIDTH="19" HEIGHT="69" CONF="0.447" />
+  <BLOCK TYPE="ルビ" X="1046" Y="571" WIDTH="26" HEIGHT="1375" CONF="0.423" />
+  <BLOCK TYPE="ルビ" X="1121" Y="569" WIDTH="26" HEIGHT="1737" CONF="0.383" />
+  <BLOCK TYPE="ルビ" X="1196" Y="1634" WIDTH="23" HEIGHT="581" CONF="0.364" />
+  <BLOCK TYPE="ルビ" X="1271" Y="1434" WIDTH="24" HEIGHT="868" CONF="0.337" />
+  <BLOCK TYPE="ルビ" X="1117" Y="567" WIDTH="20" HEIGHT="72" CONF="0.297" />
+  <BLOCK TYPE="ルビ" X="1275" Y="2278" WIDTH="21" HEIGHT="26" CONF="0.287" />
+  <BLOCK TYPE="ルビ" X="1278" Y="1962" WIDTH="19" HEIGHT="38" CONF="0.280" />
+</PAGE>
+
+</OCRDATASET>

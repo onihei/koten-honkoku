@@ -1,0 +1,51 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s769.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="本文" X="3882" Y="931" WIDTH="44" HEIGHT="1393" CONF="0.739" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷三十大納言娘被取内舍人語第八千四百七十八" />
+    <SHAPE><POLYGON POINTS="3882,931,3882,2324,3926,2324,3926,931" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3779" Y="793" WIDTH="54" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="然レドモ可」等キ方无ケレバ甲斐无クテ止ニクリ。其レニ此ノ内舍人其ノ夜ヨリ跡" />
+    <LINE TYPE="本文" X="3710" Y="794" WIDTH="55" HEIGHT="1697" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ヲ暗クシテ不見エザリクレバ。此ノ内舍人ガ取ツルトハ不」思デ。止事无キ人ナド" />
+    <LINE TYPE="本文" X="3640" Y="802" WIDTH="55" HEIGHT="1692" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ニ彼語モシタル事ニカトゾ疑ヒ合ヘリ。亦彼ノ申繼ゲル女モ現ニ内舍人ガ抱テ抱テ迯" />
+    <LINE TYPE="本文" X="3569" Y="801" WIDTH="55" HEIGHT="1691" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ニシヲバ見シカ。恐テ然モ否不云デ然ニ疑テゾ止ニクル。然テ彼ノ内舍人ハ此" />
+    <LINE TYPE="本文" X="3499" Y="800" WIDTH="56" HEIGHT="1681" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ事聞エチバ我ガ身モ徒ニ成ナムト思クレバ。京ニモ否不有ク。只遙ナラム方ニ" />
+    <LINE TYPE="本文" X="3429" Y="791" WIDTH="56" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="行テ野ノ中ニモ由ノ中ニモ。此ノ姫君ヲ具シテ有ラムト思ヒ得テ。此ノ姫君ヲ馬ニ" />
+    <LINE TYPE="本文" X="3357" Y="791" WIDTH="58" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="乘セテ。我レモ馬ニ乘テ調度掻負テ陸奧國ノ方ヘ行ケルニ。只親ク仕クル從者二人" />
+    <LINE TYPE="本文" X="3289" Y="792" WIDTH="57" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ゾ付テ行クル。夜ル晝トモ无ク行テ。陸奧國ノ安積ノ郡安積ト云フ山ノ中ニ行着テ。" />
+    <LINE TYPE="本文" X="3219" Y="787" WIDTH="57" HEIGHT="1706" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="此ハ□ニテ人不來ツト思テ。其ノ所ニ木ヲ伐テ庵ヲ造テ此姫君ヲ居エテ。内舍" />
+    <LINE TYPE="本文" X="3149" Y="785" WIDTH="57" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="人ハ此ノ從者共ヲ具シテ里ニ出ツヽ食ヲ求テゾ食セケル。然テ年月ヲ經クルニ。夫" />
+  <LINE TYPE="本文" X="3079" Y="783" WIDTH="57" HEIGHT="1709" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="里ニ出タル程ハ女ハ只獨リゾ居タリケル。而ル間女懷妊シニケリ。男食ヲ求ムガ爲" />
+    <LINE TYPE="本文" X="3013" Y="791" WIDTH="54" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ里ニ出ニケルニ。四五日不ノ來ザリケレバ。女待侘テ心細ク思ヱケルマヽニ。庵ヲ" />
+    <LINE TYPE="本文" X="2944" Y="783" WIDTH="55" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="立出デ見行クルニ。由ノ北ニ穴井ノ有ケルヲ見テ。我ガ影ノ水ニ移タリケルヲ見ケ" />
+    <LINE TYPE="本文" X="2873" Y="789" WIDTH="56" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ルニ。鏡見ル世モ无カリケレバ。顏ノ成ニケル樣モ不知デ水ニ移リタルヲ見レバ。" />
+    <LINE TYPE="本文" X="2807" Y="783" WIDTH="52" HEIGHT="1229" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="糸怖シ氣也クルヲ極テ恥カシト思テ。此ナム獨言ニ云クル。" />
+    <LINE TYPE="本文" X="2736" Y="889" WIDTH="49" HEIGHT="1304" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="アサカ山カゲサヘミユル山ノ井ノアサクハ人ヲオモフモノカハ" />
+    <SHAPE><POLYGON POINTS="2738,781,2738,2496,3833,2496,3833,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2237" Y="792" WIDTH="52" HEIGHT="1691" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ト云テ。此レヲ木ニ書付テ庵ニ返リ行テ。我ガ家ニ有シ時父毎ヨリ始メテ万ノ人ニ" />
+    <LINE TYPE="本文" X="2166" Y="785" WIDTH="55" HEIGHT="1708" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="被傳テ微妙カリシ事共ヲ思ヒ出シテ。心細キ事无限ク。何ナル前ノ世ノ報ニテ此" />
+    <LINE TYPE="本文" X="2095" Y="791" WIDTH="53" HEIGHT="1694" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ルラムト思クルニ。否ヤ不堪ザリタムヤガテ思ヒ死ニ死ニケリ。其ノ後男食物ナ" />
+    <LINE TYPE="本文" X="2028" Y="790" WIDTH="53" HEIGHT="1698" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ド求テ從者ニ持セテ持來テ見ケレバ。死テ臥セリケレバ糸哀レニ奇異ト思クルニ。" />
+    <LINE TYPE="本文" X="1957" Y="786" WIDTH="53" HEIGHT="1695" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="山ノ井ニ木ニ彼書付タリケル歌ヲ見テ。彌コ戀ヒ悲ムデ庵ニ還テ。死タル妻ノ傍ニ" />
+    <LINE TYPE="本文" X="1886" Y="783" WIDTH="52" HEIGHT="1698" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="副ヒ臥シテ思ヒ死ニ死ニケリ。此ノ事ハ從者ノ語リ傳ヘタルニヤ。世ノ舊事ニナム" />
+    <LINE TYPE="本文" X="1815" Y="786" WIDTH="53" HEIGHT="1686" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="云ヌル。然レバ女ハ從者也トモ男ニハ心不許マツキ也トナン語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1747" Y="831" WIDTH="48" HEIGHT="521" CONF="0.902" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="信濃國峽母奔山語第九。" />
+    <LINE TYPE="本文" X="1676" Y="783" WIDTH="52" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。信濃ノ國更科ト云フ所ニ住ム者有ケリ。年老タリケル姨母ヲ家ニ居エテ。祖ノ" />
+    <LINE TYPE="本文" X="1609" Y="785" WIDTH="52" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="如クシテ養テ年來相副テ過シケルニ。其ノ心ニ此ノ姨母糸厭ハシク思エテ。此レガ" />
+    <LINE TYPE="本文" X="1539" Y="785" WIDTH="53" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="妬如ニテ老屈マリテ居タルヲ極テ惚ク思ケレバ。常ニ夫ニ此ノ嫉母ノ心ノ□ク" />
+    <LINE TYPE="本文" X="1468" Y="779" WIDTH="54" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="惡キ由ヲ云聞セケレバ。夫六倍キ事カナト云テ。此ノ姨母ノ爲ニ心ニ非デ愚ナル事" />
+    <LINE TYPE="本文" X="1397" Y="782" WIDTH="54" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="共多ク成リ持行ケルニ。此ノ姨母糸痛ク老テ。腰ハ二重ニテ居タリ。婦ハ彌ヨ此レ" />
+    <LINE TYPE="本文" X="1325" Y="791" WIDTH="53" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ヲ厭テ。今マデ此レガ不死ヌ事ヨト思テ。夫ニ此ノ姨母ノ心ノ極テ憾キニ。深キ山" />
+    <LINE TYPE="本文" X="1254" Y="795" WIDTH="53" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ將行テ弃テコト云ケレ。夫糸惜ガリテ不弃ザリケルヲ。妻強ニ責云クレバ。夫" />
+    <LINE TYPE="本文" X="1184" Y="784" WIDTH="53" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="被責レ侘テ弃ムト思フ心付テ。八月十五夜ノ月ノ糸明カリケル夜。姨母ニ去來給" />
+    <SHAPE><POLYGON POINTS="1184,778,1184,2495,2292,2495,2292,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.816">
+    <LINE TYPE="本文" X="1088" Y="920" WIDTH="43" HEIGHT="1406" CONF="0.612" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷三十信濃國孃母奔山語第九千四百七十九" />
+    <SHAPE><POLYGON POINTS="1089,922,1089,2326,1131,2326,1131,922" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

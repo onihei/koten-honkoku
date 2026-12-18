@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s702.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.814">
+    <LINE TYPE="タイトル本文" X="3863" Y="892" WIDTH="48" HEIGHT="1399" CONF="0.616" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿八文室清思落冠被咲語第廿六千三百三十四" />
+  <SHAPE><POLYGON POINTS="3863,891,3863,2280,3911,2280,3911,891" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3762" Y="754" WIDTH="54" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="下ス時ニハ此ク咲ゾト。大キニ被答テ。即チ此ノ由ヲ奏シ給ヒクレバ。範國事苦ク" />
+    <LINE TYPE="本文" X="3693" Y="754" WIDTH="55" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="成テ恐ヂ怖クリ。然レドモ範國此ク顯定ノ朝臣ノ剛ヲ出シタリツレバトハ否不云" />
+    <LINE TYPE="本文" X="3622" Y="755" WIDTH="56" HEIGHT="1696" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="出デゾ止ニクル。照定ノ朝臣ハ極テ可咲トゾ思クル。然レバ人折節不知ヌ由无キ" />
+    <LINE TYPE="本文" X="3558" Y="755" WIDTH="50" HEIGHT="1010" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="戯レハ不爲マジキ事也トナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3486" Y="798" WIDTH="52" HEIGHT="779" CONF="0.915" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="安房守文室淸忠落冠被 第廿六。" />
+    <LINE TYPE="本文" X="3411" Y="751" WIDTH="55" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔。安房守文室ノ清忠ト云フ者有キ。外記ノ勞ニテ安房守ニ成タル也。其レガ外" />
+    <LINE TYPE="本文" X="3341" Y="750" WIDTH="55" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="記ニテ有シ間ダ。而ハシタリ顏ニテ氣輕氣ニテ。長ク去張テナム有シ。亦出羽ノ守" />
+    <LINE TYPE="本文" X="3273" Y="754" WIDTH="55" HEIGHT="1705" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="大江ノ游棟ト云フ者有キ。其レモ同時ニ外記也シ時。腰屈テ嗚呼付テナム有ル。而" />
+    <LINE TYPE="本文" X="3201" Y="757" WIDTH="56" HEIGHT="1701" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ル間除目ノ時ニ陣ノ定メニ。陣ノ御座ニ被召テ清忠時棟並デ箱文ヲ給ハル間。時" />
+    <LINE TYPE="本文" X="3132" Y="752" WIDTH="54" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="棟笏ヲ以テ手ヲ廻シテ指スニ。清忠ガ冠ニ當テ打落シツ。上達部此レヲ見テ咲ヒ唾" />
+    <LINE TYPE="本文" X="3060" Y="755" WIDTH="57" HEIGHT="1698" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="リ給フ事旡」限シ。其ノ時ニ淸思迷テ土ニ落タル冠ヲ取テ指入レテ。箱文モ不 給ハ" />
+    <LINE TYPE="本文" X="2991" Y="759" WIDTH="53" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ラズシテ迯テ去ニクリ。時棟ハ奇異氣ナル顏シテゾ立リケル。其ノ比ノ世ノ咲ヒ物" />
+    <LINE TYPE="本文" X="2921" Y="762" WIDTH="54" HEIGHT="1694" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニハ此ノ事ヲナムシクル。思フニ實ニ何カニ奇異カリタム。清忠モ時棟モ遙ニ年老" />
+    <LINE TYPE="本文" X="2856" Y="751" WIDTH="49" HEIGHT="986" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ルマデナム有シカバ。此ナム語リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="2783" Y="797" WIDTH="50" HEIGHT="652" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="伊豆守小野五友目代語第廿七。" />
+  <LINE TYPE="本文" X="2708" Y="752" WIDTH="57" HEIGHT="1700" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。小野ノ五友ト云フ者有ケリ。外記ノ巡ニテ伊豆ノ守ニ成タリタリ。其レガ伊" />
+    <SHAPE><POLYGON POINTS="2707,750,2707,2461,3818,2461,3818,750" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="本文" X="1711" Y="425" WIDTH="38" HEIGHT="201" CONF="0.540" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="シ、一本作レ" />
+    <SHAPE><POLYGON POINTS="1711,425,1711,627,1749,627,1749,425" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2095" Y="751" WIDTH="70" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="豆ノ守ニテ國ニ有クル間目代ノ無カリケレバ。東西ニ目代ニ可仕キ者ヤ有ルト求" />
+    <LINE TYPE="本文" X="2024" Y="752" WIDTH="70" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="サセケルニ。人有テ云ク。駿河ノ國ニナム才賢ク弁ヘ有テ。手ナド吉ク書ク者ハ有" />
+    <LINE TYPE="本文" X="1954" Y="754" WIDTH="72" HEIGHT="1697" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ト告クレバ。守此レヲ聞テ糸吉キ事ナヽリト云テ。態ト使ヲ遣テ迎ヘ將來タリク" />
+    <LINE TYPE="本文" X="1883" Y="749" WIDTH="75" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="リ。守見レバ年六十許ノ男ノ大キニ太リテ宿徳氣也。打咲タル氣モ無クテ氣煙氣ナ" />
+    <LINE TYPE="本文" X="1812" Y="752" WIDTH="72" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ル顏シタレバ。守此レヲ見ルニ。先ヅ心ハ不」知ズ。見目ハ古キ目代形ナメリ。人物" />
+    <LINE TYPE="本文" X="1740" Y="745" WIDTH="74" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="云ヒ便氣ナル氣色シタリト思テ。手ハ何ガ書クトテ書セテ見レバ。手ノ脊樣微妙ク" />
+    <LINE TYPE="本文" X="1670" Y="754" WIDTH="76" HEIGHT="1693" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ハ旡クレドモ。筆輕クテ目代手ノ程ニテ有リ。弁ヘハ何ガ有ラムト思テ。搔亂シタ" />
+    <LINE TYPE="本文" X="1601" Y="749" WIDTH="74" HEIGHT="1702" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ル事ノ沙汰文ヲ取テ。此ノ物何ヲカ入タルト沙汰セコト云ヘバ。此ノ男文ヲ取テ引" />
+    <LINE TYPE="本文" X="1531" Y="740" WIDTH="75" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="拔テ打見テ。算取出シテ糸輙ク打置テ。程モ无ク何ラナム候クルト云ヘバ。守心ハ" />
+    <LINE TYPE="本文" X="1459" Y="739" WIDTH="75" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="不知ズ先ヅ弁ヘハ極キ者也クリト喜ビ思テ。其ノ後國ノ目代トシテ万ノ事ヲ知セ" />
+    <LINE TYPE="本文" X="1392" Y="742" WIDTH="70" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ引付テ仕ケルニ。二三年許ニ成ヌレ。露守ノ氣色ニ違スル心バヘ不見ヱズ。只" />
+    <LINE TYPE="本文" X="1323" Y="738" WIDTH="73" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="万ノ事ヲ直ク定メテ居タリクリ。人ノ遲ク沙汰セシ事共ヲモ。即チ疾ク沙汰シテ常" />
+    <LINE TYPE="本文" X="1256" Y="742" WIDTH="70" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ暇テ有セテナム有ケル。此ク万ニ賢ケレバ守便ヲモ付カシト思テ。國ノ内ニ可」" />
+    <LINE TYPE="本文" X="1185" Y="734" WIDTH="72" HEIGHT="1699" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="然キ所共ヲ數知セケレドモ。指セル徳付タリトモ不見ズ。然レハ舘ノ人ニモ國ノ" />
+    <LINE TYPE="本文" X="1116" Y="732" WIDTH="68" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="人ニモ極ク被受テ。重キ者ニ被用テナム有ケル。然レバ隣ノ國マデ賢キ者トナム" />
+    <LINE TYPE="本文" X="1044" Y="731" WIDTH="70" HEIGHT="1711" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="聞エタリケル。而ル間此ノ目代守ノ前ニ居テ。文書共多ク取散シテ亦下文共ヲ書" />
+  <SHAPE><POLYGON POINTS="1046,736,1046,2459,2165,2459,2165,736" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.772">
+    <LINE TYPE="本文" X="953" Y="864" WIDTH="53" HEIGHT="1406" CONF="0.563" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿八小野五友目代語第廿七千三百三十五" />
+    <SHAPE><POLYGON POINTS="953,864,953,2269,1005,2269,1005,864" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,114 @@
+[
+ {
+  "page": "s213L",
+  "j1": 8,
+  "j2": 13,
+  "ndl": "",
+  "opus": "第百五十回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s218R",
+  "j1": 73,
+  "j2": 79,
+  "ndl": "",
+  "opus": "載て虎關が、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s218R",
+  "j1": 341,
+  "j2": 346,
+  "ndl": "",
+  "opus": "二國の民、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s218R",
+  "j1": 364,
+  "j2": 368,
+  "ndl": "",
+  "opus": "の、茶會",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s222R",
+  "j1": 139,
+  "j2": 145,
+  "ndl": "",
+  "opus": "第百五十一囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s225L",
+  "j1": 494,
+  "j2": 495,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s231L",
+  "j1": 144,
+  "j2": 145,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s231L",
+  "j1": 195,
+  "j2": 207,
+  "ndl": "",
+  "opus": "二隊にわかれ夥兵を領て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s236R",
+  "j1": 34,
+  "j2": 35,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s236R",
+  "j1": 201,
+  "j2": 202,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s236R",
+  "j1": 564,
+  "j2": 565,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s237R",
+  "j1": 3,
+  "j2": 7,
+  "ndl": "",
+  "opus": "、夥兵に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s237L",
+  "j1": 415,
+  "j2": 427,
+  "ndl": "",
+  "opus": "饒し出して宿所へ還しね。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s237L",
+  "j1": 445,
+  "j2": 452,
+  "ndl": "",
+  "opus": "討隊の一義也。",
+  "rule": "opus:ndl-drop"
+ }
+]

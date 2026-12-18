@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s187.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.538">
+    <LINE TYPE="タイトル本文" X="2870" Y="475" WIDTH="44" HEIGHT="152" CONF="0.411" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ニ、當作テ" />
+  <SHAPE><POLYGON POINTS="2870,475,2870,627,2914,627,2914,475" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.757">
+    <LINE TYPE="本文" X="3642" Y="934" WIDTH="51" HEIGHT="1293" CONF="0.661" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷六虞安良得活語第十一三百八" />
+    <SHAPE><POLYGON POINTS="3642,934,3642,2227,3693,2227,3693,934" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.956">
+    <LINE TYPE="本文" X="3550" Y="801" WIDTH="52" HEIGHT="800" CONF="0.864" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="ムル此レ也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3474" Y="840" WIDTH="60" HEIGHT="979" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="震旦唐虞安良兄依造釋迦像得活語第十一。" />
+    <LINE TYPE="本文" X="3395" Y="794" WIDTH="70" HEIGHT="1714" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今昔。震旦ノ唐ノ代ニ幽州ノ漢縣ト云所ニ。虞ノ安良ト云フ人有タリ。字ヲ强ト云" />
+    <LINE TYPE="本文" X="3326" Y="797" WIDTH="71" HEIGHT="1712" CONF="0.831" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="フ。其人殺生ヲ以テ業トシテ年來ヲ經ルニ。殺セル所ノ生類數甚多クシテ幾許ト云" />
+  <LINE TYPE="本文" X="3255" Y="794" WIDTH="70" HEIGHT="1714" CONF="0.834" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="實ヲ不知。亦功德送ルト云支無。然ル間安良年三十七ト云フ年。獵ノ爲ニ山野ニ出" />
+    <LINE TYPE="本文" X="3186" Y="796" WIDTH="67" HEIGHT="1701" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ鹿ヲ射ムトスル間。不慮ノ外ニ馬ヨリ落テ悶絕シテ忽ニ死入ス。眷屬等寄ヲ抑ヘ" />
+    <LINE TYPE="本文" X="3115" Y="798" WIDTH="71" HEIGHT="1710" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ欺キ合ヘル間。半目ヲ經テ活ス。安良起居テ哭悲テ。大地ニ身ヲ投テ過ヲ悔フ。眷" />
+    <LINE TYPE="本文" X="3044" Y="794" WIDTH="71" HEIGHT="1707" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="屬等コトノ有樣ヲ問ニ。泣テ不云。良久シテ語テ云ク。我初メ馬ヨリ落テ悶絶セシ" />
+    <LINE TYPE="本文" X="2976" Y="793" WIDTH="68" HEIGHT="1712" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="時。忽ニ馬ノ頭牛ノ頭ノ鬼有デ大ナル車ヲ持來ル。何ゾノ車ゾト思フ程ニ。我身ヲ" />
+    <LINE TYPE="本文" X="2904" Y="796" WIDTH="71" HEIGHT="1712" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="取テ其車ニ投入レツ。車ノ内皆猛火ニシテ我身ヲ燒ク。熱キ支難堪。即閻魔王ノ所" />
+    <LINE TYPE="本文" X="2834" Y="805" WIDTH="69" HEIGHT="1702" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ將ニ至ルニ。忽ニ一人ノ止支無僧在マス。誰ト云吏テ不知。閻魔王此僧ヲ見給" />
+    <LINE TYPE="本文" X="2765" Y="801" WIDTH="67" HEIGHT="1696" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="テ。即階ヨリ忿ギ下リテ。合掌恭敬シテ僧ニ白シテ言サク。何ノ故有テ此ニ來給ヘ" />
+    <LINE TYPE="本文" X="2696" Y="801" WIDTH="67" HEIGHT="1706" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ルント。僧答テ宣ハク。此罪人ハ此我檀越也。我此ノ罪人暫クノ命ヲ乞請クムト思" />
+    <LINE TYPE="本文" X="2625" Y="797" WIDTH="72" HEIGHT="1709" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="つ故に來れる也と。閻魔王の宜く。此極タル罪重き惡人也。難放返しと云へと云へども。大" />
+    <LINE TYPE="本文" X="2556" Y="793" WIDTH="69" HEIGHT="1716" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="師故ニ此ニ來リ給ヘル。此ヲ不可惜ト云テ放チ免シツ。其時ニ安良ヲ具シテ僧將" />
+    <LINE TYPE="本文" X="2486" Y="794" WIDTH="68" HEIGHT="1714" CONF="0.837" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="返リ給フ。安良歡喜心ノ中ニ疑ヒ。怪心有テ僧ニ問テ申サク。我ヲ助ク給フ此誰人" />
+    <SHAPE><POLYGON POINTS="2479,789,2479,2515,3603,2515,3603,789" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="2107" Y="801" WIDTH="90" HEIGHT="1706" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ゾト。僧答テ宜ハク。汝不知ヤ。我ハ汝ガ兄ノ安遁ガ心ヲ發シテ釋迦如來ノ像ヲ造" />
+    <LINE TYPE="本文" X="2035" Y="800" WIDTH="91" HEIGHT="1703" CONF="0.847" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="リ奉リキ。汝弟ナルニ依テ錢三十枚ヲ加テ彼像ヲ令造タリ。汝ガ心ニハ不發ト云" />
+    <LINE TYPE="本文" X="1969" Y="805" WIDTH="88" HEIGHT="1692" CONF="0.822" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ヘドモ。兄ヲ訪ハンガ爲ニ少ノ銭ヲ授テ我像ヲ令造メタルニ依テ。我今來テ汝ヲ" />
+    <LINE TYPE="本文" X="1897" Y="790" WIDTH="94" HEIGHT="1707" CONF="0.846" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="救フ。汝我採服ヲ見テ可知ト立テ。即掻消ツ樣ニ失給ヒヌト思テ我活タリ。然レバ" />
+    <LINE TYPE="本文" X="1830" Y="790" WIDTH="91" HEIGHT="1706" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="此故ニ五躰ヲ地ニ投テ年來ノ殺生ノ罪ヲ悲悔ル也ト云。其後兄ノ安遂ガ家ニ行テ" />
+    <LINE TYPE="本文" X="1755" Y="792" WIDTH="97" HEIGHT="1706" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="其釋迦ノ像ヲ見奉ルニ。冥途ニシテ見奉リシ所ノ綵服ニ違ツ所無シ。安良此ヲ見奉" />
+    <LINE TYPE="本文" X="1687" Y="793" WIDTH="91" HEIGHT="1705" CONF="0.808" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ搦ヨ涙ヲ流シテ返リヌ。自亦心ヲ呈シテ排迦如來ノ像ヲ造リ來テ恭敬供養シ奉" />
+    <LINE TYPE="本文" X="1620" Y="794" WIDTH="86" HEIGHT="1697" CONF="0.827" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="リタリ。此ヲ以テ思フ」ニ我不ニ造拳ト云ドモ。他人ノ造リ奉ランニ一座ノ物ヲ加ヘ" />
+    <LINE TYPE="本文" X="1549" Y="794" WIDTH="88" HEIGHT="1675" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ム油能量無カルベシ。佛ハ其ヲモ同ジク利益シ給タリトナム。語ヲ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1488" Y="797" WIDTH="78" HEIGHT="1033" CONF="0.837" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="雲旦疑觀寺ノ法慶依釋迦像造得活語第十二。" />
+    <LINE TYPE="本文" X="1403" Y="784" WIDTH="92" HEIGHT="1707" CONF="0.834" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。震旦ノ疑觀寺ト云フ寺有リ。其寺ニ法慶ト云僧住ケリ。開皇三年ト云法慶夾" />
+    <LINE TYPE="本文" X="1340" Y="782" WIDTH="86" HEIGHT="1709" CONF="0.811" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="給ノ釋迦ノ立像ヲ造ル。高サ廿一丈六尺也。未不造畢程ニ法慶忽ニ死ヌ。其日法" />
+    <LINE TYPE="本文" X="1267" Y="784" WIDTH="87" HEIGHT="1706" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="昌寺ト云寺ニ住大智ト云僧死ヌ。大智三日ヲ經テ活テ寺ノ僧ニ向テ語テ云ク。我死" />
+    <LINE TYPE="本文" X="1197" Y="788" WIDTH="87" HEIGHT="1702" CONF="0.801" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="テ閻魔王ノ御許ニ至テ。疑觀寺ノ法慶ヲ見キ。法慶其愁歎ノ氣色有キ。其時ニ亦見" />
+  <LINE TYPE="本文" X="1124" Y="789" WIDTH="93" HEIGHT="1701" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="レバ止支無僧一人王ノ御許ニ來リ給ヘリ。王向テ宣ハク。此法慶ガ像ヲ造ルニ未" />
+    <LINE TYPE="本文" X="1057" Y="783" WIDTH="88" HEIGHT="1704" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="不 造畢。何ゾ此ヲ令死ルト。王自ラ一人ノ人ニ間給フ。法慶死セリ未ダ命有リヤ" />
+    <SHAPE><POLYGON POINTS="1051,779,1051,2506,2200,2506,2200,779" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.727">
+    <LINE TYPE="本文" X="968" Y="918" WIDTH="68" HEIGHT="1300" CONF="0.488" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷六法慶依釋迦像造俗語語語語語語語語語語語" />
+    <SHAPE><POLYGON POINTS="968,919,968,2217,1036,2217,1036,919" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="968" Y="918" WIDTH="68" HEIGHT="1300" CONF="0.485" />
+  <BLOCK TYPE="ルビ" X="2826" Y="870" WIDTH="24" HEIGHT="72" CONF="0.290" />
+  <BLOCK TYPE="ルビ" X="2039" Y="1075" WIDTH="32" HEIGHT="70" CONF="0.252" />
+</PAGE>
+
+</OCRDATASET>

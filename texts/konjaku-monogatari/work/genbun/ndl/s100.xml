@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s100.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.647">
+    <LINE TYPE="本文" X="3738" Y="946" WIDTH="41" HEIGHT="783" CONF="0.623" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷三舍衛國金天比丘語" />
+    <SHAPE><POLYGON POINTS="3738,946,3738,1729,3779,1729,3779,946" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.459">
+    <LINE TYPE="本文" X="3738" Y="2133" WIDTH="40" HEIGHT="141" ORDER="2" STRING="百三十四" />
+  <SHAPE><POLYGON POINTS="3738,2133,3738,2274,3778,2274,3778,2133" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3633" Y="814" WIDTH="53" HEIGHT="1699" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ノ井出來テ水出タリ。廣サ廿八尺。深サ廿八尺也。其水清淨ニシテ亦其井ヨリ飮食" />
+  <LINE TYPE="本文" X="3562" Y="806" WIDTH="54" HEIGHT="1709" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="衣服金銀珍寶出來テ願ニ隨テ此ヲ取リ用ヌ。兒漸ク長大ニテ身才廣ク心遂レリ。其" />
+    <LINE TYPE="本文" X="3492" Y="803" WIDTH="54" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="父ノ思ハク。我ガ兒端正ニシテ並ビナシ。此ガ妻ト可爲者ヲ求メン。其時ニ宿城" />
+    <LINE TYPE="本文" X="3424" Y="803" WIDTH="52" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="國ニ大長者有リ。一ノ女子ヲ令生タリ。名ヲバ金光明ト云フ。形貞端正ニシテ身ノ" />
+    <LINE TYPE="本文" X="3354" Y="803" WIDTH="54" HEIGHT="1713" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="色金色也。其ノ女ノ生ゼル日。家ニ自然ヲ八尺ノ井出來テ。其ノ井ヨリ種々ノ財寶" />
+    <LINE TYPE="本文" X="3285" Y="804" WIDTH="54" HEIGHT="1695" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="衣服飮食出來テ人ノ心ニ叶フ。其女子ノ父母亦思ハク。我娘メ端正ニシテ人ノ中ニ" />
+    <LINE TYPE="本文" X="3214" Y="803" WIDTH="55" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="類無之。可令嫁キ夫ヲ尋ルニ此ノ金天ニ當レリ。然レバ金光明ヲ嫁シテ妻トシ" />
+    <LINE TYPE="本文" X="3144" Y="810" WIDTH="56" HEIGHT="1700" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ツ。其後金天佛ヲ請シ奉テ供養シ奉ル。佛爲ニ法ヲ說キ給フ。金天及ビ妻其ノ父母" />
+    <LINE TYPE="本文" X="3075" Y="801" WIDTH="56" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="等此ヲ聞テ。皆須陀冱果ヲ得ツ。金天夫妻相共ニ出家ヲ求メテ。父母此ヲ許セト乞" />
+    <LINE TYPE="本文" X="3004" Y="806" WIDTH="58" HEIGHT="1709" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="フ。父母即チ許シツ。然レバ佛ノ御許ニ詣テ。夫妻共ニ出家シテ皆羅漢果ヲ得ツ。其" />
+    <LINE TYPE="本文" X="2936" Y="810" WIDTH="55" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ時ニ阿誰此ヲ見テ佛ニ白テ言サク。金天夫妻昔シ何ナル福ヲ殖テ。富貴ノ家ニ生" />
+    <LINE TYPE="本文" X="2863" Y="808" WIDTH="58" HEIGHT="1704" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="レテ身躰金色ニシテ。亦家ニ自然ラ八尺ノ井有テ。種々ノ財寳出來ルゾ。亦佛ニ値" />
+    <LINE TYPE="本文" X="2794" Y="807" WIDTH="56" HEIGHT="1707" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヒ奉テ疾ク果ヲ得タルト。佛阿難ニ告テ宣ハク。昔シ乃往過去ノ九十一刧ノ時。毗" />
+    <LINE TYPE="本文" X="2723" Y="798" WIDTH="58" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="婆尸佛涅槃ニ入給テ後。諸ノ。比丘有テ避行シテ一ノ村ノ中ニ至ル。村ノ人此ノ諸ノ" />
+    <LINE TYPE="本文" X="2654" Y="801" WIDTH="56" HEIGHT="1712" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="比丘ヲ見テ競テ供養シキ。其時ニ村ニ夫妻二人ノ人有リキ。家貧クシテ升合ノ米無" />
+    <LINE TYPE="本文" X="2585" Y="809" WIDTH="54" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="シ。其ノ夫村人ノ比丘等ヲ供養スルヲ見テ。妻ニ向テ涙ヲ流シテ泣ク。其涙妻ノ臂" />
+    <SHAPE><POLYGON POINTS="2581,799,2581,2520,3686,2520,3686,799" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="2064" Y="802" WIDTH="98" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="上ニ傳ツ。妻夫ニ向テ云ク。汝ヂ何ノ故ニ泣ケゾト。夫答テ云ク。我ガ父ノ有リシ時" />
+    <LINE TYPE="本文" X="1993" Y="799" WIDTH="100" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="財ヲ倉ニ積ミ描タル事極テ難量リカリキ。我身ノ上ニ至テ極テ貧窮ニシテ。今此" />
+    <LINE TYPE="本文" X="1924" Y="798" WIDTH="101" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="丘ニ値ト云フモ供養スル事不能。此レ前身ニ施テ不行シニ依テ。今此ノ貧キ類ヲ" />
+    <LINE TYPE="本文" X="1851" Y="797" WIDTH="101" HEIGHT="1707" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="得タリ。今亦不」能バ未來ノ報此ニ可ニ遙ク。此ノ故ニ我レ泣ク也ト。妻夫ニ云ク。汝" />
+    <LINE TYPE="本文" X="1782" Y="796" WIDTH="101" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="デ試ミニ血書キ星ニ至テ。若シ少ノ物ヤ有ルト普ク可ク求ト。夫妻ノ云ニ隨テ其所" />
+    <LINE TYPE="本文" X="1715" Y="802" WIDTH="100" HEIGHT="1692" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ニ行テ丸ニ。一土ノ錢ヲ見付タリ。妻ノ所ニ持至テ令」足ルニ。妻亦一ノ鑓ヲ持テ" />
+    <LINE TYPE="本文" X="1638" Y="795" WIDTH="108" HEIGHT="1702" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="リ。亦一ノ瓶ヲ得タリ。然レバ清キ水ヲ瓶ニ盛リ滿テヽ。些ヲ蓋ノ中ニ入テ。釜ヲ以" />
+    <LINE TYPE="本文" X="1577" Y="794" WIDTH="93" HEIGHT="1691" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ其ノ上ニ置テ。夫妻同心ニシテ比丘ノ所ニ行テ。此ヲ施シテ願ヲ發シテ去リニ" />
+    <LINE TYPE="本文" X="1500" Y="793" WIDTH="103" HEIGHT="1689" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="キ。彼時ノ施テ行セシ夫妻ノ食人ハ今ノ金天夫妻此也。其ノ施ノ功徳ニ依テ。其レ" />
+    <LINE TYPE="本文" X="1443" Y="794" WIDTH="91" HEIGHT="1685" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヨリ後九十一刧惡道ニ不殞シテ。天上人中ニ生レテ常ニ夫妻ト成テ。身躰金色ニ" />
+    <LINE TYPE="本文" X="1373" Y="793" WIDTH="91" HEIGHT="1691" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="シテ福樂ヲ受ク。今我ニ植テ出來シテ道ヲ得ル也ト設給ニタリトナム。語リ傳ヘク" />
+    <LINE TYPE="本文" X="1353" Y="789" WIDTH="39" HEIGHT="154" CONF="0.820" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="ルトヤ。" />
+  <LINE TYPE="本文" X="1266" Y="828" WIDTH="58" HEIGHT="446" CONF="0.824" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="舍衛城寳天比丘語第。" />
+    <LINE TYPE="本文" X="1160" Y="775" WIDTH="99" HEIGHT="1712" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="今昔。天竺ノ舍術縁ノ中ニ一人ノ長者有ケリ。家大キニ當テ財無量也。一人ノ男子" />
+    <LINE TYPE="本文" X="1090" Y="786" WIDTH="97" HEIGHT="1699" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ令生タリ。其兒形端正ニシテ世ニ並ビ無シ。生レケル時天ヨリ七寶雨テ。家ノ内" />
+    <LINE TYPE="本文" X="1022" Y="792" WIDTH="93" HEIGHT="1693" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ニ積ミ滿タリ。父母此ヲ見テ歡喜スル事無限リ。此レニ依テ此兒ノ名ヲ寶天ト名" />
+    <SHAPE><POLYGON POINTS="1012,775,1012,2514,2158,2514,2158,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.655">
+    <LINE TYPE="本文" X="944" Y="913" WIDTH="58" HEIGHT="792" CONF="0.593" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷三 舍衛城寶天比丘語" />
+    <SHAPE><POLYGON POINTS="944,918,944,1704,1001,1704,1001,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.537">
+    <LINE TYPE="キャプション" X="931" Y="2101" WIDTH="36" HEIGHT="141" CONF="0.402" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="百三十五" />
+  <SHAPE><POLYGON POINTS="931,2101,931,2242,967,2242,967,2101" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="944" Y="913" WIDTH="58" HEIGHT="792" CONF="0.508" />
+  <BLOCK TYPE="柱" X="3738" Y="946" WIDTH="41" HEIGHT="783" CONF="0.467" />
+  <BLOCK TYPE="ノンブル" X="3738" Y="2133" WIDTH="40" HEIGHT="141" CONF="0.774" />
+  <BLOCK TYPE="ノンブル" X="931" Y="2101" WIDTH="36" HEIGHT="141" CONF="0.523" />
+  <BLOCK TYPE="ルビ" X="1872" Y="966" WIDTH="26" HEIGHT="87" CONF="0.380" />
+  <BLOCK TYPE="ルビ" X="3612" Y="2286" WIDTH="22" HEIGHT="53" CONF="0.299" />
+</PAGE>
+
+</OCRDATASET>

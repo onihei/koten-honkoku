@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s416.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="割注" X="3668" Y="454" WIDTH="40" HEIGHT="185" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、一本作ク" />
+  <SHAPE><POLYGON POINTS="3668,454,3668,639,3708,639,3708,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.883">
+    <LINE TYPE="本文" X="3176" Y="444" WIDTH="40" HEIGHT="227" CONF="0.255" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="シ、一本押本元" />
+    <SHAPE><POLYGON POINTS="3176,444,3176,671,3216,671,3216,444" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.770">
+    <LINE TYPE="本文" X="3797" Y="912" WIDTH="62" HEIGHT="1372" CONF="0.527" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十四書生妻死墮立山地獄語第八七百六十六" />
+    <SHAPE><POLYGON POINTS="3799,912,3799,2285,3859,2285,3859,912" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.925">
+    <LINE TYPE="本文" X="3694" Y="770" WIDTH="75" HEIGHT="1698" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="受ケ給フ也。其ノ間我レ地獄ヲ出デヽ息ミ遊ブ。然レバ我レ此ケ來レル也ト云フ" />
+    <LINE TYPE="本文" X="3623" Y="769" WIDTH="80" HEIGHT="1710" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="後。搔消ツ樣ニ失ヌ。僧此レテ奇異ニ恐シク思テ。立山ヲ出デヽ此ノ事ノ實否ヲ尋" />
+    <LINE TYPE="本文" X="3554" Y="775" WIDTH="80" HEIGHT="1704" CONF="0.777" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ムガ爲ニ。彼ノ近江ノ國蒲生ノ郡ニ行テ尋スルニ父母有リ。僧女人ノ云ヒシ事ヲ不" />
+    <LINE TYPE="本文" X="3486" Y="769" WIDTH="79" HEIGHT="1704" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="落ズ語ル。父母此レヲ聞テ涙ヲ流シテ泣キ悲ム事无限シ。僧ハ此ノ事ヲ告ツレバ" />
+    <LINE TYPE="本文" X="3412" Y="766" WIDTH="83" HEIGHT="1712" CONF="0.775" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="返去ヌ。父母忽ニ女子ノ爲ニ法花經ヲ書寫供養シ奉リツ。其ノ後父ノ夢ニ。彼ノ女" />
+    <LINE TYPE="本文" X="3345" Y="765" WIDTH="79" HEIGHT="1712" CONF="0.772" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="子微妙ノ衣服ヲ着テ。掌ヲ合セテ父ニ申ク。我レ威力觀音ノ御助ニ依テ。立山ノ地" />
+    <LINE TYPE="本文" X="3270" Y="761" WIDTH="82" HEIGHT="1710" CONF="0.753" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="獄ヲ出デヽ切利天ニ生レストゾ告ゲヽル。父母喜ビ悲ム事无限シ。而ル間亦彼ノ" />
+    <LINE TYPE="本文" X="3200" Y="764" WIDTH="82" HEIGHT="1711" CONF="0.747" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="僧ノ夢ニモ如此ク見タリ。僧此ノ事ヲ告ムガ爲ニ。父母ノ家ニ行テ夢ノ事ヲ語ル" />
+    <LINE TYPE="本文" X="3128" Y="771" WIDTH="84" HEIGHT="1706" CONF="0.696" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ニ。父亦我ガ見ル所ノ夢ヲ語ルニ。其ノ夢亦同クシテ違フ事无シ。僧此レヲ聞テ貴" />
+    <LINE TYPE="本文" X="3066" Y="771" WIDTH="73" HEIGHT="1367" CONF="0.703" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ビテ返テ世ニ語リ傳ヘタル也。其レヲ聞キ繼テ語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3007" Y="802" WIDTH="62" HEIGHT="787" CONF="0.591" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="越中國書生妻死堕立山地獄語第八。" />
+  <LINE TYPE="本文" X="2919" Y="758" WIDTH="80" HEIGHT="1704" CONF="0.709" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。越中ノ國ニ書生有ケリ。其ノ男子三人有リ。書生朝暮國府ニ參テ公事ヲ勤メ" />
+    <LINE TYPE="本文" X="2852" Y="760" WIDTH="79" HEIGHT="1710" CONF="0.739" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ有リ。而ル間書生ガ妻俄ニ身ニ病ヲ受テ日來煩テ死ヌ。夫并ニ子共泣キ悲ムデ沒" />
+    <LINE TYPE="本文" X="2783" Y="756" WIDTH="78" HEIGHT="1713" CONF="0.700" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="後ヲ訪フ。葬家ニ僧共數籠テ。七〻日ノ間思ヒノ如ク佛事ヲ修ス。而ルニ七ミ日畢" />
+    <LINE TYPE="本文" X="2709" Y="761" WIDTH="82" HEIGHT="1706" CONF="0.817" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="テ後。思ヒ歎キ癒ヒ悲ブ事。忘レ草モ不」生ズモヤ有クム。我ガ母何ナル所ニ生テ稽" />
+    <LINE TYPE="本文" X="2640" Y="762" WIDTH="75" HEIGHT="1697" CONF="0.696" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ヘタリトモ相ヒ見バヤナド云ヒ合ヘル程ニ。其ノ國ニ立山ト云フ所有リ。極テ貴ク" />
+    <SHAPE><POLYGON POINTS="2638,752,2638,2487,3773,2487,3773,752" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.884">
+    <LINE TYPE="割注" X="1986" Y="439" WIDTH="44" HEIGHT="243" CONF="0.826" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="心不息ズ、重復" />
+  <SHAPE><POLYGON POINTS="1986,439,1986,682,2030,682,2030,439" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="割注" X="1497" Y="432" WIDTH="40" HEIGHT="194" CONF="0.859" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="晩、押本作明" />
+  <SHAPE><POLYGON POINTS="1497,432,1497,626,1537,626,1537,432" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.942">
+    <LINE TYPE="本文" X="2090" Y="759" WIDTH="70" HEIGHT="1711" CONF="0.803" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="深キ山也。道嶮クシテ輙ク人難參シ。其ノ中ニ種〻ニ地獄ノ出湯有テ。現ニ難堪" />
+    <LINE TYPE="本文" X="2027" Y="758" WIDTH="67" HEIGHT="1709" CONF="0.837" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="氣ナル事共見ユ。而ル間書生ガ子共三人語ヒ合セテ云ク。我等此ク母ヲ戀ヒ悲ムト" />
+    <LINE TYPE="本文" X="1956" Y="758" WIDTH="66" HEIGHT="1714" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="云ヘドモ其ノ心不息ズ。「心不息ズ」去來彼ノ立山ニ詣テ地獄ノ燃ラムヲ見テ。我" />
+    <LINE TYPE="本文" X="1886" Y="765" WIDTH="66" HEIGHT="1708" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ガ母ノ事ヲモ押シ量テ思ヒ觀ゼムト云テ皆詣ニケリ。貴キ聖人ノ僧ヲ具シタリ。地" />
+    <LINE TYPE="本文" X="1812" Y="760" WIDTH="70" HEIGHT="1712" CONF="0.840" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="獄每ニ行テ見ルニ。實ニ擊」堪氣ナル事共无」限シ。燃ニ燃レテ有リ。其ノ地獄ノ有" />
+    <LINE TYPE="本文" X="1744" Y="758" WIDTH="70" HEIGHT="1711" CONF="0.847" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="機ハ湯ノ涌キ返ル船遠クテ。見ルニソラ我ガ身ニ懸ル心地シテ暑ク堪シ。何况" />
+    <LINE TYPE="本文" X="1672" Y="765" WIDTH="70" HEIGHT="1705" CONF="0.800" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ヤ煑ユラム人ノ苦ビ思遣ルニ哀レニ悲シクテ。僧ヲ以テ錫杖供養セサセ。法花經講" />
+    <LINE TYPE="本文" X="1606" Y="762" WIDTH="63" HEIGHT="1707" CONF="0.794" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ゼサセナド爲ル程。地獄ノ焙宜ク見ユ。如此ク地獄十計ヲ廻テ見ルニ。中ニ極テ勝" />
+    <LINE TYPE="本文" X="1530" Y="767" WIDTH="69" HEIGHT="1701" CONF="0.774" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="シテ難堪氣ナル地獄ニ至テ。前ノ如ク經ヲ講ジ錫杖振ナド爲ル程ハ。焔ホ少シ宜" />
+  <LINE TYPE="本文" X="1463" Y="762" WIDTH="66" HEIGHT="1695" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ク成ル樣ニ見ユ。其ノ程ニ躰ハ不見ズ巖ノ迫ニ。我ガ嗟ケ暮レ戀ヒ悲ム母ノ音ニ" />
+    <LINE TYPE="本文" X="1391" Y="761" WIDTH="69" HEIGHT="1709" CONF="0.825" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ太郞ヲ呼ブ。此レヲ聞テ不思懸ズ奇異ニ思テ。僻耳ナラムト思ヘバ暫ク不答" />
+    <LINE TYPE="本文" X="1320" Y="760" WIDTH="70" HEIGHT="1692" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ズ。頻ニ同音ニシテ呼ブ。恐レヲ成シ乍ラ此ハ何ナル人ノ呼ゾト云ヘバ。巖ノ迫ノ" />
+    <LINE TYPE="本文" X="1249" Y="756" WIDTH="71" HEIGHT="1712" CONF="0.830" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="音答テ云ク。何ニ此クハ云フゾト。我ガ母ノ音不ニ聞知ス人ヤ有ル。我レ前生ニ罪" />
+    <LINE TYPE="本文" X="1178" Y="761" WIDTH="68" HEIGHT="1702" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ヲ造リ人ニ物ヲ不與ズ。今此ノ地獄ニ墮テ苦ヲ受ル事量无シ。晝夜ニ息ム時无" />
+    <LINE TYPE="本文" X="1111" Y="760" WIDTH="64" HEIGHT="1699" CONF="0.799" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="シト。子共此レヲ聞テ奇異ニ思フ。夢ナムドニ示スハ常ノ事也。現ニ此ク告ル事ヲ" />
+    <LINE TYPE="本文" X="1043" Y="756" WIDTH="64" HEIGHT="1702" CONF="0.818" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="世ニ不聞エヌ事也ト云ヘドモ。正シク母ノ音ニテ有レバ可疑キニ非ズ。然レバ子" />
+    <SHAPE><POLYGON POINTS="1037,751,1037,2481,2160,2481,2160,751" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.682">
+    <LINE TYPE="本文" X="949" Y="873" WIDTH="52" HEIGHT="1392" CONF="0.516" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷十四書生変死墮立山地獄語第八七百六十七" />
+    <SHAPE><POLYGON POINTS="950,873,950,2264,1001,2264,1001,873" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="949" Y="873" WIDTH="52" HEIGHT="1392" CONF="0.383" />
+  <BLOCK TYPE="柱" X="3797" Y="912" WIDTH="62" HEIGHT="1372" CONF="0.270" />
+  <BLOCK TYPE="ルビ" X="2155" Y="1005" WIDTH="25" HEIGHT="85" CONF="0.500" />
+</PAGE>
+
+</OCRDATASET>

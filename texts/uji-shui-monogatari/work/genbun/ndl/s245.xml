@@ -1,0 +1,54 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s245.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.844">
+    <LINE TYPE="割注" X="1568" Y="306" WIDTH="28" HEIGHT="137" CONF="0.899" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="はなだ―縹" />
+  <LINE TYPE="割注" X="1497" Y="307" WIDTH="30" HEIGHT="191" CONF="0.911" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="心おくれ―不注" />
+    <SHAPE><POLYGON POINTS="1497,305,1497,497,1596,497,1596,305" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.467">
+    <LINE TYPE="本文" X="2176" Y="542" WIDTH="48" HEIGHT="1612" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="ひなくて、月にながめ、嵐にかこちても、心をいたましむるたよりは多く、花を見、郭公を" />
+    <LINE TYPE="本文" X="2098" Y="541" WIDTH="49" HEIGHT="1611" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="聞きても慰むべきかたは稀なることにて、明し暮すに 淸水詣のついでに、思はぬ外のさ" />
+    <LINE TYPE="本文" X="2020" Y="542" WIDTH="49" HEIGHT="1611" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="かしら出來て、至らぬ隈なかりし御心に、是" />
+    <LINE TYPE="本文" X="1943" Y="543" WIDTH="47" HEIGHT="1613" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="も前世を思へばかたじけなかりけれども、さしあたりて歎きに恨をそへて、心のうち晴" />
+    <LINE TYPE="本文" X="1864" Y="548" WIDTH="45" HEIGHT="1604" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="る〻まもなし。甲斐なくありふれど、今一度の言の葉ばかりの御なさけだに待ちかね" />
+    <LINE TYPE="本文" X="1785" Y="546" WIDTH="49" HEIGHT="1607" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="て、よし是ゆゑ背くべき憂世なりけりと思ひ立ちて、ありし御心知りのもとへつかはし" />
+    <LINE TYPE="本文" X="1723" Y="543" WIDTH="32" HEIGHT="101" CONF="0.925" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="ける。" />
+    <LINE TYPE="本文" X="1633" Y="627" WIDTH="42" HEIGHT="1154" CONF="0.944" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="なか〳〵に問はぬも人の嬉しきはうき世を厭ふたよりなりけり" />
+    <LINE TYPE="本文" X="1552" Y="545" WIDTH="47" HEIGHT="1610" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="とばかり、心にく〻幼びれたる手にて、はなだの薄樣に書きたるを、折をうかゞひて奏" />
+    <LINE TYPE="本文" X="1473" Y="545" WIDTH="47" HEIGHT="1604" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="しければ、まことにさる事あり、尋ねざりける心おくれこそと御氣色ありければ、頓て" />
+    <LINE TYPE="本文" X="1394" Y="543" WIDTH="47" HEIGHT="1604" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="走り向ひて尋ぬるに、さらぬだに荒れたる宿の人住むけしきもなきを、や〻久しくや" />
+    <LINE TYPE="本文" X="1321" Y="543" WIDTH="44" HEIGHT="1604" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="すらひて、老いたる女ひとり尋ねえて、事の樣をくはしく問ひければ、何といふ事は知" />
+  <LINE TYPE="本文" X="1237" Y="563" WIDTH="38" HEIGHT="1609" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="り侍らず、あるじは天王寺へ參り給ひぬといへば、やがてそれより天王寺へまゐり、寺" />
+    <LINE TYPE="本文" X="1161" Y="559" WIDTH="39" HEIGHT="1614" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="寺をたづぬるに、龜井のあたりにおとなしき尼ひとり、女房二三人ある中に、いと若き" />
+    <LINE TYPE="本文" X="1081" Y="561" WIDTH="40" HEIGHT="1612" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="尼の殊にたど〳〵しげなるがあり。此心しりを見付けて淺ましと思ひげにて、只やがて" />
+    <LINE TYPE="本文" X="1003" Y="564" WIDTH="39" HEIGHT="1610" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="うつぶして泣くより外の事なし。かたへの者ども聲を立てぬばかりにて、劣る袖なくし" />
+    <LINE TYPE="本文" X="925" Y="563" WIDTH="39" HEIGHT="1609" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ほりければ、御使も見捨てて歸るべき心地もせず。おとなしき尼は此人の母なりければ、" />
+    <LINE TYPE="本文" X="845" Y="561" WIDTH="40" HEIGHT="1613" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="事のやうにこまかに尋ねけれども、もとより是は思ひつる事なり、何しにかは君の御ゆ" />
+    <LINE TYPE="本文" X="766" Y="564" WIDTH="39" HEIGHT="1612" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ゑにてさふらふべき、かしこくと言ひもあへず泣きて、其後は答へざりければ、よしな" />
+    <LINE TYPE="本文" X="687" Y="564" WIDTH="39" HEIGHT="1613" CONF="0.945" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="き御使をしてかはゆき事を見つるよと悲しくて、さりとても爰にて世をつくすべきなら" />
+    <LINE TYPE="本文" X="609" Y="568" WIDTH="40" HEIGHT="1610" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ねば、立ちかへりぬ。此由を奏するに、はしたなの心の立てざまや、心おくれが咎に成り" />
+    <LINE TYPE="本文" X="531" Y="571" WIDTH="39" HEIGHT="1604" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="つるよとて、甲斐なかりけり。あはれにもやさしくも、長き世の物語にぞなりぬる。み" />
+    <LINE TYPE="本文" X="453" Y="569" WIDTH="39" HEIGHT="639" CONF="0.957" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="そ野の尼の心といづれか深からん。" />
+    <LINE TYPE="本文" X="372" Y="568" WIDTH="41" HEIGHT="1611" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="或人事ありて遠き國へ流されけるに、年頃心ざし深かりける女の、姙みたるを見捨てて" />
+    <SHAPE><POLYGON POINTS="367,548,367,2174,2224,2174,2224,548" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.830">
+    <LINE TYPE="割注" X="713" Y="330" WIDTH="25" HEIGHT="189" CONF="0.915" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="かはゆき―哀む" />
+    <LINE TYPE="割注" X="684" Y="331" WIDTH="24" HEIGHT="53" CONF="0.837" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="べき" />
+  <SHAPE><POLYGON POINTS="683,329,683,519,739,519,739,329" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="2287" Y="559" WIDTH="36" HEIGHT="217" CONF="0.916" />
+  <BLOCK TYPE="柱" X="284" Y="585" WIDTH="39" HEIGHT="1294" CONF="0.645" />
+  <BLOCK TYPE="ノンブル" X="2279" Y="1748" WIDTH="31" HEIGHT="102" CONF="0.878" />
+  <BLOCK TYPE="ノンブル" X="284" Y="1773" WIDTH="32" HEIGHT="105" CONF="0.562" />
+  <BLOCK TYPE="ルビ" X="1595" Y="917" WIDTH="20" HEIGHT="617" CONF="0.816" />
+  <BLOCK TYPE="ルビ" X="2142" Y="998" WIDTH="18" HEIGHT="684" CONF="0.788" />
+  <BLOCK TYPE="ルビ" X="1906" Y="1410" WIDTH="15" HEIGHT="102" CONF="0.785" />
+  <BLOCK TYPE="ルビ" X="1832" Y="1000" WIDTH="15" HEIGHT="61" CONF="0.760" />
+  <BLOCK TYPE="ルビ" X="1511" Y="2076" WIDTH="17" HEIGHT="37" CONF="0.740" />
+  <BLOCK TYPE="ルビ" X="649" Y="1965" WIDTH="15" HEIGHT="90" CONF="0.735" />
+  <BLOCK TYPE="ルビ" X="412" Y="1813" WIDTH="15" HEIGHT="38" CONF="0.719" />
+  <BLOCK TYPE="ルビ" X="1361" Y="1369" WIDTH="17" HEIGHT="34" CONF="0.680" />
+</PAGE>
+
+</OCRDATASET>

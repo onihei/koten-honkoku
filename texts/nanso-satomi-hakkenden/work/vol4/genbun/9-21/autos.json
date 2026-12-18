@@ -1,0 +1,162 @@
+[
+ {
+  "page": "s331R",
+  "j1": 104,
+  "j2": 115,
+  "ndl": "",
+  "opus": "、去向の便宜を相譚ふに",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s332L",
+  "j1": 139,
+  "j2": 146,
+  "ndl": "",
+  "opus": "と不勝の歡び、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s332L",
+  "j1": 475,
+  "j2": 483,
+  "ndl": "",
+  "opus": "氷垣許十四五日、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s336L",
+  "j1": 277,
+  "j2": 288,
+  "ndl": "",
+  "opus": "、門前にも亦かくの如く",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s339L",
+  "j1": 135,
+  "j2": 141,
+  "ndl": "",
+  "opus": "と執合して、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s340R",
+  "j1": 190,
+  "j2": 201,
+  "ndl": "",
+  "opus": "といへば貞行沈吟じて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s340L",
+  "j1": 549,
+  "j2": 555,
+  "ndl": "",
+  "opus": "、笈を搭駝ひ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s346R",
+  "j1": 28,
+  "j2": 29,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s347R",
+  "j1": 190,
+  "j2": 200,
+  "ndl": "",
+  "opus": "、徐行く馬上の光景は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s347R",
+  "j1": 249,
+  "j2": 256,
+  "ndl": "",
+  "opus": "恁而八犬士は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s347R",
+  "j1": 273,
+  "j2": 281,
+  "ndl": "",
+  "opus": "の城に來つ、第二",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s349R",
+  "j1": 196,
+  "j2": 200,
+  "ndl": "",
+  "opus": "遺骨を、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s350R",
+  "j1": 90,
+  "j2": 103,
+  "ndl": "",
+  "opus": "、丶大は犬士們にうち向ひて",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s351R",
+  "j1": 148,
+  "j2": 154,
+  "ndl": "",
+  "opus": "鶯は刷匙の、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s351R",
+  "j1": 161,
+  "j2": 166,
+  "ndl": "",
+  "opus": "、目白壓瓜",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s351R",
+  "j1": 406,
+  "j2": 410,
+  "ndl": "",
+  "opus": "胆向ふ、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s353R",
+  "j1": 299,
+  "j2": 300,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s354R",
+  "j1": 177,
+  "j2": 185,
+  "ndl": "",
+  "opus": "なほ燈下にして、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s355R",
+  "j1": 20,
+  "j2": 41,
+  "ndl": "",
+  "opus": "て、氏元辰相仰を傳へ、八犬士を招會の功を譽",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s359L",
+  "j1": 431,
+  "j2": 440,
+  "ndl": "",
+  "opus": "、喙黄なる小猴子が",
+  "rule": "opus:ndl-drop"
+ }
+]

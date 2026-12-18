@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s142.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.796">
+    <LINE TYPE="本文" X="3703" Y="927" WIDTH="51" HEIGHT="1350" CONF="0.680" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷四親師子國清奇大魚語第卅七二百十八" />
+    <SHAPE><POLYGON POINTS="3703,927,3703,2280,3754,2280,3754,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="本文" X="3600" Y="819" WIDTH="63" HEIGHT="1529" CONF="0.834" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="シ。况ヤ念シ奉ラン人極樂ニ參ラン支疑有ラジトナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3536" Y="854" WIDTH="60" HEIGHT="685" CONF="0.835" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="執師子國渚寄大魚語第三十七。" />
+    <LINE TYPE="本文" X="3457" Y="804" WIDTH="68" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔。天竺ノ執師子國ノ西南ノ極日ニ。幾ト不知ヌ絶タル島有ケリ。其ノ島ニ人ノ" />
+    <LINE TYPE="本文" X="3386" Y="805" WIDTH="68" HEIGHT="1707" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="家列リ居タル克五百余家也。魚ヲ捕テ食ヲ役トシテ。佛法ノ名ヲダニ不問ズ。而" />
+    <LINE TYPE="本文" X="3321" Y="811" WIDTH="65" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ル間數千ノ大魚海ノ渚ニ寄リ來レリ。島ノ人此ヲ見テ皆喜テ近ク密テ伺ヒ見ルニ。" />
+    <LINE TYPE="本文" X="3247" Y="803" WIDTH="67" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="其魚一々ニ物云フ克人ノ言ノ如クシテ阿彌陀佛ト唱フ。諸ノ海人此ヲ見テ其故ヲ" />
+    <LINE TYPE="本文" X="3179" Y="805" WIDTH="67" HEIGHT="1711" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="不悟ズシテ。只魚ノ唱フル言ニ准ヘテ阿彌陀魚ト名ヅク。亦海人等阿彌陀魚ト唱" />
+    <LINE TYPE="本文" X="3108" Y="814" WIDTH="64" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="フルニ。魚漸ク岸ニ近ク寄レバ。海人其類ニ唱ヘテ魚ヲ寄スルニ隨テ。此ヲ殺ト云" />
+    <LINE TYPE="本文" X="3041" Y="813" WIDTH="65" HEIGHT="1694" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヘドモ過ル支無シ。海人其ノ魚ヲ捕ヘテ食フニ其ノ味ヒ甚ダ美シ。此ノ諸ノ海人。" />
+    <LINE TYPE="本文" X="2970" Y="801" WIDTH="67" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="數多ク唱タル人ノ爲ニハ其ノ味ヒ極テ美也。數少ク唱ヘタル人ノ爲ニハ。其ノ味ヒ" />
+    <LINE TYPE="本文" X="2900" Y="802" WIDTH="67" HEIGHT="1709" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="少シ辛ク苦シ。此ニ依テ一浙ノ人。皆嗜ニ就テ阿彌陀佛ト唱ヘ給ヘル事無限シ。然" />
+    <LINE TYPE="本文" X="2832" Y="805" WIDTH="64" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ル間初ニ魚ヲ食セシ人一人命盡テ死ヌ。三月ヲ經テ後ニ。紫ノ雲ニ乘テ光明ヲ放" />
+    <LINE TYPE="本文" X="2764" Y="804" WIDTH="67" HEIGHT="1698" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ海濱ニ來リテ諸ノ人ニ告テ云ク。我ハ此レ大魚ヲ捕シ人ノ中ノ老首也。命終シ" />
+    <LINE TYPE="本文" X="2695" Y="802" WIDTH="64" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ極樂世界ニ生レタリ。其ノ魚ノ味ニ就テ阿彌陀佛ノ御名ヲ唱ヘタリシ故也。其ノ" />
+    <LINE TYPE="本文" X="2622" Y="798" WIDTH="67" HEIGHT="1708" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="大魚ト云ハ阿彌陀佛ノ化作シ給ヘリケル也。彼ノ佛我レ等ガ愚癡ヲ哀テ大魚ノ身" />
+    <LINE TYPE="本文" X="2555" Y="800" WIDTH="63" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ト成テ念佛ヲ勸メ。我ガ身ヲ被食レ給ケル也ケリ。此ノ結縁ニ依テ我レ淨土ニ生レ" />
+    <SHAPE><POLYGON POINTS="2555,798,2555,2516,3641,2516,3641,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2101" Y="802" WIDTH="59" HEIGHT="1689" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="タリ。若シ此レヲ不信ザラン者ハ。正シク其魚ノ骨ヲ可見シト告テ去リヌ。諸ノ" />
+    <LINE TYPE="本文" X="2032" Y="796" WIDTH="59" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="人皆歡喜シテ捨置シ所ノ魚ノ骨ヲ見ルニ皆是蓮華也。此レヲ見ル人皆悲ビノ心ヲ" />
+    <LINE TYPE="本文" X="1960" Y="797" WIDTH="61" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="發シテ。永ク發生ヲ斷ツテ阿彌陀佛ヲ念ジ奉ル。其ノ所ノ人皆淨土ニ生レス人無" />
+    <LINE TYPE="本文" X="1891" Y="803" WIDTH="58" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="シ。然レバ彼島荒テ年久ク執師子國ノ□賢大阿羅漢。神通ニ乘ジテ彼ノ島ニ至" />
+    <LINE TYPE="本文" X="1831" Y="799" WIDTH="48" HEIGHT="436" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="テ語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1756" Y="844" WIDTH="53" HEIGHT="632" CONF="0.896" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="天竺貧人得富貴語第三十八。" />
+    <LINE TYPE="本文" X="1680" Y="793" WIDTH="59" HEIGHT="1706" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。天竺ニ一人ノ人有リ。種姓ハ高クレドモ。身貧クシテ世ヲ過スニ力無シ。然レ" />
+  <LINE TYPE="本文" X="1610" Y="800" WIDTH="59" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="バ常ニ人ノ家ニ行テ物ヲ乞ヒツヽ命ヲ繼ゲリ。人皆門ヲ開テ寄子バ歎キ悲ム克無" />
+    <LINE TYPE="本文" X="1541" Y="798" WIDTH="59" HEIGHT="1710" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="限ナシ。思ヒ侘ビテ藥師ノ靈驗ノ寺ニ詣デヽ。實ノ心ヲ至シテ佛ヲ廻リ奉リテ。前" />
+    <LINE TYPE="本文" X="1472" Y="794" WIDTH="58" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="世ノ惡業ヲ懺悔シテ。五日食ヲ斷シテ佛ノ御前ニ合掌シテ有ルニ。夢ノ如クニ妙嚴" />
+    <LINE TYPE="本文" X="1403" Y="797" WIDTH="58" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シキ人出來タリ。小サキ比丘ニ似タリ。此人ニ告テ宜ハク。汝ヂ心ヲ至シテ前世ノ" />
+    <LINE TYPE="本文" X="1334" Y="796" WIDTH="57" HEIGHT="1707" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="惡業ヲ懺悔スルニ依テ。忽ニ宿業滅シテ必ズ富饒ヲ可シ得シ。汝ヂ速ニ父母ノ舊宅" />
+    <LINE TYPE="本文" X="1264" Y="803" WIDTH="58" HEIGHT="1694" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ可返行シト。夢覺テ後其ノ教ノ如ク父母ノ舊宅ニ行ス。城郭頽レ破レテ只朽タ" />
+    <LINE TYPE="本文" X="1195" Y="802" WIDTH="58" HEIGHT="1696" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ル柱梁ノ本計有リ。其ノ所ニ普クモ可有キ樣無クレドモ偏ニ吿ヲ信ジテ一兩日ヲ" />
+    <LINE TYPE="本文" X="1126" Y="794" WIDTH="56" HEIGHT="1708" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="經ル間ダ。杖ヲ以テ地ヲ掘ルニ自然ラ地ヨリ財寳被掘出タリ。此レヲ以テ其ノ所" />
+    <LINE TYPE="本文" X="1056" Y="806" WIDTH="56" HEIGHT="1696" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ居タルニ財豐也ケリ。一年ノ内ニ福貴ノ人ト成ス。此ノ人ノ父母家禮ニシテ財多" />
+    <SHAPE><POLYGON POINTS="1055,791,1055,2507,2160,2507,2160,791" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.619">
+    <LINE TYPE="本文" X="964" Y="936" WIDTH="44" HEIGHT="939" CONF="0.660" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷四天竺貧人得富貴語第卅八" />
+    <SHAPE><POLYGON POINTS="963,936,963,1944,1007,1944,1007,936" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.652">
+    <LINE TYPE="タイトル本文" X="962" Y="2120" WIDTH="39" HEIGHT="141" CONF="0.489" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="二百十九" />
+  <SHAPE><POLYGON POINTS="962,2120,962,2261,1001,2261,1001,2120" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3703" Y="2135" WIDTH="38" HEIGHT="148" CONF="0.622" />
+  <BLOCK TYPE="ルビ" X="3518" Y="1443" WIDTH="22" HEIGHT="52" CONF="0.497" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s477.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="本文" X="3612" Y="460" WIDTH="41" HEIGHT="244" CONF="0.380" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="此ク云々、古鈔" />
+    <LINE TYPE="本文" X="3547" Y="459" WIDTH="37" HEIGHT="175" CONF="0.293" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="无疑語傳中" />
+    <SHAPE><POLYGON POINTS="3546,458,3546,705,3653,705,3653,458" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.752">
+    <LINE TYPE="本文" X="3814" Y="911" WIDTH="41" HEIGHT="1376" CONF="0.677" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷十五 造惡業人唱念佛在生語第卅七 八百八十六" />
+    <SHAPE><POLYGON POINTS="3815,911,3815,2287,3855,2287,3855,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3710" Y="784" WIDTH="52" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ラモ亦法花經ヲ誦シテ失ニケリ。其後一ノ僧ノ夢ニ。彼ノ修覺入道形テ不衰ズ衣" />
+    <LINE TYPE="本文" X="3640" Y="777" WIDTH="52" HEIGHT="1707" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="服直クシテ。僧ニ語リテ云ク。我法花經ヲ讀誦セシ力ニ依テ。今兜率天上ニ生レヌ" />
+    <LINE TYPE="本文" X="3569" Y="782" WIDTH="53" HEIGHT="1705" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ト云フト見クリ。然レバ此ノ夢ヲ修覺入道ガ妻子眷屬ニ語リケリ。此レヲ聞ク人" />
+    <LINE TYPE="本文" X="3497" Y="776" WIDTH="53" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="皆淚ヲ流シテ喜ビ貴ビクリ。此レヲ思フニ。年來惡ヲ行ズト云ヘドモ。思ヒ返テ善" />
+    <LINE TYPE="本文" X="3426" Y="789" WIDTH="51" HEIGHT="981" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ趣ヌレバ此ク貴キ也トナム。語傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3355" Y="824" WIDTH="50" HEIGHT="822" CONF="0.756" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="造惡業人戰後唱念佛徃生語第卅七。" />
+  <LINE TYPE="本文" X="3286" Y="776" WIDTH="55" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="今昔。□國ニ一人有クリ。罪ヲ造ルヲ以テ侵トセリ。殺生放逸惣テ旡」限シ。如」" />
+    <LINE TYPE="本文" X="3216" Y="776" WIDTH="54" HEIGHT="1708" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="此クシテ□年來ヲ經ル間。人有テ教テ云ク。罪ヲ造レル人ハ必ズ地獄ニ墮ル也" />
+    <LINE TYPE="本文" X="3145" Y="782" WIDTH="54" HEIGHT="1697" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ト。此ノ人此ノ事ヲ聞クト云ヘドモ敢テ不 信ズシク云ク。罪ヲ造ル人地獄ニ墮ツ" />
+    <LINE TYPE="本文" X="3074" Y="781" WIDTH="55" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ト云ハ極タル虛言也。更ニ然ル事不有ツ。何ニ依テカ然ル事有ラムト云テ。彌ヨ殺" />
+    <LINE TYPE="本文" X="3005" Y="774" WIDTH="54" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="生ヲシ放逸ヲ宗トス。而ル間此ノ人身ニ重キ病ヲ受テ。日來ヲ經テ既ニ死ナムト" />
+    <LINE TYPE="本文" X="2935" Y="780" WIDTH="55" HEIGHT="1691" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ス。其時ニ此ノ人ノ目ニ火ノ車見エタリ。此レヲ見テコリ後病人恐デ怖ルヽ事无」" />
+    <LINE TYPE="本文" X="2865" Y="776" WIDTH="54" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="限クソョ一人ノ智リ有ル僧フ呼テ問テ云ク。我レ年來罪ヲ造ルヲ以テ役トシテ過ツ" />
+    <LINE TYPE="本文" X="2797" Y="782" WIDTH="54" HEIGHT="1693" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ルニ。人有テ罪造ル者ハ地獄ニ墮ツト云テ制セシテ。此レ虛言也トノミ思テ罪造ル" />
+    <LINE TYPE="本文" X="2727" Y="771" WIDTH="54" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="事ヲ不止ズシテ。今死ナムト爲ル時ニ臨テ。目ノ前ニ火ノ車來テ我レヲ迎ヘムト" />
+    <LINE TYPE="本文" X="2660" Y="782" WIDTH="53" HEIGHT="1695" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ス。然レバ罪造ル者地獄ニ墮ツト云フ事ハ實ニコン。年來不 信ザリケル事ヲ悔イ" />
+    <SHAPE><POLYGON POINTS="2657,770,2657,2488,3764,2488,3764,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="2146" Y="774" WIDTH="55" HEIGHT="1702" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="悲ビテ泣ク事无限シ。僧枕上ニ居テ此レヲ聞テ云ク。汝ヂ罪ヲ造テ地獄ニ墮ツト" />
+    <LINE TYPE="本文" X="2077" Y="774" WIDTH="53" HEIGHT="1707" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="云フ事ヲ年來不信ズト云ヘドモ。今火ノ車ノ來ルヲ見テ信サツヤト。病人ノ云ク。" />
+    <LINE TYPE="本文" X="2004" Y="774" WIDTH="54" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="火ノ車目ノ前ニ現ツタレバ深ク信ジツト。僧ノ云ク。然レバ彌陀ノ念佛ヲ唱フレ" />
+    <LINE TYPE="本文" X="1936" Y="779" WIDTH="53" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="バ。必極樂ニ往生スト云事ヲ信ゼコ。此レモ佛ノ説キ教ヘ給ヘル所也ト。病人此ヲ" />
+    <LINE TYPE="本文" X="1865" Y="774" WIDTH="54" HEIGHT="1712" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="聞テ掌ヲ合テ額ニ宛テ。南旡阿彌陀佛ト慥ニ千度唱フルニ。僧病人ニ問テ云ク。火" />
+    <LINE TYPE="本文" X="1795" Y="783" WIDTH="54" HEIGHT="1700" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ車ハ尚見ユヤ否ヤト。病人答テ云ク。火ノ車ハ忽ニ失ス。金色シタル大キナル蓮" />
+    <LINE TYPE="本文" X="1725" Y="773" WIDTH="53" HEIGHT="1712" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="花一菜ナム目ノ前ニ見ユルト云フマヽニ失ニクリ。其ノ時ニ僧涙ヲ流シテ悲ビ貴" />
+    <LINE TYPE="本文" X="1655" Y="781" WIDTH="53" HEIGHT="1695" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ビテ返ニタリ。此レヲ見聞ク人不貴ズト云フ事无シ。此レヲ思フニ。佛ノ説キ給フ" />
+    <LINE TYPE="本文" X="1586" Y="776" WIDTH="52" HEIGHT="1398" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="所ニ露モ不 違子バ。只念佛ヲ可唱キ也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1518" Y="820" WIDTH="51" HEIGHT="689" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="近江守彥眞妻伴氏往生語第卅八。" />
+    <LINE TYPE="本文" X="1442" Y="773" WIDTH="55" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="今昔。近江守彦眞ト云フ人有クリ。其妻仲ノ氏。若ヨリ道心有テ彌陀佛ヲ念ジ奉ク" />
+    <LINE TYPE="本文" X="1374" Y="778" WIDTH="54" HEIGHT="1695" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="リ。而ル間此ノ女彦眞ト夫妻ト成テ其ノ契リ深シト云ヘドモ。同ジ床ニ不臥ズメ" />
+    <LINE TYPE="本文" X="1304" Y="772" WIDTH="54" HEIGHT="1711" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="觸ハヒ近付ク事无シ。常ニ身ヲ淨クシテ念佛ヲ唱フ。而ル間女胎藏界ノ曼陀羅ノ御" />
+    <LINE TYPE="本文" X="1233" Y="772" WIDTH="53" HEIGHT="1710" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="前ニ居テ。夫彦眞ヲ呼テ語テ云ク。我レ年來汝ト夫妻ノ契リ有ト云ヘドモ。同ジ床" />
+    <LINE TYPE="本文" X="1165" Y="781" WIDTH="52" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ不臥ズジテ觸ハヒ近付ク事先シ。然レドモ定メテ其ノ罪无キニ非ジ。然レバ我レ" />
+    <LINE TYPE="本文" X="1095" Y="772" WIDTH="51" HEIGHT="1714" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="汝ト同所ニ不居ジ。一家ヲ我レニ與ヘヨト。別ニ居テ其ノ罪ヲ遁レムト。然レバ彦" />
+  <SHAPE><POLYGON POINTS="1096,770,1096,2488,2202,2488,2202,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.835">
+    <LINE TYPE="タイトル本文" X="1002" Y="905" WIDTH="43" HEIGHT="1382" CONF="0.615" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷十五 近江守彦眞妻徃生語第卅八 八百八十七" />
+  <SHAPE><POLYGON POINTS="1002,905,1002,2288,1044,2288,1044,905" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3405" Y="1023" WIDTH="27" HEIGHT="627" CONF="0.493" />
+</PAGE>
+
+</OCRDATASET>

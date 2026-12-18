@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s495.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.890">
+    <LINE TYPE="タイトル本文" X="2931" Y="435" WIDTH="43" HEIGHT="214" CONF="0.615" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="福、一本作" />
+  <SHAPE><POLYGON POINTS="2931,435,2931,649,2974,649,2974,435" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.877">
+    <LINE TYPE="タイトル本文" X="3794" Y="902" WIDTH="44" HEIGHT="1364" CONF="0.769" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十六觀音爲人被盜後自現給第十三九百二十二" />
+  <SHAPE><POLYGON POINTS="3794,902,3794,2266,3838,2266,3838,902" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3693" Y="766" WIDTH="44" HEIGHT="552" CONF="0.886" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3619" Y="808" WIDTH="49" HEIGHT="731" CONF="0.890" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="觀音爲人被盜後自現給語第十三。" />
+    <LINE TYPE="本文" X="3549" Y="758" WIDTH="54" HEIGHT="1707" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔。大和ノ國平群ノ嶋ノ村ニ岡本寺ト云フ寺有リ。其ノ寺ニ銅ノ觀音ノ像十二躰" />
+    <LINE TYPE="本文" X="3480" Y="760" WIDTH="54" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="在マス。此ノ寺尼ノ住スル所也。而ルニ聖武天皇ノ御代ニ。彼ノ銅ノ像六躰盜人ノ" />
+    <LINE TYPE="本文" X="3411" Y="759" WIDTH="53" HEIGHT="1708" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="爲ニ被取ス。此レヲ求メ尋ヌト云ヘドモ得ル事先シ。其ノ後程ヲ經テ其ノ郡ノ驛" />
+    <LINE TYPE="本文" X="3344" Y="767" WIDTH="51" HEIGHT="1693" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ西ノ方ニ小サキ池ケ有リ。夏比其ノ池ノ邊ニ牛飼フ董部數有テ有ルニ。池ノ中ニ" />
+  <LINE TYPE="本文" X="3272" Y="761" WIDTH="53" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="小キ木指出タリ。其ノ木ニ鵄居タリ。童部此レヲ見テ礫塊拾テ鴉ヲ打ツニ。爲不去" />
+    <LINE TYPE="本文" X="3203" Y="762" WIDTH="53" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ズシテ尚居タリ。然レバ童部投ケ打ツ事ヲ止テ。池ニ下テ鵄ヲ捕ヘムト爲ルニ鵄忽" />
+    <LINE TYPE="本文" X="3134" Y="766" WIDTH="53" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ失ヌ。居タリツル木ハ尙有リ。其木ヲ古ク見レバ金ノ指ニテ有リ。童部恠ムデ此" />
+    <LINE TYPE="本文" X="3064" Y="768" WIDTH="53" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="レヲ取テ牽上ルニ。觀音ノ銅像ニテ在マス。童部此レヲ陸ニ牽上テ里ノ人ニ此ノ事" />
+    <LINE TYPE="本文" X="2994" Y="766" WIDTH="53" HEIGHT="1693" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ告グ。里人來テ此レヲ見ル。彼ノ岡本寺ノ尼等此事ヲ傳ヘ聞テ來テ見ルニ。其ノ" />
+    <LINE TYPE="本文" X="2922" Y="759" WIDTH="55" HEIGHT="1710" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="寺ノ觀音ニ在ス。塗ル金皆擲テ落タリ。尼等觀音ヲ圍繞テ泣キ悲ムデ。我等失ヒ奉" />
+    <LINE TYPE="本文" X="2855" Y="766" WIDTH="52" HEIGHT="1696" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ年來求メ奉ル。觀音何ナル事有テカ賊難ニ値ヒ給ヘルト云フ。忽ニ登テ造テ入レ" />
+    <LINE TYPE="本文" X="2785" Y="758" WIDTH="54" HEIGHT="1716" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="奉ラ。本ノ岡本寺ニ渡シ奉テ。安置シテ禮拜シ奉ケリ。而ルニ其ノ邊ノ道俗男女集" />
+    <LINE TYPE="本文" X="2715" Y="768" WIDTH="54" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="リ來テ。禮拜恭敬スル事无限シ。此レヲ思フニ彼ノ池ニ在クム鵄ハ實ノ爲ニハ非" />
+    <LINE TYPE="本文" X="2644" Y="772" WIDTH="52" HEIGHT="1695" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ジ。觀音ノ變ツテ鵄ト成テ示シ給ヒケル也ト思ガ貴ク悲キ也。佛ハ人ノ心ニ隨ヒテ" />
+    <SHAPE><POLYGON POINTS="2640,757,2640,2479,3729,2479,3729,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2155" Y="758" WIDTH="61" HEIGHT="1712" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="靈驗ヲ施シ給フ事ナレバ。盜人ノ爲ニ被取給フモ如此ク靈驗ヲ現ジ給ハムガ爲" />
+    <LINE TYPE="本文" X="2088" Y="758" WIDTH="58" HEIGHT="1541" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="也。人皆此レヲ知テ心ヲ至シテ。觀音ニ可仕シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2016" Y="804" WIDTH="56" HEIGHT="825" CONF="0.900" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="御手代東人念觀音願得富語第十四。" />
+    <LINE TYPE="本文" X="1946" Y="757" WIDTH="62" HEIGHT="1712" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。聖武天皇ノ御代ニ。御手代ノ東人ト云フ人有ケリ。此ノ人吉野ノ山ニ入テ法" />
+    <LINE TYPE="本文" X="1877" Y="765" WIDTH="61" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ修シテ富ヲ願フ。殊ニ觀音ヲ念ジ奉テ申サク。南旡銅鐵萬貫白米萬石好女多得ト。" />
+    <LINE TYPE="本文" X="1807" Y="758" WIDTH="60" HEIGHT="1709" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="如此ク念ジテ三年ヲ經。而ルニ其ノ時三位粟田ノ朝臣ト云フ人有リ。其ノ娘未ダ" />
+    <LINE TYPE="本文" X="1738" Y="759" WIDTH="61" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="不嫁ズシテ廣瀬ノ家ニ有ルニ。忽ニ身ニ病ヲ受タリ。懃ニ痛ミ苦ムト云ヘドモ愈" />
+    <LINE TYPE="本文" X="1667" Y="765" WIDTH="58" HEIGHT="1692" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ル事先シ。然レバ父ノ卿歎キ悲テ諸ノ人ニ此ノ事ヲ問テ。此ノ病ヲ令祈ムガ爲ニ" />
+    <LINE TYPE="本文" X="1600" Y="759" WIDTH="58" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="僧ヲ求ルニ。其ノ使東人ニ値テ重人ヲ請ズ。即チ來テ此ノ病者ヲ祈ルニ病愈ス。而" />
+    <LINE TYPE="本文" X="1530" Y="764" WIDTH="58" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ル間此ノ女束人ニ深ク愛欲ノ心ヲ發ス。東人其ノ心ヲ見テ女ト竊ニ嫁ス。其ノ後父" />
+    <LINE TYPE="本文" X="1461" Y="760" WIDTH="56" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="母此ノ事ヲ聞テ。喰テ束人ヲ捕ヘテ搆樣ニ籠テ居エツ。而ルニ女愛ノ心ニ不堪ズ" />
+    <LINE TYPE="本文" X="1388" Y="756" WIDTH="59" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="シテ東人ヲ繕ヒ悲ムデ。忍テ其ノ邊ヲ不離ズ。然レバ重人ヲ預カレル者女人ノ心" />
+    <LINE TYPE="本文" X="1321" Y="752" WIDTH="57" HEIGHT="1712" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ知テ。東人ヲ免シテ女ト令通ム。如此ク爲ル間父母モ娘ノ心ヲ知テ。遂ニ免シ" />
+  <LINE TYPE="本文" X="1252" Y="765" WIDTH="57" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ夫妻ト成シツ。後ニハ家ヲ讓リ財物ヲ皆東人ニ與フ。其ノ後數年ヲ經テ其ノ女病" />
+    <LINE TYPE="本文" X="1180" Y="767" WIDTH="56" HEIGHT="1706" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ受テ遂ニ死ヌ。死スル刻ニ妹ニ語テ云ク。我レ今死ナムトス。但シ思フ事一ツ有" />
+    <LINE TYPE="本文" X="1111" Y="768" WIDTH="56" HEIGHT="1694" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="リ。汝ヂ許スヤ否ヤト。妹ノ云ク。我レ君ノ思ヒニ可隨シト。姉ノ云ク。我レ東人ガ" />
+    <SHAPE><POLYGON POINTS="1109,754,1109,2484,2217,2484,2217,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="本文" X="1016" Y="898" WIDTH="45" HEIGHT="1367" CONF="0.735" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷十六御手代東人念觀音願得宮晤第十四九百二十三" />
+    <SHAPE><POLYGON POINTS="1016,898,1016,2265,1060,2265,1060,898" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3598" Y="1158" WIDTH="20" HEIGHT="81" CONF="0.438" />
+  <BLOCK TYPE="ルビ" X="2976" Y="1107" WIDTH="19" HEIGHT="60" CONF="0.354" />
+</PAGE>
+
+</OCRDATASET>

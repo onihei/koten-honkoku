@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s113.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.744">
+    <LINE TYPE="本文" X="3683" Y="924" WIDTH="46" HEIGHT="827" CONF="0.579" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷四阿雅入法集彙語第一" />
+    <SHAPE><POLYGON POINTS="3683,924,3683,1751,3730,1751,3730,924" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.424">
+    <LINE TYPE="本文" X="3678" Y="2100" WIDTH="41" HEIGHT="107" ORDER="2" STRING="百六十" />
+  <SHAPE><POLYGON POINTS="3678,2100,3678,2207,3719,2207,3719,2100" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.446">
+    <LINE TYPE="本文" X="3575" Y="781" WIDTH="58" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="匿王カク佛ノ説キ給フヲ聞テ。禮拜恭敬シテ宮ニ歸リス。王ノ思ハク。善光女ノ云" />
+    <LINE TYPE="本文" X="3506" Y="787" WIDTH="59" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="シ如クニ。實ニ善惡ノ果報皆先世ノ 宿世也ト思ヒヌ。然レバ王善光女ノ栖ニ行テ" />
+    <LINE TYPE="本文" X="3439" Y="781" WIDTH="59" HEIGHT="1696" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="見ルニ。實ニ王宮ニ不 異ラ。其後ハ互ニ行キ通リテ。各目出クテゾ過ケルトナム。" />
+    <LINE TYPE="本文" X="3379" Y="780" WIDTH="47" HEIGHT="398" CONF="0.899" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3306" Y="823" WIDTH="51" HEIGHT="519" CONF="0.901" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="波羅奈國大臣願子語第。" />
+    <LINE TYPE="本文" X="3228" Y="777" WIDTH="61" HEIGHT="1712" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔。天竺波羅奈國ニ一人ノ大臣有リ。家大ニ當テ財寳豐也。而ニ此ノ人子有ル支" />
+    <LINE TYPE="本文" X="3160" Y="778" WIDTH="58" HEIGHT="1705" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="無シ。此ニ依テ晝夜朝暮ニ。子無キ支ヲ歎キ悲ムト云ヘドモ子ヲ儲ル支無シ。其ノ" />
+    <LINE TYPE="本文" X="3090" Y="778" WIDTH="59" HEIGHT="1708" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="國ニ一ノ社有リ。摩尼抜陀天ト云フ。國ノ内ノ人擧テ能テ心ニ願フ支ヲ祈リ申ス社" />
+    <LINE TYPE="本文" X="3022" Y="781" WIDTH="57" HEIGHT="1711" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="也。大臣子無キ支ヲ思ヒ惱ジテ其ノ社ニ詣テ白シテ言サク。我レ子有ル事ナシ。下" />
+    <LINE TYPE="本文" X="2974" Y="778" WIDTH="40" HEIGHT="71" CONF="0.816" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="文關" />
+    <LINE TYPE="タイトル本文" X="2816" Y="781" WIDTH="63" HEIGHT="488" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="今昔物語集卷第四" />
+    <LINE TYPE="本文" X="2746" Y="828" WIDTH="51" HEIGHT="492" CONF="0.830" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="阿難入法集堂語第一。" />
+    <LINE TYPE="本文" X="2667" Y="777" WIDTH="60" HEIGHT="1712" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。天竺ニ佛ノ涅槃ニ入給テ後。迦葉尊者ヲ以テ上座トシテ。千人ノ羅漢ヲ皆集" />
+    <LINE TYPE="本文" X="2598" Y="784" WIDTH="59" HEIGHT="1706" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="リ座シテ。大小乘ノ經テ結集シ給フ。其ノ中ニ阿難ノ所ニ過多シ。然レバ迦葉阿難" />
+    <LINE TYPE="本文" X="2527" Y="790" WIDTH="59" HEIGHT="1696" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ糺シ問給フ。先汝ヂ儘曇彌ヲ佛ニ申シテ令出家テ戒ヲ許ス。此レニ依正法正法五" />
+    <SHAPE><POLYGON POINTS="2529,771,2529,2492,3653,2492,3653,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2059" Y="785" WIDTH="64" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="百年ヲ促メタリキ。其過ガ如何ント。阿難答テ云ク。佛ノ在世ニ滅後ニ必ズ四部ノ" />
+  <LINE TYPE="本文" X="1988" Y="783" WIDTH="67" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="衆有リ。比丘。比丘尼。優婆塞。優婆夷也ト。又迦葉問テ云ク。汝デ佛ノ涅槃ニ入給シ" />
+    <LINE TYPE="本文" X="1918" Y="782" WIDTH="67" HEIGHT="1713" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="時水ヲ汲テ佛ニ不奉ザリキ。其過如何ト。阿難答テ云ク。其ノ時ニ川ノ上ヨリ五車" />
+    <LINE TYPE="本文" X="1849" Y="789" WIDTH="67" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ車渡リキ。然レバ水ヲ汲テ佛ニ奉ルニ不」能キ。亦迦葉問テ云ク。佛汝ヂニ問給" />
+    <LINE TYPE="本文" X="1777" Y="788" WIDTH="67" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヒキ。一劫ニ可住シカ多刧ニ可住シカト。其答ヘテ汝三度不申答ザリキ。其過" />
+    <LINE TYPE="本文" X="1706" Y="780" WIDTH="67" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="如何ト。同難答テ云ク。天魔外道其レニ依テ障号ヲ可成シ。其レ故不答申ザリ" />
+    <LINE TYPE="本文" X="1640" Y="786" WIDTH="64" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="キト。亦迦葉問テ云ク。佛ノ涅槃シ給シ時摩耶夫人遙ニ切利天ヨリ手ヲ延テ。佛ノ" />
+    <LINE TYPE="本文" X="1569" Y="780" WIDTH="65" HEIGHT="1713" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="御足ヲ取テ淚ヲ流シ給ヒキ。其レニ汝ヂ親シキ御弟子トシテ制止ヲ不加シテ。女" />
+    <LINE TYPE="本文" X="1497" Y="782" WIDTH="65" HEIGHT="1713" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="人ノ手ヲ佛ノ御身ニ令」觸タル。其過如何ト。阿難答テ云ク。末世ノ衆生ニ祖子ノ悲" />
+    <LINE TYPE="本文" X="1429" Y="788" WIDTH="63" HEIGHT="1692" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ミ深キ支ヲ令知ガ爲也。此レ恩ヲ知テ徳ヲ報ズル也ト。然レバ阿難ノ答ル所一一" />
+    <LINE TYPE="本文" X="1361" Y="789" WIDTH="62" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ過無カリケレバ。迦葉亦間吏ノ無シテ止リ給ヒス。亦千人ノ羅漢靈鷲由ニ至テ法" />
+    <LINE TYPE="本文" X="1288" Y="781" WIDTH="64" HEIGHT="1711" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="集堂ニ入ル。時迦葉ノ云ク。此千人ノ羅漢ノ中ニ九百九十九人ハ既ニ皆無學ノ聖者" />
+    <LINE TYPE="本文" X="1219" Y="779" WIDTH="64" HEIGHT="1711" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="也。只阿難一人有學ノ人也。亦此人時々女引心有リ。未ダ習ヒ薄キ人也。速ニ堂ノ外" />
+    <LINE TYPE="本文" X="1149" Y="791" WIDTH="63" HEIGHT="1698" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ出コト云テ。立テ引出シテ門ヲ用ヅ。其時ニ阿難堂ノ外ニシテ迦葉ニ申シテ云" />
+    <LINE TYPE="本文" X="1077" Y="788" WIDTH="65" HEIGHT="1698" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ク。我ガ有學ナル痘ハ四悉檀ノ益ノ爲也。亦女ノ夏ニ於テ更ニ愛ノ心無シ。猶我ヲ" />
+    <LINE TYPE="本文" X="1008" Y="781" WIDTH="63" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="入テ坐ニ令着コト。迦葉ノ云ク。汝デ猶可習所薄シ。速ニ無學ノ果ヲ證セラバ入" />
+    <SHAPE><POLYGON POINTS="1007,775,1007,2497,2128,2497,2128,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.529">
+    <LINE TYPE="本文" X="916" Y="914" WIDTH="44" HEIGHT="836" CONF="0.455" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷四阿難入法集堂語第一" />
+  <SHAPE><POLYGON POINTS="916,914,916,1750,960,1750,960,914" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="916" Y="914" WIDTH="44" HEIGHT="836" CONF="0.702" />
+  <BLOCK TYPE="柱" X="3683" Y="924" WIDTH="46" HEIGHT="827" CONF="0.449" />
+  <BLOCK TYPE="ノンブル" X="909" Y="2105" WIDTH="42" HEIGHT="138" CONF="0.806" />
+  <BLOCK TYPE="ノンブル" X="3678" Y="2100" WIDTH="42" HEIGHT="108" CONF="0.707" />
+  <BLOCK TYPE="ルビ" X="1546" Y="2307" WIDTH="22" HEIGHT="61" CONF="0.566" />
+  <BLOCK TYPE="ルビ" X="2123" Y="922" WIDTH="22" HEIGHT="46" CONF="0.519" />
+  <BLOCK TYPE="ルビ" X="1755" Y="2144" WIDTH="27" HEIGHT="63" CONF="0.314" />
+</PAGE>
+
+</OCRDATASET>

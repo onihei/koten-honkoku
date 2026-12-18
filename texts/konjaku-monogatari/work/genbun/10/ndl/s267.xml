@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s267.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.865">
+    <LINE TYPE="本文" X="3783" Y="913" WIDTH="45" HEIGHT="1363" CONF="0.592" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十高祖財項羽始漢代爲帝王語第三四百六十八" />
+    <SHAPE><POLYGON POINTS="3783,914,3783,2277,3828,2277,3828,914" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="3674" Y="779" WIDTH="63" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ル間。其時ニ又項羽ト云フ人有リ。此レ國王ノ節也。我レ必ズ國王ノ位ニ可」昇シト" />
+  <LINE TYPE="本文" X="3603" Y="772" WIDTH="63" HEIGHT="1716" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="思問ニ。咸陽宮ヲ討隨ヘテ居スト聞テ怪ビ思フ吏無限リ。而ル間人有テ項羽ニ告" />
+    <LINE TYPE="本文" X="3531" Y="772" WIDTH="66" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="云ク。高祖既ニ咸陽宮ヲ討取テ。國王トシテ有ルヲ以テ臣ト可」爲シト。若何ニ令シ" />
+    <LINE TYPE="本文" X="3462" Y="769" WIDTH="65" HEIGHT="1716" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="給フヤト。項羽此ノ支ヲ開テ大ニ瞋テ云ク。我レコソ王位ニ可レ即ニ。高祖何デカ我" />
+    <LINE TYPE="本文" X="3394" Y="777" WIDTH="62" HEIGHT="1707" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="レヲ超テ王位ニ昇ラムヤ。然レバ咸陽宮ニ行テ高祖ヲ可シ討也ト。議シ定テ忽ニ出" />
+    <LINE TYPE="本文" X="3325" Y="770" WIDTH="62" HEIGHT="1715" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="立ツ。本ヨリ項羽ハ心武クシテ。弓然ノ力高祖ニハ勝タルニ。軍ヲ調フルニ四十萬" />
+    <LINE TYPE="本文" X="3253" Y="771" WIDTH="64" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="人有リ。高祖ノ方ハ軍十万人也。項羽軍ヲ調ヘテ既ニ出立ムトスル間。項羽ニ親シ" />
+    <LINE TYPE="本文" X="3183" Y="774" WIDTH="64" HEIGHT="1704" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="キ人有リ。名ラバ項伯ト云フ。此人項羽ガ類也ト云ドモ。年來項羽ニ隨テ眷屬トシ" />
+    <LINE TYPE="本文" X="3113" Y="778" WIDTH="67" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テ有リ。心武ク兵ノ道ニ堪タル夏世ニ並ビ無。而ル間高祖ガ第一ノ眷屬トシテ張良" />
+    <LINE TYPE="本文" X="3044" Y="777" WIDTH="66" HEIGHT="1699" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ト云フ者有リ。彼ノ項伯ト年來得意トシテ一克ヲ隔ル支無シ。互ニ心ヲ通ジテ過ル" />
+    <LINE TYPE="本文" X="2971" Y="777" WIDTH="67" HEIGHT="1696" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニ。項羽ガ喰ヲ成シテ軍調ヘテ。高祖ヲ討ガ爲ニ威陽宮へ出立ト爲ルヲ。項伯見テ" />
+    <LINE TYPE="本文" X="2901" Y="770" WIDTH="67" HEIGHT="1710" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="思ハク。高祖ハ必ズ被」討ナントス。高祖破」討バ我得意ノ張良命ヲ可存ニ非ズ。此" />
+    <LINE TYPE="本文" X="2829" Y="774" WIDTH="66" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="レヲ思ニ難堪シト思テ。忽ニ項伯竊ニ張良ガ所ニ行テ云ク。君不知ヤ項羽ハ高" />
+    <LINE TYPE="本文" X="2762" Y="766" WIDTH="68" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="祖ヲ討ガ爲ニ。軍ヲ調ヘテ威陽宮ニ出立ツ。項羽心ノ武キ支人ニ勝レタリ。亦軍ノ" />
+    <LINE TYPE="本文" X="2693" Y="765" WIDTH="67" HEIGHT="1704" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="數可合ニ非ズ。然レバ高祖討ム支疑ヒ無シ。高祖被討バ君亦命ヲ不可存。此レ" />
+    <LINE TYPE="本文" X="2623" Y="772" WIDTH="65" HEIGHT="1697" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ依テ君ト我レトガ年來ノ睦ビ永ク可別シ。然レバ不知只君高麗ノ許ヲ可去シ" />
+    <SHAPE><POLYGON POINTS="2622,765,2622,2488,3736,2488,3736,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.845">
+    <LINE TYPE="タイトル本文" X="1998" Y="434" WIDTH="77" HEIGHT="246" CONF="0.610" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="息、當作服○忌、" />
+  <SHAPE><POLYGON POINTS="1998,434,1998,681,2074,681,2074,434" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.737">
+    <LINE TYPE="本文" X="1092" Y="432" WIDTH="72" HEIGHT="244" CONF="0.433" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="良ト、蠶複悉行" />
+    <SHAPE><POLYGON POINTS="1089,431,1089,678,1165,678,1165,431" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2146" Y="765" WIDTH="60" HEIGHT="1700" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ト。張良此レヲ聞テ答テ云ク。君ノ教へ尤可然シ。實ニ年來ノ本意教ヘニ可隨シ" />
+    <LINE TYPE="本文" X="2079" Y="764" WIDTH="57" HEIGHT="1701" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ト云ヘドモ。年來高祖ニ隨テ心隔ル心ナクテ年月ヲ經ル。今命ヲ失ハント爲ル期ニ" />
+    <LINE TYPE="本文" X="2006" Y="762" WIDTH="59" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="臨テ去ム事。牙ノ息ヲ忌ム。此レ不」思ル事也。然レバ命ヲ棄ルト云フ。忽ニ高祖" />
+    <LINE TYPE="本文" X="1936" Y="765" WIDTH="58" HEIGHT="1703" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ棄テ去ラム支不可有ト。頂伯此ノ支ヲ開テ還リヌ。其後張良高祖ニ語テ云ク。" />
+    <LINE TYPE="本文" X="1866" Y="758" WIDTH="58" HEIGHT="1711" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="項羽ハ既ニ君ヲ討ガ爲ニ軍ヲ調ヘテ可」來ト聞ク。彼ノ人ハ兵ノ道人ニ勝タリ。亦" />
+    <LINE TYPE="本文" X="1799" Y="759" WIDTH="57" HEIGHT="1709" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="軍ノ數四十萬人也。君ノ方ニハ十萬人也。戰ヒ給ハンニ必ズ被討給ヒナントス。然" />
+    <LINE TYPE="本文" X="1727" Y="767" WIDTH="58" HEIGHT="1699" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="レバ只項羽ニ隨ヒ給ヒ子。豈命ニ増ス物有ムヤト。高祖此支ヲ聞キ驚テ。張良ガ言" />
+    <LINE TYPE="本文" X="1658" Y="764" WIDTH="58" HEIGHT="1704" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ隨テ。使テ以テ項羽ノ所ニ云送テ云ク。君人ノ計ノ言ニ依テ。惡行ヲ起シ給フ夏" />
+    <LINE TYPE="本文" X="1587" Y="755" WIDTH="58" HEIGHT="1713" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="無カレ。我レ更ニ帝位ニ昇ラムト思フ心無シ。只子嬰ノ後秦ノ代ノ亂ニシカバ。世" />
+    <LINE TYPE="本文" X="1517" Y="767" WIDTH="60" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ平ゲムガ爲ニ咸陽宮ヲ隨テ。君ノ帝位ニ昇テ來給ハムヲ待也。人ノ無實ノ(曰フ更" />
+    <LINE TYPE="本文" X="1448" Y="766" WIDTH="60" HEIGHT="1701" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ不可令信給。我レ此ノ宮ニ有ト云フトモ。未ダ重及ビ公財ヲ不令動ト。項羽" />
+    <LINE TYPE="本文" X="1379" Y="755" WIDTH="58" HEIGHT="1709" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="此ノ姿ヲ聞テ云ク。高祖ノ云フ所ノ言ハ我聞クト云ヘドモ。而ニ相ヒ互ニ可語シ。" />
+    <LINE TYPE="本文" X="1309" Y="755" WIDTH="59" HEIGHT="1711" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="然レバ鴻門ニ可來合シ。其ノ所ニシテ可」會シト。日ヲ契テ云還シツ。其ノ日ニ成" />
+    <LINE TYPE="本文" X="1241" Y="757" WIDTH="57" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="テ高祖眷屬數多ニ非ズシテ鴻門ニ至リ合フ。項羽ハ眷屬千乘萬騎ヲ引將テ來レリ。" />
+    <LINE TYPE="本文" X="1170" Y="753" WIDTH="57" HEIGHT="1690" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="其中ニ項伯ハ項羽ノ一ノ眷屬トシテ。只今日事不可有ザル由ヲシテ。懃ニ項羽ニ" />
+    <LINE TYPE="本文" X="1098" Y="752" WIDTH="60" HEIGHT="1708" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="令云聞ケル。此レ偏ニ張良ト智「良ト」有ル故也。既ニ鴻門ニ至リ會ス。鴻門ト云" />
+  <SHAPE><POLYGON POINTS="1098,752,1098,2476,2207,2476,2207,752" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.786">
+    <LINE TYPE="本文" X="1006" Y="892" WIDTH="47" HEIGHT="1369" CONF="0.643" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷十高龍討項羽始漢代爲帝王語第三四百六十九" />
+    <SHAPE><POLYGON POINTS="1005,892,1005,2260,1053,2260,1053,892" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3651" Y="2453" WIDTH="22" HEIGHT="34" CONF="0.286" />
+  <BLOCK TYPE="ルビ" X="3576" Y="2288" WIDTH="29" HEIGHT="60" CONF="0.285" />
+</PAGE>
+
+</OCRDATASET>

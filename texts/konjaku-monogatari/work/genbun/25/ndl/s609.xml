@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s609.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="タイトル本文" X="3796" Y="914" WIDTH="41" HEIGHT="1366" CONF="0.678" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿五 源義家罸清原武衙等語第十四 千百四十八" />
+  <SHAPE><POLYGON POINTS="3796,914,3796,2280,3837,2280,3837,914" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3692" Y="772" WIDTH="52" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="喜デ其ノ頸ヲ斬ツ。亦弟重任ガ頸ヲ斬ツ。但シ宗任ハ深キ泥ニ落入テ迯ゲ脱ヌ。貞" />
+  <LINE TYPE="本文" X="3621" Y="770" WIDTH="52" HEIGHT="1709" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="任ガ子ノ童ハ年十三。名ヲ千世童子ト云。形チ端正也。楯ノ外ニ出テ吉ク戰フ。守此" />
+    <LINE TYPE="本文" X="3553" Y="777" WIDTH="51" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヲ哀ムデ宥ムト思フ。武則此レヲ制シテ其ノ頸ヲ令斬ツ。楯ノ破ル時。貞任ガ妻三" />
+    <LINE TYPE="本文" X="3483" Y="772" WIDTH="52" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="歳ノ子ヲ抱テ夫ニ語テ云ク。君既ニ被殺ナムトス。我レ獨リ不可生。君ガ見ル時" />
+    <LINE TYPE="本文" X="3414" Y="778" WIDTH="52" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ニ死ナムト云テ。子ヲ抱キ乍ラ深キ淵ニ身ヲ投テ死ス。其後幾ヲ不」經メ。貞任ガ伯" />
+    <LINE TYPE="本文" X="3343" Y="769" WIDTH="53" HEIGHT="1707" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="父安陪爲元責任ガ弟家任降メ出來ル。亦數日ヲ經テ宗任等九人降メ出來ル。其後國" />
+    <LINE TYPE="本文" X="3275" Y="771" WIDTH="51" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="解ヲ奉テ頸ヲ斬レル者。並ニ降ニ歸セル者申シ上グ。次ノ年貞任經清重任ガ頸三ツ" />
+    <LINE TYPE="本文" X="3200" Y="770" WIDTH="54" HEIGHT="1712" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="奉ル。京ニ入ル日京中ノ上中下ノ人。此レヲ見喋ル事无限リ。首ヲ持上ル間。使近" />
+    <LINE TYPE="本文" X="3131" Y="771" WIDTH="53" HEIGHT="1709" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="江國甲賀郡ニン筥ヲ開テ首ヲ出シテ其ノ髻ヲ令洗ム。筥ヲ持ル夫ハ貞任ガ從降人" />
+    <LINE TYPE="本文" X="3061" Y="771" WIDTH="53" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="也。櫛无キ由ヲ云フ。使ノ云ク汝等ガ私ノ櫛ヲ以テ可」梳ルト。夫然レバ私ノ櫛ヲ以" />
+    <LINE TYPE="本文" X="2991" Y="770" WIDTH="53" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テ泣ミ檢ル。首フ持入ル日。公撿非違使等ヲ河原ニ遣シテ此レヲ請取ル。其後除目ヲ" />
+    <LINE TYPE="本文" X="2923" Y="769" WIDTH="52" HEIGHT="1711" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="被行ル。次ニ功ヲ賞セラレ。頼義朝臣ハ正四位下ニ叙シテ出羽守ニ任ズ。二郎義綱" />
+    <LINE TYPE="本文" X="2852" Y="780" WIDTH="52" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ハ左衞尉ニ任ズ。武則ハ從五位下ニ叙シテ鎭守府ノ將軍ニ任ズ。首ヲ奉ル使藤原季" />
+    <LINE TYPE="本文" X="2781" Y="770" WIDTH="54" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="俊ハ左馬允ニ任ズ。物部長頼ハ陸奧大目ニ任ズ。如此賞ノ新タナル事ヲ見テ。世ノ" />
+    <LINE TYPE="本文" X="2715" Y="772" WIDTH="50" HEIGHT="930" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="人皆讃メ喜ビケリトナム。語リ傳ヘタルトヤ" />
+    <LINE TYPE="本文" X="2641" Y="820" WIDTH="52" HEIGHT="757" CONF="0.904" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="源義家朝臣罸清原武衡等語第十四" />
+    <SHAPE><POLYGON POINTS="2643,767,2643,2481,3748,2481,3748,767" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="本文" X="2160" Y="771" WIDTH="38" HEIGHT="114" CONF="0.718" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="(文缺)" />
+    <SHAPE><POLYGON POINTS="2160,771,2160,885,2198,885,2198,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.813">
+    <LINE TYPE="本文" X="1802" Y="461" WIDTH="35" HEIGHT="232" CONF="0.569" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="テ、一本作ケリ" />
+    <SHAPE><POLYGON POINTS="1801,461,1801,693,1837,693,1837,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.324">
+    <LINE TYPE="本文" X="1937" Y="777" WIDTH="57" HEIGHT="489" CONF="0.782" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="今昔物語卷第廿六" />
+    <SHAPE><POLYGON POINTS="1863,779,1863,1509,1993,1509,1993,779" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.874">
+    <LINE TYPE="本文" X="1863" Y="822" WIDTH="50" HEIGHT="685" CONF="0.865" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="於但馬國鷲贓取若子語第一。" />
+  <LINE TYPE="本文" X="1792" Y="775" WIDTH="50" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。但馬國七美郡川山ノ郷ニ住ム者有ケリ。其ノ家ニ一人ノ若子有テ庭ニ腹這ケ" />
+    <LINE TYPE="本文" X="1719" Y="782" WIDTH="52" HEIGHT="1700" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ルヲ。其ノ時ニ鷲空ヲ飛デ渡クル間ニ。此ノ若子ノ庭ニ腹道ヲ見テ。飛落テ若子ヲ" />
+    <LINE TYPE="本文" X="1649" Y="775" WIDTH="51" HEIGHT="1701" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="擲取テ空ニ昇テ。遙ニ東ヲ指テ飛ビ去ニタリ。父母此レヲ見テ泣悲ムデ追ヒ取ラム" />
+    <LINE TYPE="本文" X="1576" Y="784" WIDTH="52" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ト爲ルニ。遙ニ昇ニクレバ力不不」及シテ止ニケリ。其後十餘年ヲ經テ此ノ鷲ニ被」取" />
+    <LINE TYPE="本文" X="1509" Y="789" WIDTH="50" HEIGHT="1694" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニシ若子ノ父。用事有ルニ依テ丹後國加佐ノ郡ニ行ニケリ。其郷ニ有ル人ノ家ニ宿" />
+    <LINE TYPE="本文" X="1439" Y="785" WIDTH="51" HEIGHT="1692" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヌ。其ノ家ニ幼キ女子一人有リ。年十二三許也。其女子大路ニ有ル井ニ行テ水ヲ汲ム" />
+    <LINE TYPE="本文" X="1369" Y="785" WIDTH="50" HEIGHT="1702" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ト爲ルニ。此ノ宿タル但馬國ノ者モ。足ヲ洗ハムガ爲ニ其ノ井ニ行メ。然ル間其ノ郷" />
+    <LINE TYPE="本文" X="1297" Y="789" WIDTH="51" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ノ幼キ女ノ童共。數其ノ井ニ集リ來テ水ヲ汲ニ。此ノ宿タル家ヨリ來タル女子ノ持" />
+    <LINE TYPE="本文" X="1227" Y="784" WIDTH="51" HEIGHT="1692" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="タル鑵ヲ。其ノ郷ノ女ハ重部奪フ。家ノ女子此レヲ惜デ不被奪ト諍フ程ニ。郷ノ" />
+    <LINE TYPE="本文" X="1158" Y="779" WIDTH="50" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="女ノ童部共同心ニシテ。此ノ家ノ女子ヲ罵テ云ク。己ハ鷲ノ暇ヒ殘シゾカシト云テ" />
+    <LINE TYPE="本文" X="1090" Y="780" WIDTH="48" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="詈リ付ツ。家ノ女子被打テ泣テ家ニ返ル。此ノ宿タル但馬ノ者モ返ヌ。家主女子ヲ" />
+    <SHAPE><POLYGON POINTS="1088,775,1088,2486,1938,2486,1938,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.761">
+    <LINE TYPE="本文" X="990" Y="922" WIDTH="41" HEIGHT="1385" CONF="0.655" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿六 於但馬國鷲區取若子語第一 千百四十九" />
+    <SHAPE><POLYGON POINTS="990,923,990,2289,1030,2289,1030,923" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1769" Y="2199" WIDTH="22" HEIGHT="72" CONF="0.379" />
+</PAGE>
+
+</OCRDATASET>

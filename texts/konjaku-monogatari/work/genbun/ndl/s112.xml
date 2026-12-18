@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s112.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.304">
+    <LINE TYPE="本文" X="3697" Y="920" WIDTH="43" HEIGHT="855" CONF="0.593" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷三 波斯匿王娘善光女語" />
+    <LINE TYPE="本文" X="3700" Y="2108" WIDTH="35" HEIGHT="139" CONF="0.440" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="百五十八" />
+    <SHAPE><POLYGON POINTS="3698,921,3698,2248,3740,2248,3740,921" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3587" Y="791" WIDTH="58" HEIGHT="1701" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="バ。我今ヨリ汝ヲ傳テ敬フ夏非ジ。速ニ王宮出テ他所ヘ可行シト云テ。一人ノ乞匂" />
+    <LINE TYPE="本文" X="3520" Y="782" WIDTH="55" HEIGHT="1704" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="人有リ。形貌醜クヽメ人ニ不似。此ヲ召シテ王ノ云ク。此レハ我ガ娘也。今日ヨリ" />
+    <LINE TYPE="本文" X="3452" Y="782" WIDTH="55" HEIGHT="1710" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="此ヲ得テ汝ガ妻ト可爲シ。傳敬フモ前ノ世ノ宿世也ト云ヘバ。汝ガ妻ト成ルモ亦" />
+    <LINE TYPE="本文" X="3380" Y="777" WIDTH="58" HEIGHT="1713" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="前ノ世ノ宿世也ト云テ。善光女ヲ乞匂人ニ與ヘツ。乞匂人善光女ヲ得テ奇異ノ事也" />
+    <LINE TYPE="本文" X="3311" Y="784" WIDTH="59" HEIGHT="1707" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ト思ヘドモ。王ノ仰ニ隨テ相具シテ王宮ヲ出ス。既ニ夫妻ト成タレバ。二人共ニ遙" />
+    <LINE TYPE="本文" X="3243" Y="788" WIDTH="58" HEIGHT="1696" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ニ不知所ニ行テ。夫ノ思フ樣。我レ年來乞匂人トシテ世ヲ渡ツルニ。獨ナレバコソ" />
+    <LINE TYPE="本文" X="3174" Y="778" WIDTH="57" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="當ル所ヲ以テ宿トシテ過ツレ。今カク大王ノ御娘ヲ給ハリテハ。何デカ當ル垣邊ナ" />
+    <LINE TYPE="本文" X="3100" Y="783" WIDTH="59" HEIGHT="1705" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ドニハ寄伏サムト思ヒ歎ク程ニ。善光女夫ニ云ク。汝ヂ父母ハ有カト。夫ノ云ク。父" />
+    <LINE TYPE="本文" X="3032" Y="775" WIDTH="57" HEIGHT="1713" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="母有リシカドモ皆死シテ相知レル人モ無シ。然レバ寄付ク方無テカヽル乞匂ヲ" />
+    <LINE TYPE="本文" X="2964" Y="784" WIDTH="57" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="バ爲ル也ト。善光女ノ云ク。汝ガ父母ヲバ誰トカ云ヒシト。夫ノ云ク。我ハ此隣國有" />
+  <LINE TYPE="本文" X="2894" Y="784" WIDTH="58" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="シ第一ノ長者ノ一子也。長者ト云ヘドモ世ニ並ビ無カリキ。栖モ大王ノ宮ニ不異" />
+    <LINE TYPE="本文" X="2825" Y="781" WIDTH="57" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="リキト。善光女ノ云ク。汝ヂ其住ケル家ノ所ハ知レリヤト。夫ノ云ク。其所我レ知レ" />
+    <LINE TYPE="本文" X="2755" Y="783" WIDTH="55" HEIGHT="1705" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="リ。荒野ト成テ跡ハ今ニ有リ。更ニ可忘ルキニ非ズト。善光女ノ云ク。然ラバ我" />
+    <LINE TYPE="本文" X="2683" Y="785" WIDTH="57" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ具シテ其所ヘ可將行シト。然レバ夫善光女ヲ具シテ其所ヘ將行ヌ。善光女見レ" />
+    <LINE TYPE="本文" X="2613" Y="781" WIDTH="57" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="バ四面ノ築垣ノ跡遙ニ遠ク廣クソ。其内ニ樣々ノ屋共ノ跡礎多クシテ。實ニ並ビ無" />
+    <LINE TYPE="本文" X="2543" Y="780" WIDTH="56" HEIGHT="1702" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="カリケル長者也ケリト見ユ。其ノ跡草ノ菴ヲ造テ二人居ス。然ル間善光女ハ見レ" />
+    <SHAPE><POLYGON POINTS="2543,771,2543,2491,3653,2491,3653,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2049" Y="786" WIDTH="56" HEIGHT="1695" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="バ。藏町ノ跡ト思シキ所ニ當テ。金銀等ノ七寳ノ埋レタル光リ土ノ内ニ耀ク。此ヲ" />
+    <LINE TYPE="本文" X="1980" Y="774" WIDTH="57" HEIGHT="1716" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="見怪テ人ヲ雇テ其所ヲ堀テ見レバ。金銀等ノ寶ヲ堀出セル支無量無遑也。其後其" />
+    <LINE TYPE="本文" X="1909" Y="774" WIDTH="58" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="寳ヲ以テ日ヲ重テ大ニ富ヌ。然バ自然ニ眷屬多ク來集リ。牛馬員不知ラ出來テ。" />
+    <LINE TYPE="本文" X="1839" Y="772" WIDTH="57" HEIGHT="1713" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="樣々ノ屋共モ本ノ如ク造リ重テ。其飾リ嚴重ナル事無ノ限リ。父ノ大王ノ有樣ニ不云" />
+    <LINE TYPE="本文" X="1768" Y="772" WIDTH="58" HEIGHT="1715" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="劣ラ。然レバ自然ニ夫ノ乞丐モ形貌端正ニ成リテ。父ノ大王ハ。善光女ヲ乞丐ニ與" />
+    <LINE TYPE="本文" X="1700" Y="786" WIDTH="56" HEIGHT="1699" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヘテ王富ヲ追出シ支ヲ哀レニ思ヒ出シテ。人ヲ遣テ令尋給フニ。王ノ使其所ニ尋" />
+    <LINE TYPE="本文" X="1628" Y="774" WIDTH="59" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="至テ見ルニ。大王ノ宮ニ不異。使驚キ怪テ宮ニ返テ大王ニ此由ヲ申ス。王此ノ事ヲ" />
+    <LINE TYPE="本文" X="1560" Y="772" WIDTH="58" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="聞給テ奇異ノ思ヲ成シテ。即チ王佛ノ御許ニ詣テ。佛ニ白シテ言サク。善光女何ナ" />
+    <LINE TYPE="本文" X="1488" Y="778" WIDTH="60" HEIGHT="1693" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レバ王ノ家ニ生レテ身ニ光明有リ。又王宮ヲ追出シテ乞丐人ニ令具タリト云ヘ" />
+    <LINE TYPE="本文" X="1418" Y="776" WIDTH="59" HEIGHT="1695" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ドモ。福不衰シテ栖大王ノ宮ノ如ク也ト。佛王ニ告テ宣ハク。汝デ善ク聽ク。此ノ" />
+  <LINE TYPE="本文" X="1349" Y="771" WIDTH="60" HEIGHT="1710" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="善光女ハ苦シ過去ノ九十一刧ノ時。毗婆尸佛涅槃ニ入給テ後。。盤頭未王ト云フ王有" />
+    <LINE TYPE="本文" X="1279" Y="776" WIDTH="60" HEIGHT="1692" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="リキ。七寳ヲ以テ塔ヲ立テ。佛ノ金利ヲ安置シ奉リキ。其王ノ后又我ガ天冠ノ中ニ" />
+    <LINE TYPE="本文" X="1211" Y="771" WIDTH="59" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="如意寳珠ヲ入レテ其塔ニ納メ置キ。誓テ云ク。我レ此功徳ニ依テ生レム所ニハ。中" />
+    <LINE TYPE="本文" X="1142" Y="769" WIDTH="58" HEIGHT="1710" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="天ニ不會ハ。三途八難ヲ離レムト。此ニ依テ昔ノ后ハ今ノ善光女此レ也。誓ニ依" />
+    <LINE TYPE="本文" X="1073" Y="769" WIDTH="58" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ王ノ家ニ生シテ身ニ光有リ。王宮ヲ追出シタレドモ福不 衰也。昔ノ盤頭未王ハ" />
+    <LINE TYPE="本文" X="1002" Y="762" WIDTH="59" HEIGHT="1716" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今ノ善光女ガ夫也。先世ノ契リ深クメ。今妻ト成テ如此ノ報ヲ得タル也ト。波斯" />
+    <SHAPE><POLYGON POINTS="1002,766,1002,2488,2108,2488,2108,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.324">
+    <LINE TYPE="タイトル本文" X="910" Y="2087" WIDTH="38" HEIGHT="143" CONF="0.376" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="百五十九" />
+    <SHAPE><POLYGON POINTS="909,909,909,2228,954,2228,954,909" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="909" Y="908" WIDTH="44" HEIGHT="1318" CONF="0.252" />
+  <BLOCK TYPE="ノンブル" X="3700" Y="2108" WIDTH="35" HEIGHT="139" CONF="0.288" />
+  <BLOCK TYPE="ノンブル" X="910" Y="2087" WIDTH="38" HEIGHT="143" CONF="0.263" />
+  <BLOCK TYPE="ルビ" X="1957" Y="2066" WIDTH="21" HEIGHT="92" CONF="0.323" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s569.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="本文" X="3083" Y="464" WIDTH="39" HEIGHT="202" CONF="0.499" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ト、一本作ゾ" />
+    <SHAPE><POLYGON POINTS="3082,464,3082,666,3122,666,3122,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.836">
+    <LINE TYPE="本文" X="2662" Y="465" WIDTH="39" HEIGHT="169" CONF="0.472" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニ、一本无" />
+    <SHAPE><POLYGON POINTS="2662,466,2662,634,2701,634,2701,466" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.882">
+    <LINE TYPE="タイトル本文" X="3809" Y="925" WIDTH="45" HEIGHT="1326" CONF="0.717" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷廿四天神御製詩讀示人夢偸語第廿八千六十八" />
+  <SHAPE><POLYGON POINTS="3809,925,3809,2251,3854,2251,3854,925" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="3702" Y="785" WIDTH="57" HEIGHT="1706" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="涙ヲ流シテ尼ヲ感ズル事无限リ。抑モ尼ハ何者ニテ有シトゾ問バ。尼己ハ故宰相" />
+    <LINE TYPE="本文" X="3631" Y="784" WIDTH="60" HEIGHT="1696" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="殿ノ物張ニテナム侍リシ。其レガ常ニ聞シ事ナレバ。殿原ノ詠ヲ給フ時ニ搬ニ思エ" />
+    <LINE TYPE="本文" X="3563" Y="785" WIDTH="58" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="侍ル也ト云ヘバ。人〻終夜此尼ニ談シテ。皆尼ニ纒頭シテナム腔ニ返ケル。此ヲ思" />
+    <LINE TYPE="本文" X="3493" Y="789" WIDTH="58" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="フニ朝綱ノ家風彌ヨ重ク思エ。云フ甲斐无キ女ソラ如此シ。况ヤ朝綱文花思ヒ可」" />
+    <LINE TYPE="本文" X="3434" Y="784" WIDTH="46" HEIGHT="656" CONF="0.901" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="遣シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3360" Y="828" WIDTH="52" HEIGHT="798" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="天神御製詩讀示人夢給語第廿八。&quot;" />
+    <LINE TYPE="本文" X="3279" Y="779" WIDTH="63" HEIGHT="1710" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。天神ノ作ラセ給クル詩有クリ。東行西行雲眇〻。二月三月日返〻ト。此詩ヲ後" />
+    <LINE TYPE="本文" X="3209" Y="783" WIDTH="63" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="代ノ人翫テ詠ズト云ヘドモ。其讀ヲ心得ル人无カリクルニ。□ト云人北野ノ寳" />
+    <LINE TYPE="本文" X="3140" Y="781" WIDTH="60" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="前ニ詣テ此詩ヲ詠ケルニ。其夜ノ夢ニ。氣高ク止事无キ人來テ教テ宣ハク。汝デ此" />
+    <LINE TYPE="本文" X="3069" Y="779" WIDTH="63" HEIGHT="1706" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="詩ラバ何ニ可讀トカ心得タルト。畏テ不知ル由ヲ答ヘ申クルニ。教ヘテ宣ハク。" />
+    <LINE TYPE="本文" X="2997" Y="785" WIDTH="62" HEIGHT="1696" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="トザマニ行キカウザマニ雲ハル〳〵。キサラギヤコヒヒウラ〳〵ト可」續キ也ト。" />
+    <LINE TYPE="本文" X="2927" Y="781" WIDTH="61" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="夢覺テ後禮拜シテゾ罷出ニクル。天神ハ昔ヨリ夢ノ中ニ此ク詩ヲ示シ給フ事多" />
+    <LINE TYPE="本文" X="2870" Y="786" WIDTH="45" HEIGHT="650" CONF="0.881" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="カリトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2797" Y="828" WIDTH="50" HEIGHT="658" CONF="0.908" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="藤原資業作詩義忠難語第廿九。" />
+    <LINE TYPE="本文" X="2716" Y="779" WIDTH="61" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="今哉。藤原資業ト云博士有クリ。鷹司殿ノ御屏風ノ色紙形ニ可被書キ詩ヲ。其道" />
+    <LINE TYPE="本文" X="2646" Y="792" WIDTH="60" HEIGHT="1695" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ達セル博士共ニ仰セ給テ詩ヲ作ケルニ。彼ノ資業加臣ノ詩數ニ入ニケリ。其比齊" />
+    <SHAPE><POLYGON POINTS="2646,775,2646,2492,3762,2492,3762,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2140" Y="773" WIDTH="59" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="信ノ民部卿大納言ト云人有リ。身ノ才有テ文章ニ達ルニ依テ。仰ヲ承テ此詩共ヲ撰" />
+    <LINE TYPE="本文" X="2071" Y="783" WIDTH="60" HEIGHT="1698" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ビ被ノ定クルニ。資業ガ詩數人タリクルヲ。其時ニ藤原義忠ト云博士有テ。此レヲ嫌" />
+    <LINE TYPE="本文" X="2003" Y="788" WIDTH="60" HEIGHT="1695" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ハシク思クルニヤ。宇治殿ノ□ニテ御座クルニ。義忠申ケル樣。此ノ資業朝臣ノ作" />
+    <LINE TYPE="本文" X="1933" Y="783" WIDTH="62" HEIGHT="1693" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="レル詩ハ極テ異樣ノ詩共也。他聲ニソ平聲ニ非ザル字共有リ。難專ラ多シ。然ドモ" />
+    <LINE TYPE="本文" X="1861" Y="772" WIDTH="61" HEIGHT="1712" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="此資業ガ當職ノ受領ナルニ依テ。大納言其ノ饗應有テ被入タル也ト。其時ニ資業" />
+    <LINE TYPE="本文" X="1792" Y="781" WIDTH="62" HEIGHT="1701" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ハ一□寺ニテ有クル也民部卿此事ヲ傳ヘ聞テ 攀緣ヲ發メ。此ノ詩共ヲ皆麗句徵" />
+    <LINE TYPE="本文" X="1719" Y="771" WIDTH="63" HEIGHT="1712" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="妙ニシテ撰ブ所ニ私无キ由テ被申ケレバ。宇治殿頗ル義忠ガ言ヲ不心得思食" />
+    <LINE TYPE="本文" X="1651" Y="778" WIDTH="63" HEIGHT="1700" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ。義患ヲ召テ何ノ故有テ此ル僻事ヲ申テ。事ヲ壞ラムト爲ルゾト勘發シ被仰ケ" />
+    <LINE TYPE="本文" X="1580" Y="779" WIDTH="63" HEIGHT="1702" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ル。義忠恐レヲ成シテ整リ居ニクリ。明ル年之三月ニナム被ヲ免クル。而ルニ義忠或" />
+    <LINE TYPE="本文" X="1520" Y="781" WIDTH="51" HEIGHT="642" CONF="0.912" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="ル女房ニ付テ和歌ヲゾ奉ケル。" />
+    <LINE TYPE="本文" X="1439" Y="873" WIDTH="55" HEIGHT="1408" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="アヲヤギノイロノイトニテムスビテシウラミヲトカデ春ノクレヌル" />
+    <LINE TYPE="本文" X="1368" Y="778" WIDTH="62" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ト。其後指ル仰セ无テ止ニタリ。此ヲ思フニ義忠モ可」謗キ所有テコソ謗ケメ。只民" />
+    <LINE TYPE="本文" X="1298" Y="770" WIDTH="63" HEIGHT="1705" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="部卿ノ當時止事无キ人ナルニ。私有ル思エヲ不取レトテ有クル事ニヤ。亦資業モ" />
+    <LINE TYPE="本文" X="1228" Y="771" WIDTH="63" HEIGHT="1708" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="人ノ謗リ有ル許ハ世モ不」作リケムカシ。此レモ只才ヲ桃ムヨリ出來ル事也。但義" />
+    <LINE TYPE="本文" X="1159" Y="771" WIDTH="59" HEIGHT="1703" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="忠ガ民部卿ヲ放言スルガ由无キ也トゾ人云テ義忠ヲ謗クルトナム。語リ傳ヘタル" />
+    <LINE TYPE="本文" X="1111" Y="778" WIDTH="35" HEIGHT="105" CONF="0.797" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="トヤ。" />
+  <SHAPE><POLYGON POINTS="1108,769,1108,2486,2201,2486,2201,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="本文" X="998" Y="906" WIDTH="48" HEIGHT="1339" CONF="0.527" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷廿四藤原資業作詩義思雜語第廿九千六十九" />
+    <SHAPE><POLYGON POINTS="998,906,998,2245,1046,2245,1046,906" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

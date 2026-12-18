@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s356.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.892">
+    <LINE TYPE="割注" X="2649" Y="497" WIDTH="37" HEIGHT="242" CONF="0.818" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="旡キナリ、一本" />
+  <LINE TYPE="割注" X="2615" Y="497" WIDTH="39" HEIGHT="239" CONF="0.824" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="押本作无リケリ" />
+    <SHAPE><POLYGON POINTS="2615,495,2615,742,2686,742,2686,495" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.808">
+    <LINE TYPE="本文" X="3765" Y="977" WIDTH="57" HEIGHT="1355" CONF="0.660" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷十二魚化成法花經語第廿七六百四十六" />
+    <SHAPE><POLYGON POINTS="3766,976,3766,2331,3822,2331,3822,976" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3656" Y="841" WIDTH="74" HEIGHT="1698" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="レ奉ル事不能ズシテ。大ニ歎テ懃ニ誓ヲ發シテ。僧ヲ話ツテ三七日ノ間此ノ失錯" />
+    <LINE TYPE="本文" X="3585" Y="833" WIDTH="79" HEIGHT="1696" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ悔テ。亦木ヲ得ム事ヲ令〻祈請一ルニ。二七日ヲ經ル時ニ。經テ取テ試ニ此ノ筥ニ" />
+    <LINE TYPE="本文" X="3516" Y="834" WIDTH="77" HEIGHT="1699" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="入レ來ルニ。自然ラ笞少シ延テ經ヲ入レ奉ルニ僅ニ不足ス。其ノ時ニ願主奇異也ト" />
+    <LINE TYPE="本文" X="3447" Y="833" WIDTH="77" HEIGHT="1705" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="思フ。此レ祈話セルニ依テカト。心ヲ發シテ彌ヨ祈念スル間。三七日ニ滿テ經ヲ取" />
+    <LINE TYPE="本文" X="3378" Y="833" WIDTH="74" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ當ニ入レ來ルニ。営延テ經吉ク入リ給ス。少モ不足スト云フ事无クシテ叶ヘリ。" />
+    <LINE TYPE="本文" X="3307" Y="831" WIDTH="78" HEIGHT="1706" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="馴主此レヲ見テ奇異也ト思テ。此レ若シ經ノ短ク成リ給ヘルカ。筥ノ延タルカト疑" />
+    <LINE TYPE="本文" X="3233" Y="831" WIDTH="79" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テ。此ノ經ニ等カリシ經ヲ以テ此ノ經ニ量ルニ。等クシテ本ノ如ク也。爰ニ願主涙" />
+    <LINE TYPE="本文" X="3166" Y="829" WIDTH="75" HEIGHT="1697" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ流シテ經ニ向ヒ奉テ禮拜シクリ。此レヲ見聞ク人。偏ニ願主ノ誠ノ心ヲ發セルニ" />
+    <LINE TYPE="本文" X="3096" Y="823" WIDTH="75" HEIGHT="1709" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="依テ也ト云テ貴ビタリ。此レヲ思フニ。三寳ノ靈驗ハ目ニ不見給ズト云ヘドモ。" />
+    <LINE TYPE="本文" X="3038" Y="823" WIDTH="63" HEIGHT="1204" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="誠ノ心ヲ至セバ如此ヲ有ル也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2973" Y="868" WIDTH="56" HEIGHT="543" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="魚化成法花經語第廿七。" />
+  <LINE TYPE="本文" X="2881" Y="819" WIDTH="78" HEIGHT="1712" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。大和國ノ吉野ノ南ニ一ノ山寺有リ。海部峯ト云。何倍ノ天皇ノ御代ニ一ノ僧" />
+    <LINE TYPE="本文" X="2811" Y="818" WIDTH="80" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="有クリ。彼ノ山寺ニ年來住ス。淸淨ニシテ佛ノ道ヲ行フ。而ル間ニ此ノ聖人身ニ病" />
+    <LINE TYPE="本文" X="2745" Y="817" WIDTH="78" HEIGHT="1712" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="有ラ。身疲レ力弱クシテ起居ル事思ノ如クニ非ズシテ。亦飮食心ニ不叶ズシテ命" />
+    <LINE TYPE="本文" X="2676" Y="819" WIDTH="74" HEIGHT="1710" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="難存。然ルニ聖人ノ思ハ之。我レ身ニ病有テ道ヲ修スルニ不堪ズ。病ヲ令愈テ快" />
+    <LINE TYPE="本文" X="2604" Y="825" WIDTH="76" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ク行ハム。但シ病ヲ令愈ル事ハ。傳ヘ聞ク肉食ニ過タルハ无キナリ。然レバ我レ魚" />
+    <SHAPE><POLYGON POINTS="2600,817,2600,2540,3730,2540,3730,817" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.893">
+    <LINE TYPE="割注" X="1547" Y="486" WIDTH="43" HEIGHT="246" CONF="0.855" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ハ、一本押本元" />
+    <LINE TYPE="割注" X="1488" Y="481" WIDTH="51" HEIGHT="249" CONF="0.821" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="COR CORE" />
+  <SHAPE><POLYGON POINTS="1485,482,1485,734,1590,734,1590,482" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2096" Y="814" WIDTH="60" HEIGHT="1689" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヲ食セム。此レ重キ罪ニ非ズト思テ。竊ニ弟子ニ語テ云ク。我レ病有ルニ依テ魚ヲ" />
+    <LINE TYPE="本文" X="2028" Y="805" WIDTH="61" HEIGHT="1709" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="食シテ命ヲ存ゼムト思フ。汝ヂ魚ヲ求メテ我レニ合」食コト。弟子此ヲ聞テ。忽ニ紀" />
+    <LINE TYPE="本文" X="1956" Y="803" WIDTH="63" HEIGHT="1707" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="伊ノ國ノ海恕ニ一ノ童子ヲ遣テ魚ヲ令買ム。兼子彼ノ浦ニ行テ鮮ナル彌八隻ヲ買" />
+    <LINE TYPE="本文" X="1888" Y="805" WIDTH="61" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="取テ。小櫃ニ入レテ返來ル間。道ニシテ木ヨリ童子ヲ相ヒ知レル男三人會ヌ。男童" />
+    <LINE TYPE="本文" X="1815" Y="805" WIDTH="62" HEIGHT="1708" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="子ニ問テ云ク。汝ガ持タル物ハ此レ何物ゾト。童子此レヲ聞テ此レ魚也ト云ハム事" />
+    <LINE TYPE="本文" X="1745" Y="816" WIDTH="62" HEIGHT="1698" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ頗ル憚リ思テ。只口ニ任セテ此レハ法花經也ト答フ。而ルヲ男見ルニ。此ノ小櫃" />
+    <LINE TYPE="本文" X="1675" Y="814" WIDTH="61" HEIGHT="1699" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ヨリ汁垂テ鼻キ香有リ。既ニ此レ魚也。然レバ男ノ云ク。其レ經ニ非ズ。正シク魚也" />
+    <LINE TYPE="本文" X="1605" Y="815" WIDTH="61" HEIGHT="1697" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ト。童子尚經也ト譯テ。行キ具シテ行クニ。一ノ市ノ中ニ至ヌ。男等此ニ忌ムデ童子" />
+    <LINE TYPE="本文" X="1534" Y="814" WIDTH="62" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ留メテ責テ云ク。汝ガ持タル物ハ尚經ニハ非ズ。正シク魚也ト。童子ハ尚魚ニヽ非" />
+    <LINE TYPE="本文" X="1464" Y="811" WIDTH="64" HEIGHT="1703" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ズ經也ト云フ。男等此レヲ疑テ笞ヲ開テ見ムト云フ。童不」開ジト爲レドモ。男等強" />
+    <LINE TYPE="本文" X="1395" Y="815" WIDTH="63" HEIGHT="1696" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ責テ令開ム。童恥思フ事無限シ。面ニ舊ノ内ヲ見レバ法花經八卷在マス。男等" />
+    <LINE TYPE="本文" X="1325" Y="808" WIDTH="63" HEIGHT="1701" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="此レヲ見テ恐レ怖ムデ去ス。童モ奇異也ト思テ喜テ行ク。此ノ男ノ中ニ一人有テ尚" />
+    <LINE TYPE="本文" X="1256" Y="808" WIDTH="60" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="此ノ事ヲ恠ムデ此レヲ見顯サムト思テ。伺テ童ノ後ニ立テ行フ。童既ニ由寺ニ至" />
+    <LINE TYPE="本文" X="1186" Y="808" WIDTH="63" HEIGHT="1694" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="テ。師ニ向テ具ニ此ノ事ノ有樣ヲ語ル。師此レヲ聞テ一度ハ恠ビ一度ハ喜ブ。此レ" />
+    <LINE TYPE="本文" X="1119" Y="803" WIDTH="62" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="偏ニ天ノ我レヲ助ケテ守護シ給ヘリケル也ト知ス。其後聖人既ニ此ノ魚ヲ食スル" />
+    <LINE TYPE="本文" X="1048" Y="815" WIDTH="61" HEIGHT="1693" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ニ。此ノ伺テ來レル一人ノ男山寺ニ至テ此ヲ見テ。聖人ニ向テ五躰ヲ地ニ投テ。聖" />
+  <SHAPE><POLYGON POINTS="1049,803,1049,2518,2155,2518,2155,803" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.612">
+    <LINE TYPE="本文" X="953" Y="2125" WIDTH="40" HEIGHT="185" CONF="0.668" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="六百四十七" />
+  <SHAPE><POLYGON POINTS="954,938,954,2289,1002,2289,1002,938" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3765" Y="977" WIDTH="57" HEIGHT="1355" CONF="0.355" />
+  <BLOCK TYPE="ノンブル" X="954" Y="2125" WIDTH="39" HEIGHT="185" CONF="0.253" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s490.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.845">
+    <LINE TYPE="キャプション" X="3806" Y="940" WIDTH="41" HEIGHT="1327" CONF="0.457" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷十六 殖槻寺觀音助貧女給語第八 九百十二" />
+    <SHAPE><POLYGON POINTS="3807,940,3807,2267,3847,2267,3847,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3702" Y="795" WIDTH="52" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="恠シト思テ古ク見レバ此ノ女ニ取セツル袴也タリ。此ヲ見テ然バ此ノ女ト思ヒツ" />
+    <LINE TYPE="本文" X="3635" Y="805" WIDTH="52" HEIGHT="1699" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ルハ觀音ノ變ジテ助ケ給ヒケル也クリト思フニ。涙ヲ流シテ臥シ丸ビ泣クヲ。男其" />
+    <LINE TYPE="本文" X="3567" Y="805" WIDTH="52" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ノ氣色ヲ恠シト思フ。來テ何ナル事ノ有ツルト見廻スニ。觀音ノ御肩ニ紅ノ袴係" />
+    <LINE TYPE="本文" X="3496" Y="806" WIDTH="54" HEIGHT="1692" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="クリ。此レヲ見テ何ナル事ゾト問ヘバ。女初ヨリ事ノ有樣ヲ泣ミク語ル。男虛寢シ" />
+    <LINE TYPE="本文" X="3428" Y="802" WIDTH="50" HEIGHT="1695" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ聞キ臥シタリツルニ。女ニ取ラセツル袴ニコソ有ナレト思フニ。悲シクテ同ジク" />
+    <LINE TYPE="本文" X="3356" Y="798" WIDTH="53" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="泣キス。郎等ノ中ニモ物ノ心ヲ知タル者ハ。此レヲ聞テ貴ビ不悲ズト云フ事先シ。" />
+    <LINE TYPE="本文" X="3286" Y="798" WIDTH="54" HEIGHT="1695" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="女返ミス禮拜シテ掌ヲ閉納メテ。男ニ具シテ美乃へ越ニケリ。其ノ後夫妻トメ他ノ" />
+    <LINE TYPE="本文" X="3217" Y="800" WIDTH="54" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="念无ク棲ケル程ニ。男女ノ子息數生テタリ。常ニ敦賀ニモ通テ懃ニ觀音ニ仕クリ。" />
+    <LINE TYPE="本文" X="3146" Y="796" WIDTH="53" HEIGHT="1696" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="彼ノ來レリシ女ハ近ク遠ク令尋クレドモ更ニ然ル女旡カリケリ。此レ偏ニ觀音ノ" />
+    <LINE TYPE="本文" X="3078" Y="798" WIDTH="52" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="誓ヲ不誤給ザルガ至ス故也。世ノ人此レヲ聞テ專ニ觀音ニ可仕シトゾ云ケルト" />
+    <LINE TYPE="本文" X="3009" Y="805" WIDTH="49" HEIGHT="511" CONF="0.884" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="ナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2940" Y="847" WIDTH="49" HEIGHT="634" CONF="0.881" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="殖槻寺觀音助貧女給語第八。" />
+  <LINE TYPE="本文" X="2867" Y="798" WIDTH="56" HEIGHT="1706" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="今昔。大和ノ國敷下ノ郡ニ殖機寺ト云フ寺有リ。答身ノ銅ノ正觀音ノ驗ジ給フ所也。" />
+    <LINE TYPE="本文" X="2800" Y="800" WIDTH="54" HEIGHT="1692" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="其ノ邊ニ其ノ郡ノ郡司有ケリ。二人ノ娘有ケルヲ。父母此レヲ愛デ悲テ思ヒ。傳ケ" />
+    <LINE TYPE="本文" X="2729" Y="808" WIDTH="53" HEIGHT="1697" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="レバ。常ニ此ノ殖槻寺ニ將參テ。此ノ女子ニ愛敬富ヲ令得メ給ヘト祈リ申ケル程" />
+    <LINE TYPE="本文" X="2660" Y="813" WIDTH="53" HEIGHT="1689" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ。娘ノ年廿ニ餘ニクレバ假借スル人數有ケレドモ。父母心ニ不」叶ザラム聟ハ不" />
+    <SHAPE><POLYGON POINTS="2658,797,2658,2506,3759,2506,3759,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.762">
+    <LINE TYPE="本文" X="1981" Y="478" WIDTH="51" HEIGHT="244" CONF="0.488" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="行ク、一本此下" />
+    <SHAPE><POLYGON POINTS="1959,478,1959,722,2032,722,2032,478" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2164" Y="801" WIDTH="59" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="取タト思テ。人ヲ撰デ不合ザリケル程ニ。其ノ母身ニ何无キ病ヲ受テ日來煩テ" />
+    <LINE TYPE="本文" X="2097" Y="801" WIDTH="60" HEIGHT="1711" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="死ニケリ。父ハ母ヨリモ年老タリケレバ何ニカ成ナムズラムト思ケル程ニ。亦日來" />
+  <LINE TYPE="本文" X="2027" Y="801" WIDTH="63" HEIGHT="1715" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="不 煩シテ二三日許惱テ死ニケリ。其ノ後子此ノ女子一人家ニ有テ。月日ノ行ニ随" />
+    <LINE TYPE="本文" X="1956" Y="804" WIDTH="61" HEIGHT="1707" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="テ住ム宅モ慈レ以行ク。仕ケル從者共モ皆行キ散リ。領シケル田品モ人ニ皆押取" />
+    <LINE TYPE="本文" X="1888" Y="806" WIDTH="58" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="レナドシテ知ル所モ光カリケレバ。不合ニ成ル事日ヲ經テ增ル。然レバ此ノ娘メ" />
+    <LINE TYPE="本文" X="1817" Y="801" WIDTH="60" HEIGHT="1712" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="心細キマヽニ哭キニノミ泣テ。日ヲ暮ラシ夜ヲ咲ケル程ニ四五年ニモ成ス。而ル間" />
+    <LINE TYPE="本文" X="1749" Y="801" WIDTH="59" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="此ノ女子此ノ觀音ノ御手ニ糸ヲ懸テ。此ヲ引テ花ヲ散シ香ヲ燒テ。心ヲ至シテ申サ" />
+    <LINE TYPE="本文" X="1678" Y="806" WIDTH="59" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ク。我獨身ニシテ父母无シ。家空クシテ財物无シ。身命ヲ存ゼムニ便无シ。願クハ大" />
+    <LINE TYPE="本文" X="1608" Y="802" WIDTH="57" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="悲觀音慈悲ヲ垂タレ給マヒテ我ニ福ヲ授ク給ヘ。譬ヒ我レ前世ノ惡業ニ依テ貧キ" />
+    <LINE TYPE="本文" X="1538" Y="798" WIDTH="59" HEIGHT="1707" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="身ヲ受タリト云フトモ。觀音ノ誓ヲ思フニ何ドカ不助給ザラムト。日夜ニ泣〻ク" />
+    <LINE TYPE="本文" X="1467" Y="800" WIDTH="61" HEIGHT="1710" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="禮拜恭敬シテ願ヒ請タリ。而ル間隣ノ郡ノ司ノ子ナル男有リ。年卅許ニテ形貞清氣" />
+    <LINE TYPE="本文" X="1398" Y="801" WIDTH="60" HEIGHT="1712" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="也。心モ直クシテ狂ヲ離レタリ。而ルニ其ノ妻光眼ク相念テ過クルニ。懷妊シテ子" />
+    <LINE TYPE="本文" X="1326" Y="800" WIDTH="61" HEIGHT="1711" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="産ム程ニ死ニクレバ。夫歎キ悲ムト云ヘトモ甲斐无クシテ忌ノ程ヲ過シテ。京ニ上" />
+    <LINE TYPE="本文" X="1257" Y="804" WIDTH="60" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ心ニ叶ハム妻ヲ求ムト思テ。既ニ京ニ上ルニ道ニシテ日暮スレバ。彼ノ死ニシ敷" />
+    <LINE TYPE="本文" X="1185" Y="799" WIDTH="61" HEIGHT="1704" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="下ノ郡ノ郡司ノ娘ノ家ニ寄テ宿リケリ。家主ノ女不知ス人ノ押テ宿レバ恐レテ" />
+    <LINE TYPE="本文" X="1114" Y="795" WIDTH="60" HEIGHT="1719" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="片角ニ隱レ居ヌ。不宿サツト爲ケレドモ可」宜キニ非子バ人ヲ出シテ。云ハム事情" />
+    <SHAPE><POLYGON POINTS="1112,796,1112,2522,2225,2522,2225,796" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.665">
+    <LINE TYPE="本文" X="1024" Y="940" WIDTH="44" HEIGHT="1053" CONF="0.561" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷十六 殖槻寺觀音助貧女給語第八" />
+    <SHAPE><POLYGON POINTS="1024,941,1024,1991,1068,1991,1068,941" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1024" Y="940" WIDTH="44" HEIGHT="1053" CONF="0.575" />
+  <BLOCK TYPE="柱" X="3806" Y="940" WIDTH="41" HEIGHT="1327" CONF="0.336" />
+  <BLOCK TYPE="ノンブル" X="1022" Y="2130" WIDTH="38" HEIGHT="149" CONF="0.687" />
+  <BLOCK TYPE="ルビ" X="2846" Y="2387" WIDTH="23" HEIGHT="87" CONF="0.552" />
+  <BLOCK TYPE="ルビ" X="1956" Y="479" WIDTH="33" HEIGHT="188" CONF="0.473" />
+  <BLOCK TYPE="ルビ" X="2798" Y="2393" WIDTH="29" HEIGHT="98" CONF="0.272" />
+</PAGE>
+
+</OCRDATASET>

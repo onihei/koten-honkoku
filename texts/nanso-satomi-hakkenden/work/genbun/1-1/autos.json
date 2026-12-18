@@ -1,0 +1,130 @@
+[
+ {
+  "page": "s011L",
+  "j1": 7,
+  "j2": 15,
+  "ndl": "",
+  "opus": "東都曲亭主人編次",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s012R",
+  "j1": 348,
+  "j2": 349,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s013L",
+  "j1": 103,
+  "j2": 104,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s014R",
+  "j1": 70,
+  "j2": 71,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s015R",
+  "j1": 369,
+  "j2": 376,
+  "ndl": "",
+  "opus": "に掛し手と、共",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s015L",
+  "j1": 584,
+  "j2": 585,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s017L",
+  "j1": 242,
+  "j2": 246,
+  "ndl": "",
+  "opus": "也。蟠龍",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s018L",
+  "j1": 67,
+  "j2": 78,
+  "ndl": "",
+  "opus": "、命めでたくけふにあふ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s019R",
+  "j1": 379,
+  "j2": 389,
+  "ndl": "",
+  "opus": "もし藏人なかりせば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s020R",
+  "j1": 335,
+  "j2": 336,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s020L",
+  "j1": 280,
+  "j2": 286,
+  "ndl": "",
+  "opus": "舊法を更め、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s022L",
+  "j1": 496,
+  "j2": 505,
+  "ndl": "",
+  "opus": "、密やかに申すやう",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s025R",
+  "j1": 24,
+  "j2": 28,
+  "ndl": "",
+  "opus": "箭を負、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s025R",
+  "j1": 29,
+  "j2": 39,
+  "ndl": "",
+  "opus": "を挾みて、岡の檜に馬",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s025R",
+  "j1": 446,
+  "j2": 456,
+  "ndl": "",
+  "opus": "隈なく搜索にけれど、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s026L",
+  "j1": 334,
+  "j2": 377,
+  "ndl": "",
+  "opus": "なし。且く渠に歸降して、當郡へ誘引よせ、伏兵をもて急に擊ば、擒にすることもあらん歟。し",
+  "rule": "opus:ndl-drop"
+ }
+]

@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s123.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="キャプション" X="3665" Y="942" WIDTH="51" HEIGHT="1295" CONF="0.573" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷四羅漢比丘教國王太子死語第十二百八十" />
+    <SHAPE><POLYGON POINTS="3665,942,3665,2236,3716,2236,3716,942" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="3552" Y="798" WIDTH="73" HEIGHT="1714" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="癡ノ身ト成テ。前世ノ哀ヲモ不知テ。自作レル所ノ文ヲモ不讀取ヌト也。猶佛法" />
+    <LINE TYPE="本文" X="3481" Y="804" WIDTH="73" HEIGHT="1693" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ノ方ノ或ハ。當今ハ指ル支無樣ナレドモ。末ノ世ニハ。過ニシ方ノ交共ヲ只今見ル" />
+    <LINE TYPE="本文" X="3411" Y="794" WIDTH="73" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="樣ニ思ヘ。今來ランズル哀共ヲモ兼テ知ル事ナレバ必佛法ヲ可レ習也。亦汝ニ昔ノ" />
+    <LINE TYPE="本文" X="3341" Y="794" WIDTH="73" HEIGHT="1705" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="事共語テ聞サン。等聽テ可持。昔南海ノ濱ヲ旅人共多ク具シテ行ニ。濱邊ニ枯タル" />
+    <LINE TYPE="本文" X="3271" Y="793" WIDTH="73" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="大ナル樹一本立アリ。此人共風ノ寒サニ不堪シテ。此ノ木ノ本ニ宿シヌ。火ヲ燒テ" />
+    <LINE TYPE="本文" X="3201" Y="795" WIDTH="72" HEIGHT="1700" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="皆並ビ居テ夜ヲ咯ス。然ルニ此樹ノウツロノ上ニ五百ノ蝙蝠住メリ。此ノ火ノ煙ニ" />
+    <LINE TYPE="本文" X="3131" Y="793" WIDTH="73" HEIGHT="1711" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="被 薫テ皆去ナント思程ニ。曉方ニ成ル裡ニ。此商人ノ中ニ一人有テ阿皓摩ト云" />
+    <LINE TYPE="本文" X="3064" Y="793" WIDTH="71" HEIGHT="1707" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="法門ヲ讀ム。此蝙蝠等煙ニ被 薫レテ堪ケレドモ。此法門ヲ誦ズルヲ聞ガ貴サ" />
+    <LINE TYPE="本文" X="2994" Y="805" WIDTH="72" HEIGHT="1696" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ。念ジテ皆本ノウツボニ付テ居リ。火ノ勢高ク燃上リヌレバ痛ク被抱テ皆死ヌ。" />
+  <LINE TYPE="本文" X="2923" Y="806" WIDTH="73" HEIGHT="1697" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="一トシテ生タル蝙蝠ハ無。死テ後ニ。此法門ヲ聞シガ故ニ皆人界ニ生レス。皆出家" />
+    <LINE TYPE="本文" X="2852" Y="797" WIDTH="76" HEIGHT="1704" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="シテ比丘ト成レリ。法門ヲ悟テ羅漢ト成シテ。其羅漢ノ中ニ一人ハ我也。然レバ猶" />
+    <LINE TYPE="本文" X="2786" Y="791" WIDTH="73" HEIGHT="1712" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="佛法ニハ可 隨也。其兒ラバ令出家 テ法門ヲ學ベト敎ユ。山人ヲモ佛法ニ可 隨也" />
+    <LINE TYPE="本文" X="2713" Y="795" WIDTH="77" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ト云バ。兒ナバ令出家」ツ。山人も佛法ニ隨ヒス。其後羅漢ハ掻消ツ様に失す。其時" />
+    <LINE TYPE="本文" X="2642" Y="800" WIDTH="74" HEIGHT="1693" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ニ山人ハ大ニ驚キ貴ンデ。彌ヨ佛法ヲ深ク信ズル事無限。此事佛涅槃ニ入給テ後。" />
+    <LINE TYPE="本文" X="2586" Y="791" WIDTH="65" HEIGHT="1091" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="百餘年ノ程ノ事ナルベシトナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2522" Y="836" WIDTH="56" HEIGHT="736" CONF="0.887" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="羅漢比丘敎國王太子死語第十二。" />
+    <SHAPE><POLYGON POINTS="2522,788,2522,2507,3630,2507,3630,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2122" Y="793" WIDTH="65" HEIGHT="1718" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。天竺ニ一ノ小國有リ。其國ニ本ヨリ神テノミ信ジテ佛法ヲ不信也。然ル間其" />
+    <LINE TYPE="本文" X="2046" Y="795" WIDTH="71" HEIGHT="1711" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="國ノ王一人ノ王子アリ。又子無シ。國王此ヲ愛スル蔓玉ノ如シ。太子十餘歲ニ成程" />
+    <LINE TYPE="本文" X="1982" Y="805" WIDTH="61" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ニ身ニ重キ病ヲ受タリ。醫療以テ治スルニモ愈ル夏無シ。陰陽ヲ以テ祈ルト云ヘド" />
+    <LINE TYPE="本文" X="1909" Y="801" WIDTH="65" HEIGHT="1707" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="モ驗無シ。此ニ依テ父ノ王晝夜ニ歎キ悲テ年月ヲ送ルニ。彌ヨ太子ノ病增テ愈ル事" />
+    <LINE TYPE="本文" X="1841" Y="789" WIDTH="65" HEIGHT="1714" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="無。國王此ヲ思ヒ纒テ。此ノ國ニ從上古崇メ祭ル神在マス。國王其所ニ詣テ自ラ" />
+    <LINE TYPE="本文" X="1770" Y="792" WIDTH="66" HEIGHT="1706" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="祈リ請フ。諸ノ財寳ヲ運ビテ山ニ成シ。馬牛羊等ヲ谷ニ滿テ。太子ノ病ヲ愈シ給ヘ" />
+    <LINE TYPE="本文" X="1701" Y="799" WIDTH="63" HEIGHT="1704" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ト申ス。宮司巫恣ニ取リ。心ニ任セテ万ニ飽滿ス。此ニ依テ可爲キ方無キマヽニ。" />
+    <LINE TYPE="本文" X="1627" Y="807" WIDTH="64" HEIGHT="1699" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="一人ノ神主御神付テ出キテ云ク。御子ノ御病ハ。國王還ラセ給ハンマヽニ平愈シ給" />
+  <LINE TYPE="本文" X="1560" Y="799" WIDTH="62" HEIGHT="1707" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ヒナントス。國ヲ持タセ給テ。民モ安ク世モ平カニ。天下國内皆喜ヲ可成シト。國" />
+    <LINE TYPE="本文" X="1489" Y="793" WIDTH="65" HEIGHT="1709" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="王此ヲ聞テ喜ビ給フ 無限シ。感ニ不」堪ズシテ。着ル所ノ太刀ヲ解テ神主ニ給テ" />
+    <LINE TYPE="本文" X="1418" Y="793" WIDTH="66" HEIGHT="1710" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="增々ニ財ヲ與ヘ給フ。如此クシ畢子宮ニ還リ給途中ニシテ。一人ノ比丘ニ値ヒ給" />
+    <LINE TYPE="本文" X="1349" Y="800" WIDTH="65" HEIGHT="1698" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヒヌ。國王比丘ヲ見テ。彼レハ何人ゾ。形モ人ニ不」似ズ衣モ人ニ違ヘリト問セ給ヘ" />
+    <LINE TYPE="本文" X="1279" Y="800" WIDTH="66" HEIGHT="1703" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="バ。人有テ申ス。此レハ沙門トナン申ス佛ノ御弟子也。頭ヲ剃レル者也ト。國王ノ宣" />
+    <LINE TYPE="本文" X="1209" Y="800" WIDTH="64" HEIGHT="1699" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ハク。然ラバ此人定テ物知タラントテ。輿ヲ留メテ彼沙門ヲ此コヽヘ召セト宣ヘ" />
+    <LINE TYPE="本文" X="1141" Y="798" WIDTH="63" HEIGHT="1702" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="バ。召ニ依テ沙門參リテ立テリ。國王沙門ニ宣ハク。我一人ノ太子有リ。月來身ニ病" />
+    <LINE TYPE="本文" X="1071" Y="789" WIDTH="62" HEIGHT="1707" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="有テ醫ノ力モ不叶。祈モ驗シ無シ。生死未ダ不定ニシテ此ノ事何ニト。沙門答テ" />
+    <SHAPE><POLYGON POINTS="1065,790,1065,2514,2189,2514,2189,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.694">
+    <LINE TYPE="本文" X="981" Y="922" WIDTH="47" HEIGHT="987" CONF="0.433" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷四比丘教國王本子死語第十二" />
+    <SHAPE><POLYGON POINTS="982,923,982,1913,1028,1913,1028,923" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="981" Y="922" WIDTH="47" HEIGHT="987" CONF="0.523" />
+  <BLOCK TYPE="柱" X="3665" Y="942" WIDTH="51" HEIGHT="1295" CONF="0.262" />
+  <BLOCK TYPE="ノンブル" X="978" Y="2118" WIDTH="39" HEIGHT="135" CONF="0.706" />
+  <BLOCK TYPE="ルビ" X="3604" Y="2083" WIDTH="28" HEIGHT="81" CONF="0.504" />
+  <BLOCK TYPE="ルビ" X="3268" Y="1102" WIDTH="24" HEIGHT="74" CONF="0.406" />
+  <BLOCK TYPE="ルビ" X="1260" Y="2077" WIDTH="22" HEIGHT="46" CONF="0.401" />
+  <BLOCK TYPE="ルビ" X="2038" Y="1334" WIDTH="19" HEIGHT="81" CONF="0.371" />
+  <BLOCK TYPE="ルビ" X="1685" Y="960" WIDTH="24" HEIGHT="74" CONF="0.366" />
+  <BLOCK TYPE="ルビ" X="1905" Y="1147" WIDTH="22" HEIGHT="99" CONF="0.312" />
+  <BLOCK TYPE="ルビ" X="1829" Y="1139" WIDTH="26" HEIGHT="181" CONF="0.300" />
+</PAGE>
+
+</OCRDATASET>

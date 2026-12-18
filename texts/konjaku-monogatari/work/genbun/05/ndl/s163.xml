@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s163.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.737">
+    <LINE TYPE="タイトル本文" X="3305" Y="480" WIDTH="39" HEIGHT="118" CONF="0.491" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ノ、或衍" />
+  <SHAPE><POLYGON POINTS="3305,480,3305,599,3344,599,3344,480" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.341">
+    <LINE TYPE="本文" X="2663" Y="469" WIDTH="70" HEIGHT="229" CONF="0.375" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニ、此上恐脫巳" />
+    <SHAPE><POLYGON POINTS="2651,464,2651,699,2734,699,2734,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.851">
+    <LINE TYPE="キャプション" X="3650" Y="939" WIDTH="55" HEIGHT="1317" CONF="0.762" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷五天竺國王依風護勝合戰語第十七二百六十" />
+  <SHAPE><POLYGON POINTS="3651,940,3651,2256,3705,2256,3705,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3541" Y="798" WIDTH="77" HEIGHT="1700" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="國ニ在マス。然レバ此度ノ合戰力ヲ加ヘテ令勝コ。若シ助有テ令勝タラバ。我レ" />
+    <LINE TYPE="本文" X="3469" Y="794" WIDTH="79" HEIGHT="1714" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="不闕シテ大ナル祭儲テ固擧テ崇メ奉ルベシ。若シ不」然バ此墓ヲ壞テ火ヲ付テ皆" />
+    <LINE TYPE="本文" X="3399" Y="794" WIDTH="78" HEIGHT="1710" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="燒キ殺シテムト。其ノ夜ノ夢ニ金ノ鼠來テ云ク。王不可軽給フ。我護ヲ加テ必ズ" />
+    <LINE TYPE="本文" X="3331" Y="793" WIDTH="76" HEIGHT="1712" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="令勝タ」奉ラム。只夜曉ムト遲キト合戰ヲ始メテ壓ハセ給ヘト云ト見テ夢醒ス。王" />
+    <LINE TYPE="本文" X="3262" Y="803" WIDTH="76" HEIGHT="1701" CONF="0.841" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ノ心ノ内ニ悦シク思テ。終夜象ニ鞍置キ。車ノ廻リ括シタヽメ馬ニ鞍置キナドシ" />
+    <LINE TYPE="本文" X="3189" Y="798" WIDTH="82" HEIGHT="1698" CONF="0.850" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="テ。弓ノ弦胡狼ノ緒ナク皆拈テ夜曙ルヲ待ツ。暗ルト等シク皆打寄テ。大皷ヲ打チ" />
+    <LINE TYPE="本文" X="3121" Y="794" WIDTH="76" HEIGHT="1712" CONF="0.834" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="幡ヲ振リ楯ヲ築キ。大梁ニ乘リ車ニ乘リ馬ニ乘リテ甲冑ヲ着タル軍四十万人ハ心" />
+  <LINE TYPE="本文" X="3051" Y="799" WIDTH="76" HEIGHT="1706" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ勵マシテ寄ル。敵ノ方ニハ定テカク來ラムズラメト思程ニ。俄ニ壓テ寢起テ。馬" />
+    <LINE TYPE="本文" X="2983" Y="801" WIDTH="77" HEIGHT="1701" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニ鞍置セントテ見レバ。万ノ物ノ具腹帶手綱轍等皆鼠ニ喰切ラレテ全キ物一ツモ" />
+    <LINE TYPE="本文" X="2908" Y="791" WIDTH="81" HEIGHT="1713" CONF="0.846" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="無シ。亦弓ノ弦齒頸ノ緒絃卷等皆破損シタリ。甲冑太刀劔ノ緒ニ至ルマデ皆破ヒ切" />
+    <LINE TYPE="本文" X="2843" Y="793" WIDTH="75" HEIGHT="1712" CONF="0.843" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ラレテ。軍皆裸にて着ル物無シ。象モ馬モ繋グ鉤無ケレバ。放レ迯テ一ツモ無シ。車" />
+    <LINE TYPE="本文" X="2772" Y="800" WIDTH="76" HEIGHT="1701" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="モ皆喰ヒ被損レニクリ。楯ヲ見レバ筍ノ目ノ如ク人ノ通リヌベク漁開キタレバ。" />
+    <LINE TYPE="本文" X="2702" Y="784" WIDTH="79" HEIGHT="1709" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="箭可留モ無シ。然レバ百万人ノ軍術無クテ迷ヒ合タル支無限リ。倒レ迷テ皆過ゲ" />
+    <LINE TYPE="本文" X="2631" Y="785" WIDTH="79" HEIGHT="1703" CONF="0.854" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="去ヌレバ。敢テ向テ合フ者無シ。適見ル者ラバ其ノ類ヲ皆切リ捨ツ。國王ニ合戰ニ" />
+    <LINE TYPE="本文" X="2563" Y="785" WIDTH="78" HEIGHT="1703" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="勝スレバ城ニ送リタ。其ノ後毎年ニ此ノ墓ニ祭ヲ立テヽ國擧テ崇メニケリ。然レバ" />
+    <LINE TYPE="本文" X="2489" Y="785" WIDTH="79" HEIGHT="1708" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="國モ平ニ彌ヨ樂ミ多カリ。其後ハ此ノ國ノ人皆心ニ願ヒ思フ事有ヌレバ。此所ニシ" />
+    <SHAPE><POLYGON POINTS="2486,783,2486,2511,3624,2511,3624,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.292">
+    <LINE TYPE="本文" X="1835" Y="457" WIDTH="71" HEIGHT="246" CONF="0.268" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="島、原作島、城下" />
+  <SHAPE><POLYGON POINTS="1828,457,1828,703,1905,703,1905,457" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.946">
+    <LINE TYPE="本文" X="2125" Y="787" WIDTH="70" HEIGHT="1322" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ祈請フニ。不」助ト云事無カリクリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2057" Y="783" WIDTH="68" HEIGHT="918" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="身色九色鹿住山出河邊助人語第十八。" />
+    <LINE TYPE="本文" X="1976" Y="778" WIDTH="81" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。天竺ニ一ツノ由アリ。其ノ山ノ中ニ身ノ色ハ九色ニシ。角ノ色ハ白キ鹿性ク" />
+    <LINE TYPE="本文" X="1909" Y="782" WIDTH="77" HEIGHT="1702" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="リ。其ノ國ノ人其ノ由ニ此ノ鹿アリト云フ事テ不知ラ。其山ノ麓ニ一ノ大キナル" />
+    <LINE TYPE="本文" X="1836" Y="776" WIDTH="83" HEIGHT="1705" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="川有リ。彼ノ山ニ一ノ島有リ。此ノ鹿ト共ニ心ヲ一ツニソ年來世ヲ過ス。而ル程ニ" />
+    <LINE TYPE="本文" X="1766" Y="776" WIDTH="85" HEIGHT="1702" CONF="0.847" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="此ノ川ヨリ一人ノ男渡ル。水ニ溺レテ沒シ浮ミ下ル。既ニ死ナムトス。男本ノ枝ニ" />
+    <LINE TYPE="本文" X="1697" Y="775" WIDTH="82" HEIGHT="1707" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="取リ付テ流レ下ヲ呼テ云ク。山神樹神諸天龍神何ゾ我レヲ不ヲ助ク」ベキ。聲ヲ擧テ" />
+    <LINE TYPE="本文" X="1625" Y="777" WIDTH="84" HEIGHT="1702" CONF="0.861" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="呼ブト云へ。其時ニ人無クシテ助ル事無シ。而ルニ此ノ由ニ住ム彼ノ鹿。其時ニ" />
+    <LINE TYPE="本文" X="1556" Y="774" WIDTH="83" HEIGHT="1706" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="河ノ邊ニ來レリ。此ノ聲ヲ聞テ男ニ云ク。汝デ恐ルヽ立無レ。我ガ背中ニ乘テ二ツ" />
+    <LINE TYPE="本文" X="1483" Y="781" WIDTH="81" HEIGHT="1703" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ノ角ヲ捕ヘヨ。我レ汝ヲ負テ陸ニ付ントテ。水ヲ游テ此男ヲ助テ岸ニ登リツ。男命" />
+    <LINE TYPE="本文" X="1411" Y="779" WIDTH="89" HEIGHT="1707" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ノ存ジヌル吏ヲ悅ンデ。鹿ニ向テ手摺テ泣々云ク。今日我命ノ生ル或ハ鹿ノ御徳也。" />
+    <LINE TYPE="本文" X="1350" Y="771" WIDTH="81" HEIGHT="1708" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="何ヲ以テカ此ノ恩ノ可ニ報申キヤト。席ノ云ク。汝ヂ何吏ヲ以テ我レニ思ヲ報ゼ" />
+    <LINE TYPE="本文" X="1277" Y="779" WIDTH="84" HEIGHT="1704" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ン。只我此山ニ住ト云フ吏ヲ努々人ニ不可語ル。我ガ身ノ色九色也。世ニ亦無シ。" />
+    <LINE TYPE="本文" X="1213" Y="771" WIDTH="78" HEIGHT="1712" CONF="0.820" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="角ノ白キ克雪ノ如シ。人我レヲ知ナバ毛角ヲ用センニ依テ必ズ被殺ナントス。此" />
+  <LINE TYPE="本文" X="1141" Y="770" WIDTH="80" HEIGHT="1707" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="事ヲ恐ルヽガ故ニ深キ山ニ隱レテモ住所ヲ敢テ人ニ不知ラ。而ルニ汝ガ呼ブ聲ヲ" />
+    <LINE TYPE="本文" X="1070" Y="767" WIDTH="79" HEIGHT="1707" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="髣ニ聞テ。哀ニゾ心深クノ出デヽ助タル也ト。男鹿ノ契ヲ聞テ。泣々不可語ル」" />
+    <SHAPE><POLYGON POINTS="1061,765,1061,2498,2195,2498,2195,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.507">
+    <LINE TYPE="本文" X="976" Y="920" WIDTH="66" HEIGHT="1338" CONF="0.530" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷五身色九色鹿助人語第十八二百六十一" />
+    <SHAPE><POLYGON POINTS="976,921,976,2263,1042,2263,1042,921" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3592" Y="2426" WIDTH="16" HEIGHT="49" CONF="0.338" />
+  <BLOCK TYPE="ルビ" X="3311" Y="1876" WIDTH="26" HEIGHT="75" CONF="0.322" />
+  <BLOCK TYPE="ルビ" X="3259" Y="1322" WIDTH="22" HEIGHT="61" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s263.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.800">
+    <LINE TYPE="割注" X="2015" Y="312" WIDTH="27" HEIGHT="193" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="紙ひねり―こよ" />
+    <LINE TYPE="割注" X="1991" Y="313" WIDTH="20" HEIGHT="26" CONF="0.781" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="リ" />
+  <SHAPE><POLYGON POINTS="1991,312,1991,506,2042,506,2042,312" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2218" Y="557" WIDTH="56" HEIGHT="1605" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="せらる〻時、暗明しばらく眠りて思惟したる氣色にて申す樣、君を究祖したてまつる者、" />
+    <LINE TYPE="本文" X="2140" Y="553" WIDTH="56" HEIGHT="1605" CONF="0.963" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="厭物を道に埋めて越えさせ奉らんとかまへて侍る也、今御運やんごとなくて、御犬ほえ" />
+    <LINE TYPE="本文" X="2061" Y="552" WIDTH="54" HEIGHT="1608" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="あらはす所也、其所をさして掘らするに、土器を" />
+    <LINE TYPE="本文" X="1983" Y="550" WIDTH="55" HEIGHT="1606" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="打合せて黃なる紙ひねりをもて、十文字にからげたるを掘り出せり。晴明申して云ふ、こ" />
+    <LINE TYPE="本文" X="1902" Y="553" WIDTH="57" HEIGHT="1604" CONF="0.961" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="の術はきはめたる祕事也、暗明が外知りたる者なし、但道滿法師が所爲歟、其人を知る" />
+    <LINE TYPE="本文" X="1826" Y="551" WIDTH="54" HEIGHT="1607" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="べしとて、ふところ紙を取出でて、烏の形を折りて、咒を唱へて打ち上ぐるところに、白" />
+  <LINE TYPE="本文" X="1746" Y="544" WIDTH="55" HEIGHT="1611" CONF="0.962" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="鷺となりて、南をさして飛び行く。この鳥の落ちとまらん所を、厭術の者の住所と知る" />
+    <LINE TYPE="本文" X="1667" Y="548" WIDTH="57" HEIGHT="1606" CONF="0.961" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="べしと申しければ、則ち下部をもて彼の鳥の飛び行く方をまもりて行かせしむる間、六" />
+    <LINE TYPE="本文" X="1587" Y="546" WIDTH="58" HEIGHT="1610" CONF="0.963" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="條坊門萬里小路河原院のほとり、ふるきもろ折戶の中に落ちとまり尋" />
+    <LINE TYPE="本文" X="1510" Y="548" WIDTH="56" HEIGHT="1606" CONF="0.966" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ぬるに、老僧一人あり。是をからめ取りてかへり參る。子細を問はる〻に、道滿堀河左" />
+    <LINE TYPE="本文" X="1433" Y="544" WIDTH="59" HEIGHT="1600" CONF="0.962" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="府のかたらひを得て、術を施すよし白状す。然れども罪をばおこなはれず、本國播磨へ" />
+    <LINE TYPE="本文" X="1357" Y="545" WIDTH="54" HEIGHT="1604" CONF="0.960" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="追ひ下さる。但永くかくのごときの術を致すべからざる由、誓狀を召さる。これ運の强" />
+    <SHAPE><POLYGON POINTS="1359,545,1359,2163,2274,2163,2274,545" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.930">
+    <LINE TYPE="割注" X="598" Y="311" WIDTH="25" HEIGHT="195" CONF="0.908" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="申し傳へたり―" />
+    <LINE TYPE="割注" X="566" Y="310" WIDTH="26" HEIGHT="196" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="「たり」は「たる」" />
+    <LINE TYPE="割注" X="533" Y="316" WIDTH="27" HEIGHT="162" CONF="0.876" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="の衍なるべし" />
+    <LINE TYPE="割注" X="499" Y="312" WIDTH="27" HEIGHT="193" CONF="0.931" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="延喜聖主―醍醐" />
+    <LINE TYPE="割注" X="468" Y="312" WIDTH="27" HEIGHT="52" CONF="0.853" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="天皇" />
+  <LINE TYPE="割注" X="432" Y="311" WIDTH="27" HEIGHT="140" CONF="0.910" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="陵遲―衰替" />
+    <SHAPE><POLYGON POINTS="431,310,431,507,622,507,622,310" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.989">
+    <LINE TYPE="本文" X="1207" Y="546" WIDTH="39" HEIGHT="1255" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="く慮りのかしこくましますによりて、か〻る難をのがれさせ給へり。" />
+    <LINE TYPE="本文" X="1129" Y="544" WIDTH="43" HEIGHT="1612" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="大納言行成卿いまだ殿上人にておはしける時、實方中將いかなるいきどほりか有りけん、" />
+    <LINE TYPE="本文" X="1051" Y="546" WIDTH="44" HEIGHT="1609" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="殿上に參りあひて、言ふことなくて、行成の冠を打ちおとして、小庭に投げすててけり。" />
+    <LINE TYPE="本文" X="972" Y="545" WIDTH="44" HEIGHT="1611" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="行成騷がずして、主殿司を召して、其冠を取りあげさせて著して、何程の過怠によりて、" />
+    <LINE TYPE="本文" X="895" Y="547" WIDTH="43" HEIGHT="1600" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="これほどの亂罰にあづかるにや、其故をうけたまはらんと云ひければ、實方一言をのべ" />
+    <LINE TYPE="本文" X="816" Y="547" WIDTH="44" HEIGHT="1610" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ずして立ちにけり。折しも主上小蔀より御覽じて、實方は嗚呼の者なりとて、中將を召" />
+    <LINE TYPE="本文" X="737" Y="549" WIDTH="43" HEIGHT="1606" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="して、歌枕見て參れとて、陸奧守になして流し遣はされければ、終にかしこにて失せに" />
+    <LINE TYPE="本文" X="658" Y="549" WIDTH="44" HEIGHT="1612" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="けり。實方藏人頭にならずして止みにけるを恨みて、其執心雀と成りて、殿上の小臺盤" />
+    <LINE TYPE="本文" X="584" Y="553" WIDTH="39" HEIGHT="884" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="にゐて、臺盤をつ〻きけるとなん申し傳へたり。" />
+    <LINE TYPE="本文" X="500" Y="551" WIDTH="45" HEIGHT="1611" CONF="0.960" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="延喜聖主御衣の上に蠅の一つ居たりけるを御覽じて、仰せられて云ふ、世こそ無下に陵" />
+    <LINE TYPE="本文" X="424" Y="551" WIDTH="42" HEIGHT="1299" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="遲しにけれ、我運も亦末に成りにけり、かくはなかりしものをとなん。" />
+  <LINE TYPE="本文" X="345" Y="554" WIDTH="42" HEIGHT="1604" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="六條の南室町の東一町は、祭主三位輔親が家なりけり。丹後の天橋立をまねびて、池の" />
+    <SHAPE><POLYGON POINTS="344,544,344,2164,1246,2164,1246,544" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="2334" Y="571" WIDTH="36" HEIGHT="220" CONF="0.904" />
+  <BLOCK TYPE="柱" X="259" Y="572" WIDTH="34" HEIGHT="218" CONF="0.864" />
+  <BLOCK TYPE="ノンブル" X="2319" Y="1756" WIDTH="31" HEIGHT="101" CONF="0.875" />
+  <BLOCK TYPE="ノンブル" X="256" Y="1756" WIDTH="33" HEIGHT="105" CONF="0.816" />
+  <BLOCK TYPE="ルビ" X="855" Y="1123" WIDTH="20" HEIGHT="561" CONF="0.682" />
+  <BLOCK TYPE="ルビ" X="411" Y="1637" WIDTH="13" HEIGHT="23" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

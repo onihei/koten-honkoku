@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s449.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.616">
+    <LINE TYPE="本文" X="3801" Y="915" WIDTH="42" HEIGHT="933" CONF="0.613" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十五比叡山尋靜花生語第八" />
+    <SHAPE><POLYGON POINTS="3802,918,3802,1869,3843,1869,3843,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.663">
+    <LINE TYPE="タイトル本文" X="3802" Y="2104" WIDTH="38" HEIGHT="177" CONF="0.401" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="八百三十二" />
+  <SHAPE><POLYGON POINTS="3802,2104,3802,2281,3840,2281,3840,2104" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3696" Y="774" WIDTH="53" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="我ガ師必ズ極樂ニ往生シヌト云テ。泣ミク彌ヨ念佛ヲ唱ヘテ悲ビ貴ビタリ。亦此ヲ" />
+    <LINE TYPE="本文" X="3623" Y="773" WIDTH="54" HEIGHT="1701" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="聞ク人皆不貴ズト云フ事无カリケリ。奇異ノ事也トテ語リ傳フルヲ聞繼テ。此ク" />
+    <LINE TYPE="本文" X="3559" Y="774" WIDTH="46" HEIGHT="397" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3485" Y="819" WIDTH="53" HEIGHT="588" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="比叡山橫川尋靜往生語第八。" />
+    <LINE TYPE="本文" X="3414" Y="772" WIDTH="53" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔。比叡ノ山横川ニ尋靜ト云フ僧有ケリ。本ヨリ心ニ邪身ヲ離レテ。正直ニノ物" />
+    <LINE TYPE="本文" X="3344" Y="779" WIDTH="54" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ惜ミ貪ゲル事无シ。人ノ來ル毎ニハ先飯食ヲ儲ケ令食ム。十餘ケ年ノ間山ノ外" />
+    <LINE TYPE="本文" X="3274" Y="785" WIDTH="54" HEIGHT="1698" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ不出ズシテ籠リ居テ。晝ハ金剛般若經ヲ讀テ日ヲ暮ラシ。夜ハ彌陀ノ念佛ヲ唱" />
+    <LINE TYPE="本文" X="3201" Y="786" WIDTH="54" HEIGHT="1692" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ヘテ夜ヲ曉カシ。如此クシテ極樂ニ往生セム事ヲ懃ニ願ヒケリ。而ル間年月積テ" />
+    <LINE TYPE="本文" X="3134" Y="772" WIDTH="56" HEIGHT="1712" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="尋靜ガ年既ニ七十三ニ成ル年ノ正月ニ。尋靜ガ身ニ病ヲ受テ日來惱ミ煩フ間。弟子" />
+    <LINE TYPE="本文" X="3063" Y="770" WIDTH="55" HEIGHT="1714" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="共ヲ勸メテ諸共ニ每日三時ニ彌陀ノ念佛三昧ヲ令修ム。而ル間二月ノ上旬ニ成" />
+    <LINE TYPE="本文" X="2993" Y="779" WIDTH="55" HEIGHT="1706" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ。尋靜弟子共ヲ皆呼ビ寄セテ語テ云ク。今我レ夢ニ大キナルモノ中ニ數ノ止事无" />
+    <LINE TYPE="本文" X="2922" Y="777" WIDTH="55" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="キ僧在マシテ。微妙ノ室ヲ莊レル一ノ輦ヲ持來テ。微妙ノ音樂ヲ唱テ西方ヨリ來テ" />
+    <LINE TYPE="本文" X="2853" Y="769" WIDTH="55" HEIGHT="1715" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="虚空中ニ有リ。此レ極樂ノ迎ナメリト思フト。弟子共此レヲ聞テ貴ビ思フ事无限" />
+    <LINE TYPE="本文" X="2782" Y="779" WIDTH="55" HEIGHT="1700" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="シ。而ルニ其ノ後五六日ヲ經テ。尊靜更ニ沐浴シ淸淨ニシテル三ケ日夜永ク飮食ヲ" />
+    <LINE TYPE="本文" X="2712" Y="771" WIDTH="54" HEIGHT="1714" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="斷テ。一心ニ念佛ヲ唱ヘテ怠ル事无シ。亦弟子ヲ呼テ語テ云。汝等今明日我レニ飮食" />
+    <LINE TYPE="本文" X="2642" Y="781" WIDTH="54" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ヲ勸メ諸事ヲ問ヒ聞カスル事无カレ。我レ一心ニ極樂ヲ觀念スルニ。他ノ思ヒ出來" />
+    <SHAPE><POLYGON POINTS="2641,770,2641,2486,3754,2486,3754,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="2069" Y="781" WIDTH="53" HEIGHT="1700" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="レバ其ノ妨ト成ル故也ト云テ。即チ西ニ向テ掌ヲ合セテ失ニクリ。弟子等此レヲ見" />
+    <LINE TYPE="本文" X="1997" Y="779" WIDTH="57" HEIGHT="1700" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="テ泣〻ク彌ヨ念佛ヲ唱ヘテ。師ノ極樂ニ往生セル事ヲ貴ビ悲ビケリ。山内ノ人亦此" />
+    <LINE TYPE="本文" X="1929" Y="784" WIDTH="54" HEIGHT="1453" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="レヲ聞テ。皆貴ビ不悲ズト云事无カリクリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1857" Y="824" WIDTH="54" HEIGHT="729" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="比叡山定心院供僧春素往生語第九。" />
+  <LINE TYPE="本文" X="1787" Y="771" WIDTH="60" HEIGHT="1698" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。比叡ノ山ノ定心院ト云所ノ供僧ノ十禪師ニテ。春幸ト云フ僧有リケリ。幼ニ" />
+    <LINE TYPE="本文" X="1719" Y="781" WIDTH="55" HEIGHT="1694" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="シテ山ニ登テ出家シテ。ト云フ人ヲ師トシテ法文ヲ學テ。心直シク身淨クシ" />
+    <LINE TYPE="本文" X="1649" Y="781" WIDTH="56" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="テ犯ス所旡シ。而ルニ定心院ノ供僧トシテ其ノ院ニ住ス。春素常ニ止觀ト云フ法文" />
+    <LINE TYPE="本文" X="1579" Y="783" WIDTH="55" HEIGHT="1692" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ開キ見テ生死ノ無常ヲ觀ジ。亦日夜ニ彌陀ノ念佛ヲ唱ヘテ極樂ニ徃生セム事ヲ" />
+    <LINE TYPE="本文" X="1510" Y="777" WIDTH="54" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="願ヒタリ。如此ク勤メ行ヒテ年來ヲ經ルニ。漸ク年積テ春素ガ年七十四ニ成ス。其" />
+    <LINE TYPE="本文" X="1441" Y="781" WIDTH="55" HEIGHT="1692" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ年ノ十一月ノ比。春素弟子温蓮ト云フ僧ヲ呼テ語テ云ク。今彌陀如來我レヲ迎ヘ" />
+    <LINE TYPE="本文" X="1370" Y="772" WIDTH="55" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="給ハムトシテ。其ノ使ニ貴キ僧一人天童一人此ニ來レリ。共ニ白キ衣ヲ着タリ。其" />
+    <LINE TYPE="本文" X="1302" Y="785" WIDTH="56" HEIGHT="1699" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ衣ノ上ニ給有リ。花ヲ重タルガ如シ。明ケム年ノ三四月ハ此レ我ガ極樂ニ可參" />
+    <LINE TYPE="本文" X="1230" Y="785" WIDTH="55" HEIGHT="1697" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="キ期也。今ヨリ速ニ飮食ヲ可斷シト示給フト。温蓮此レヲ聞テ泣ミク貴ビ思テ。我" />
+    <LINE TYPE="本文" X="1162" Y="784" WIDTH="56" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ガ師ニ相ヒ副ハム事今幾モ非ズト。心細ク悲ク思フ間ニ。既ニ年明ケテ四月ニ成" />
+    <LINE TYPE="本文" X="1090" Y="789" WIDTH="57" HEIGHT="1694" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ス。温運漸ク師ノ徃生ノ期ノ來ル事ヲ喜ビ思フト云ヘドモ。別レナムト爲ル事ヲ心" />
+    <LINE TYPE="本文" X="1021" Y="777" WIDTH="55" HEIGHT="1708" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="細ク思フ間ニ。春素温蓮ヲ呼テ告テ云ク。前ノ彌陀如來ノ使亦此ニ來テ我ガ眼ノ前" />
+    <SHAPE><POLYGON POINTS="1017,773,1017,2486,2121,2486,2121,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.705">
+    <LINE TYPE="本文" X="929" Y="917" WIDTH="40" HEIGHT="944" CONF="0.611" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷十五比叡山春素往生語第九" />
+    <SHAPE><POLYGON POINTS="929,918,929,1861,969,1861,969,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.552">
+    <LINE TYPE="本文" X="935" Y="2112" WIDTH="33" HEIGHT="167" CONF="0.289" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="八百三十三" />
+    <SHAPE><POLYGON POINTS="935,2112,935,2279,968,2279,968,2112" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="929" Y="917" WIDTH="40" HEIGHT="944" CONF="0.437" />
+  <BLOCK TYPE="柱" X="3801" Y="915" WIDTH="42" HEIGHT="933" CONF="0.261" />
+  <BLOCK TYPE="ノンブル" X="935" Y="2112" WIDTH="33" HEIGHT="167" CONF="0.638" />
+  <BLOCK TYPE="ノンブル" X="3802" Y="2104" WIDTH="38" HEIGHT="177" CONF="0.344" />
+</PAGE>
+
+</OCRDATASET>

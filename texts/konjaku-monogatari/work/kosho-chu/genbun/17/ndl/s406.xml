@@ -1,0 +1,71 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s406.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="割注" X="2705" Y="352" WIDTH="32" HEIGHT="133" CONF="0.841" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="罸シハ罸チ" />
+    <LINE TYPE="割注" X="2676" Y="353" WIDTH="33" HEIGHT="86" CONF="0.802" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ノ誤カ" />
+  <SHAPE><POLYGON POINTS="2677,351,2677,487,2737,487,2737,351" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.891">
+    <LINE TYPE="タイトル本文" X="3175" Y="710" WIDTH="51" HEIGHT="848" CONF="0.863" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="地藏菩薩變小僧形受箭語第三" />
+  <SHAPE><POLYGON POINTS="3175,710,3175,1558,3226,1558,3226,710" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3067" Y="556" WIDTH="45" HEIGHT="1740" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="今昔近江ノ國依智ノ郡賀野ノ村ニ一ノ舊寺有リ其ノ寺ニ地藏菩薩ノ像在マス其ノ寺ハ檢非違使左衞門ノ尉平ノ" />
+    <LINE TYPE="本文" X="2991" Y="556" WIDTH="49" HEIGHT="1737" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="諸道ガ先祖ノ氏寺也彼ノ諸道ガ父ハ極メテ武キ者ニテ有リ然レバ常ニ合戰ヲ以テ業トス而ル間敵ヲ責メテ罸ガ爲" />
+    <LINE TYPE="本文" X="2916" Y="557" WIDTH="45" HEIGHT="1737" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="員ノ隨兵ヲ率シテ既ニ戰カフ 間胡錄ノ箭皆射盡シテ可爲キ方モ无 心ノ內ニ我ガ氏寺ノ三寶地藏菩薩我ヲ" />
+    <LINE TYPE="本文" X="2842" Y="559" WIDTH="46" HEIGHT="1737" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="助ケ給ヘト念ジ奉ル程ニ俄カニ戰ノ庭ニ一人ノ小僧出來テ箭ヲ拾ヒ取テ諸道ガ父ニ與フ此レ不慮ノ外ノ事也ト云" />
+    <LINE TYPE="本文" X="2768" Y="565" WIDTH="47" HEIGHT="1734" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="モ其ノ箭ヲ取テ射戰フ程ニ見レバ其ノ箭拾フ 小僧ノ背ニ箭被射立 ヌ其ノ後小僧忽ニ不見エズ成ヌ小僧逃スルヲ" />
+    <LINE TYPE="本文" X="2693" Y="564" WIDTH="46" HEIGHT="1733" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="思テ如此ク戰フ問諸道カ父ノ本意ノ如ク敵ヲ罸シ得シ勝ヌル事ヲ喜テ家ニ返ス此ノ箭ヲ拾フ小僧尚誰人ノ從者ゾ" />
+    <LINE TYPE="本文" X="2616" Y="564" WIDTH="46" HEIGHT="1738" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="亦何ヨリ來レル者ト不知ズシ東西ヲ令尋ルニ更ニ知リ云フ人无シ我ニ箭ヲ拾ヒテ令得ツル程ニ背ニ箭ヲ被射" />
+    <LINE TYPE="本文" X="2538" Y="563" WIDTH="47" HEIGHT="1738" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="立スレ若シ死ヌ哀レニ糸惜シク思フト云不尋得シテ止ヌ其ノ後諸道ガ父ノ氏寺ニ詣デニ詣デテ地藏菩薩ヲ見" />
+    <LINE TYPE="本文" X="2461" Y="563" WIDTH="47" HEIGHT="1744" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="奉ル背ニ箭一筋被射立タリ諸道ガ父此レヲ見テ然レバ戰ノ庭箭 我ニ令得シ小僧ハ早ウ此ノ地藏菩" />
+    <LINE TYPE="本文" X="2387" Y="564" WIDTH="46" HEIGHT="1743" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="薩ノ我ヲ助變化シ給セチ也リ思フニ哀レニ悲クテ泣々ク禮拜シ奉ツル事无限シ其ノ邊ノ上中下ノ人此ノ事ヲ見" />
+    <LINE TYPE="本文" X="2315" Y="564" WIDTH="48" HEIGHT="1739" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="聞テ泣キ悲ムデ不貴奉ヌハ无シ實ニ此レヲ思フニ極メテ貴ク悲キ事也地藏菩薩利生方便ノ爲ニ惡キ人ノ中ニ交" />
+    <LINE TYPE="本文" X="2239" Y="567" WIDTH="46" HEIGHT="1736" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="テ念ジ奉レル人ノ故ニ毒ノ箭ヲ身ニ受ケ給フ事既ニ如此シ況ヤ後世ノ事心ヲ至シテ念ジ奉ラバ疑ヒ无キ事也トヲ語リ" />
+    <LINE TYPE="本文" X="2162" Y="560" WIDTH="53" HEIGHT="1296" CONF="0.401" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="傳』、タトヤ〃" />
+  <LINE TYPE="本文" X="2094" Y="684" WIDTH="39" HEIGHT="1612" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="(本條ハ岡本保孝ノ出典攷ニ地藏菩薩靈驗記卷下ト註セリ。但シ同書ハ今上中二卷ノミ存シテ、下" />
+    <SHAPE><POLYGON POINTS="2095,557,2095,2306,3113,2306,3113,557" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.746">
+    <LINE TYPE="割注" X="1633" Y="360" WIDTH="42" HEIGHT="137" CONF="0.843" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="國ノ下一本" />
+    <LINE TYPE="割注" X="1604" Y="359" WIDTH="39" HEIGHT="135" CONF="0.668" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="着字カトア" />
+    <SHAPE><POLYGON POINTS="1597,359,1597,497,1675,497,1675,359" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.789">
+    <LINE TYPE="割注" X="1483" Y="359" WIDTH="51" HEIGHT="141" CONF="0.605" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="動カンハ動カスノ誤カ" />
+    <SHAPE><POLYGON POINTS="1481,359,1481,500,1537,500,1537,359" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="1929" Y="684" WIDTH="40" HEIGHT="1614" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="卷ヲ見ルコトヲ得ズ。以下第四條。第六條。第七條。第九條。第十條。第十一條。第十三條。第十九條。" />
+  <LINE TYPE="本文" X="1856" Y="680" WIDTH="44" HEIGHT="1493" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="第二十條。第二十四條。第二十六條。第二十七條。第二十八條。第二十九條。第三十條亦同ジ)" />
+    <SHAPE><POLYGON POINTS="1855,680,1855,2298,1969,2298,1969,680" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.951">
+    <LINE TYPE="タイトル本文" X="1736" Y="719" WIDTH="55" HEIGHT="879" CONF="0.954" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="依念地藏菩薩遁主笑難語第四。" />
+  <SHAPE><POLYGON POINTS="1735,719,1735,1598,1791,1598,1791,719" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="1633" Y="567" WIDTH="48" HEIGHT="1741" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="今昔備中ノ國 ノ郡ニ藤原ノ文時ト云フ者有ケリ字サバ大藤大夫ト云ル 此レハ先祖相傳ノ良家ノ子孫也其" />
+    <LINE TYPE="本文" X="1560" Y="570" WIDTH="55" HEIGHT="1734" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ノ家大ニ富テ子孫繁昌也ケリ其ノ文時ガ家ハ津ノ郡宮ノ鄕ニ有リ其ノ文時ガ從者ノ中ニ一人ノ男有リ本性不調ニシ" />
+  <LINE TYPE="本文" X="1486" Y="568" WIDTH="48" HEIGHT="1736" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="主ノ心ヲ破テ動カシ其ノ男ノ家其ノ文時ガ家ノ門ニ有リ而ル間彼ノ男主ノ爲ニ不調ヲ致スニ 文時大キニ 塡テ 郞等ノ" />
+    <LINE TYPE="本文" X="1408" Y="567" WIDTH="54" HEIGHT="1740" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="中ニ武キ者一人ヲ呼テ仰セテ云ク汝ヂ速ニ彼ノ不調ヲ致ス男ヲ召搦テ津坂ニ將至テ慥カニ可 然シ敢テ此ノ事ヲ不" />
+    <LINE TYPE="本文" X="1330" Y="572" WIDTH="52" HEIGHT="1736" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="可達ズト卽チ郞等主ノ仰ヲ蒙テ不調ノ男ヲ召捕ヘテ繩ヲ以テ縛テ馬ノ前ニ駈追テ津坂ニ將テ行ク而ル間不調ノ男" />
+    <LINE TYPE="本文" X="1255" Y="569" WIDTH="52" HEIGHT="1740" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="泣々ク心ノ内ニ祈念スル樣今日ハ此レ月ノ廿四日地藏菩薩ノ御日也而ルニ我レ今日被害 此レ地藏菩薩ノ御" />
+    <LINE TYPE="本文" X="1177" Y="568" WIDTH="54" HEIGHT="1742" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="歎キニ非願クハ地藏新タニ慈悲ヲ垂テ我ヲ助ケ給ヘ然ラバ我レ地藏ノ形像ヲ造リ顯ハシ奉ラム步フ每ニ念ジ奉テ" />
+    <LINE TYPE="本文" X="1101" Y="571" WIDTH="51" HEIGHT="1742" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="更ニ他ノ思ヒ无シ其ノ時ニ文時ノ家ニ僧兩三人來ル文時此レニ値テ物語スル文時自ヲ出シテ此ノ不調ノ男ヲ無" />
+    <LINE TYPE="本文" X="1024" Y="573" WIDTH="53" HEIGHT="1736" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="爲ニ津坂ニ遣ツル事ヲ語ル僧等此レヲ聞テ大キニ驚テ云ク今日ハ此レ地藏菩薩ノ利生方便ノ日也其ノ故ニ永ク" />
+    <LINE TYPE="本文" X="952" Y="574" WIDTH="51" HEIGHT="1737" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="惡行ヲ可被止キ也ト文時此レヲ聞テ大キニ恐レテ男一人ヲ呼テ彼ノ無害ヲ止メ止ム爲ニ 駿キ馬ニ乘セテ馳テ呼ビ令" />
+    <LINE TYPE="本文" X="880" Y="576" WIDTH="55" HEIGHT="1728" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="レ返ム然レバ此ノ男鞭ヲ擧ゲ馬ヲ馳テ追フト云ハヾ彼ノ所遠シテ亦遙ニ前立ル故ニ難馳付シ而ル間彼ノ繁害セム" />
+    <LINE TYPE="本文" X="806" Y="571" WIDTH="53" HEIGHT="1734" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="爲ル人ハ漸ク津坂ニ行着ムト爲ルニ過タ方ヨリ音ヲ高クシ呼ビ叫フ者ノ有リ其ノ言ヲ吉ク聞ケバ主大夫殿ノ仰也其ノ" />
+    <SHAPE><POLYGON POINTS="776,562,776,2312,1681,2312,1681,562" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3293" Y="641" WIDTH="32" HEIGHT="253" CONF="0.885" />
+  <BLOCK TYPE="柱" X="737" Y="653" WIDTH="32" HEIGHT="256" CONF="0.849" />
+  <BLOCK TYPE="ノンブル" X="3296" Y="1918" WIDTH="29" HEIGHT="81" CONF="0.858" />
+  <BLOCK TYPE="ノンブル" X="746" Y="1931" WIDTH="33" HEIGHT="81" CONF="0.851" />
+  <BLOCK TYPE="ルビ" X="3037" Y="2158" WIDTH="16" HEIGHT="48" CONF="0.519" />
+  <BLOCK TYPE="ルビ" X="854" Y="1554" WIDTH="18" HEIGHT="22" CONF="0.359" />
+  <BLOCK TYPE="ルビ" X="1542" Y="1576" WIDTH="16" HEIGHT="20" CONF="0.254" />
+</PAGE>
+
+</OCRDATASET>

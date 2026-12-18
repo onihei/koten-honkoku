@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s344.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.836">
+    <LINE TYPE="本文" X="3801" Y="934" WIDTH="55" HEIGHT="1386" CONF="0.654" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十二盡惠寺銅像爲盜人破壞語第十三六百二十二" />
+    <SHAPE><POLYGON POINTS="3801,932,3801,2323,3856,2323,3856,932" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="本文" X="3682" Y="813" WIDTH="82" HEIGHT="1707" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="知ズ。現ニ物ヲ宣ヘル佛也。心有ラム人ハ必ズ諸テ可禮奉キ佛也トナム。語リ傳" />
+    <LINE TYPE="本文" X="3650" Y="820" WIDTH="44" HEIGHT="246" CONF="0.847" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3562" Y="854" WIDTH="63" HEIGHT="901" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="和泉國盡惠寺銅像爲盜人破壞語第十三。" />
+    <LINE TYPE="本文" X="3481" Y="805" WIDTH="76" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔。聖武天皇ノ御代ニ。和泉ノ國目根ノ郡ノ内ニ一人ノ盜人有リ。道ノ邊ニ住シ" />
+    <LINE TYPE="本文" X="3412" Y="810" WIDTH="80" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ。人ヲ致シ人ノ物ヲ盜ミ取ルヲ以テ業トス。因果ヲ不信ズシテ常ニ諸ノ寺ニ行" />
+    <LINE TYPE="本文" X="3343" Y="811" WIDTH="76" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。竊ニ銅ノ佛ノ像ヲ伺ヒ求メテ。此レヲ盜テ燒キ下シテ。帶ニ造テ賣テ世ヲ渡ル。" />
+    <LINE TYPE="本文" X="3269" Y="803" WIDTH="80" HEIGHT="1714" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="然レバ此ノ人現ニハ只銅ノ工トシテ有リ。而ル間其ノ郡ニ盡惠寺ト云フ寺有リ。其" />
+    <LINE TYPE="本文" X="3202" Y="812" WIDTH="78" HEIGHT="1698" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ寺ニ銅ノ佛ノ像在マス。此ノ佛ノ像忽ニ失セ給ヒヌ。此レ盜人ノ爲ニ被取スト" />
+    <LINE TYPE="本文" X="3134" Y="803" WIDTH="79" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="疑フ。其ニ路ヲ行キ過ル人有リ。其ノ寺ノ北ノ路ヲ馬ニ乘テ通ル間ニ。其ノ人聞ク" />
+    <LINE TYPE="本文" X="3061" Y="810" WIDTH="79" HEIGHT="1693" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="バ人ノ叫ブ音楽ニ有リ。明テ云ク。我レ痛哉〻〻。路ノ人此レヲ聞テ思ヒ兼テ。我レ" />
+    <LINE TYPE="本文" X="2987" Y="809" WIDTH="82" HEIGHT="1704" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ不レ令ハ打ザレト。其ノ時ニ此ノ路ヲ行ク人。此ノ音ヲ聞テ。馬ヲ馳テ疾ク進テ過" />
+    <LINE TYPE="本文" X="2918" Y="801" WIDTH="81" HEIGHT="1703" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="オ行クニ。其レニ随テ此ノ音前ノ如ク叫ビ呻ブ。然レバ其ノ人不過ズシテ返來シ" />
+    <LINE TYPE="本文" X="2849" Y="805" WIDTH="80" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="バ。問ブ音亦止ス。亦行ケバ前ノ如ク叫ブ。亦返レバ止ヌ。其ノ時ニ恠ムデ馬ヲ留メ" />
+    <LINE TYPE="本文" X="2778" Y="805" WIDTH="82" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ。昔テ聞クバ鍛冶ノ音有リ。若シ此レ人ヲ致セルカト疑フ。良久ク徘徊シテ。從者" />
+    <LINE TYPE="本文" X="2707" Y="804" WIDTH="82" HEIGHT="1695" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ竊ニ入レテ伺ヒ令見ルニ。從者寄テ壁ノ穴ヨリ臨ケベ。屋ノ内ニ銅ノ佛ノ像ヲ" />
+    <LINE TYPE="本文" X="2640" Y="795" WIDTH="78" HEIGHT="1706" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="仰ク奉テ手足ヲ剝缺キ。錠ヲ以テ頭ヲ切リ奉ル。從者此ヲ見テ返テ。主ニ此ノ由ヲ" />
+    <SHAPE><POLYGON POINTS="2641,800,2641,2524,3755,2524,3755,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="本文" X="1856" Y="480" WIDTH="38" HEIGHT="150" CONF="0.411" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ム、一本元" />
+    <SHAPE><POLYGON POINTS="1856,480,1856,630,1894,630,1894,480" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.734">
+    <LINE TYPE="割注" X="1528" Y="465" WIDTH="65" HEIGHT="43" CONF="0.328" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="補テ" />
+  <LINE TYPE="割注" X="1560" Y="477" WIDTH="40" HEIGHT="236" CONF="0.725" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="テ京ニ、據一木" />
+    <SHAPE><POLYGON POINTS="1525,465,1525,713,1600,713,1600,465" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.908">
+    <LINE TYPE="本文" X="2118" Y="795" WIDTH="54" HEIGHT="1697" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="告グ。主此レヲ聞テ。定メテ此レ佛ヲ盜テ壞リ奉ル也。此ノ明ビツル音ハ佛ノ宣ヒ" />
+    <LINE TYPE="本文" X="2046" Y="796" WIDTH="57" HEIGHT="1707" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ケル也ケリト知テ。其ノ家ニ打入テ此ノ佛ヲ損ジ奉ル者ヲ搦ツ。子細ヲ問フニ。答" />
+    <LINE TYPE="本文" X="1978" Y="795" WIDTH="57" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ云ク。此シ鑑惠寺ノ銅ノ佛像ヲ盜メル也ト。然レバ即チ使ヲ彼ノ寺ニ遣テ。此ノ" />
+    <LINE TYPE="本文" X="1908" Y="792" WIDTH="56" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="事ノ虞實ヲ問フニ。實ニ其ノ寺ノ佛破」益タリ。使具ニ此ノ旨ヲ云フ。其ノ時ニ寺ノ" />
+    <LINE TYPE="本文" X="1836" Y="791" WIDTH="59" HEIGHT="1710" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="僧共并ニ檀越等此ノ事ヲ聞キ驚フ。其ノ所ニ來リ集テ被 壞タル佛ヲ衞ムデ。各哭" />
+    <LINE TYPE="本文" X="1763" Y="797" WIDTH="58" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="キ悲ムデ云ク。哀ナルカナ妬キカナ。我ガ大師何ノ過在マシテ此ノ賊難ニ値給ヘル" />
+    <LINE TYPE="本文" X="1695" Y="795" WIDTH="58" HEIGHT="1699" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ゾト云テ。歎キ合ル事无限シ。其ノ後寺ノ僧共輿ヲ忽ニ造テ莊テ。此ノ損ジ給ヘル" />
+    <LINE TYPE="本文" X="1624" Y="790" WIDTH="57" HEIGHT="1703" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="佛ヲ安置シ奉テ。本ノ寺ニ送奉ル。彼ノ盜人ヲバ寺ノ僧共不罸ズシテ弃ツ。然レバ" />
+    <LINE TYPE="本文" X="1554" Y="789" WIDTH="56" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="彼ノ捕ヘタリシ人使者ヲ相具シテ京ニ上テ官ニ送ル。官ニ此ノ事ヲ糺シ問フニ。" />
+    <LINE TYPE="本文" X="1482" Y="788" WIDTH="58" HEIGHT="1706" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="盜人具ニ前ノ事ヲ陳ブ。此レヲ開人。且ハ佛ノ靈驗ヲ貴レ。且ハ盜人ノ重罪ヲ惚テ" />
+    <LINE TYPE="本文" X="1412" Y="789" WIDTH="58" HEIGHT="1709" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="速ニ獄ニ禁ジツ。實ニ此レヲ思フニ。佛ノ御身ニ當痛給フ事有ラムヤ。然レドモ靈" />
+    <LINE TYPE="本文" X="1342" Y="791" WIDTH="55" HEIGHT="1707" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="驗ヲ示シ給フガ故ニ。御答ヲ擧テ叫ビ給フ。此ノ靈驗不可思議ノ事也トナム。語リ" />
+    <LINE TYPE="本文" X="1280" Y="791" WIDTH="47" HEIGHT="303" CONF="0.864" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1205" Y="840" WIDTH="52" HEIGHT="886" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="紀伊國人漂海依佛助存命語第十四。" />
+    <LINE TYPE="本文" X="1130" Y="790" WIDTH="58" HEIGHT="1701" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="今昔。白壁ノ天皇ノ御代ニ。紀伊國日高ノ郡ニ紀麿ト云フ人有ケリ。心ニ因果ヲ不" />
+    <LINE TYPE="本文" X="1063" Y="789" WIDTH="55" HEIGHT="1707" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="信ズシテ三寳ヲ不敬ズ。然レバ年來海追ニ住シテ網ヲ持テ海ニ出テ。魚ヲ捕ルヲ" />
+    <SHAPE><POLYGON POINTS="1066,786,1066,2502,2175,2502,2175,786" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.867">
+    <LINE TYPE="タイトル本文" X="967" Y="927" WIDTH="49" HEIGHT="1367" CONF="0.590" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷十二紀伊國人依佛助存命語第十四六百二十三" />
+  <SHAPE><POLYGON POINTS="968,928,968,2294,1015,2294,1015,928" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="967" Y="927" WIDTH="49" HEIGHT="1367" CONF="0.253" />
+  <BLOCK TYPE="ノンブル" X="3936" Y="2722" WIDTH="49" HEIGHT="34" CONF="0.409" />
+</PAGE>
+
+</OCRDATASET>

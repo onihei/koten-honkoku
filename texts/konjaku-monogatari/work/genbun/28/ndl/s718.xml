@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s718.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="本文" X="3436" Y="431" WIDTH="38" HEIGHT="177" CONF="0.369" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="記、當作紀" />
+    <SHAPE><POLYGON POINTS="3436,431,3436,609,3474,609,3474,431" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="本文" X="3238" Y="437" WIDTH="42" HEIGHT="202" CONF="0.462" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニ、一本作テ" />
+    <SHAPE><POLYGON POINTS="3237,437,3237,639,3280,639,3280,437" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="タイトル本文" X="3871" Y="895" WIDTH="52" HEIGHT="1398" CONF="0.613" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷廿八近衞御門倒人蝦蟆語第卅一千三百六十六" />
+  <SHAPE><POLYGON POINTS="3871,895,3871,2294,3923,2294,3923,895" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3768" Y="758" WIDTH="62" HEIGHT="1695" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="入タリクル冠也クレバ。冠落ニケルヲ不知ズニ。其ノ冠沓ニ當タリケルヲ。此奴ノ" />
+    <LINE TYPE="本文" X="3695" Y="756" WIDTH="64" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="人倒スハ己レハ己ハト云テ。斷□ニ巾子ノ強クテ急ドモ不□ザリケレバ。蟾蜍ノ" />
+    <LINE TYPE="本文" X="3627" Y="752" WIDTH="64" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="盜人ノ奴ハ此ノ強キゾカシト云テ。无キ力ヲ發テ无下ニ踏入ル。時ニ内ヨリ火ヲ燃" />
+    <LINE TYPE="本文" X="3558" Y="758" WIDTH="62" HEIGHT="1707" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シテ前ニ立テ。上達部ノ出給ヒケレバ。大學ノ衆橋ノ許ニ突居ス。前駈其火ヲ打振" />
+    <LINE TYPE="本文" X="3486" Y="760" WIDTH="64" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ツヽ見ルニ。□ニ表ノ衣着タル者ノ鬚ヲ放テ居タレバ。此ハ何ゾ々ゾト云テ見騷" />
+  <LINE TYPE="本文" X="3420" Y="757" WIDTH="61" HEIGHT="1704" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="グニ。大學ノ衆音ヲ擧フ。自然ラ音ニモ聞食スラム。記傳學生藤原ノ某。兼テハ近衞" />
+    <LINE TYPE="本文" X="3348" Y="759" WIDTH="64" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ノ御門ニ人倒ス蝦蟆ノ追捕使ト名乘ルニ。此云フハ何ゾナド云テ咲ヒ喋テ。此引出" />
+    <LINE TYPE="本文" X="3278" Y="758" WIDTH="62" HEIGHT="1701" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヨ見ムト云テ。雜色其寄テ引ク程ニ。表モ引破テ損ツケレバ。大學ノ衆侘テ頭ヲ搔" />
+    <LINE TYPE="本文" X="3208" Y="751" WIDTH="64" HEIGHT="1701" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="搜ルニ冠モ旡レバ。此ノ雜色共ノ取ツル也ケリト思テ。其ノ冠ラバ何シニ取ツル" />
+    <LINE TYPE="本文" X="3139" Y="752" WIDTH="62" HEIGHT="1705" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ゾ。其レ浮サセヨルサセコト云テ。走テ追クル程ニ。近衞ノ大路ニ侵ニ倒レニクリ。" />
+    <LINE TYPE="本文" X="3068" Y="747" WIDTH="63" HEIGHT="1703" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="顏ヲ突缺テ血出ニクリ。然レバ袖ヲ被テ行クル程ニ。道ニ逢テ何ク不思エブ行ク" />
+    <LINE TYPE="本文" X="2999" Y="754" WIDTH="62" HEIGHT="1693" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ル程ニ。辛クシテ火ノ見ユルヲ見テ。人ノ小家ノ有クルニ立寄テ叩クレ。何ニシニ" />
+    <LINE TYPE="本文" X="2925" Y="750" WIDTH="64" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="カハ開ケム。夜深更ニケレバ思ヒ經テ。淸邊ノ有ケルニ侵シ臥ニケリ。夜明テ後家" />
+    <LINE TYPE="本文" X="2857" Y="747" WIDTH="66" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="家ノ人起テ見ルニ。濳放タル者ノ表ノ衣着タルガ頭缺テ血出タルガ。大路ノ溝邊ニ" />
+    <LINE TYPE="本文" X="2785" Y="748" WIDTH="63" HEIGHT="1703" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="臥タレバ。此レハ何ゾト云テ見瞭タレバ。其時ニゾ大學ノ衆起テ尋ミル返ニケル。" />
+    <LINE TYPE="本文" X="2716" Y="747" WIDTH="64" HEIGHT="1699" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="古ヘハ此ク世ノ嗚呼ノ者ノ有ケル也。然レドモ學生ニテハ有クレバ。大學ノ衆ニモ" />
+    <SHAPE><POLYGON POINTS="2716,748,2716,2463,3828,2463,3828,748" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2182" Y="764" WIDTH="61" HEIGHT="1703" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="有タル也。然心ノ莫无キ程ニテハ。賢ク文ヲ讀習クルハ極ク怪キ事也カシ。然レバ" />
+    <LINE TYPE="本文" X="2110" Y="766" WIDTH="65" HEIGHT="1709" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="人尚態ニハ不依マシ。只心用也。此ノ事ハ世ニモ不聞ユマジキニ。其ノ大學ノ衆語" />
+    <LINE TYPE="本文" X="2053" Y="766" WIDTH="53" HEIGHT="813" CONF="0.900" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="ケルヲ聞繼テ。此ク語リ傳ヘタルト也。" />
+  <LINE TYPE="本文" X="1983" Y="811" WIDTH="53" HEIGHT="710" CONF="0.907" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="立兵者見我影成怖語第四十二。" />
+    <LINE TYPE="本文" X="1902" Y="760" WIDTH="65" HEIGHT="1715" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔受領ノ郞等□シテ人ニ猛ク見ユムト思テ艶ス兵立ケル者有クリ。曉ニ家ヲ出" />
+    <LINE TYPE="本文" X="1833" Y="767" WIDTH="61" HEIGHT="1706" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ物ヘ行カムトシクルニ。夫ハ未ダ臥タリタルニ。妻起テ食物ノ事ナドセムト爲ル" />
+    <LINE TYPE="本文" X="1763" Y="766" WIDTH="62" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ。有明ノ月ノ板間ヨリ屋ノ内ニ差入タリケルニ。月ノ光ニ妻ノ己ガ影ノ移タリク" />
+    <LINE TYPE="本文" X="1696" Y="766" WIDTH="57" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ルヲ見テ。髪オアトレタル大キナル童盜人ノ物取ラムトテ入ニタルゾト思ケレバ。" />
+    <LINE TYPE="本文" X="1623" Y="760" WIDTH="60" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="周章達テ夫ノ臥タル許ニ迯行ヲ。夫ノ耳ニ指宛ヲ。竊ニ彼ニ大キナル童盜人ノ髪ヲ" />
+    <LINE TYPE="本文" X="1558" Y="765" WIDTH="57" HEIGHT="1700" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="オワトレタルガ。物取ラムトテ入立ルゾト云ケレバ。夫其レヲバ何ガセムト爲ル" />
+    <LINE TYPE="本文" X="1486" Y="761" WIDTH="62" HEIGHT="1708" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="極キ事カナト云テ。枕上ニ長刀ヲ置タルヲ搜リ取リテ。其奴ノシヤ頸打落サムト云" />
+    <LINE TYPE="本文" X="1418" Y="766" WIDTH="59" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="テ。起テ裸ナル者ノ送放タルガ大刀ヲ持テ出テ見ルニ。亦其ノ己ガ影ノ移タリタル" />
+    <LINE TYPE="本文" X="1348" Y="766" WIDTH="62" HEIGHT="1700" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ヲ見テ。早ウ童ニハ非デ大刀拔タル者ニコソ有ケレト思テ。頭被打破スト思エタ" />
+    <LINE TYPE="本文" X="1279" Y="767" WIDTH="61" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="レバ。糸高クハ无クテヲウト可チ。妻ノ有ル所ニ返リ入テ。妻ニ和御許ハウルサキ" />
+    <LINE TYPE="本文" X="1208" Y="761" WIDTH="61" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="兵ノ妻トコソ思ツルニ。目ラゾ極ク弊ク見ケル。何ゾレカ童盜人也ケル。髯放タル" />
+    <LINE TYPE="本文" X="1138" Y="761" WIDTH="60" HEIGHT="1709" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="男ノ大刀ヲ拔テ持タルニコソ有クレ。者極キ臆病ノ者ヨ。我ガ出タリツルヲ見テ持" />
+    <SHAPE><POLYGON POINTS="1139,758,1139,2479,2243,2479,2243,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="本文" X="1041" Y="903" WIDTH="52" HEIGHT="1401" CONF="0.639" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷廿八立兵者見我影威怖語第卅二千三百六十七" />
+    <SHAPE><POLYGON POINTS="1041,903,1041,2304,1093,2304,1093,903" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

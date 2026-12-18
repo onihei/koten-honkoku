@@ -1,0 +1,53 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s155.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.854">
+    <LINE TYPE="タイトル本文" X="3681" Y="960" WIDTH="43" HEIGHT="1350" CONF="0.695" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷五 羅眼大臣擬討國王語第七 二百四十四" />
+  <SHAPE><POLYGON POINTS="3681,960,3681,2310,3724,2310,3724,960" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3574" Y="816" WIDTH="53" HEIGHT="1688" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ニ五百ノ卵ヲ産リキ。恐レヲ成テ恒伽河ニ流シタリシテ。隣國ノ王見付テ養ヒ立タ" />
+    <LINE TYPE="本文" X="3501" Y="813" WIDTH="59" HEIGHT="1702" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ル汝等也。何ゾ今父母ヲ殺シテ逆罪ヲ造ラム。汝等若シ此ノ交ヲ不信バ各口ヲ開" />
+    <LINE TYPE="本文" X="3430" Y="807" WIDTH="58" HEIGHT="1692" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="我ニ可向フ。我ガ乳ヲ按ニ其乳自然ラ汝等ガ口毎ニ可入ト誓テ乳ヲ按ニ。五百ノ" />
+    <LINE TYPE="本文" X="3360" Y="805" WIDTH="57" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="軍此生ヲ聞テ皆高樓ニ向テ居タル。毎日ニ各同時ニ入ス。其ノ時ニ五百ノ軍此ノ" />
+    <LINE TYPE="本文" X="3289" Y="803" WIDTH="57" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="賣ヲ信ツテ。畏リ敬テ還リ去リス、其ノ後ハ此ノ二ツノ國互ニ中善ク成ヲ責メ討ツ" />
+    <LINE TYPE="本文" X="3225" Y="802" WIDTH="51" HEIGHT="840" CONF="0.855" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="克絶ニケリトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3151" Y="815" WIDTH="54" HEIGHT="840" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="波羅奈國羅羅喉大臣擬討國王語第七。" />
+    <LINE TYPE="本文" X="3078" Y="801" WIDTH="59" HEIGHT="1709" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔。天竺ノ波羅奈國ニ大王御坐ケリ。寢給ヘル間ニ宮ヲ守ル神來テ大王ニ告テ云" />
+    <LINE TYPE="本文" X="3007" Y="809" WIDTH="60" HEIGHT="1692" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ク。羅雎大臣有テ國位ヲ奪ハムガ爲ニ大王ヲ害セントス。速ニ境ヲ出テ迯ゲ給ヘ" />
+    <LINE TYPE="本文" X="2941" Y="807" WIDTH="57" HEIGHT="1698" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ト。大王此ヲ聞テ恐ヂ怖レテ。后太子ト議ヲ密ニ國ノ境ヲ出給ヒテ迯ゲ行ク裡ニ。" />
+    <LINE TYPE="本文" X="2867" Y="804" WIDTH="61" HEIGHT="1703" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="心誤リテ肝逹テ四十日行ク道ニ入ス。其道嶮ク難堪々支無限リ。水無シテ咽乾テ" />
+    <LINE TYPE="本文" X="2798" Y="801" WIDTH="59" HEIGHT="1711" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="既ニ死ナントス。何況シヤ粮絕テ命ヲ存セン空難シ。然レバ大王后音ヲ擧テ大ニ問" />
+    <LINE TYPE="本文" X="2727" Y="804" WIDTH="58" HEIGHT="1702" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="テ歎キ思フ樣。我等乍三人忽ニ死ナムトス。我同クハ夫人ヲ殺シテ其ノ肉ヲ取テ" />
+    <LINE TYPE="本文" X="2657" Y="803" WIDTH="57" HEIGHT="1708" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="食シテ。太子二人ノ命ヲ繼ムト思テ。劒ヲ拔テ夫人ヲ殺サントスルニ。太子父ノ王" />
+    <LINE TYPE="本文" X="2585" Y="807" WIDTH="58" HEIGHT="1701" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ニ云ク。我母ノ肉村ヲ不可食ス。然レバ我肉村ヲ以テ父母ニ可奉シ。王餓テ難" />
+    <LINE TYPE="本文" X="2517" Y="801" WIDTH="58" HEIGHT="1698" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="堪サヲ不忍シテ。云フニ隨テ太子ノ肉ヲ割ク。行ク末ノ道末ダ遙ナレバ。尚手足ノ" />
+    <SHAPE><POLYGON POINTS="2516,800,2516,2517,3631,2517,3631,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.952">
+    <LINE TYPE="本文" X="2084" Y="802" WIDTH="69" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="肉ヲ割テ與フ。身ノ肉退クシテ其香遠ク書ヒヌ。然レバ蚊鋤竝ヒ來テ身ニ偏シ付テ" />
+    <LINE TYPE="本文" X="2012" Y="803" WIDTH="73" HEIGHT="1711" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="喰フ。若シビ痛ム夜無ニ限リ。太子ノ云ク。願クハ我レ來世ニ無上菩提ヲ得テ。汝等" />
+    <LINE TYPE="本文" X="1941" Y="807" WIDTH="72" HEIGHT="1706" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ガ餓ヘノ苦テ濟ハムト思ト云フ。然ル圓本子ヲ捨テ父母去リス。其ノ時ニ天帝舜惡" />
+    <LINE TYPE="本文" X="1871" Y="807" WIDTH="71" HEIGHT="1703" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="キ獸ト變ジテ其所ニ來テ。太子ノ殘レル所ノ肉ヲ發シカム。其時ニ太子誓テ云ク。" />
+    <LINE TYPE="本文" X="1805" Y="801" WIDTH="70" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="願クハ我レ此難ニ拾キ身ヲ捨ル功德ヲ以テ。無上菩提ヲ成シテ一切衆生ヲ度セント" />
+    <LINE TYPE="本文" X="1737" Y="801" WIDTH="69" HEIGHT="1702" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="思フト。其ノ時ニ天帝釋本ノ形ニ復シテ宣ハク。汝極テ愚也。無上道ハ久ク苦行ヲ" />
+    <LINE TYPE="本文" X="1664" Y="798" WIDTH="71" HEIGHT="1709" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="修シテ行ハル所ノ道也。何ゾ此施ニ依テ無上道ヲ可成ニヤト。太子ノ云ク。我レ若" />
+    <LINE TYPE="本文" X="1595" Y="803" WIDTH="69" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="シ此段ニ於テ欺誑ノ言ヲ致サバ。我ガ身全ク不可ニ平腹。若シ實ノ言ヲ致サバ我身" />
+    <LINE TYPE="本文" X="1526" Y="800" WIDTH="69" HEIGHT="1700" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="本ノ如ク可 不服シト。其ノ時ニ肉本ノ如クニ成テ平服スル事ヲ得ツ。形只端正ナ" />
+    <LINE TYPE="本文" X="1456" Y="804" WIDTH="71" HEIGHT="1703" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ル直前ニ倍々セリ。則起居テ天帝釋ヲ禮拜シ給フ。其ノ時帝釋ハ掻消ス樣ニ失給" />
+    <LINE TYPE="本文" X="1386" Y="805" WIDTH="70" HEIGHT="1702" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="セヌ。父ノ大王ハ隣國ノ王ノ許ニ行キテ此ノ夏ヲ語リ給フ。隣國ノ王哀ミノ心ヲ發" />
+    <LINE TYPE="本文" X="1318" Y="801" WIDTH="67" HEIGHT="1703" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シテ。四種ノ兵ヲ發シテ雅服大臣ヲ責ム。終ニ責メ打衷ヲ得テ。本國ニ還テ即位本" />
+    <LINE TYPE="本文" X="1246" Y="799" WIDTH="71" HEIGHT="1698" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ如ク也。太子亦本國ニ返テ。國位ヲ委付シテ國ヲ治ル英父ノ王ノ如也。此太子ノ" />
+    <LINE TYPE="本文" X="1176" Y="794" WIDTH="70" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="名ヲバ須蘭提太子ト云フ。今ノ釋迦佛是也。羅雕大臣ト云ハ今ノ提婆達多此レ也ト" />
+    <LINE TYPE="本文" X="1126" Y="798" WIDTH="47" HEIGHT="515" CONF="0.856" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="ナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1051" Y="828" WIDTH="54" HEIGHT="718" CONF="0.819" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="大光明王爲婆羅門與頭語第八。" />
+  <SHAPE><POLYGON POINTS="1056,796,1056,2516,2153,2516,2153,796" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.825">
+    <LINE TYPE="タイトル本文" X="946" Y="920" WIDTH="54" HEIGHT="1381" CONF="0.625" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷五大光明王爲婆羅門典頭語第八二百四十五" />
+  <SHAPE><POLYGON POINTS="946,920,946,2302,1000,2302,1000,920" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1246" Y="930" WIDTH="22" HEIGHT="161" CONF="0.567" />
+  <BLOCK TYPE="ルビ" X="2924" Y="1012" WIDTH="22" HEIGHT="72" CONF="0.267" />
+</PAGE>
+
+</OCRDATASET>

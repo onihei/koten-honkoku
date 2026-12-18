@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s126.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.507">
+    <LINE TYPE="本文" X="2726" Y="491" WIDTH="46" HEIGHT="187" CONF="0.512" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、重複當衍" />
+    <LINE TYPE="本文" X="2613" Y="480" WIDTH="45" HEIGHT="247" CONF="0.326" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="飯ゾ、此下恐脱" />
+    <LINE TYPE="本文" X="2568" Y="479" WIDTH="52" HEIGHT="247" CONF="0.283" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="ト字○二、上文" />
+    <LINE TYPE="本文" X="2549" Y="479" WIDTH="41" HEIGHT="63" CONF="0.310" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="作一" />
+    <SHAPE><POLYGON POINTS="2555,478,2555,728,2776,728,2776,478" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.809">
+    <LINE TYPE="本文" X="3705" Y="973" WIDTH="63" HEIGHT="1322" CONF="0.617" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔物語卷四天竺舍衛國髪起長者語第十五百八十六" />
+    <SHAPE><POLYGON POINTS="3705,973,3705,2296,3768,2296,3768,973" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.962">
+    <LINE TYPE="本文" X="3602" Y="840" WIDTH="79" HEIGHT="1616" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="一人有テ沙門ヲ供養センニ。心同クシテ不申可止ズトナン。而リ轉ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3548" Y="872" WIDTH="63" HEIGHT="630" CONF="0.894" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="天竺含衛國髮起長者語第十五。" />
+    <LINE TYPE="本文" X="3455" Y="817" WIDTH="84" HEIGHT="1711" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。天竺ノ舍衛國ニ一人ノ翁有リ。歲八十ニシテ身極ヲ貧シ。然レバ其ノ國ノ人" />
+    <LINE TYPE="本文" X="3385" Y="827" WIDTH="83" HEIGHT="1691" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ物ヲ乞テ世ヲ過ス。亦妻ヲ相ヒ具セリ。其ノ妻髪長ジテ此ニ等シキ者無シ。万ノ" />
+    <LINE TYPE="本文" X="3318" Y="817" WIDTH="86" HEIGHT="1706" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="人此ノ女ヲ見テ愛ヲ惜ム。此ノ女ノ髮ヲ美キ人ニ付クバヤト云ヘバ。中々ニ此ノ女" />
+    <LINE TYPE="本文" X="3248" Y="816" WIDTH="85" HEIGHT="1710" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="髪ニ依テ常ニ耻テ取ルト云フ。年來ヲ經ルニ妻夫臥シテ相談テ云ク。我等前生ニ何" />
+    <LINE TYPE="本文" X="3174" Y="809" WIDTH="89" HEIGHT="1716" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ナル業ヲ過テ。今生ニ貧シキ身ト生レタン。此レ前生ニ善業ヲ不シ修ザル故也。今世" />
+    <LINE TYPE="本文" X="3108" Y="821" WIDTH="84" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ亦聊ニ書業ヲ不修バ。後ノ世ニ亦如此クナラン。我等少シノ善根ヲ修セバヤト" />
+    <LINE TYPE="本文" X="3034" Y="812" WIDTH="87" HEIGHT="1713" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="思ヒ欺クト云ヘドモ。一座ノ貯ヘ無クシテ更ニ思ヒ造ル方無シ。妻ノ云ク。我レ髪" />
+    <LINE TYPE="本文" X="2967" Y="811" WIDTH="83" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="長ク極テ其盆ナシ。然レバ此髪ヲ切テ賣フ。其ノ直ヲ以テ少シメ善根ヲ修シテ後" />
+    <LINE TYPE="本文" X="2896" Y="807" WIDTH="86" HEIGHT="1701" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="世ノ貯ヘト爲ムト。夫ノ云ク。汝ガ今生ノ財ハ只此ノ撥計也。此ノ愛ヲ以テ衣裳ト" />
+    <LINE TYPE="本文" X="2824" Y="806" WIDTH="86" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="爲ル也。何ゾ切ムトハ云フゾト。妻ノ云ク。汝此ノ身ハ無常ノ身也。譬ヒ命百歳有リ" />
+    <LINE TYPE="本文" X="2754" Y="814" WIDTH="89" HEIGHT="1700" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ト云トモ。死ナン後ニ何ノ盆カ有ム。今生カクテ止トス。後世ヲ思フニ極テ怖シト云" />
+    <LINE TYPE="本文" X="2690" Y="808" WIDTH="81" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ髪ヲ切ツ。米一斗ニ賣テ。即飯ニ炊テ相搆ヘテ菜二三種計具シテ祇園精合ニ「ニ」" />
+    <LINE TYPE="本文" X="2617" Y="803" WIDTH="86" HEIGHT="1710" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="持點ヲ。上座ノ比丘ノ房ニ行テ云ク。爰ニ飯一斗持來レリ。僧供ニ奉ラント。上座" />
+    <LINE TYPE="本文" X="2549" Y="812" WIDTH="80" HEIGHT="1702" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ノ比丘驚キ怪ンデ。此ハ何ナル飯ゾヽ問フ。女答テ云ク。自ガ髮ヲ切テ賣リテ飯二斗" />
+    <SHAPE><POLYGON POINTS="2547,803,2547,2530,3679,2530,3679,803" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="2096" Y="801" WIDTH="79" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="雜菜二三種侍ルヲ。只房ノ御弟子ニ供養シ奉ラント。上座ノ云ク。此等ハ本ヨリ如" />
+    <LINE TYPE="本文" X="2026" Y="802" WIDTH="80" HEIGHT="1695" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="此ノ僧供曳クニハ。一房ニ遭テ止ム支未ダ無シ。只鐘ヲ撞テ大衆ノ鉢ヲ集メテ。一" />
+    <LINE TYPE="本文" X="1954" Y="801" WIDTH="84" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="合ヅヽモ曳奉レ。我レ更ニ不知ト云テ。鐘ヲ撞テ三千人ノ鉢ヲ集ツム。其ノ時ニ翁" />
+    <LINE TYPE="本文" X="1888" Y="795" WIDTH="82" HEIGHT="1705" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="妻夫大ニ驚キ騷デ云ク。我等此ノ供養ノ故ニ。大衆ニ捕ヘ搦メラレテ彼貴ナント" />
+    <LINE TYPE="本文" X="1818" Y="805" WIDTH="81" HEIGHT="1701" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ス。此レハ何ニシ給フ克ゾト申セバ。上坐更ニ不知ト云フ。其ノ時ニ翁妻ニ語テ云" />
+    <LINE TYPE="本文" X="1746" Y="802" WIDTH="84" HEIGHT="1691" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ク。我レハ思ヒ得タル事有リ。只一人ガ鉢ニ此飯ヲ皆投入レテ迯去ナント云テ。第一" />
+    <LINE TYPE="本文" X="1674" Y="801" WIDTH="82" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ノ鉢ニ飯ヲ皆投入テ見ルニ。桶ニ飯同ジ樣ニ有リ。此ノ飯ハ鉢ニ不入カト思ヒテ" />
+    <LINE TYPE="本文" X="1606" Y="793" WIDTH="80" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="鉢ヲ見レバ。鉢ハ飯ヲ受テ行キヌ。桶ニモ猶有リ。恠シト乍思ニ亦他ノ鉢ニ入レツ。" />
+    <LINE TYPE="本文" X="1535" Y="790" WIDTH="80" HEIGHT="1714" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="亦々稀ニ猶有リ。如此ク曳ツヽ員ニ依テ慥ニ三千余人ノ僧具ヲ曳ク。事畢テ翁" />
+    <LINE TYPE="本文" X="1466" Y="788" WIDTH="79" HEIGHT="1702" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="妻夫奇異也ト思テ。喜ヲ成シテ還ラント爲ル時ニ。他國ノ商人風ニ放タレテ上テ。" />
+    <LINE TYPE="本文" X="1396" Y="789" WIDTH="83" HEIGHT="1708" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="祇園精舍ノ近過ニ有リ。線デ絶テ。皆餓ヘ羸レテ其所ニ來テ云ク。祇園精舎ニ今日" />
+    <LINE TYPE="本文" X="1319" Y="789" WIDTH="87" HEIGHT="1710" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="大僧供有リト聞ク。我等俄ヘ羸レテ術無シ。先ヅ命ヲ助クヨト云テ飯ヲ乞。飯猶有" />
+    <LINE TYPE="本文" X="1257" Y="791" WIDTH="83" HEIGHT="1699" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="レバ曳キツ。商人等飯ヲ乞得テ食ヒ畢テ云ク。此ノ僧供曳優婆塞ヲ見ルニ下姓ノ" />
+    <LINE TYPE="本文" X="1185" Y="786" WIDTH="80" HEIGHT="1707" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="人ニコソ有ラメレ。我等此ノ僧供ヲ受ケ食テ既ニ命ヲ助ケツ。其ノ恩ヲ不報ゼズ。" />
+    <LINE TYPE="本文" X="1113" Y="785" WIDTH="85" HEIGHT="1703" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="極テ罪深カリナント云テ。各持タル所ノ金ヲ三分ニ別テ。其ノ一分ヲ此ノ翁ニ與ヘ" />
+    <LINE TYPE="本文" X="1047" Y="793" WIDTH="81" HEIGHT="1683" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="ツ。或ハ五十兩。或ハ百兩。或ハ千兩。各ノ其ノ一分ヲ別テ令得ツレバ。其ノ金幾" />
+    <SHAPE><POLYGON POINTS="1039,783,1039,2517,2177,2517,2177,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.719">
+    <LINE TYPE="本文" X="958" Y="925" WIDTH="60" HEIGHT="1335" CONF="0.645" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷四天竺舍衛國髮起長者語第十五百八十七" />
+    <SHAPE><POLYGON POINTS="958,926,958,2260,1018,2260,1018,926" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="958" Y="925" WIDTH="60" HEIGHT="1335" CONF="0.276" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s481.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.735">
+    <LINE TYPE="本文" X="3430" Y="464" WIDTH="40" HEIGHT="239" CONF="0.465" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヤ、原作也、據" />
+    <LINE TYPE="本文" X="3393" Y="460" WIDTH="37" HEIGHT="110" CONF="0.262" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="押本改" />
+    <SHAPE><POLYGON POINTS="3394,459,3394,704,3470,704,3470,459" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.855">
+    <LINE TYPE="本文" X="3792" Y="919" WIDTH="44" HEIGHT="1360" CONF="0.638" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十六行善依觀音助從雲且歸來語第一八百九十四" />
+    <SHAPE><POLYGON POINTS="3792,920,3792,2279,3836,2279,3836,920" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.909">
+    <LINE TYPE="本文" X="3689" Y="778" WIDTH="55" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="動シケル。此レテ思ヒ合スルニ。早ウ念佛ヲ唱ヘケル也クリトン人心得テ貴ビケ" />
+    <LINE TYPE="本文" X="3623" Y="788" WIDTH="53" HEIGHT="1681" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ル。此レヲ思フニ。賤ノ物ノ故モ不知ヌ童也ト云ヘドモ。年來極樂ヲ願クルニヤ。" />
+    <LINE TYPE="本文" X="3550" Y="784" WIDTH="56" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="口ヲ動カシタルハ念佛ヲ申シタルナメリ。遂ニ命終ラムト爲ル時ヲ知テ。靜ナル所" />
+    <LINE TYPE="本文" X="3481" Y="791" WIDTH="56" HEIGHT="1694" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ニ行キ居テ。居乍ラ掌ヲ合セ念佛ヲ唱ヘテ西ニ向テ死ヌレバ。疑ヒ无ク極樂ニ往生" />
+    <LINE TYPE="本文" X="3417" Y="787" WIDTH="52" HEIGHT="690" CONF="0.853" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="シタル者トゾ。語リ傳ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="3419,779,3419,2485,3746,2485,3746,779" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.916">
+    <LINE TYPE="本文" X="3207" Y="777" WIDTH="62" HEIGHT="553" CONF="0.877" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="今昔物語集卷第十六" />
+  <LINE TYPE="本文" X="3133" Y="820" WIDTH="55" HEIGHT="817" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="僧行善依觀音助從震旦歸來語第一。" />
+    <LINE TYPE="本文" X="3055" Y="773" WIDTH="62" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="今昔。□天皇ノ御代ニ行善ト云フ僧有タリ。俗姓ハ賢部ノ氏。佛法ヲ習ヒ令傳" />
+    <LINE TYPE="本文" X="2988" Y="781" WIDTH="59" HEIGHT="1691" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ムガ爲ニ高麗國ニ遣ス。然レバ行蕃彼ノ國ニ至ルニ。其ノ國他國ノ爲ニ被破ケル" />
+    <LINE TYPE="本文" X="2918" Y="773" WIDTH="59" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="時ニ當テ。國ノ人皆王城ノ方ニ籠リテ國ニ人先ケレバ。行善騒騷ヲ迷テ迯テ行クルニ" />
+    <LINE TYPE="本文" X="2848" Y="774" WIDTH="59" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="大ナル河有リ。其ノ邊ニ至テ河ヲ渡ラムト爲ルニ。河深クシテ步ニテ渡ル事不能" />
+    <LINE TYPE="本文" X="2778" Y="776" WIDTH="59" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ズ。此レハ船ニ乘テ渡ラムト思テ。船ヲ求ムルニ船モ皆隱シテクレバ旡シ。橋有ト" />
+    <LINE TYPE="本文" X="2708" Y="775" WIDTH="59" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="云ヘドモ皆破リテクレバ可渡キ樣无シ。而ル間人ヤ追テ來ラムズラムト思フニ更" />
+    <LINE TYPE="本文" X="2636" Y="784" WIDTH="60" HEIGHT="1689" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ物不思エズ。然レバ行義可爲キ方先キニ依テ。破レタル橋ノ上ニ居テ只觀音ヲ" />
+    <SHAPE><POLYGON POINTS="2635,766,2635,2484,3267,2484,3267,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2127" Y="782" WIDTH="60" HEIGHT="1696" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="念デ奉ル間。忽ニ老タル翁船ヲ指テ河ノ中ヨリ出來テ。行善ニ告テ云ク。速ニ此ノ" />
+    <LINE TYPE="本文" X="2056" Y="781" WIDTH="64" HEIGHT="1702" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="船ニ乘テ可申渡シト。行善喜テ船ニ乘テ渡メ。卽チ下テ陸ニテ見ルニ。翁モ不＿レ見エ」" />
+    <LINE TYPE="本文" X="1989" Y="782" WIDTH="62" HEIGHT="1697" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ズ船モ旡シ。然レバ行魯此レ觀音ノ助ケ給フ也ケリト思テ。禮拜ノ願ヲ發ス。我レ" />
+    <LINE TYPE="本文" X="1916" Y="777" WIDTH="62" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="觀音ノ像ヲ造奉ヲ恭敬供養シ奉ラムト誓テ。其ノ所ヲ遁レ去テ王城ノ方ニ行テ。暫" />
+    <LINE TYPE="本文" X="1846" Y="784" WIDTH="64" HEIGHT="1694" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ク隱レテ有ル程ニ亂モ靜マリヌレバ。此ノ國ニ有テハ盆旡カリタリト思テ。其コリ" />
+    <LINE TYPE="本文" X="1774" Y="777" WIDTH="64" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="傳ハリテ唐ニ渡タ□ト云フ人ヲ師トシテ法ヲ學ス。亦願ヲ發シ所ノ觀音ノ像ヲ" />
+    <LINE TYPE="本文" X="1704" Y="777" WIDTH="65" HEIGHT="1711" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="造奉テ。供養シテ日夜ニ恭敬シ奉ル事无」限シ。其ノ時ニ唐ノ天皇行善ヲ召テ被門" />
+    <LINE TYPE="本文" X="1632" Y="784" WIDTH="66" HEIGHT="1703" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ケルニ。彼高麗ニシテ河ヲ渡ル間ノ事共開給テ。行書ヲ歸依シ給フ事无ニ限シ。亦世" />
+    <LINE TYPE="本文" X="1565" Y="786" WIDTH="65" HEIGHT="1687" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ニ行善ヲ河邊ノ法師ト付タリ。觀音ノ化シテ河ヲ渡シ給タレバ其ヲ聞テ云フナル" />
+    <LINE TYPE="本文" X="1495" Y="780" WIDTH="65" HEIGHT="1695" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ベシ。如此クシテ唐ニ有ル間。日本ノ遣唐使□ト云フ人ノ歸朝シケルニ付テ。" />
+    <LINE TYPE="本文" X="1420" Y="769" WIDTH="69" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="養老二年ト云フ年日本ニ返リ來ニケリ。行書高麗ニシテ亂ニ値テ河ヲ不レ渡ズナリ" />
+    <LINE TYPE="本文" X="1352" Y="781" WIDTH="68" HEIGHT="1697" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="シ時。老翁來テ船ヲ渡セリシ事其具ニ語リケリ。此ノ國ノ人此レヲ聞テ貴ブ事无」" />
+    <LINE TYPE="本文" X="1278" Y="774" WIDTH="71" HEIGHT="1709" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="眼シ。其觀音ノ像ラモ具シ奉ア。此ノ國ニ返テ興福寺ニ住シテ。殊ニ恭敬供養シ奉" />
+    <LINE TYPE="本文" X="1217" Y="780" WIDTH="59" HEIGHT="1385" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ケリ。此ノ國ニテ老師行善トゾ云ヒケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1147" Y="820" WIDTH="59" HEIGHT="969" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="伊豫國越智直依觀音助從震且返來語第二。" />
+  <LINE TYPE="本文" X="1068" Y="772" WIDTH="69" HEIGHT="1708" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔。□天皇ノ御代ニ。伊豫ノ國越智ノ郡ノ大領ガ先祖ニ越智ノ直ト云フ者有" />
+    <SHAPE><POLYGON POINTS="1062,769,1062,2488,2190,2488,2190,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.737">
+    <LINE TYPE="本文" X="975" Y="913" WIDTH="55" HEIGHT="1358" CONF="0.623" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷十六越智直依觀音助返來語第二八百九十五" />
+    <SHAPE><POLYGON POINTS="975,914,975,2270,1030,2270,1030,914" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="975" Y="913" WIDTH="55" HEIGHT="1358" CONF="0.300" />
+</PAGE>
+
+</OCRDATASET>

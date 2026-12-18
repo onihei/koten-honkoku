@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s423.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.915">
+    <LINE TYPE="本文" X="3256" Y="612" WIDTH="30" HEIGHT="1345" CONF="0.264" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集卷十七八三八" />
+  <LINE TYPE="本文" X="3180" Y="562" WIDTH="47" HEIGHT="1693" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="身。汝雖巫屬久歸我也。是以令汝還本士。汝必造我像致恭敬。我居其在南方。言已如夢覺而蘇。巳經三日" />
+    <LINE TYPE="本文" X="3104" Y="563" WIDTH="44" HEIGHT="1319" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="也。便構一字刻地藏六像。瞻禮供養。見聞無不隨喜。年七十餘。唱地藏號向西西而化。" />
+    <SHAPE><POLYGON POINTS="3104,562,3104,2254,3283,2254,3283,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="2984" Y="676" WIDTH="52" HEIGHT="850" CONF="0.944" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="聊敬地藏菩薩得活人語 第廿四" />
+  <SHAPE><POLYGON POINTS="2984,677,2984,1526,3036,1526,3036,677" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.920">
+    <LINE TYPE="本文" X="2879" Y="527" WIDTH="46" HEIGHT="1726" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="今昔源ノ滿仲ノ朝臣ト云フ人有ケリ心猛 武藝ノ道ニ堪タリ然レバ其ノ道ニ付公私ニ被用タル事无並シ而ルニ" />
+    <LINE TYPE="本文" X="2806" Y="528" WIDTH="46" HEIGHT="1744" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="其ノ人ノ許ニ一人ノ郎等ノ男有リ亦心猛  然生ヲ以テ業トス更ニ聊ニモ善根ヲ造ル事无シ而ル間廣キ野ニ出デテ鹿" />
+    <LINE TYPE="本文" X="2732" Y="531" WIDTH="46" HEIGHT="1742" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ狩ル時ニ一ノ鹿出來タリ此レヲ射ムト爲ルニ鹿走リ迯グ此ノ郎等鹿迯ルニ隨テ馬ヲ馳セテ追フ程ニ一ノ寺ノ有ケル前" />
+    <LINE TYPE="本文" X="2657" Y="531" WIDTH="47" HEIGHT="1735" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ馳セ渡ケル時ニ眸ニ寺ノ内見遣 地藏菩薩立給ヘリ此レヲ見テ聊ニ敬フ心ヲ發シテ左ノ手ヲ以テ笠ヲ脫テ馳セ過" />
+    <LINE TYPE="本文" X="2581" Y="531" WIDTH="46" HEIGHT="1734" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ヌ其ノ後幾ノ程ヲ不經ス 此ノ郞等ノ身ニ病ヲ受テ日來惱ミ煩テ遂ニ死シヌ忽ニ冥途ニ行テ魔閻王ノ御前ニ至ヌ郞" />
+    <LINE TYPE="本文" X="2506" Y="526" WIDTH="46" HEIGHT="1740" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="等其ノ庭ヲ見廻セバ多ノ罪人有リ罪ノ輕重ヲ定メテ罰ヲ行フ郞等此レヲ見ルニ目暗レ心迷テ悲キ事无限シ而ルニ此" />
+    <LINE TYPE="本文" X="2434" Y="530" WIDTH="46" HEIGHT="1731" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ノ男ノ思ハク我レ一生ノ間罪業ヲ造テ善根ヲバ不修然レバ罪敢テ可遁キ方无カラ悲シキ態カ思ヒ歎キ居タル" />
+    <LINE TYPE="本文" X="2360" Y="527" WIDTH="45" HEIGHT="1744" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="程ニ忽ニ小僧出來レリ其ノ形チ端嚴也此ノ男ニ語テ云ク我レ汝ヲ助思フ速ニ本國ニ返リテ年來造ル所ノ罪ヲ懺" />
+    <LINE TYPE="本文" X="2288" Y="525" WIDTH="46" HEIGHT="1744" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="悔男此レヲ聞テ喜テ小僧ニ申テ云ク此レ誰人ノ我レヲ助給 爲ゾト小僧答テ宣ク我レヲ不知ズヤ我レハ汝ガ鹿" />
+    <LINE TYPE="本文" X="2212" Y="530" WIDTH="49" HEIGHT="1742" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ追テ馬ヲ馳テ寺ノ前ヘヲ渡リシ時ニ寺ノ内ニ急ト見シ所ノ地藏菩薩也汝デ年來造ル所ノ罪ミ甚ダ重シト云須臾" />
+    <LINE TYPE="本文" X="2138" Y="532" WIDTH="44" HEIGHT="1737" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ノ間聊ニ我レヲ敬フ心有テ笠ヲ脫テ依テ我レ今汝ヲ助宣テ返遣スト思フ程ニ活ヌ其ノ後男傍ナル妻子ニ語テ泣" />
+  <LINE TYPE="本文" X="2069" Y="531" WIDTH="41" HEIGHT="1729" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="キ悲シム事无限シ其ヨリ此ノ男忽ニ道心ヲ發シテ永ク然生ヲ斷テ偏ニ地藏菩薩ヲ日夜ニ念ジ奉テ怠ル事无シ此レヲ" />
+    <SHAPE><POLYGON POINTS="2071,525,2071,2272,2925,2272,2925,525" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.844">
+    <LINE TYPE="本文" X="1857" Y="314" WIDTH="48" HEIGHT="147" CONF="0.314" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="畫ハ畫ノ誤" />
+    <SHAPE><POLYGON POINTS="1857,314,1857,461,1905,461,1905,314" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.644">
+    <LINE TYPE="本文" X="1923" Y="527" WIDTH="46" HEIGHT="1726" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="思フニ地藏菩薩白地ニ敬ヒノ心ヲ發セバ人ヲ不 弃給 ザル事既ニ如此シ何ニ況ヤ心ヲ發シテ年來念ジ奉リ亦形像ヲ" />
+    <LINE TYPE="本文" X="1851" Y="523" WIDTH="51" HEIGHT="1692" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="造リ盡ダ人ヲバ救ヒ助ケ給ハム事可疑キニ非ズ然レバ地藏菩薩ノ誓願他ニ勝レ給テ憑モシク思ユル人此レヲ聞テ" />
+    <LINE TYPE="本文" X="1781" Y="528" WIDTH="49" HEIGHT="579" CONF="0.830" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ニ地藏菩薩ニ可仕シト語リ傳ヘタトヤ" />
+    <LINE TYPE="本文" X="1710" Y="635" WIDTH="40" HEIGHT="342" CONF="0.767" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="(第三條註文ヲ見ヨ)" />
+    <LINE TYPE="本文" X="1637" Y="562" WIDTH="42" HEIGHT="677" CONF="0.870" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="宇治拾遺物語卷三多田新發意郞等の事" />
+    <LINE TYPE="本文" X="1552" Y="560" WIDTH="50" HEIGHT="1699" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="これも今はむかし、多田滿仲のもとに、猛くあしき郞等ありけり。物のいのちを殺すをもて業とす。野に" />
+    <LINE TYPE="本文" X="1473" Y="556" WIDTH="51" HEIGHT="1703" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="出で山に入りて、鹿を狩り鳥を取りて、いさゝかの善根する事なし。或時出でて狩する間、馬を馳せて鹿" />
+    <LINE TYPE="本文" X="1400" Y="560" WIDTH="48" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="を追ふ。矢をはげ弓をひきて、鹿にしたがひて走らせてゆく道に寺ありけり。その前をすぐるほどに、き" />
+    <LINE TYPE="本文" X="1323" Y="558" WIDTH="50" HEIGHT="1700" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="と見やりたれば、内に地藏たち給へり。左の手をもちて弓を取り、右の手して笠をぬぎて、聊か歸依の心" />
+    <LINE TYPE="本文" X="1251" Y="557" WIDTH="47" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="をいたして馳せ過ぎにけり。その後、いくばくの年をへずして病づきて、日比おもく苦しみわづらひて" />
+    <LINE TYPE="本文" X="1173" Y="556" WIDTH="48" HEIGHT="1701" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="命たえぬ。冥途に行きむかひて、炎魔の廳にめされぬ。見れば多くの罪人、罪の輕重にしたがひて、打ち" />
+    <LINE TYPE="本文" X="1098" Y="555" WIDTH="45" HEIGHT="1702" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="せため、罪せらるゝ事いといみじ。我が一生の罪業を思ひつゞくるに、淚おちてせんかたなし。かゝるほ" />
+    <LINE TYPE="本文" X="1022" Y="554" WIDTH="47" HEIGHT="1697" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="どに、一人の僧出で來たりてのたまはく、汝をたすけんと思ふなり。はやく古郷にかへりて、罪を懺悔す" />
+    <LINE TYPE="本文" X="946" Y="554" WIDTH="47" HEIGHT="1701" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="べしとのたまふ。僧に問ひ奉りていはく、これは誰の人のかくは仰せらるゝぞと。僧こたへ給はく、我" />
+    <LINE TYPE="本文" X="870" Y="553" WIDTH="47" HEIGHT="1694" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="は、汝鹿を追ひて寺の前を過ぎしに、寺の中にありて、汝に見えし地藏菩薩なり。汝罪業深重なりといへ" />
+    <LINE TYPE="本文" X="798" Y="553" WIDTH="45" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ども、聊か我に歸依の心をおこしゝ業によりて、われ今汝をたすけんとするなりとのたまふとおもひて、" />
+    <SHAPE><POLYGON POINTS="793,538,793,2261,1972,2261,1972,538" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="738" Y="596" WIDTH="32" HEIGHT="257" CONF="0.886" />
+  <BLOCK TYPE="ノンブル" X="734" Y="1881" WIDTH="28" HEIGHT="81" CONF="0.848" />
+  <BLOCK TYPE="ノンブル" X="3259" Y="1884" WIDTH="26" HEIGHT="80" CONF="0.468" />
+  <BLOCK TYPE="ルビ" X="2179" Y="1733" WIDTH="20" HEIGHT="95" CONF="0.616" />
+  <BLOCK TYPE="ルビ" X="2551" Y="1298" WIDTH="14" HEIGHT="38" CONF="0.424" />
+  <BLOCK TYPE="ルビ" X="1967" Y="777" WIDTH="13" HEIGHT="82" CONF="0.418" />
+  <BLOCK TYPE="ルビ" X="1779" Y="829" WIDTH="18" HEIGHT="175" CONF="0.326" />
+  <BLOCK TYPE="ルビ" X="3256" Y="612" WIDTH="30" HEIGHT="1345" CONF="0.257" />
+</PAGE>
+
+</OCRDATASET>

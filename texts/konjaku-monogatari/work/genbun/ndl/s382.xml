@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s382.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.429">
+    <LINE TYPE="割注" X="3942" Y="286" WIDTH="39" HEIGHT="1817" CONF="0.377" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="The The the the the the the the the the the the the the the the the and the the ing the ing the the" />
+  <SHAPE><POLYGON POINTS="3942,287,3942,2102,3981,2102,3981,287" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.781">
+    <LINE TYPE="本文" X="3043" Y="450" WIDTH="39" HEIGHT="160" CONF="0.430" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="住、一木无" />
+    <SHAPE><POLYGON POINTS="3043,450,3043,610,3082,610,3082,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.703">
+    <LINE TYPE="本文" X="3812" Y="921" WIDTH="54" HEIGHT="1383" CONF="0.334" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷十三法性寺尊勝院僧道乘語第八六百九十八" />
+    <SHAPE><POLYGON POINTS="3816,924,3816,1950,3866,1950,3866,924" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.397">
+    <LINE TYPE="本文" X="3812" Y="2109" WIDTH="37" HEIGHT="177" ORDER="6" STRING="六百九十八" />
+  <SHAPE><POLYGON POINTS="3812,2109,3812,2286,3849,2286,3849,2109" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="3708" Y="790" WIDTH="64" HEIGHT="1688" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ノ法弟トシテ。初ハ比叡ノ由ニ住クルガ。後ニハ法性寺ニ移テ年來ヲ經タリ。若ヨ" />
+    <LINE TYPE="本文" X="3637" Y="784" WIDTH="67" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="リ法花經ヲ讀誦シテ。老ニ至ルマデ怠タル事旡カリケリ。但シ極テ心僻ミテ時〻童" />
+    <LINE TYPE="本文" X="3565" Y="775" WIDTH="70" HEIGHT="1711" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="子ヲ罵リ罸ク事ゾ有ケル。而ル間道乘夢ニ。法性寺ヲ出デヽ比叡ノ由ニ行クニ。西" />
+    <LINE TYPE="本文" X="3497" Y="777" WIDTH="70" HEIGHT="1701" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="坂ノ柿ノ木ノ木ニ至テ遙カニ由ノ上ヲ見上グレバ。坂本ヨリ始メテ大嶽ニ至ルモ" />
+    <LINE TYPE="本文" X="3428" Y="780" WIDTH="70" HEIGHT="1703" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="デ多ノ堂舍樓閣ヲ造リ重子タリ。瓦ヲ以テ書キ金銀ヲ以テ莊レリ。其ノ中ニ多ノ經" />
+    <LINE TYPE="本文" X="3358" Y="778" WIDTH="71" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="零ヲ安置シ奉レリ。黄ナル紙朱ノ軸紺ノ紙玉ノ軸也。皆金銀ヲ以テ書タリ。道乘此" />
+    <LINE TYPE="本文" X="3287" Y="783" WIDTH="71" HEIGHT="1701" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="レヲ見テ。例ニ非ズ此ハ何ナル事ゾト思テ。年老タル僧ノ有ルニ向テ問テ云ク。此" />
+    <LINE TYPE="本文" X="3218" Y="784" WIDTH="69" HEIGHT="1692" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ノ纒極テ多クシテ計ヘ不可盡ズ。此レ誰人ノ置ケルゾト。老僧答テ云ク。此レハ" />
+    <LINE TYPE="本文" X="3143" Y="775" WIDTH="73" HEIGHT="1708" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="汝ガ年來竈誦セル所ノ法花大乘也。大嶽ヨリ始テ水飮ニ至ルマデ結置ケル經ハ。汝" />
+    <LINE TYPE="本文" X="3077" Y="777" WIDTH="71" HEIGHT="1697" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="デ画界ニ住セシ時語(誦セル所ノ細也。水飮ヨリ始テ柿ノ木マデ積置ケル經ハ。" />
+    <LINE TYPE="本文" X="3004" Y="773" WIDTH="74" HEIGHT="1709" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="法性寺ニ住シテ讀誦セル所ノ經也。此ノ善根ニ依テ汝デ淨土ニ可生シト。道乘此" />
+    <LINE TYPE="本文" X="2941" Y="780" WIDTH="67" HEIGHT="1702" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="レヲ聞テ奇異也ト思フ間ニ。俄ニ火出來テ一部ノ經燒ス。道乘此レヲ見チ老僧ニ問" />
+    <LINE TYPE="本文" X="2869" Y="777" WIDTH="71" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ云ク。何ニ依テ此ノ經ハ燒ケ給ヒヌルゾト。老僧答テ云ク。此レハ汝ガ瞋恚ヲ發" />
+    <LINE TYPE="本文" X="2798" Y="778" WIDTH="71" HEIGHT="1703" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="シテ童子ヲ勘當セシ時ニ。說誦セシ經ヲ瞋恚ノ火ノ燒ツル也。然レバ汝ヂ瞋恚ヲ斷" />
+    <LINE TYPE="本文" X="2730" Y="776" WIDTH="72" HEIGHT="1694" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ナバ。善根彌ヨ增テ必ズ極樂ニ參ナムト云フト見テ夢覺ス。其ノ後悔ヒ悲テ。佛ニ" />
+    <LINE TYPE="本文" X="2660" Y="770" WIDTH="69" HEIGHT="1701" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="向ヒ奉テ永ク嗔恚ヲ斷テ。心ヲ勵シテ法花經ヲ讀誦シテ。更ニ餘ノ心无シ。然レバ" />
+  <SHAPE><POLYGON POINTS="2654,771,2654,2487,3774,2487,3774,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2110" Y="777" WIDTH="60" HEIGHT="1700" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="瞋恚ハ旡」眼キ罪障也。善根ヲ修セム時專ニ瞋恚ヲ不發ズトナム。語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="2058" Y="784" WIDTH="39" HEIGHT="60" CONF="0.718" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ヤ。" />
+  <LINE TYPE="本文" X="1975" Y="823" WIDTH="53" HEIGHT="589" CONF="0.864" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="理滿持經者顯經驗語第九。" />
+    <LINE TYPE="本文" X="1896" Y="776" WIDTH="65" HEIGHT="1707" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。理滿ト云フ法花ノ持者有ケリ。河内ノ國ノ人也。吉野ノ由ノ口藏ノ弟子也。道" />
+    <LINE TYPE="本文" X="1827" Y="779" WIDTH="64" HEIGHT="1705" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="心ヲ發シクル始メ。彼ノ日藏ニ随テ供給シテ。彼ノ人ノ心ニ不 遠ズ。而ルニ理滿聖" />
+    <LINE TYPE="本文" X="1757" Y="778" WIDTH="67" HEIGHT="1702" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="人思ハク。我レ世ヲ厭テ佛道ヲ修行スト云ヘドモ。凡夫ノ身ニシテ未ダ煩惱ヲ不" />
+    <LINE TYPE="本文" X="1691" Y="766" WIDTH="62" HEIGHT="1715" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="斷ズ。若シ愛欲ノ心ノ發ラバ。其レヲ止メムガ爲ニ不發ノ藥ヲ服セムト願ヒクレ" />
+    <LINE TYPE="本文" X="1616" Y="782" WIDTH="65" HEIGHT="1703" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="バ。師其ノ藥ヲ求メテ令服メテケリ。然レバ藥ノ驗有テ彌ヨ女人ノ氣分ヲ未ク思" />
+    <LINE TYPE="本文" X="1548" Y="785" WIDTH="63" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヒ斷ツ。日夜ニ法花經ヲ讀誦シテ。棲テ不定ズシテ所〻ニ流浪シテ佛道ヲ修行ス" />
+    <LINE TYPE="本文" X="1479" Y="783" WIDTH="61" HEIGHT="1706" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ル程ニ。渡リニ船ヲ渡ス事コソ旡限キ功德ナレト思ヒ得テ。大江ニ行居テ船ヲ儲" />
+    <LINE TYPE="本文" X="1411" Y="782" WIDTH="61" HEIGHT="1697" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ。渡子トシテ諸ノ徃還ノ人ヲ渡ス能ヲシタリ。亦或ル時ニハ京ニ有テ悲田ニ行テ" />
+    <LINE TYPE="本文" X="1341" Y="779" WIDTH="58" HEIGHT="1703" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="万ノ病ニ煩ヒ惱ム人ヲ哀テ。願フ物ヲ求メ尋子テ與フ。如此クシテ所〻ニ行クト" />
+    <LINE TYPE="本文" X="1268" Y="778" WIDTH="63" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="云ヘドモ法花經ヲ讀誦スル事更ニ不怠ズ。而ル間ニ京ニソ小屋ニ籠居テ。二年許" />
+    <LINE TYPE="本文" X="1196" Y="787" WIDTH="63" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ヲ經テ法花經ヲ讀誦ス。此レ何事ニ依テト云フ事ヲ不知ズ。而ルニ其ノ家ノ主聖" />
+    <LINE TYPE="本文" X="1128" Y="778" WIDTH="61" HEIGHT="1708" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="人ノ所行ヲ見ムト思テ。密ニ物ノ迫ヨリ臨クニ。聖人經机ヲ前ニ置テ法花經ヲ讀誦" />
+    <LINE TYPE="本文" X="1058" Y="785" WIDTH="62" HEIGHT="1700" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ス。見レバ一卷ヲ讀畢テ机ノ上ニ置ク。次ノ卷ヲ取テ讀ム時ニ前ニ讀畢タル經一尺" />
+    <SHAPE><POLYGON POINTS="1054,766,1054,2490,2170,2490,2170,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.617">
+    <LINE TYPE="本文" X="967" Y="916" WIDTH="47" HEIGHT="1245" CONF="0.390" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十三理滿持經者顯經驗語第九六百" />
+    <LINE TYPE="本文" X="970" Y="2109" WIDTH="33" HEIGHT="176" CONF="0.355" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="六百九十九" />
+  <SHAPE><POLYGON POINTS="968,918,968,2281,1013,2281,1013,918" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="967" Y="916" WIDTH="47" HEIGHT="1245" CONF="0.261" />
+  <BLOCK TYPE="ノンブル" X="3812" Y="2109" WIDTH="37" HEIGHT="177" CONF="0.478" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,80 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s540.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="タイトル本文" X="3159" Y="745" WIDTH="55" HEIGHT="1346" CONF="0.812" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="出雲寺別當淨覺食父成鯰肉得現報忽死語 第卅四" />
+  <SHAPE><POLYGON POINTS="3159,745,3159,2091,3214,2091,3214,745" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.801">
+    <LINE TYPE="割注" X="3062" Y="386" WIDTH="33" HEIGHT="139" CONF="0.856" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="造立諸本建" />
+    <LINE TYPE="割注" X="3037" Y="386" WIDTH="30" HEIGHT="111" CONF="0.771" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="立ニ作ル" />
+  <SHAPE><POLYGON POINTS="3038,385,3038,531,3096,531,3096,385" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.815">
+    <LINE TYPE="割注" X="2318" Y="380" WIDTH="33" HEIGHT="135" CONF="0.834" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="雨水ノ下一" />
+    <LINE TYPE="割注" X="2291" Y="381" WIDTH="29" HEIGHT="138" CONF="0.764" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="本タマリ" />
+  <LINE TYPE="割注" X="2265" Y="381" WIDTH="30" HEIGHT="140" CONF="0.789" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="(溜)トアリ" />
+    <SHAPE><POLYGON POINTS="2264,381,2264,522,2352,522,2352,381" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.764">
+    <LINE TYPE="割注" X="2161" Y="383" WIDTH="33" HEIGHT="133" CONF="0.839" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="就テノ下一" />
+    <LINE TYPE="割注" X="2129" Y="384" WIDTH="32" HEIGHT="131" CONF="0.720" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="本エ(柄)ト" />
+    <LINE TYPE="割注" X="2084" Y="384" WIDTH="29" HEIGHT="136" CONF="0.747" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="頭一本鯰ニ" />
+    <LINE TYPE="割注" X="2054" Y="384" WIDTH="37" HEIGHT="145" CONF="0.431" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="作ル ニ" />
+  <SHAPE><POLYGON POINTS="2054,383,2054,528,2195,528,2195,383" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.926">
+    <LINE TYPE="本文" X="3049" Y="588" WIDTH="47" HEIGHT="1744" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔上津出雲寺ト云フ寺有リ造立ヨリ後年シ久ク成テ堂倒レ傾テ殊ニ修理ヲ加フル人无シ此ノ寺ハ傳敎大師震旦" />
+    <LINE TYPE="本文" X="2975" Y="593" WIDTH="50" HEIGHT="1739" CONF="0.822" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="シ達磨宗ヲ立テム所ヲ撰ビ遣シケ此ノ寺ノ所ヲバ繪ニ書テゾ遣シケ高尾比良上津出雲寺ノ地此ノ三ノ中ニ何レカ可" />
+  <LINE TYPE="本文" X="2902" Y="595" WIDTH="48" HEIGHT="1738" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="吉キト有ケル此ノ寺ノ地ハ殊ニ勝レテ微妙ヲシ住僧ナム濫行ナル 其レニ依テ止レル所也止事无キ所ニテ有サル何成" />
+    <LINE TYPE="本文" X="2823" Y="596" WIDTH="50" HEIGHT="1740" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ケ此ク破壞シタ也而ルニ此ノ寺ノ別當ハ妻子ヲ相ヒ具セル僧ノ成リ來レバ近ク別當有ケリ名ヲバ淨覺ト云フ此レ前" />
+    <LINE TYPE="本文" X="2750" Y="597" WIDTH="46" HEIGHT="1733" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ノ別當ノ子也而ル間淨覺ガ夢ニ死タル父ノ別當極テ老耄シテ杖ヲ突テ來テ云ク我レハ佛ノ物ヲ誤用ノ罪ニ依テ鯰ノ" />
+    <LINE TYPE="本文" X="2675" Y="590" WIDTH="48" HEIGHT="1745" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="身ヲ受テ大キサ三尺許シ此ノ寺ノ瓦ノ下ニ可行キ方モ无ク水モ少ク狹ク暗キ所ニ有テ苦ク侘シキ 事无限" />
+    <LINE TYPE="本文" X="2599" Y="595" WIDTH="48" HEIGHT="1738" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="シ而ルニ明後日ノ未時ニ大風吹テ此ノ寺倒レサム而ルニ寺倒シナ我レ地ニ落テ這行カ童部見テ打然シテ汝デ" />
+    <LINE TYPE="本文" X="2524" Y="589" WIDTH="46" HEIGHT="1742" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="童部ニ不令打スシ桂河ニ持行テ可放シ然ラバ水ニ入テ廣キ目ヲ見樂可有キト告グト告グト見テ夢覺ヌ其ノ" />
+    <LINE TYPE="本文" X="2452" Y="590" WIDTH="44" HEIGHT="1743" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="後淨覺妻ニ此ノ夢ヲ語レバ妻何ナル夢ニカ有ラ 云テ止ヌ其ノ日ニ成テ午時許ニ俄ニ搔陰リテ大キ折" />
+    <LINE TYPE="本文" X="2382" Y="591" WIDTH="46" HEIGHT="1736" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="リ屋ヲ壞ル諸ノ人風ヲ追ヒ家ヲ疏フ然ドモ風彌ニ吹キ增テ村里ノ人ノ家皆吹キ倒シ野山ノ木草悉ク倒レ折レヌ而ルニ" />
+    <LINE TYPE="本文" X="2303" Y="590" WIDTH="48" HEIGHT="1746" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="未時許ニ成テ此ノ寺吹キ被倒ヌ柱折レ棟崩レテ倒レ 裏板ノ中ニ年來雨水ノ" />
+    <LINE TYPE="本文" X="2229" Y="592" WIDTH="47" HEIGHT="1744" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="カ其ノ邊ノ者共桶ヲ提テ掻入レ騷グニ其ノ中ニ三尺許ノ鯰這出タリ夢ニ違フ事无シ而ルニ淨覺慳貪邪見深キガ故" />
+    <LINE TYPE="本文" X="2151" Y="595" WIDTH="46" HEIGHT="1740" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ニ夢ノ吿ヲ思ヒモ不敢ズ忽ニ魚ノ大キニ樂氣ナル就テ 長キ金杖ヲ以テ魚ノ頭ニ突立テ太郞子ノ童ヲ呼テ此レ取" />
+    <LINE TYPE="本文" X="2075" Y="599" WIDTH="47" HEIGHT="1729" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="レト云ヘバ魚大不被取ネバ草苅ル鎌ト云フ物ヲ以テ顆ヲ搔切テ葛ニ貫テ家ニ持行テ他ノ魚共ナド始テ桶ニ入ル" />
+    <SHAPE><POLYGON POINTS="2073,585,2073,2340,3097,2340,3097,585" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.896">
+    <LINE TYPE="割注" X="1716" Y="376" WIDTH="29" HEIGHT="137" CONF="0.828" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="吐迷一本吐" />
+  <LINE TYPE="割注" X="1686" Y="375" WIDTH="30" HEIGHT="136" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="逆シニ作ル" />
+    <SHAPE><POLYGON POINTS="1686,375,1686,512,1745,512,1745,375" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.924">
+    <LINE TYPE="本文" X="1926" Y="584" WIDTH="46" HEIGHT="1736" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="女共ニ令戴テ家ニ行タレ妻此ノ鯰ヲ見テ云ク此ノ鯰ハ夢ニ見 ケ鯰ニ有メレ何ニ氣ツト淨童部ノ爲ニ" />
+    <LINE TYPE="本文" X="1854" Y="583" WIDTH="48" HEIGHT="1739" CONF="0.842" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="被ムモ同事也敢ナム故別當ト思サル人子共ノ童部ト吉ク食ク食タラム故別當ハ喜ト思サル云テツブ〳〵ト切テ" />
+    <LINE TYPE="本文" X="1776" Y="582" WIDTH="48" HEIGHT="1739" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="鍋ニ入レテ煮テ吉ク食ヒツ其ノ後淨覺ガ云ク怪ク何ナル有ラム他ノ鯰ノ鯰ノ殊ニ味ノ甘キハ故別當ノ肉村サレ" />
+    <LINE TYPE="本文" X="1695" Y="582" WIDTH="54" HEIGHT="1742" CONF="0.805" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="吉此ノ汁飮レ妻ニ云テ愛シ食ル大 骨淨覺ガ喉ニ立テヱツ〳〵ト吐迷ケル程ニ骨不出ザリケ遂ニ死ニ死ニ死ニケ" />
+  <LINE TYPE="本文" X="1624" Y="583" WIDTH="47" HEIGHT="1744" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="然レバ妻心踈 此ノ鯰ヲ不 此レ他ニ非テ夢ノ告ヲ不信ズシ日ノ内ニ現報ヲ感ゼル也思フニ何ナル惡趣ニ墮" />
+    <LINE TYPE="本文" X="1548" Y="586" WIDTH="49" HEIGHT="1053" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ量无キ苦ヲ受クラ此レヲ聞ク人皆淨覺ヲ語リ語ヲ語リ傳ヘタトヤ" />
+    <LINE TYPE="本文" X="1481" Y="623" WIDTH="42" HEIGHT="1289" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="宇治拾遺物語卷十三出雲寺別當の鯰に成りたるを知りながら殺して食ふ事" />
+    <LINE TYPE="本文" X="1403" Y="621" WIDTH="45" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="今はむかし、王城の北、上つ出雲寺といふ寺たててより後、年久しくなりて、御堂も傾きて、はか〴〵し" />
+    <LINE TYPE="本文" X="1326" Y="623" WIDTH="44" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="う修理する人もなし。この近う別當侍りき。その名をば上覺となんいひける。これぞ前の別當の子に侍" />
+    <LINE TYPE="本文" X="1244" Y="624" WIDTH="45" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="りける。あひつぎつゝ、妻子もたる法師ぞ知り侍りける。いよ〳〵寺は毀れて荒れ侍りける。さるは傳敎" />
+    <LINE TYPE="本文" X="1167" Y="627" WIDTH="46" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="大師の唐土にて、天台宗たてん所をえらび給ひけるに、この寺の所をば繪に書きて遣はしける。高雄、比" />
+    <LINE TYPE="本文" X="1091" Y="626" WIDTH="44" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="叡山、かむつ寺と三つの中に、いづれかよかるべきとあれば、この寺の地は、殊にすぐれてめでたけれ" />
+    <LINE TYPE="本文" X="1018" Y="626" WIDTH="41" HEIGHT="1704" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ど、僧なんらうがはしかるべきとありければ、それによりてとゞめたる所なり。いとやんごとなき所な" />
+    <LINE TYPE="本文" X="946" Y="627" WIDTH="43" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="れど、如何なるにか、さなりはててわろく侍るなり。それに上覺が夢に見るやう、我が父の前の別當いみ" />
+    <LINE TYPE="本文" X="867" Y="626" WIDTH="45" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="じう老いて、杖つきて出て來ていふやう、明後日未の時に大風吹きて、この寺倒れなんとす。しかるに我" />
+    <LINE TYPE="本文" X="787" Y="632" WIDTH="45" HEIGHT="1698" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="この寺の瓦の下に、三尺ばかりの鯰にてなん、行方なく水もすくなく、狹く暗き所にありて、あさましう" />
+    <SHAPE><POLYGON POINTS="776,585,776,2335,1970,2335,1970,585" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="724" Y="677" WIDTH="33" HEIGHT="254" CONF="0.864" />
+  <BLOCK TYPE="柱" X="3278" Y="678" WIDTH="39" HEIGHT="1358" CONF="0.283" />
+  <BLOCK TYPE="ノンブル" X="721" Y="1936" WIDTH="31" HEIGHT="103" CONF="0.789" />
+  <BLOCK TYPE="ノンブル" X="3279" Y="1932" WIDTH="36" HEIGHT="104" CONF="0.741" />
+  <BLOCK TYPE="ルビ" X="826" Y="1774" WIDTH="23" HEIGHT="46" CONF="0.514" />
+  <BLOCK TYPE="ルビ" X="2117" Y="1452" WIDTH="20" HEIGHT="53" CONF="0.437" />
+  <BLOCK TYPE="ルビ" X="1894" Y="1844" WIDTH="25" HEIGHT="385" CONF="0.424" />
+  <BLOCK TYPE="ルビ" X="2193" Y="856" WIDTH="20" HEIGHT="73" CONF="0.373" />
+  <BLOCK TYPE="ルビ" X="1739" Y="1752" WIDTH="21" HEIGHT="94" CONF="0.337" />
+  <BLOCK TYPE="ルビ" X="2425" Y="1053" WIDTH="18" HEIGHT="390" CONF="0.337" />
+  <BLOCK TYPE="ルビ" X="2949" Y="2272" WIDTH="20" HEIGHT="48" CONF="0.292" />
+  <BLOCK TYPE="ルビ" X="3017" Y="1009" WIDTH="18" HEIGHT="66" CONF="0.278" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s204.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.725">
+    <LINE TYPE="タイトル本文" X="2750" Y="468" WIDTH="40" HEIGHT="142" CONF="0.564" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ト、當衍" />
+  <SHAPE><POLYGON POINTS="2750,468,2750,609,2790,609,2790,468" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="本文" X="3676" Y="936" WIDTH="41" HEIGHT="1359" CONF="0.780" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語營六童兒聞壽命法延命語第四十八三百四十二" />
+  <SHAPE><POLYGON POINTS="3675,936,3675,2295,3717,2295,3717,936" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3567" Y="793" WIDTH="57" HEIGHT="1710" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="此皮極テ恐レ有ニ依テ先可シ書寫ト云テ。經卷ヲ請取テ心ヲ至シテ自ラ此ヲ書寫" />
+    <LINE TYPE="本文" X="3497" Y="797" WIDTH="58" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ス。世間ノ營ミ甚ダ繁クシテ僅ニ一卷ヲ書寫シ得タリ。其時ニ前ニ見シ所ノ相師李" />
+    <LINE TYPE="本文" X="3427" Y="792" WIDTH="58" HEIGHT="1710" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="通ヲ見テ云ク。君何ナル功徳ノ有ゾ。忽ニ三十年ノ命ヲ延タリ。此甚希有也ト。李通" />
+    <LINE TYPE="本文" X="3356" Y="802" WIDTH="59" HEIGHT="1698" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ云ク。我通公ノ教ニ依テ自ラ藥師經一卷ヲ書寫セリ。其外菩根更ニ無ト。相師此" />
+    <LINE TYPE="本文" X="3289" Y="799" WIDTH="55" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ聞テ偏ニ經ノ威力也ト知テ去ス。此ヲ開テ心ヲ至セル人多カリケリトナム。語リ" />
+    <LINE TYPE="本文" X="3232" Y="792" WIDTH="43" HEIGHT="299" CONF="0.885" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3151" Y="841" WIDTH="53" HEIGHT="803" CONF="0.915" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="震旦童兒閑 壽命法延命語第四十八。" />
+    <LINE TYPE="本文" X="3074" Y="792" WIDTH="64" HEIGHT="1702" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔。雲旦ノ唐ノ玄宗ノ代ニ。開元ノ末ニ一人ノ相師有リ。人ノ命ノ長短ヲ知吏掌ヲ" />
+    <LINE TYPE="本文" X="3003" Y="792" WIDTH="63" HEIGHT="1709" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="指スガ如シ。而ル間相師資聖寺ト云寺ノ門ノ内ニ有テ聞ニ。門ノ外ニ人ノ智有リ。其" />
+    <LINE TYPE="本文" X="2936" Y="795" WIDTH="61" HEIGHT="1709" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="音只今日計ノ命有リ。即相師驚テ急ギ出テ見ニ。一人ノ童兒有。形貝端正也。相師此" />
+    <LINE TYPE="本文" X="2867" Y="800" WIDTH="60" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ見テ問テ云ク。汝ガ年幾ホドゾ。童兒答テ云。年十三也ト。相師哀ミノ心深シト云" />
+    <LINE TYPE="本文" X="2796" Y="801" WIDTH="59" HEIGHT="1694" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヘドモ。云支無シテ門ノ内ニ入ヌ。明ル日其邊ニシテ彼童兒ニ値ス。其年既ニ延テ" />
+    <LINE TYPE="本文" X="2724" Y="794" WIDTH="61" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="七十餘也。相師奇異也ト思テ童兒ニ問テ云ク。昨日汝ヲ見シニ命亦昨日計也「ト」而" />
+    <LINE TYPE="本文" X="2655" Y="792" WIDTH="60" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ルニ今日見ルニ命既ニ七十餘也。何ナル善根有テ命ヲ延タルゾト。童兒答テ云ク。" />
+    <LINE TYPE="本文" X="2585" Y="795" WIDTH="60" HEIGHT="1708" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="我今夜僧房ニ寄宿シタリ。而ルニ僧有テ壽命經ヲ轉讀スルヲ聞ツ。更ニ其外ノ豆無" />
+    <LINE TYPE="本文" X="2515" Y="798" WIDTH="58" HEIGHT="1698" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="シト。相師讃テ云ク。此佛法ノ不思議ノ力也。淺キ智ヲ以不可＿レ世ト云テ去ニケリ。" />
+    <SHAPE><POLYGON POINTS="2514,788,2514,2506,3631,2506,3631,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.778">
+    <LINE TYPE="本文" X="2074" Y="796" WIDTH="86" HEIGHT="1704" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="此ヲ以テ思フニ。實ニ心ニ非ズ經ヲ翻スルヲ開タル功徳ダニ如此シ。何况ヤ心ヲ" />
+    <LINE TYPE="本文" X="2014" Y="799" WIDTH="79" HEIGHT="1523" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="發シテ書寫シ受持セラレム人ノ功德可思遣トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="タイトル本文" X="1822" Y="795" WIDTH="69" HEIGHT="491" CONF="0.608" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="今昔物語集卷第七" />
+    <LINE TYPE="本文" X="1745" Y="841" WIDTH="64" HEIGHT="681" CONF="0.812" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="唐玄宗初供養大般若經語第一。" />
+    <LINE TYPE="本文" X="1648" Y="791" WIDTH="92" HEIGHT="1712" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="今昔、露良ノ坊玄宗ノ代ニ。玄奘三藏大般若經ヲ翻譯シ給フ。玉花寺ノ那維那ノ沙" />
+    <LINE TYPE="本文" X="1580" Y="790" WIDTH="91" HEIGHT="1708" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="門寂照慶賀等筆受タリ。既ニ際シ畢スルヲ皇帝開給テ歡喜シテ。齊會ヲ設テ供養シ" />
+    <LINE TYPE="本文" X="1502" Y="785" WIDTH="96" HEIGHT="1717" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="給ハムトス。前和三年冬十月晦日ヲ以テ。嘉壽殿ヲ庄嚴シテ。資種籍査種々ノ農具" />
+    <LINE TYPE="本文" X="1442" Y="790" WIDTH="88" HEIGHT="1709" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヲ備フ。皆極メテ妙ニシテ美ナル夏無限。此日大般若經ヲ請シ迎ヘテ。肅成殿ヨリ" />
+    <LINE TYPE="本文" X="1366" Y="786" WIDTH="93" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="赫ケ殿ニ行キ。大キニ齋會ヲ渡テ。謹ヲ講ジ讀テ供振シ給フ。其儀式嚴重ナル支無」" />
+    <LINE TYPE="本文" X="1301" Y="786" WIDTH="98" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="服。其時ニ大般若經光ヲ放テ速ク近ク照シ。天ヨリ妙ナル花下ヲ常ニ非ザル音氣有" />
+    <LINE TYPE="本文" X="1229" Y="783" WIDTH="91" HEIGHT="1711" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ。只帝ヨリ始大臣百官。皆此ヲ見テ歡喜シテ。各希有也ト思フ。其時ニ玄奘三藏我" />
+    <LINE TYPE="本文" X="1162" Y="783" WIDTH="92" HEIGHT="1707" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="門徒ノ人ニ諮テ宣ハク。遂ニ説ガ如シタ四方ニ大乘ヲ願ハム者有テ。國王大臣四鄰" />
+    <LINE TYPE="本文" X="1091" Y="787" WIDTH="90" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ノ徒衆此ノ經ヲ書寫シ而持シ讀誦シ流布セム者。皆天ニ生ズル支ヲ得テ完意勝脱" />
+    <LINE TYPE="本文" X="1025" Y="783" WIDTH="87" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="セムト。既ニ此文有。不可滅失ト。其後亦寂照白ヲ夢ニ。千佛空ニ在マシテ異口" />
+    <SHAPE><POLYGON POINTS="1015,775,1015,2503,2168,2503,2168,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.499">
+    <LINE TYPE="本文" X="934" Y="914" WIDTH="64" HEIGHT="986" CONF="0.425" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷七玄宗初世五大般菩經語第一" />
+    <LINE TYPE="本文" X="933" Y="2114" WIDTH="37" HEIGHT="170" CONF="0.443" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="三百四十三" />
+    <SHAPE><POLYGON POINTS="934,913,934,2262,998,2262,998,913" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="933" Y="2114" WIDTH="37" HEIGHT="170" CONF="0.480" />
+</PAGE>
+
+</OCRDATASET>

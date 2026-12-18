@@ -1,0 +1,33 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s445.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.889">
+    <LINE TYPE="タイトル本文" X="1892" Y="579" WIDTH="69" HEIGHT="788" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語集卷第十九" />
+  <SHAPE><POLYGON POINTS="1891,579,1891,1367,1960,1367,1960,579" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.917">
+    <LINE TYPE="タイトル本文" X="1698" Y="727" WIDTH="55" HEIGHT="772" CONF="0.935" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="頭少將良峯宗貞出家語 第一" />
+  <SHAPE><POLYGON POINTS="1698,727,1698,1499,1753,1499,1753,727" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="1570" Y="575" WIDTH="50" HEIGHT="1738" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="今昔深草ノ天皇ノ御代ニ藏人ノ頭ニテ右近ノ少將良峯ノ宗貞ト云フ人有ケリ大納言安世ト云ケル人ノ子也形チ美" />
+    <LINE TYPE="本文" X="1494" Y="574" WIDTH="54" HEIGHT="1738" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="麗ニ睦マシニ思食シ身ノ才人ニ勝タリ天皇殊ニ睦マジ哀レニ思食シタリ然レバ傍ノ人此レヲ憎ムデ不宜ズ思ケリ其" />
+    <LINE TYPE="本文" X="1419" Y="577" WIDTH="53" HEIGHT="1736" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ノ時ノ春宮ハ天皇ノ御子ニ御マシケ是ノ憎ム人々事ニ觸レテ此ノ頭ノ少將ヲ春宮ニ便无キ樣ニ常ニ申サレ天皇春宮" />
+    <LINE TYPE="本文" X="1345" Y="575" WIDTH="52" HEIGHT="1735" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ト祖子ノ御中ニテ在スト云ハド春宮此ノ頭ノ少將ヲ事ニ觸テ便无キ者ニ思食シ積 頭ノ少將其ノ御氣色ヲ心得" />
+    <LINE TYPE="本文" X="1267" Y="572" WIDTH="55" HEIGHT="1740" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ケシ天皇ノ此ク哀レニ睦マシ者ニ思シ食 モ不顧ス不顧 レ顧 シ日夜朝暮ニ宮仕ヘ怠ル事无クシ過ケル程ニ天皇身" />
+    <LINE TYPE="本文" X="1193" Y="580" WIDTH="52" HEIGHT="1731" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ニ病ヲ受テ月來惱ミ煩セ給ルニ頭ノ少將肝碎ケ心迷テ歎キ悲ムト云ヘド天皇遂ニ失サセ給ヒニ向ヘル心地" />
+    <LINE TYPE="本文" X="1116" Y="575" WIDTH="54" HEIGHT="1734" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="シケ身更ニ置キ所无ク思エテケル心ノ內ニ此ノ世不 幾ズ法師ニ成テ佛道ヲ修行セ 思フ心深ク付ニ此ノ" />
+  <LINE TYPE="本文" X="1038" Y="572" WIDTH="55" HEIGHT="1737" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="少將ハ宮原ノ娘也ケル人ヲ妻 シ極テ哀レニ難去ク思ヒ通シテ過ケル程ニ男子一人女子一人ヲ リ妻獨身ニ" />
+    <LINE TYPE="本文" X="963" Y="573" WIDTH="52" HEIGHT="1740" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="テ我ルヨ外ニ可憑キ人无シト思 シ少將極テ心苦シク哀レニ思フト云 出家ノ心不退シテ天皇ノ御葬送ノ夜ノ事" />
+    <LINE TYPE="本文" X="888" Y="569" WIDTH="53" HEIGHT="1741" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="畢テ後人ニ此クト告グル事无クシ失ニケ妻子眷屬泣キ迷テ聞キ及ブ所ノ山々寺々ヲ尋ネ求ムト云ノ所ヲ不" />
+    <LINE TYPE="本文" X="813" Y="573" WIDTH="54" HEIGHT="1732" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="知然テ少將ハ御葬送ノ曉ニ比叡ノ山ノ横川ニ只獨リ登テ慈覺大師ノ横河ノ北ナル谷ニ大ナル椙木ノ空ニ在ラシ" />
+    <SHAPE><POLYGON POINTS="766,569,766,2315,1620,2315,1620,569" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3235" Y="647" WIDTH="33" HEIGHT="255" CONF="0.885" />
+  <BLOCK TYPE="柱" X="755" Y="655" WIDTH="33" HEIGHT="259" CONF="0.756" />
+  <BLOCK TYPE="ノンブル" X="3250" Y="1923" WIDTH="29" HEIGHT="81" CONF="0.831" />
+  <BLOCK TYPE="ノンブル" X="760" Y="1936" WIDTH="29" HEIGHT="83" CONF="0.614" />
+  <BLOCK TYPE="ルビ" X="1083" Y="1427" WIDTH="25" HEIGHT="51" CONF="0.561" />
+  <BLOCK TYPE="ルビ" X="860" Y="2155" WIDTH="20" HEIGHT="61" CONF="0.328" />
+</PAGE>
+
+</OCRDATASET>

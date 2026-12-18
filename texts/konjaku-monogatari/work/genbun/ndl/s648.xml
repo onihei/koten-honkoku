@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s648.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.745">
+    <LINE TYPE="本文" X="3173" Y="461" WIDTH="42" HEIGHT="208" CONF="0.677" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="求、一本作見" />
+    <SHAPE><POLYGON POINTS="3173,461,3173,669,3215,669,3215,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.820">
+    <LINE TYPE="本文" X="3811" Y="925" WIDTH="49" HEIGHT="1407" CONF="0.762" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿七銅精成人形積融出語第六千二百二十六" />
+    <SHAPE><POLYGON POINTS="3810,924,3810,2333,3860,2333,3860,924" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="本文" X="3706" Y="795" WIDTH="63" HEIGHT="1553" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="リ。此レハ水ノ精ノ人ニ成テ有ケルトゾ人云ケルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3640" Y="836" WIDTH="60" HEIGHT="781" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="東三條銅精成人形被堀出語第六。" />
+    <LINE TYPE="本文" X="3562" Y="783" WIDTH="67" HEIGHT="1700" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔。東三條殿ニ。式部卿ノ宮ト申シタル人ノ住給ヒクル時ニ。南ノ山ニ長三尺許ナ" />
+    <LINE TYPE="本文" X="3493" Y="788" WIDTH="67" HEIGHT="1693" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ル五位ノ太リタルカ時〻行ケルヲ。御子見給テ恠ビ給ヒクルニ。五位ノ行ク事既ニ" />
+    <LINE TYPE="本文" X="3425" Y="785" WIDTH="63" HEIGHT="1704" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="度〻ニ成ニケレバ。止事无キ陰陽師ヲ召シテ其集ヲ被開ケレバ。陰陽師此レハ物" />
+    <LINE TYPE="本文" X="3352" Y="789" WIDTH="66" HEIGHT="1701" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ氣也。但シ人ノ爲ニ害ヲ可成キ者ニハ非ズト占ヒ申ケレバ。其ノ靈ハ何コニ有" />
+    <LINE TYPE="本文" X="3283" Y="786" WIDTH="67" HEIGHT="1695" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ゾ。亦何ノ精ノ者ニテ有ゾト被問クレバ。陰陽師此レハ銅ノ器ノ器ノ精也。宮ノ辰巳ノ" />
+    <LINE TYPE="本文" X="3210" Y="779" WIDTH="67" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="角ニ土ノ中ニ有ト占ヒ申シタリクレバ。陰陽師ノ申スニ隨テ。其ノ辰巳ノ方ノ地ヲ" />
+    <LINE TYPE="本文" X="3143" Y="781" WIDTH="67" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="破テ亦占ハセケルニ。占ニ當タル所ノ地ヲ二三尺許堀テ求ルニ无シ。陰陽師尚可」" />
+    <LINE TYPE="本文" X="3072" Y="780" WIDTH="66" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="堀キ也。更ニ此ハ不」離ツト占ヒ申クレバ。五六寸許堀ル程ニ。五斗納許ナル銅ノ提" />
+    <LINE TYPE="本文" X="3000" Y="784" WIDTH="69" HEIGHT="1695" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ堀出タリ。其後コリナム此ノ五位行ク事絶ニケリ。然レバ其銅ノ提ノ人ニ成行ク" />
+    <LINE TYPE="本文" X="2931" Y="783" WIDTH="64" HEIGHT="1693" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ルニコソハ有ラメ。糸惜キ事也。此レヲ思フニ物ノ糖ハ此ク人ニ成テ現ズル也クリ" />
+    <LINE TYPE="本文" X="2873" Y="778" WIDTH="52" HEIGHT="988" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="トナム。皆人知ニクリトナム語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2803" Y="783" WIDTH="54" HEIGHT="727" CONF="0.908" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="在原業平中將女被嗽鬼語第七。" />
+    <LINE TYPE="本文" X="2720" Y="774" WIDTH="70" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。右近ノ中將在原ノ業平ト云フ人有ケリ。輕キ世ノ好色ニテ。世ニ有ル女ノ形チ" />
+    <LINE TYPE="本文" X="2652" Y="765" WIDTH="68" HEIGHT="1718" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="美ト聞クラバ。宮仕人ヲモ人ノ娘ヲモ見殘ス无ク。員ヲ盡シテ見ムト思ケルニ。或" />
+    <SHAPE><POLYGON POINTS="2651,765,2651,2489,3771,2489,3771,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2159" Y="782" WIDTH="51" HEIGHT="1696" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ル人ノ娘ノ形テ有樣世ニ不知ズ微妙シト聞クルヲ。心ヲ盡シテ極ク假借シケレド" />
+    <LINE TYPE="本文" X="2091" Y="784" WIDTH="50" HEIGHT="1694" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="モ。止事旡カラム聟取ヲセムト云テ。祖共ノ微妙ク傅ケレバ。業平ノ中將力无クシ" />
+    <LINE TYPE="本文" X="2021" Y="780" WIDTH="51" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ有ケル程ニ。何ニシテカ搆ヘクム彼ノ女ヲ密ニ盜出シテクリ。其レニ忽ニ可キ將" />
+    <LINE TYPE="本文" X="1950" Y="777" WIDTH="51" HEIGHT="1711" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="隱キ所ノ旡カリケレバ。思ヒ繚テ北山科ノ邊ニ舊キ山庄ノ荒テ人モ不住ヌガ有" />
+    <LINE TYPE="本文" X="1881" Y="780" WIDTH="52" HEIGHT="1701" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ケルニ。其ノ家ノ內ニ大ナルアゼ含有ケリ。片戶ハ倒レテナム有クル。住ケル屋ハ" />
+    <LINE TYPE="本文" X="1809" Y="778" WIDTH="52" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="板敷ノ板モ无クテ。可立寄キ樣モ旡カリケレバ。此ノ倉ノ内ニ疊一枚ヲ具シテ。" />
+    <LINE TYPE="本文" X="1739" Y="779" WIDTH="52" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="此ノ女ヲ具シテ將行テ臥セタリケル程ニ。俄ニ雷電露靂シテ嗅クレバ。中將大刀ヲ" />
+    <LINE TYPE="本文" X="1670" Y="776" WIDTH="50" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="拔テ。女ヲバ後ノ方ニ押遣テ起居テ。ヒラメカシケル程ニ雷モ漸ク鳴止ニクレバ夜" />
+    <LINE TYPE="本文" X="1604" Y="786" WIDTH="50" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="モ喋ス。而ル間女音不 爲ザリケレバ。中將恠ムデ見返テ見ルニ。女ノ頭ノ頭ノ限ト着タ" />
+    <LINE TYPE="本文" X="1534" Y="785" WIDTH="51" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="リケル衣其ト許殘タリ。中將奇異ク怖シクテ着物ヲモ不取取敢ズ迯テ去ニタリ。其" />
+    <LINE TYPE="本文" X="1463" Y="789" WIDTH="50" HEIGHT="1699" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="レヨリ後ナム此ノ倉ハ人取リ爲ル倉トハ知ケル。然レバ雷電聲露ニハ非ズシテ倉" />
+    <LINE TYPE="本文" X="1390" Y="791" WIDTH="53" HEIGHT="1692" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ住ケル鬼ノシケルニヤ有クム。然レバ案內不知ザラム所ニハ努ミ不立寄マシ" />
+    <LINE TYPE="本文" X="1323" Y="789" WIDTH="51" HEIGHT="1298" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="キ也。况ヤ宿セム事ハ不可思懸ズトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1254" Y="825" WIDTH="50" HEIGHT="801" CONF="0.910" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="於内裏松原鬼成人形噺女語第八。" />
+    <LINE TYPE="本文" X="1184" Y="778" WIDTH="52" HEIGHT="1709" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔小松ノ天皇ノ御代ニ。武徳殿ノ松原ヲ若キ女三人打拜テ内樣ヘ行クリ。八月十" />
+    <LINE TYPE="本文" X="1116" Y="780" WIDTH="51" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="七日ノ夜ノ事ナレバ月ハ極テ明シ。而ル間松ノ木ノ本ニ男一人出來タリ。此ノ過ル" />
+  <SHAPE><POLYGON POINTS="1110,774,1110,2489,2210,2489,2210,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.669">
+    <LINE TYPE="本文" X="1020" Y="891" WIDTH="42" HEIGHT="1440" CONF="0.761" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷廿七於内裏松原鬼成人形敏女語第八千二百二十七" />
+  <SHAPE><POLYGON POINTS="1021,891,1021,2321,1062,2321,1062,891" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

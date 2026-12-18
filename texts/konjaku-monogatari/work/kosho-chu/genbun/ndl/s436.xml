@@ -1,0 +1,76 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s436.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.896">
+    <LINE TYPE="本文" X="3192" Y="607" WIDTH="47" HEIGHT="1694" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="中聞法。大德見之嘖言。我是哉。彼頭蒙血女遠引棄。大耻出罷。凡夫肉眼是油色。聖人明眼見視見視宍血。於" />
+    <LINE TYPE="本文" X="3115" Y="610" WIDTH="42" HEIGHT="523" CONF="0.928" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="日本國是化身聖也。隱身之聖矣。" />
+  <SHAPE><POLYGON POINTS="3116,606,3116,2301,3240,2301,3240,606" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.943">
+    <LINE TYPE="タイトル本文" X="2994" Y="717" WIDTH="54" HEIGHT="923" CONF="0.942" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="行基菩薩敎女人惡子給語 第卅七" />
+  <SHAPE><POLYGON POINTS="2994,718,2994,1641,3048,1641,3048,718" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.805">
+    <LINE TYPE="割注" X="2898" Y="354" WIDTH="33" HEIGHT="142" CONF="0.814" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="化一本敎化" />
+    <LINE TYPE="割注" X="2870" Y="357" WIDTH="28" HEIGHT="80" CONF="0.753" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ニ作ル" />
+  <SHAPE><POLYGON POINTS="2871,352,2871,501,2930,501,2930,352" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.821">
+    <LINE TYPE="割注" X="2671" Y="353" WIDTH="35" HEIGHT="139" CONF="0.838" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="富福ナ云ク" />
+    <LINE TYPE="割注" X="2623" Y="355" WIDTH="30" HEIGHT="138" CONF="0.798" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="ノ日ニ作ル" />
+  <SHAPE><POLYGON POINTS="2620,353,2620,496,2707,496,2707,353" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.695">
+    <LINE TYPE="本文" X="2522" Y="354" WIDTH="31" HEIGHT="150" CONF="0.308" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="細ハ衍字カ" />
+    <LINE TYPE="割注" X="2448" Y="354" WIDTH="33" HEIGHT="151" CONF="0.801" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="慷出一水慷" />
+    <LINE TYPE="割注" X="2421" Y="353" WIDTH="31" HEIGHT="107" CONF="0.822" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="哭ニ作ル" />
+    <SHAPE><POLYGON POINTS="2420,352,2420,510,2552,510,2552,352" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="2885" Y="562" WIDTH="48" HEIGHT="1741" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔行基菩薩ハ文殊ノ化身ニ在マス而ルニ難波ノ江ニ行テ堀ヲ令開船津ヲ造リ法ヲ說テ人ヲ化シ給フニ貴賤上下" />
+    <LINE TYPE="本文" X="2810" Y="568" WIDTH="47" HEIGHT="1737" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ道俗男女來集テ法ヲ聞ク其ノ中ニ河内ノ國若江ノ郡ノ川派ノ鄕ニ有ケル一ノ女人子ヲ抱テ法會ノ庭ニ來テ法ヲ聞" />
+    <LINE TYPE="本文" X="2738" Y="567" WIDTH="47" HEIGHT="1733" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ク其ノ子哭キ譴テ母ニ法ヲ不令聞ズ其ノ子年十餘歳ニ至ルマ足不立ズシ常ニ哭キ譴テ物ヲ歌フ事間无シ而ルニ" />
+    <LINE TYPE="本文" X="2663" Y="564" WIDTH="48" HEIGHT="1743" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="行基菩薩此ノ母ノ女ニ告テ宣ハク其ノ汝ガ子持出デテ速ニ淵ニ奔ヨ諸ノ人此レヲ聞ク當頭テ云ク慈悲廣大ノ聖人" />
+    <LINE TYPE="本文" X="2585" Y="563" WIDTH="49" HEIGHT="1743" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="トテ何ノ故ヲ以テ此ノ子ヲ弃テ宣ツ母慈ビノ心ニ不堪ズシテ不非ズシ尙抱キ持テ法ヲ聞ク明ル日亦此ノ女子" />
+    <LINE TYPE="本文" X="2510" Y="566" WIDTH="46" HEIGHT="1739" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ抱テ來テ法ヲ聞ク子細尙 尙 黑 聞ク者皆此ノ子ノ音ノ音ノ當キニ依テ法ヲ聞ク事不詳ズ而ル間行基菩薩ノ宣" />
+    <LINE TYPE="本文" X="2435" Y="567" WIDTH="47" HEIGHT="1737" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ハク彼ノ女尙其ノ子ヲ淵ニ投弁テ母此ノ事ヲ怪ムデ思ヒ忍ブ事不能スシ深キ淵ニ行テ子ヲ投入レツ其ノ子淵ニ入テ" />
+    <LINE TYPE="本文" X="2360" Y="561" WIDTH="48" HEIGHT="1743" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="卽チ浮出デテ足ヲ踏反リ手ヲ攅ミ目ヲ大キニ見暉シ慷出テ云ク妬哉我レ今三年徵 者ヲト母此レヲ聞テ怪ムデ" />
+  <LINE TYPE="本文" X="2285" Y="564" WIDTH="48" HEIGHT="1741" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="返來テ法ヲ聞ク菩薩女ニ問テ宣ハク何ニ子ヲバ投弃テツ否ヤト女具ニ子ノ水ヨリ浮出デテ云セツ事ヲ申ス菩薩ノ宣ハク" />
+    <LINE TYPE="本文" X="2209" Y="563" WIDTH="46" HEIGHT="1745" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="汝ヂ前世ニ彼ガ物ヲ負テ不償リキ然レバ今ノ子ト成テ徵リ食フ也此ノ子ハ昔ノ物ノ主也ト此レヲ聞ク人皆ナ此ノ菩" />
+    <LINE TYPE="本文" X="2137" Y="563" WIDTH="46" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="薩ノ世前ノ事ヲ知テ教ヘ給フ事ヲ貴ビ悲ムデ誠ニ此レ佛ノ化身ニ在シテ彌ヨ貴ビケ亦此レヲ思フニ尚人ノ物ヲ" />
+    <LINE TYPE="本文" X="2068" Y="564" WIDTH="38" HEIGHT="813" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="負テ可償キ也此ク世々ニ責ル也タトヤ" />
+    <SHAPE><POLYGON POINTS="2072,560,2072,2309,2932,2309,2932,560" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="1942" Y="618" WIDTH="33" HEIGHT="1011" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="○日本靈異記卷中行基大徳携子女人視過去怨令投淵示異表縁" />
+  <LINE TYPE="本文" X="1870" Y="614" WIDTH="42" HEIGHT="1696" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="行基大德。令堀開於難波之江而造船津。說法化人。道俗貴賤集會聞法。爾時河內國若江郡川派里。有一女" />
+    <LINE TYPE="本文" X="1794" Y="614" WIDTH="45" HEIGHT="1695" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="人。携子參往法會聞法。其子哭譴不令聞法。其兒年至于十餘歳。其脚不歩。哭譴飮乳嗽物無間。大徳告曰。" />
+    <LINE TYPE="本文" X="1717" Y="612" WIDTH="44" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="咄彼孃人。其汝之子持出捨淵。衆人聞之。當頭之日有慈聖人。以何因緣而有是告。孃依子慈不棄。猶抱持聞" />
+    <LINE TYPE="本文" X="1642" Y="610" WIDTH="45" HEIGHT="1701" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="說法。明日復來携子聞法。子猶晶哭。聽衆障囂不得聞法。大德嘖言。其子投淵。爾母怪之。不得思忍擲於深" />
+    <LINE TYPE="本文" X="1562" Y="609" WIDTH="46" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="淵。兒更浮出於水之上。踏足攅手。目大瞻暉而慷慨曰。惻哉。今三年徴食耶。母怪之更入會聞法。大德問言。" />
+    <LINE TYPE="本文" X="1485" Y="612" WIDTH="44" HEIGHT="1698" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="子擲捨耶。時母答具陳上事。大德告言。汝昔先世負彼之物不償納。故今成子形徵債而食。是昔物主。嗚呼耻" />
+    <LINE TYPE="本文" X="1411" Y="608" WIDTH="45" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="矣。不償他債寧應死耶。後世必有彼報而已。所以出曜經云。負他一錢鹽債。故墮牛負鹽所駈。以償主力者。" />
+    <LINE TYPE="本文" X="1342" Y="607" WIDTH="39" HEIGHT="205" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="其斯謂之矣。" />
+    <SHAPE><POLYGON POINTS="1342,608,1342,2313,1973,2313,1973,608" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="タイトル本文" X="1218" Y="720" WIDTH="52" HEIGHT="846" CONF="0.946" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="律師淸範知文殊化身語 第卅八" />
+  <SHAPE><POLYGON POINTS="1218,720,1218,1566,1270,1566,1270,720" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.918">
+    <LINE TYPE="本文" X="1108" Y="567" WIDTH="49" HEIGHT="1745" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="今昔律師淸範ト云フ學生有ケリ山階寺ノ僧也淸水ノ別當テ有ケル心ニ智リ深クシ人ヲ哀フ事佛ノ如シ其ノ中ニ說" />
+    <LINE TYPE="本文" X="1029" Y="567" WIDTH="53" HEIGHT="1741" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="經ナム並ビ无 然レバ諸ノ所ニ行テ法ヲ說テ人ニ令聞テ道心ヲ令發ム而ルニ其ノ時ニ入道寂照ト云フ人有リ俗ニ" />
+    <LINE TYPE="本文" X="952" Y="572" WIDTH="50" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ハ大江ノ定基ト云身ノ才止事无 公ケニ仕ケル程ニ道心ヲ發シテ出家セル也而ルニ此ノ入道寂照彼ノ淸範律" />
+    <LINE TYPE="本文" X="876" Y="566" WIDTH="50" HEIGHT="1744" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="師ト俗ノ時ヨリ得意 シ互ニ隔ツル心无 淸範律師ノ持ノ持 念珠ヲ入道寂照ニ與其ノ後淸範律師死ヲ" />
+  <LINE TYPE="本文" X="804" Y="566" WIDTH="48" HEIGHT="1743" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="四五年ヲ經ケル間ニ入道寂照ハ震旦ニ渡ケ彼ノ清範律師ノ與 念珠ヲ持テ寂照震旦ノ天皇ノ御許ニ參ル四" />
+    <SHAPE><POLYGON POINTS="784,565,784,2313,1157,2313,1157,565" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="743" Y="663" WIDTH="35" HEIGHT="255" CONF="0.878" />
+  <BLOCK TYPE="柱" X="3271" Y="654" WIDTH="32" HEIGHT="253" CONF="0.811" />
+  <BLOCK TYPE="ノンブル" X="741" Y="1937" WIDTH="31" HEIGHT="82" CONF="0.870" />
+  <BLOCK TYPE="ノンブル" X="3276" Y="1927" WIDTH="28" HEIGHT="80" CONF="0.836" />
+  <BLOCK TYPE="ルビ" X="2407" Y="863" WIDTH="19" HEIGHT="953" CONF="0.674" />
+  <BLOCK TYPE="ルビ" X="2556" Y="1006" WIDTH="16" HEIGHT="132" CONF="0.516" />
+  <BLOCK TYPE="ルビ" X="2779" Y="758" WIDTH="20" HEIGHT="34" CONF="0.317" />
+</PAGE>
+
+</OCRDATASET>

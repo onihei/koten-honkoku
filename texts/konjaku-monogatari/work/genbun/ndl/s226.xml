@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s226.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.908">
+    <LINE TYPE="割注" X="3468" Y="453" WIDTH="39" HEIGHT="201" CONF="0.898" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="從、或有誤脫" />
+  <SHAPE><POLYGON POINTS="3468,453,3468,654,3507,654,3507,453" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="本文" X="3768" Y="919" WIDTH="44" HEIGHT="1360" CONF="0.716" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷七僧知苑造石經藏納法門語第卅五三百八十六" />
+    <SHAPE><POLYGON POINTS="3768,919,3768,2278,3811,2278,3811,919" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.882">
+    <LINE TYPE="割注" X="3036" Y="457" WIDTH="39" HEIGHT="191" CONF="0.871" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="道、據下文補" />
+  <SHAPE><POLYGON POINTS="3036,457,3036,648,3075,648,3075,457" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3663" Y="792" WIDTH="53" HEIGHT="1689" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヌ。未ダ不。悟得ル者ハ重テ來テ義ヲ問フニ。道英間ニ隨テ要ヲ説テ教フ。然レバ" />
+    <LINE TYPE="本文" X="3591" Y="777" WIDTH="56" HEIGHT="1709" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="皆悟得テ喜ヌ。如此クノ年月ヲ經ルニ。道英多クノ人ト共ニ舟ニ乘リテ黄河ト云" />
+    <LINE TYPE="本文" X="3520" Y="786" WIDTH="57" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="フ川ヲ渡ル間川中ニノ俄ニ船沈テ人皆水ニ入テ死ヌ。陸ニ有道俗道英ガ沈ムヲ見" />
+    <LINE TYPE="本文" X="3451" Y="780" WIDTH="56" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。川ノ岸ニ臨テ騷ギ合ヘリ。此時冬ノ季也。河ノ水凍タリ。二ノ岸ハ從ナルガ如シ。" />
+    <LINE TYPE="本文" X="3381" Y="777" WIDTH="56" HEIGHT="1704" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="道莫水ノ中ヲ歩ミ行テ。岸ニ至テ凍ヲ穿テ陸ニ上ス。岸ニ有人共此ヲ見テ喜ビ驚テ" />
+    <LINE TYPE="本文" X="3309" Y="778" WIDTH="58" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="爭ヒテ衣ヲ脱テ道英ガ濕タル身ニ覆ハント爲ルニ。道英此ヲ不受ノ云ク。我身ノ" />
+    <LINE TYPE="本文" X="3238" Y="777" WIDTH="58" HEIGHT="1708" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="内極メテ熱シ。汝等衣ヲ覆フ支無レト云フ。漸ク歩テ皈ル。更ニ寒キ氣色無シ。身躰" />
+    <LINE TYPE="本文" X="3169" Y="784" WIDTH="57" HEIGHT="1697" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ見ルニ炙タル所ノ如シ。人皆此ヲ見テ奇異也ト思ヒ合ヘリ。道英或時ニ牛ヲ收テ" />
+    <LINE TYPE="本文" X="3097" Y="778" WIDTH="58" HEIGHT="1708" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="人ノ爲ニ車ニ駕テ令乘ム。亦自ラ釋ヲ食シ。或時ニハ俗ノ衣ヲ着ル。髮ノ長キ立二" />
+    <LINE TYPE="本文" X="3027" Y="779" WIDTH="58" HEIGHT="1707" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="三寸也。惣テ僧ノ形ニ不似。亦仁壽寺ニ行クニ。其寺ノ僧道無此道英ヲ見テ敬ヒ貴" />
+    <LINE TYPE="本文" X="2955" Y="783" WIDTH="58" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ビテ其寺ニ居タルニ。日暮ニ及テ道英食ヲ求ム。道徳ガ云ク。聖人ハ食ヲ要シ給フ" />
+    <LINE TYPE="本文" X="2883" Y="772" WIDTH="58" HEIGHT="1713" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="克無シト云ヘドエ。機嫌ノ爲ニ永ク給フカト。道英此ヲ開テ咲デ云ク。君ハ遂ニ心" />
+    <LINE TYPE="本文" X="2812" Y="774" WIDTH="60" HEIGHT="1710" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="馳リ驚テ。暫クモ休事無シテ。餓シテ自ラ苦シマントスト云フ。道徳此言ヲ聞テ歎" />
+    <LINE TYPE="本文" X="2749" Y="774" WIDTH="54" HEIGHT="1138" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="夏無限シテ。遂ニ死ニクリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2680" Y="820" WIDTH="54" HEIGHT="1018" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="震旦幽州僧知薨造石經藏納法門語第四十五。" />
+  <LINE TYPE="本文" X="2605" Y="772" WIDTH="61" HEIGHT="1713" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。震旦ノ幽州ト云フ所ニ知苑ト云僧有ケリ。心ニ悟リ有テ經教ヲ學ブ吏專ニ誓" />
+    <SHAPE><POLYGON POINTS="2602,771,2602,2488,3720,2488,3720,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.986">
+    <LINE TYPE="本文" X="2160" Y="786" WIDTH="65" HEIGHT="1700" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ヒ弘シ。其人階ノ大業ノ代ニ心發シテ石ノ經藏ヲ造ル。此偏ニ法ノ滅セム時。遙ニ法" />
+    <LINE TYPE="本文" X="2091" Y="784" WIDTH="66" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヲ世ニ傳ヘンガ爲也。幽州ノ北ノ山ニ巖ヲ穿テ石ノ室トス。四ノ壁ヲ磨テ其面ニ經" />
+    <LINE TYPE="本文" X="2021" Y="784" WIDTH="67" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ノ文ヲ寫ス。亦方ナル石ヲ磨テ。其面ニ更ニ經ノ文ヲ寫シテ諸ノ室ノ內ニ納ム。如シ" />
+    <LINE TYPE="本文" X="1948" Y="773" WIDTH="67" HEIGHT="1711" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="此室毎ニ滿テ。石ヲ以テ戸ヲ塞グ。猶シ鐵ヲ以テ塞ギタランコリモ固シ。其時ニ史" />
+    <LINE TYPE="本文" X="1875" Y="784" WIDTH="67" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ノ侍郞蕭增ト云フ人有。心ニ佛法ヲ厚ク信ズ。此ノ知苑ガ石ノ經藏ヲ造テ經敎ヲ納" />
+    <LINE TYPE="本文" X="1804" Y="768" WIDTH="67" HEIGHT="1717" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="メ世度ヲ貴テ□申シテ。絹千疋令。亦鐵ヲ施シテ此ヲ令助成「ム。亦蕭瑞" />
+    <LINE TYPE="本文" X="1737" Y="778" WIDTH="64" HEIGHT="1706" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="五百疋ヲ施ス。惣テ國王ヨリ始テ百姓等皆此支ヲ聞テ。爭テ各物ヲ施ス支雨ノ如" />
+    <LINE TYPE="本文" X="1666" Y="779" WIDTH="65" HEIGHT="1694" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="シ。然レバ知莞此等ヲ得集メテ。其吏ヲ心ノ如ク遂ナム其役ノ工既ニ多シ。其時ニ" />
+    <LINE TYPE="本文" X="1598" Y="771" WIDTH="63" HEIGHT="1705" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="道俗集リ來マ。其巖ノ前ニ木ヲ以テ佛ノ堂并食堂麻ヲ造ムト爲ルニ。其所ニ木瓦ノ" />
+    <LINE TYPE="本文" X="1528" Y="771" WIDTH="61" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="難シ得キ変ヲ思ヒ歎ク。輕物ヲ分テ交易スルニ其費多カリ。然レバ未ダ不」造ノ間" />
+    <LINE TYPE="本文" X="1458" Y="783" WIDTH="65" HEIGHT="1699" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ。一夜俄ニ雨降リ雷電シテ由ヲ振フ夏有リ。明朝ニ見レバ山ノ麓ニ大キナル松栢" />
+    <LINE TYPE="本文" X="1385" Y="773" WIDTH="65" HEIGHT="1707" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="千ノ株。水ノ爲ニ流レテ道ノ邊ニ積リ。山ノ東ニ材木少シテ松稻極テ稀也。道俗驚" />
+  <LINE TYPE="本文" X="1317" Y="774" WIDTH="62" HEIGHT="1700" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="キ騷テ何コリ來レリト云支ヲ不知シテ迹ヲ尋ルニ。遙ニ西ノ山ヨリ峯崩レ木倒テ" />
+    <LINE TYPE="本文" X="1245" Y="771" WIDTH="64" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="此所ニ送リ來レリ。遠キ近キ人皆此夏ヲ見閑ニ。喜ビ感ズル空無限。此偏ニ神ノ助" />
+    <LINE TYPE="本文" X="1175" Y="774" WIDTH="62" HEIGHT="1699" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ケト知ス。知菜工ク遣テ其木ヲ皆撰ビ取リテ。餘サルヲバ郡鄕ニ分テ與フ。然レバ" />
+    <LINE TYPE="本文" X="1102" Y="768" WIDTH="68" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="郡郷ノ人皆喜ビヲ成シテ。相共ニ此堂ヲ助ケ造ル間ニ。皆心ノ如ク造リ得ツ。知苑" />
+    <SHAPE><POLYGON POINTS="1101,768,1101,2487,2224,2487,2224,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.821">
+    <LINE TYPE="本文" X="1009" Y="910" WIDTH="52" HEIGHT="1354" CONF="0.823" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷七僧知苑造石經藏納法門語第册五三百八十七" />
+  <SHAPE><POLYGON POINTS="1009,910,1009,2264,1060,2264,1060,910" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

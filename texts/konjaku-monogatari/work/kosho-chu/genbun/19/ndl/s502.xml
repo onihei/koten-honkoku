@@ -1,0 +1,72 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s502.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.877">
+    <LINE TYPE="本文" X="3187" Y="564" WIDTH="54" HEIGHT="1743" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="佛ヲ申シテ死ニケ時ノ作法現ニ極樂ニ參ヌト見スケ一生ノ間腹立ツト云フ事无シ極テ貴カリ者也然レバ盜人ニ値ワ" />
+    <LINE TYPE="本文" X="3109" Y="569" WIDTH="56" HEIGHT="840" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="云ド佛ノ助ケ有レバ此ク自然ヲ有ケルトヤ" />
+  <SHAPE><POLYGON POINTS="3110,565,3110,2307,3243,2307,3243,565" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="タイトル本文" X="2994" Y="720" WIDTH="56" HEIGHT="853" CONF="0.934" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="比叡山大智房檜皮葺語 第卅七" />
+  <SHAPE><POLYGON POINTS="2994,720,2994,1573,3050,1573,3050,720" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="割注" X="2724" Y="366" WIDTH="41" HEIGHT="143" CONF="0.824" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="眠タリハ眠" />
+    <LINE TYPE="割注" X="2684" Y="365" WIDTH="41" HEIGHT="143" CONF="0.625" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="カカリノ語" />
+  <SHAPE><POLYGON POINTS="2684,365,2684,509,2765,509,2765,365" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="2883" Y="571" WIDTH="53" HEIGHT="1742" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="今昔比叡ノ山ノ東谷ノ東塔ニ大智房ト云フ所有リ其ノ房ノ上ノ檜皮損" />
+    <LINE TYPE="本文" X="2805" Y="574" WIDTH="58" HEIGHT="1730" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ呼上テ其ノ檜皮ヲ疏ハセケ檜皮葺四五人許屋ノ上ニ登テ檜皮ヲ葺ケル房主ノ内供ハ念誦ヲシ延ニ廻リ行テ此レヲ" />
+    <LINE TYPE="本文" X="2731" Y="567" WIDTH="53" HEIGHT="1740" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="見ケル程ニ眠タ 長押ニ枕ヲシ假染ニ寄臥タリ程ニ寢入ニケ然テ内供夢ニ房ノ上ニ金色ノ佛烏帽子ヲ爲給テ風ノ" />
+    <LINE TYPE="本文" X="2656" Y="569" WIDTH="55" HEIGHT="1742" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="吹ケバ紙捻ヲ以テ烏帽子ヲ頤ニ結付テ檜皮ヲ葺給フト見ル程ニ急ト驚ス怪キ夢サモ見ツルカ思テ庭ニ下テ房ノ上ヲ見" />
+    <LINE TYPE="本文" X="2580" Y="572" WIDTH="58" HEIGHT="1739" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="上 シ房ノ上ニ檜皮葺四五人有ル中ニ年七十餘許ノ翁ノ烏帽子ヲ折テ紙捻ヲ以テ頤ニ結付テ檜皮ヲ葺ク内供奇異" />
+    <LINE TYPE="本文" X="2505" Y="574" WIDTH="58" HEIGHT="1742" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ト思テ翁ヲ守レバ翁阿彌陀佛ヲ申ニ有ラム檜皮ヲ葺乍ラ口ヲ動カシ居タリ内供此ノ事ヲ問ハム思テ翁ヲ呼下セバ翁" />
+    <LINE TYPE="本文" X="2429" Y="573" WIDTH="63" HEIGHT="1736" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="下ニ下タル内供翁ノ口ヲ動カス念佛スル問ヘバ翁然也念佛ヲ申シ候ト答フ内供何ヨリ此ク念佛ハ申スゾ日ニ何ラ" />
+    <LINE TYPE="本文" X="2355" Y="572" WIDTH="56" HEIGHT="1736" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="許カ申ス亦異功德ヤ造ルト問ヘバ翁身貧ク候ヘバ指ル功德モ否造リ不 候ズ只年十五歲ヨリ檜皮ヲ葺ク事ヲ業トシ" />
+    <LINE TYPE="本文" X="2281" Y="573" WIDTH="53" HEIGHT="1738" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="世ノ中ヲ過候ツル程ニ年來ノ嫗ニ罷送レテ此ノ七年世ノ中ノ无端ヲ思ユ候ベ、魚食テモ口ヲ漱テ念佛ヲ申シ候フ魚ヲ" />
+    <LINE TYPE="本文" X="2204" Y="573" WIDTH="54" HEIGHT="1739" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="不食ヌ時サラ也日ニ何ラト定メ不便小便仕リ候フ程物食ツル間寢入ヲ 候ヲ 程ヲ除ケバ申シ付テ候フ事" />
+    <LINE TYPE="本文" X="2124" Y="573" WIDTH="59" HEIGHT="1738" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="サレ怠ル事不 候ト答 シ内供□夢ニ見ユツ也ケリ思テ翁ニ見ユツ努々念佛怠タル事无カレ此ノ定ニ念" />
+    <LINE TYPE="本文" X="2054" Y="574" WIDTH="57" HEIGHT="1729" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="佛ヲ申サバ疑ヒ无ク極樂ニ生シ 敎ケシ翁手ヲ摺テ內供ヲ禮テ亦房ノ上ニ登テ檜皮ヲ葺ケリ其ノ後内供ノ人ニ語ケル" />
+  <SHAPE><POLYGON POINTS="2054,566,2054,2316,2937,2316,2937,566" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.926">
+    <LINE TYPE="本文" X="1907" Y="582" WIDTH="51" HEIGHT="1739" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="彼ノ檜皮葺ノ翁ナム夢ニ然々見シ實ニ檜皮葺ハ指ル罪无キ者ニテ有ルニ念佛ヲ口ニ付テ陳无ク申サ 疑ヒ无ク極樂" />
+    <LINE TYPE="本文" X="1831" Y="586" WIDTH="56" HEIGHT="1736" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ニ往生セル者也トゾ云ケル此レヲ思フニ實ニ彼ノ翁正シク金色ノ佛ノ身ト見ハケ哀レニ貴キ事也然レバ諸ノ功德ヲ造" />
+  <LINE TYPE="本文" X="1759" Y="583" WIDTH="51" HEIGHT="1739" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ム誠ノ心ヲ至サム事難シ只不如ク偏ニ念佛ヲ唱ヘテ往生ヲ可願キ也彼ノ檜皮葺ノ翁ノ翁ノ最後ノ有樣ヲ尋ネ不聞" />
+    <LINE TYPE="本文" X="1685" Y="582" WIDTH="53" HEIGHT="1532" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ズト云ハド内供ノ夢ノ如クニ必ズ往生シトク思ユル此ノ事ハ彼ノ語ケル間繼テ此ク語リ傳タトヤ" />
+    <SHAPE><POLYGON POINTS="1684,582,1684,2323,1957,2323,1957,582" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="1567" Y="732" WIDTH="57" HEIGHT="909" CONF="0.944" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="比叡山大鐘爲風被吹仁語 第卅八" />
+  <SHAPE><POLYGON POINTS="1567,732,1567,1641,1624,1641,1624,732" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="本文" X="1456" Y="580" WIDTH="50" HEIGHT="1740" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="今昔比叡ノ山ノ東塔ニ大鐘有ケリ高サ八尺廻リ也而ル間永祚元年己丑八月ノ十三日大風吹テ所々ノ堂舍寶塔" />
+    <LINE TYPE="本文" X="1380" Y="581" WIDTH="50" HEIGHT="1736" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="門々戶々ヲ吹倒シ此ノ大鐘ヲ吹辷 南ノ谷ニ吹落シテ最初ノ房ノ棟板敷ヲ打切テ谷樣ニ辷テ次々ノ房共同ジク" />
+    <LINE TYPE="本文" X="1305" Y="581" WIDTH="51" HEIGHT="1739" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="打拔ツヽ七ツノ房ヲ打倒シテ南ノ谷底ニ落入 ヶ夜半許ノ事 此ノ房共ニ人皆寢入タル程也其レニ人一人不損" />
+    <LINE TYPE="本文" X="1230" Y="584" WIDTH="54" HEIGHT="1734" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ナリ其ノ比ノ希有ノ事ニヲ云ヒ唯ケル山ノ三寶ノ加護ニ非ズバ其ノ房々ノ人可生キニ非ズト云テゾ貴ビ禮ミケル語リ" />
+    <LINE TYPE="本文" X="1155" Y="580" WIDTH="47" HEIGHT="163" CONF="0.874" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="傳ヘタトヤ" />
+    <LINE TYPE="本文" X="1078" Y="621" WIDTH="46" HEIGHT="601" CONF="0.795" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="○日本紀略後篇九永祚元年八月ノ條" />
+    <LINE TYPE="本文" X="1004" Y="619" WIDTH="47" HEIGHT="1702" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="十三日辛酉。酉戌刻大風。宮城門舍多以顛倒。承明門東西廊。建禮門。弓場殿。左近陣。前軒廊。日華門御輿" />
+    <LINE TYPE="本文" X="926" Y="617" WIDTH="49" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="宿。朝集堂。應天門東西廊卅間。會昌門。同東西廊卅七間。儀鸞門。同東西廊卅間。豐樂殿東西廊十四間。美" />
+    <LINE TYPE="本文" X="851" Y="619" WIDTH="49" HEIGHT="1697" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="福朱雀皇嘉偉鑒達智門。眞言院。并諸司雜舍。左右京人家。顛倒破壞不可勝計。又鴨河堤所々流損。賀茂上" />
+    <LINE TYPE="本文" X="775" Y="618" WIDTH="48" HEIGHT="1698" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="下社御殿并雜舍。石淸水御殿東西廊顛倒。又祇園天神堂同以顛倒。一條北邊堂舍。東西山寺皆以顛倒。又" />
+    <SHAPE><POLYGON POINTS="730,582,730,2323,1508,2323,1508,582" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="710" Y="665" WIDTH="33" HEIGHT="256" CONF="0.819" />
+  <BLOCK TYPE="柱" X="3265" Y="647" WIDTH="31" HEIGHT="253" CONF="0.786" />
+  <BLOCK TYPE="ノンブル" X="3271" Y="1918" WIDTH="28" HEIGHT="82" CONF="0.750" />
+  <BLOCK TYPE="ノンブル" X="712" Y="1767" WIDTH="33" HEIGHT="255" CONF="0.532" />
+  <BLOCK TYPE="ルビ" X="2327" Y="1487" WIDTH="23" HEIGHT="68" CONF="0.669" />
+  <BLOCK TYPE="ルビ" X="2402" Y="1315" WIDTH="20" HEIGHT="180" CONF="0.539" />
+  <BLOCK TYPE="ルビ" X="2849" Y="882" WIDTH="22" HEIGHT="62" CONF="0.516" />
+  <BLOCK TYPE="ルビ" X="1421" Y="1062" WIDTH="21" HEIGHT="82" CONF="0.400" />
+  <BLOCK TYPE="ルビ" X="2635" Y="2238" WIDTH="19" HEIGHT="72" CONF="0.389" />
+  <BLOCK TYPE="ルビ" X="2481" Y="1825" WIDTH="22" HEIGHT="33" CONF="0.367" />
+  <BLOCK TYPE="ルビ" X="2934" Y="1548" WIDTH="17" HEIGHT="85" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="2483" Y="1828" WIDTH="26" HEIGHT="443" CONF="0.333" />
+  <BLOCK TYPE="ルビ" X="1380" Y="841" WIDTH="25" HEIGHT="309" CONF="0.274" />
+  <BLOCK TYPE="ルビ" X="2858" Y="2015" WIDTH="18" HEIGHT="39" CONF="0.265" />
+</PAGE>
+
+</OCRDATASET>

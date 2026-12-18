@@ -1,0 +1,34 @@
+[
+ {
+  "page": "s783L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "-",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s794L",
+  "j1": 356,
+  "j2": 357,
+  "ndl": "、",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s794L",
+  "j1": 358,
+  "j2": 359,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s802R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "今昔物語卷卅一竹取翁見付女兒養語第卅三千五百四十四100-",
+  "opus": "",
+  "rule": "opus:tochu"
+ }
+]

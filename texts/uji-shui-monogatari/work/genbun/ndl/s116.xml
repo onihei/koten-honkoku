@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s116.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.920">
+    <LINE TYPE="割注" X="2010" Y="306" WIDTH="27" HEIGHT="194" CONF="0.914" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="千貫がけー錢千" />
+    <LINE TYPE="割注" X="1979" Y="307" WIDTH="26" HEIGHT="165" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="貫かけたる馬" />
+  <SHAPE><POLYGON POINTS="1980,304,1980,500,2038,500,2038,304" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="2218" Y="545" WIDTH="49" HEIGHT="1609" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="籠る程に、其日は暮れにけり。道つらなる人の家に留りて、明けぬれば、烏と共に起き" />
+    <LINE TYPE="本文" X="2139" Y="547" WIDTH="50" HEIGHT="1606" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="て行く程に、日さしあがりて、辰の時ばかりに、えもいはずよき馬に乘りたる人、この" />
+    <LINE TYPE="本文" X="2061" Y="544" WIDTH="50" HEIGHT="1612" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="馬を愛しつ〻、道も行きやらずふるまはする程に、誠にえもいはぬ馬かな、これを" />
+    <LINE TYPE="本文" X="1982" Y="541" WIDTH="51" HEIGHT="1612" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ぞ千貫がけなどは云ふにやあらんと見る程に、唯死にに死ぬれば、" />
+    <LINE TYPE="本文" X="1904" Y="544" WIDTH="49" HEIGHT="1610" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="主我にもあらぬ氣色にて、手惑ひして、" />
+    <LINE TYPE="本文" X="1824" Y="547" WIDTH="50" HEIGHT="1608" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="いかゞせんずるといへども、かひなく死にはてぬれば、手を打ちあさましがり泣きぬば" />
+    <LINE TYPE="本文" X="1745" Y="544" WIDTH="51" HEIGHT="1610" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="かりに思ひたれど、すべき方なくて、あやしの馬のあるに乘りぬ。かくて此所にありと" />
+    <LINE TYPE="本文" X="1665" Y="544" WIDTH="51" HEIGHT="1612" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="もすべきやうもなし、我はいなん、これともかくもして引き隱せとて、下種男を一人留" />
+    <LINE TYPE="本文" X="1585" Y="544" WIDTH="51" HEIGHT="1609" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="めていぬれば、この男見て、この馬我馬にならんとて死ぬるにこそあめれ、藁一筋が" />
+    <LINE TYPE="本文" X="1507" Y="542" WIDTH="52" HEIGHT="1612" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="柑子三つになりぬ、柑子三つが布三反になりたり、この布の馬になるべきなめりと思" />
+    <LINE TYPE="本文" X="1428" Y="543" WIDTH="52" HEIGHT="1609" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ひて、歩み寄りて、この下種男にいふやう、こはいかなりつる馬ぞと問ひければ、陸奧" />
+    <LINE TYPE="本文" X="1360" Y="545" WIDTH="48" HEIGHT="1600" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="國よりえさせ給へる馬なり、萬の人のほしがりて、價も限らず買はんと申しつるをも、" />
+  <SHAPE><POLYGON POINTS="1368,538,1368,2160,2269,2160,2269,538" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.933">
+    <LINE TYPE="割注" X="788" Y="291" WIDTH="28" HEIGHT="196" CONF="0.921" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="長谷の御方―長" />
+    <LINE TYPE="割注" X="758" Y="291" WIDTH="28" HEIGHT="165" CONF="0.906" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="谷の戰音の方" />
+  <SHAPE><POLYGON POINTS="757,290,757,487,816,487,816,290" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.989">
+    <LINE TYPE="本文" X="1240" Y="539" WIDTH="49" HEIGHT="1597" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="惜みて放ち給はずして、今日かく死ぬれば、その價少分をも取らせ給はずなりぬ。おの" />
+  <LINE TYPE="本文" X="1167" Y="539" WIDTH="52" HEIGHT="1603" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="れも皮をだに剝がばやと思へど、旅にてはいかゞすべきと思ひて、守り立ちて侍るなり" />
+    <LINE TYPE="本文" X="1087" Y="535" WIDTH="54" HEIGHT="1609" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="といひければ、そのことなり、いみじき御馬かなと見侍りつるに、はかなくかく死ぬる" />
+    <LINE TYPE="本文" X="1008" Y="532" WIDTH="55" HEIGHT="1612" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="事、命ある者はあさましき事なり、誠に旅にては、皮剥ぎ給ひたりとも、え乾し給はま" />
+    <LINE TYPE="本文" X="930" Y="534" WIDTH="55" HEIGHT="1608" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="じ、おのれはこの邊に侍れば、皮剥ぎて使ひ侍らん、えさせておはしねと、この布一反" />
+    <LINE TYPE="本文" X="852" Y="531" WIDTH="55" HEIGHT="1609" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="取らせたれば、男思はずなる所得したりと思ひて、思ひ返すとや思ふらん、布を取るま" />
+    <LINE TYPE="本文" X="772" Y="531" WIDTH="54" HEIGHT="1609" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="まに、見だにも返らず走り去ぬ。男よくやりはてて後、手掻き洗ひて、長谷の御方に向" />
+    <LINE TYPE="本文" X="693" Y="528" WIDTH="53" HEIGHT="1612" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ひて、この馬を生けて賜はらんと念じ居たる程に、この馬目を見あくるま〻に、頭をも" />
+    <LINE TYPE="本文" X="612" Y="527" WIDTH="54" HEIGHT="1609" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="たげて起きんとしければ、やはら手をかけて起しぬ、嬉しき事かぎりなし。後れて來る" />
+    <LINE TYPE="本文" X="535" Y="526" WIDTH="53" HEIGHT="1609" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="人もぞある、又ありつる男もぞ來るなど危く覺えければ、やう〳〵かくれの方に引き人" />
+    <LINE TYPE="本文" X="456" Y="527" WIDTH="53" HEIGHT="1607" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="れて、時移るまでやすめて、もとのやうに心地もなりにければ、人の許に引きてゆきて、" />
+    <LINE TYPE="本文" X="376" Y="525" WIDTH="54" HEIGHT="1608" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="その布一反して、轡やあやしの鞍に代へて馬に乘りぬ。京ざまにのほる程に、宇治わた" />
+    <SHAPE><POLYGON POINTS="374,526,374,2145,1289,2145,1289,526" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="2329" Y="557" WIDTH="36" HEIGHT="219" CONF="0.907" />
+  <BLOCK TYPE="柱" X="291" Y="535" WIDTH="45" HEIGHT="1298" CONF="0.332" />
+  <BLOCK TYPE="ノンブル" X="2321" Y="1752" WIDTH="34" HEIGHT="98" CONF="0.863" />
+  <BLOCK TYPE="ノンブル" X="291" Y="1728" WIDTH="33" HEIGHT="104" CONF="0.790" />
+  <BLOCK TYPE="ルビ" X="428" Y="650" WIDTH="20" HEIGHT="492" CONF="0.807" />
+  <BLOCK TYPE="ルビ" X="2033" Y="587" WIDTH="18" HEIGHT="102" CONF="0.798" />
+  <BLOCK TYPE="ルビ" X="1704" Y="1865" WIDTH="17" HEIGHT="289" CONF="0.791" />
+  <BLOCK TYPE="ルビ" X="903" Y="1072" WIDTH="16" HEIGHT="77" CONF="0.783" />
+  <BLOCK TYPE="ルビ" X="2261" Y="1496" WIDTH="17" HEIGHT="60" CONF="0.767" />
+  <BLOCK TYPE="ルビ" X="1397" Y="544" WIDTH="24" HEIGHT="1010" CONF="0.761" />
+  <BLOCK TYPE="ルビ" X="1953" Y="832" WIDTH="16" HEIGHT="227" CONF="0.735" />
+  <BLOCK TYPE="ルビ" X="1783" Y="1909" WIDTH="16" HEIGHT="58" CONF="0.726" />
+  <BLOCK TYPE="ルビ" X="817" Y="1026" WIDTH="22" HEIGHT="882" CONF="0.723" />
+  <BLOCK TYPE="ルビ" X="1466" Y="2073" WIDTH="15" HEIGHT="54" CONF="0.671" />
+  <BLOCK TYPE="ルビ" X="1218" Y="786" WIDTH="16" HEIGHT="21" CONF="0.653" />
+  <BLOCK TYPE="ルビ" X="585" Y="1104" WIDTH="16" HEIGHT="24" CONF="0.622" />
+  <BLOCK TYPE="ルビ" X="1047" Y="1940" WIDTH="16" HEIGHT="21" CONF="0.600" />
+  <BLOCK TYPE="ルビ" X="814" Y="1853" WIDTH="15" HEIGHT="54" CONF="0.425" />
+</PAGE>
+
+</OCRDATASET>

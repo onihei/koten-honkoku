@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s675.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.733">
+    <LINE TYPE="本文" X="3154" Y="428" WIDTH="45" HEIGHT="248" CONF="0.724" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="京へ、一本无勁" />
+    <SHAPE><POLYGON POINTS="3154,428,3154,676,3198,676,3198,428" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.821">
+    <LINE TYPE="本文" X="3808" Y="891" WIDTH="41" HEIGHT="1383" CONF="0.602" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿七高陽川狐變女乘馬尻語第册一千二百八十" />
+    <SHAPE><POLYGON POINTS="3809,891,3809,2276,3848,2276,3848,891" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="3705" Y="754" WIDTH="49" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="デ不與ザラマシカバ男吉キ事无カラマシ。然レバ賢ク渡テクリトゾ思ケル。此レ" />
+    <LINE TYPE="本文" X="3635" Y="760" WIDTH="50" HEIGHT="1698" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ヲ思フニ此樣ノ者ハ。此ク者ノ恩ヲ知リ虚言ヲ不爲ス也タリ。然レバ自ラ便宜有" />
+    <LINE TYPE="本文" X="3566" Y="754" WIDTH="51" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ可ノ助カラム事有ラム時ハ。此樣ノ獸ラバ必ズ可」助キ也。但シ人ハ心有リテ因果" />
+    <LINE TYPE="本文" X="3494" Y="760" WIDTH="53" HEIGHT="1690" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ可知キ者ニテハ有レドモ。中〻獸ヨリハ者ノ恩ヲ不知ヌ不實ス心モ有ル也ト" />
+    <LINE TYPE="本文" X="3428" Y="759" WIDTH="45" HEIGHT="516" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="ナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3354" Y="796" WIDTH="50" HEIGHT="712" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="高陽川狐變女乘馬尻語第卅一。" />
+    <LINE TYPE="本文" X="3286" Y="751" WIDTH="50" HEIGHT="1709" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔。仁和寺ノ東ニ高陽川ト云フ川有リ。其ノ川ノ遇ニ夕暮方ニ成レバ。若キ女ノ童" />
+    <LINE TYPE="本文" X="3215" Y="761" WIDTH="53" HEIGHT="1694" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ見目穢氣无キ立リクルニ。馬ニ乘テ京ノ方ヘ過ル人有レバ。其ノ女ノ童其ノ馬ノ" />
+    <LINE TYPE="本文" X="3144" Y="755" WIDTH="53" HEIGHT="1705" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="尻ニ乘テ京へ罷ラムト云クレバ。馬ニ乘タル人乘レト云テ乘セタリケルニ。四五町" />
+    <LINE TYPE="本文" X="3075" Y="755" WIDTH="53" HEIGHT="1698" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="許馬ノ尻ニ乘テ行ケルガ。俄ニ馬ヨリ踊リ落テ迯テ行ケルヲ追クレバ。狐ニ成テヨ" />
+    <LINE TYPE="本文" X="3005" Y="760" WIDTH="51" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ウコウト鳴テ走リ去ニタリ。如此ク爲ル事既ニ度〻ニ成ヌト聞エケルニ。瀧口ノ本" />
+    <LINE TYPE="本文" X="2934" Y="757" WIDTH="54" HEIGHT="1705" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="所ニ瀧口共數居テ物語シケルニ。彼ノ高陽川ノ女ノ童ノ人ノ馬ノ尻ニ乘ル事ヲ云" />
+    <LINE TYPE="本文" X="2864" Y="754" WIDTH="50" HEIGHT="1708" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="出ダリケルニ。一人ノ若キ瀧口ノ心猛ク思量有ケルガ云ク。己ハシモ彼ノ女ノ童ヲ" />
+  <LINE TYPE="本文" X="2796" Y="760" WIDTH="54" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="バ必ズ搦便ナムカシ。人ノ弊テ迯スニコソ有レト。□ノ瀧口共ノ勇タル此レヲ聞テ。" />
+    <LINE TYPE="本文" X="2725" Y="754" WIDTH="53" HEIGHT="1710" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="更ニ否ヤ不シ搦ザラムト云ケレバ。此ノ搦メムト云フ瀧口。然ラバ明日ノ夜必ズ搦" />
+    <LINE TYPE="本文" X="2657" Y="756" WIDTH="50" HEIGHT="1704" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="テ將參ラムト云クレバ。異瀧口共ハ云立ニタル事ナレバ否不搦ジト固ク諍テ。明日" />
+    <SHAPE><POLYGON POINTS="2654,751,2654,2466,3758,2466,3758,751" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2148" Y="759" WIDTH="89" HEIGHT="1698" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ賣□具ズシテ只獅ヲ極テ賢キ馬ニ乘テ。高陽川ニ行テ川ヲ渡ルニ女ノ童不見" />
+    <LINE TYPE="本文" X="2078" Y="757" WIDTH="92" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヱズ。即チ打返テ京ノ方へ來ルニ女ノ童立リ。打通ルヲ見テ童其ノ劍馬ノ尻ニ乘" />
+    <LINE TYPE="本文" X="2015" Y="753" WIDTH="84" HEIGHT="1704" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="セ給ヘト打咲テ。不能ズ云フ樣愛敬付タリ。瀧口疾ク乘レ何チ行カムズルゾト間" />
+    <LINE TYPE="本文" X="1938" Y="751" WIDTH="93" HEIGHT="1699" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ヘバ。女ノ童京ヘ罷ルガ日ノ暮スレバ。御馬ノ尻ニ乘テ罹ラムト思フ也ト云ヘバ。" />
+    <LINE TYPE="本文" X="1872" Y="744" WIDTH="90" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="即チ乘セツ。乘スルマヽニ瀧口儲タリツル物ナレバ。指細ヲ以テ女ノ並ノ腰ヲ鞍ニ" />
+    <LINE TYPE="本文" X="1798" Y="742" WIDTH="92" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="納付ツ。女ノ童何ト此ハシ給フデト云クレバ。瀧口タザリ將行ヲ抱テ寢ムズレバ。逝" />
+    <LINE TYPE="本文" X="1732" Y="744" WIDTH="93" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="モゾ爲ト思ヘバ也ト云テ將行クニ。既ニ暗ク成ヌ。一條ヲ東接ニ行クレバ。西ノ大" />
+    <LINE TYPE="本文" X="1660" Y="739" WIDTH="93" HEIGHT="1702" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="當打過テ見レバ。東ヨリ多ノ火ヲ燃シテ列レテ。車共數選次ケテ前ヲ追ヒ喚テ來ク" />
+    <LINE TYPE="本文" X="1589" Y="743" WIDTH="97" HEIGHT="1700" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レバ。瀧口可レ然キ人ノ御スルナメリト思テ。打返テ西ノ大宮ヲ下リニ二條マデ行" />
+    <LINE TYPE="本文" X="1523" Y="724" WIDTH="86" HEIGHT="1713" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ。二條ヨリ東樣ニ行テ。東ノ大宮ヨリ土御門マデ行ニケリ。土御門ノ門ニテ待テ" />
+    <LINE TYPE="本文" X="1450" Y="740" WIDTH="91" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ト云置タリクレバ。從者共ヤ有ルト聞ケレバ。皆候アト云テ十人許出來ニクリ。其" />
+    <LINE TYPE="本文" X="1385" Y="745" WIDTH="87" HEIGHT="1696" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ時ニ女ノ童ヲ結付タル指摘ヲ解テ引落シテ。シヤ成ヲ捕ヘテ門ヨリ入テ。前ニ火" />
+    <LINE TYPE="本文" X="1314" Y="740" WIDTH="91" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ燃マセテ本所ニ狩行タンベ。池口背房並ヲ待クレバ。音ヲ猫デ何ニソト口ミニ云" />
+  <LINE TYPE="本文" X="1247" Y="743" WIDTH="85" HEIGHT="1690" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ヘバ。此ニ搦テ候フト答フ。女ノ輩ハ泣テ今ハ免シ給ヒテヨ。人〻ノ御マスニゴソ" />
+    <LINE TYPE="本文" X="1174" Y="728" WIDTH="91" HEIGHT="1699" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="有クレト降速クレドモ。不免ズシデ將行タレバ。瀧口共皆出デ立兼廻テ火ヲ明ク" />
+    <LINE TYPE="本文" X="1105" Y="727" WIDTH="92" HEIGHT="1693" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="然テ。此ノ中ニ放テト云ヘバ。此ノ瀧口ハ迯モコソ爲レ否不放シト云フテ。皆弓ニ" />
+    <SHAPE><POLYGON POINTS="1100,727,1100,2457,2238,2457,2238,727" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.675">
+    <LINE TYPE="本文" X="1015" Y="861" WIDTH="73" HEIGHT="1395" CONF="0.557" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷廿七 高陽川狐變女乘馬尻語第卅一千二百八十一" />
+    <SHAPE><POLYGON POINTS="1015,861,1015,2255,1088,2255,1088,861" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1015" Y="861" WIDTH="73" HEIGHT="1395" CONF="0.480" />
+  <BLOCK TYPE="ルビ" X="3120" Y="959" WIDTH="21" HEIGHT="67" CONF="0.423" />
+</PAGE>
+
+</OCRDATASET>

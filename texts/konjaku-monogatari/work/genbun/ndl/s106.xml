@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s106.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="3590" Y="453" WIDTH="43" HEIGHT="240" CONF="0.327" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="テ、此上或脱行" />
+    <LINE TYPE="本文" X="3487" Y="456" WIDTH="37" HEIGHT="184" CONF="0.551" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="ヲ、恐當作フ" />
+    <SHAPE><POLYGON POINTS="3489,444,3489,693,3635,693,3635,444" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.818">
+    <LINE TYPE="本文" X="3673" Y="910" WIDTH="50" HEIGHT="1325" CONF="0.801" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔物語卷三須達長者蘇曼女生十卵語百四十六" />
+    <SHAPE><POLYGON POINTS="3673,911,3673,2234,3723,2234,3723,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="3567" Y="772" WIDTH="64" HEIGHT="1707" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="正ナルヲ見テ。忽ニ愛ノ心ヲ發シテ婦ト爲ムト思テ。波斯匿王ノ許ニシテ申サク。藤" />
+    <LINE TYPE="本文" X="3495" Y="768" WIDTH="70" HEIGHT="1713" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="勞女ヲ給ハリテ我レ婦ト爲ムト思フト。波斯匿王ノ云ク。君自カラ可 語ル。我レ此" />
+    <LINE TYPE="本文" X="3429" Y="780" WIDTH="64" HEIGHT="1698" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ勸メムニ不能ト。王子王ノ言ヲ聞テ本國ニ還テ思ハク。我レ謀テ蘇勇女ヲ取ラ" />
+  <LINE TYPE="本文" X="3358" Y="779" WIDTH="70" HEIGHT="1703" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ムト。後ニ眷屬ヲ發シテ國ニ來テ。蘇男女ノ祇園精舍ニ參レル時ヲ伺テ。王子祇園" />
+    <LINE TYPE="本文" X="3286" Y="771" WIDTH="71" HEIGHT="1710" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="轄舍ニ入テ象ヲ引テ慈弄女ヲ乘セテ本國ニ歸ヌ。須達人ヲ遣テ尋ヌト云ヘドモ返" />
+    <LINE TYPE="本文" X="3218" Y="779" WIDTH="69" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="シ遣ス克無クテ。既ニ國ニ將至テ妻トシツ。其後蘇男女懐姙シテ十ノ卵ヲ生ゼリ。" />
+    <LINE TYPE="本文" X="3145" Y="772" WIDTH="71" HEIGHT="1711" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="卵開ケテ十人ノ男子ヲ生ゼリ。皆其形端正ニシテ心武ク力强シ。其後此十人ノ男子" />
+    <LINE TYPE="本文" X="3075" Y="776" WIDTH="71" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="佛世ニ出テ舍衞國ニ在スト聞テ。父母ニ申シテ舍衛國へ詣ヅ。先ヅ外祖父須達長者" />
+    <LINE TYPE="本文" X="3007" Y="784" WIDTH="71" HEIGHT="1698" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ノ家ニ至ル。長者此ノ外孫ヲ見テ歡喜シテ佛ノ御許ニ將至ル。佛爲ニ法ヲ說給フ。" />
+    <LINE TYPE="本文" X="2939" Y="777" WIDTH="69" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="十人ノ男子法ヲ聞テ皆濱陀冱果ヲ得ツ。阿難此レヲ見テ佛ニ白シテ言サク。此比丘" />
+    <LINE TYPE="本文" X="2871" Y="777" WIDTH="66" HEIGHT="1709" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="宿世ニ何ナル福ヲ殖テ。福貴ノ家ニ生レテ形端正也。亦佛ニ値ヒ奉テ出來シテ道得" />
+    <LINE TYPE="本文" X="2802" Y="785" WIDTH="65" HEIGHT="1696" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ルゾト。佛阿羅ニ告テ宣ハク。昔乃往過去ノ九十一刧ニ。毘婆尸佛ノ涅槃ニ入給テ" />
+    <LINE TYPE="本文" X="2729" Y="778" WIDTH="70" HEIGHT="1707" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="後チ。舍利ヲ分テ無量ノ塔ヲ起クリキ。其ノ時崩シ壞レタル塔有リキ。一人ノ老母" />
+    <LINE TYPE="本文" X="2659" Y="779" WIDTH="67" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="有テ此レヲ修治シキ。而ルニ十人年少ノ人有テ行キ過テ此レヲ見。共ニ修治シ畢テ" />
+    <LINE TYPE="本文" X="2591" Y="783" WIDTH="66" HEIGHT="1697" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="願ヲ發シテ云ク。願クハ此ノ功德ニ依テ。當來世ニ我等常ニ母子兄弟ト成テ同所ニ" />
+    <LINE TYPE="本文" X="2518" Y="782" WIDTH="69" HEIGHT="1710" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="生レムト。其時ノ老母ト云ハ今ノ蘇曼女此也。其時ノ年少ノ十人ト云ハ今ノ十子" />
+    <SHAPE><POLYGON POINTS="2514,768,2514,2489,3639,2489,3639,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.874">
+    <LINE TYPE="タイトル本文" X="1871" Y="443" WIDTH="43" HEIGHT="199" CONF="0.516" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="圍、恐當作團" />
+  <SHAPE><POLYGON POINTS="1871,443,1871,643,1914,643,1914,443" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2100" Y="773" WIDTH="82" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="此レ也。昔ノ善願ニ依テ。其ヨリ以來九十一刧ノ間惡道ニ不レ墮シテ。天上人中ニ生" />
+    <LINE TYPE="本文" X="2031" Y="780" WIDTH="83" HEIGHT="1704" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="レテ常ニ福ヲ滑樂ヲ受也。亦三ノ勝レタル報ヲ得タリ。一ニハ形端正也。二ニハ人" />
+    <LINE TYPE="本文" X="1963" Y="781" WIDTH="81" HEIGHT="1692" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ愛セラル。三ニハ命長シ。亦今我ニ値フ。故ニ出家シ道ヲ得也ト說給ヒケル。此レ" />
+    <LINE TYPE="本文" X="1891" Y="775" WIDTH="84" HEIGHT="1696" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヲ以テ思フニ。啓テ修治シタル功徳量無シ。然レバ僧祇律ニ云ク。百千ノ金ヲ擔ヒ" />
+    <LINE TYPE="本文" X="1821" Y="768" WIDTH="82" HEIGHT="1710" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="持テ布施ヲ行ゼムヨリハ。不如カ」一國泥ヲ以テ心ヲ至シテ佛塔ヲ可シト" />
+    <LINE TYPE="本文" X="1782" Y="772" WIDTH="51" HEIGHT="515" CONF="0.873" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="ナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1707" Y="814" WIDTH="58" HEIGHT="590" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="天竺依燒香得口香語第。" />
+    <LINE TYPE="本文" X="1608" Y="762" WIDTH="92" HEIGHT="1709" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔。天竺ノ送土に住み人有たり。世に並ビ無ク端正美麗なる女テ突として年來テ" />
+    <LINE TYPE="本文" X="1545" Y="761" WIDTH="85" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="通ス程ニ。其國ノ王上下ヲ撰バズ。只端正美麗ノ女ヲ求テ后トセムト爲ルニ。國ノ" />
+    <LINE TYPE="本文" X="1473" Y="762" WIDTH="85" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="内ニ宣旨ヲ下シテ東西南北ニ求ムルニ。思ノ如ナル女ヲ求メ得ル疫無シ。然レバ" />
+    <LINE TYPE="本文" X="1401" Y="759" WIDTH="89" HEIGHT="1714" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="國王思ヒ歎キ給フ間ニ。一人ノ大臣有テ申サク。其國其郷ニ。世ニ並ビ無ク堀正桑" />
+    <LINE TYPE="本文" X="1334" Y="756" WIDTH="83" HEIGHT="1716" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="麗ナル女有リ。速ニ彼ヲ召テ后ト立ンニ足レリ。國王此ノ事ヲ聞給テ喜デ宣旨ヲ下" />
+    <LINE TYPE="本文" X="1259" Y="765" WIDTH="88" HEIGHT="1706" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="シテ。彼女ノ所ニ使ヲ遣ス。宣旨ヲ奉テ彼ノ家ニ尋行タルニ。家主有テ使ヲ見テ驚" />
+    <LINE TYPE="本文" X="1191" Y="762" WIDTH="82" HEIGHT="1700" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="キ怪テ聞テ云ク。此ノ所ニハ人不シ來ラ一所也。何ノ人ノカクシ來レルゾト。使答テ" />
+    <LINE TYPE="本文" X="1122" Y="756" WIDTH="84" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="云ク。我レハ此レ國王ノ御使也。汝ガ前ニ端正美麗並ビ無キ女有ナリ。國王此レヲ" />
+    <LINE TYPE="本文" X="1054" Y="755" WIDTH="79" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="聞食テ其レヲ召也。更ニ惜ム心無クソ速ニ可レ奉ト。家ノ主答ヲ云ク。我レ此ノ所ニ" />
+    <SHAPE><POLYGON POINTS="1044,758,1044,2486,2184,2486,2184,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.695">
+    <LINE TYPE="本文" X="970" Y="895" WIDTH="53" HEIGHT="840" CONF="0.732" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷三天竺依燒香得口香語" />
+  <SHAPE><POLYGON POINTS="970,895,970,1733,1023,1733,1023,895" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="本文" X="961" Y="2079" WIDTH="40" HEIGHT="141" CONF="0.516" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="45" STRING="百四十七" />
+    <SHAPE><POLYGON POINTS="961,2078,961,2220,1001,2220,1001,2078" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="970" Y="895" WIDTH="53" HEIGHT="840" CONF="0.383" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s778.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.757">
+    <LINE TYPE="本文" X="3362" Y="435" WIDTH="41" HEIGHT="205" CONF="0.523" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ノ、一本作ク" />
+    <SHAPE><POLYGON POINTS="3362,434,3362,640,3403,640,3403,434" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.884">
+    <LINE TYPE="タイトル本文" X="3883" Y="889" WIDTH="49" HEIGHT="1401" CONF="0.767" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷卅一大藏史虫宗岡高助傅姫語第五千四百九十六" />
+  <SHAPE><POLYGON POINTS="3883,888,3883,2290,3932,2290,3932,888" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="3779" Y="748" WIDTH="62" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="計乘泛シテ次キタリ。色〻ニ裝ゾキタル、指貫姿ノ御前其十余人前ニ火ヲ燃シ次キ" />
+    <LINE TYPE="本文" X="3711" Y="752" WIDTH="60" HEIGHT="1693" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="タリ。然シテ皆船ニ乘スレバ。簾ノ懸リタルマヽニ廻ミル皆衣ヲ出シツ。衣ノ重ナ" />
+    <LINE TYPE="本文" X="3641" Y="755" WIDTH="62" HEIGHT="1694" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ色共可云盡クモ非ズ。光ヲ放ツ樣也。積也繪着タル童ノ容結タル二ツノ船ニ乘セ" />
+    <LINE TYPE="本文" X="3572" Y="754" WIDTH="63" HEIGHT="1700" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。色取リタル棹ヲ以テ船ヲ送ス。池ノ南ニ平張ヲ打テ其レニ御前共ヲ居エタリ。" />
+  <LINE TYPE="本文" X="3500" Y="750" WIDTH="64" HEIGHT="1698" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="然テ夜明テ供養ノ朝ニ成ヌレバ。上達部殿上人請僧ナド皆來ス。此ノ二ノ船ノ池ノ" />
+    <LINE TYPE="本文" X="3429" Y="753" WIDTH="62" HEIGHT="1697" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="上ニ廻リ行クニ。往リ立タル大皷鉦鼓舞臺絹屋ナドノ照リ曜キ愕タヾシク見ヨリ" />
+    <LINE TYPE="本文" X="3358" Y="758" WIDTH="63" HEIGHT="1690" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="モ。此ノ二ヅヽノ往タル樣。出シ衣共ノ□欄ニ被ニ打懸ツヽ色〻ニ重タルガ。水ニ" />
+    <LINE TYPE="本文" X="3287" Y="752" WIDTH="65" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="影ノ移テ世ニ不似ズ微妙ク見ユレバ。上達部殿上人此ヲ見テ。彼レハ何ノ宮ノ女" />
+    <LINE TYPE="本文" X="3217" Y="751" WIDTH="64" HEIGHT="1699" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="房ノ物見ルニカト問ヒ被尋ケレ。僧都ノ穴賢彼ガ船ト不シ云ナト口ヲ被固タリ" />
+    <LINE TYPE="本文" X="3147" Y="757" WIDTH="66" HEIGHT="1691" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="クレバ。高助ガ船ト云フ人モ无カリクリ。然レバ心權ガリテ極クナム尋問クル。然レ" />
+    <LINE TYPE="本文" X="3079" Y="759" WIDTH="64" HEIGHT="1692" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ドモ遂ニ誰ガ船モ不知デ止ニケリ。其ノ後ニモ事ノ折節ニ付ツヽ。高助此樣ニシ" />
+    <LINE TYPE="本文" X="3006" Y="758" WIDTH="66" HEIGHT="1697" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ娘ニ物ハ見セクリ。然レドモ其ノ人トハ露不」被」知ザリケリ。然テ此樣ニ微妙ク" />
+    <LINE TYPE="本文" X="2938" Y="753" WIDTH="62" HEIGHT="1705" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="傳ケレバ。上日ノ者宮ノ侍可レ然キ諸司ノ尉ノ子ナド聟ニ成ラムト云セケレドモ。" />
+    <LINE TYPE="本文" X="2871" Y="753" WIDTH="61" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="高助目ザマシガリテ文ラダニ不取入サセザリクリ。只賤クトモ前追ハム人ヲコ" />
+    <LINE TYPE="本文" X="2804" Y="761" WIDTH="61" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ツ出シ入レテ見メ。極カラム近江播磨ノ守ノ子也。前迫ザラム人ヲバ我ガ御前達" />
+    <LINE TYPE="本文" X="2726" Y="765" WIDTH="67" HEIGHT="1693" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ御當リニハ何デカ寄セムナント云テ。聟取モ不爲ザリタル程ニ。父母打次キテ" />
+    <SHAPE><POLYGON POINTS="2724,750,2724,2460,3843,2460,3843,750" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2221" Y="760" WIDTH="54" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="死ケレバ。兄ノ男有ケルモ父返ミモ云付ケレドモ。万ノ財ハ我レ獨コン取ラムト思" />
+    <LINE TYPE="本文" X="2150" Y="762" WIDTH="57" HEIGHT="1694" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ケレ。妹傅ヲバ露不知ザリケレバ。侍モ女房モ一人モ无ク皆去テ不寄來ザリケレ" />
+  <LINE TYPE="本文" X="2079" Y="761" WIDTH="57" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="バ。娘二人歎キ入テ物モ不食ザリクル程ニ病付ニケルニ。荒ミシク繚フ人モ旡カ" />
+    <LINE TYPE="本文" X="2009" Y="759" WIDTH="56" HEIGHT="1697" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="リケルマヽニ。二人乍ラ打次キテ死ニクリ。其レハ大藏ノ史生時延ガ祖父也。昔ハ" />
+    <LINE TYPE="本文" X="1937" Y="758" WIDTH="56" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="此ル賤キ者ノ中ニモ此ク心バセ有ル者ナム 有クル。亦極ク心バセ有貧クシテ" />
+    <LINE TYPE="本文" X="1865" Y="758" WIDTH="57" HEIGHT="1704" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="財ヲ不持ザラムニハ。娘悲クトモ然許ハ否不繚ハシ。此ヲ思フニ高助量光カリケ" />
+    <LINE TYPE="本文" X="1798" Y="765" WIDTH="56" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ル徳人ニコソ有ヌレ。常任ノ受領ナドニモ増リテ有クレバコソ。然ハ翔クムトゾ人" />
+    <LINE TYPE="本文" X="1731" Y="757" WIDTH="51" HEIGHT="682" CONF="0.909" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="云ケルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1662" Y="768" WIDTH="52" HEIGHT="836" CONF="0.907" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="賀茂祭日一條大路立札見物翁語第六。" />
+    <LINE TYPE="本文" X="1591" Y="748" WIDTH="57" HEIGHT="1716" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="今昔。加茂ノ祭ノ日。一條ト東ノ洞院トニ曉コリ札立タリケリ。其ノ札ニ書タル樣。" />
+    <LINE TYPE="本文" X="1518" Y="758" WIDTH="57" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="此ハ翁ノ物見ムスル所也。人不可立ズト。人其ノ札ヲ見テ敢テ其ノ邊ニ不寄ズ。" />
+    <LINE TYPE="本文" X="1449" Y="759" WIDTH="56" HEIGHT="1696" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="此ハ陽成院ノ物御覽ゼムトテ被立タル札ナリト皆人思テ。歩ノ人更ニ不寄クリ。" />
+    <LINE TYPE="本文" X="1378" Y="759" WIDTH="56" HEIGHT="1710" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="何况ヤ車ト云フ物ハ其ノ札ノ當リニ不立ザリケルニ。漸ク事成ラムト爲ル程ニ見" />
+    <LINE TYPE="本文" X="1309" Y="765" WIDTH="55" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="レバ。淺黄上下着タル翁出來テ。上下ヲ見上見下シテ。高扇ヲ仕テ其ノ札ノ許ニ立" />
+    <LINE TYPE="本文" X="1238" Y="761" WIDTH="55" HEIGHT="1693" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="テ。靜ニ物ヲ見テ物渡リ畢ニケレバ返ヌ。然レバ人陽成院ノ物可御覽カリケルニ" />
+    <LINE TYPE="本文" X="1166" Y="761" WIDTH="54" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="徃ク不御マサヾリスルハ何ナル事ニテ不御覽スニカ。札ヲ立乍ラ不御マサザリ" />
+    <SHAPE><POLYGON POINTS="1163,754,1163,2474,2275,2474,2275,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.843">
+    <LINE TYPE="タイトル本文" X="1071" Y="893" WIDTH="44" HEIGHT="1406" CONF="0.672" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷卅一寶茂祭日立札見物翁語第六千四百九十七" />
+  <SHAPE><POLYGON POINTS="1071,893,1071,2303,1115,2303,1115,893" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s258.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="3561" Y="461" WIDTH="34" HEIGHT="195" CONF="0.785" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="睦、上文作睦" />
+    <SHAPE><POLYGON POINTS="3561,461,3561,656,3595,656,3595,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.560">
+    <LINE TYPE="本文" X="3782" Y="931" WIDTH="47" HEIGHT="1317" CONF="0.381" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷丸畦仁萩願知冥途事語第卅六四百五十" />
+    <SHAPE><POLYGON POINTS="3783,930,3783,2248,3829,2248,3829,930" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3676" Y="784" WIDTH="60" HEIGHT="1700" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="云ク。其ヲバ何ノ計ゴト有テカ遁ル事ヲバ可得キト。景ガ云ク。君ガ命六十餘ナル" />
+  <LINE TYPE="本文" X="3606" Y="791" WIDTH="62" HEIGHT="1696" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ベシ。今此時四十也。而ルヲ彼ノ趙ノ主藩橫ザマニ責メ令□也。我ヲ乞ヒ誚ムト" />
+    <LINE TYPE="本文" X="3538" Y="787" WIDTH="61" HEIGHT="1699" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="思フ。開ケバ彼ノ趙ノ主簿睦兄ト同學デ有シ人也。互ニ思深カリキ。今幸ニ主簿ト" />
+    <LINE TYPE="本文" X="3468" Y="791" WIDTH="60" HEIGHT="1696" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ナルコトヲ得タリ。而ル間適ニ一人ノ主簿闕タリ。府ノ令人ヲ擇ブ。而ルニ我君ヲ" />
+    <LINE TYPE="本文" X="3396" Y="782" WIDTH="63" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="申シ許シテ其替リニ彼ノ兄ヲ用ムト思フ。然レドモ君命長キ夜ヲ不得ツ。必ズ可」" />
+    <LINE TYPE="本文" X="3327" Y="784" WIDTH="62" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="死シ。死シテ際會ニ遇トモ必ズ官ヲ得ル夏無シ。何ゾ君三十年ノ命ヲ借リテ死セム" />
+    <LINE TYPE="本文" X="3257" Y="780" WIDTH="62" HEIGHT="1710" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="支ヲ怖ル。文書既ニ出ナバ其支不可止。然レバ疑ヒ思フ吏ナカレト。仁籟此ヲ聞" />
+    <LINE TYPE="本文" X="3185" Y="789" WIDTH="65" HEIGHT="1698" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テ懼ヲ成シテ病彌コ困ム。景仁義ニ告テ云ク。趙ノ主簿必ズ君ヲ召サムトス「君尙" />
+    <LINE TYPE="本文" X="3113" Y="784" WIDTH="65" HEIGHT="1705" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="鬼ヲ見ムト思ハヾ速ニ可見ジ。大山ノ廟ノ東ノ陵ニ行テ。一ノ小嶺ヲ渡テ平地有" />
+    <LINE TYPE="本文" X="3043" Y="786" WIDTH="66" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="リ。其レ其ノ所ノ都也。君其ニ行テ自ラ可」見シト。仁滿此度ヲ開テ文本ニ語ル。其" />
+    <LINE TYPE="本文" X="2973" Y="780" WIDTH="65" HEIGHT="1701" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="後數日經テ亦景來テ仁和ニ告テ云ク。文本有テ君ガ語ヲ成サムトス。懼クハ其レニ" />
+    <LINE TYPE="本文" X="2901" Y="775" WIDTH="66" HEIGHT="1711" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="尙不免バ佛像ヲ可造シ。然ラバ彼ノ文書自然テ消失ナムト。仁積文本ニ亦此ノ由" />
+    <LINE TYPE="本文" X="2832" Y="784" WIDTH="66" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ告グ。文本此ヲ聞テ三千ノ錢ヲ以テ堂ノ西ノ壁ニ一躰ノ佛像ヲ畫畢ヌ。其後亦景" />
+    <LINE TYPE="本文" X="2763" Y="779" WIDTH="67" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="來テ云ク。君此支既ニ免レヌト。仁萩此ヲ聞クト云ヘドモ心ニ尚疑テ不信シテ。景" />
+    <LINE TYPE="本文" X="2693" Y="790" WIDTH="64" HEIGHT="1697" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ問テ云。佛法ノ中ニ三世ノ因果アリト説ク。此レ虚カ實カト。景答テ云ク。此實" />
+    <LINE TYPE="本文" X="2623" Y="779" WIDTH="65" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="也ト。仁萩ノ云フ。其レ實ナラバ人死シテ別ニ六道ニ可生シ。何ゾ悉ク鬼ト成ル克" />
+    <SHAPE><POLYGON POINTS="2623,774,2623,2490,3737,2490,3737,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2141" Y="777" WIDTH="58" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヲ得ム。趙ノ武靈王及ビ君今鬼ト成レルゾト。景ガ云。君ガ縣ノ内ニ幾ク家カ有ル" />
+    <LINE TYPE="本文" X="2072" Y="776" WIDTH="60" HEIGHT="1701" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ト。仁藉ガ云。万餘家也ト。景ガ云ク。獄ニ被誡ル者亦幾クアルト。仁須ガ云ク。常" />
+    <LINE TYPE="本文" X="2003" Y="776" WIDTH="59" HEIGHT="1701" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ニ二十人ニハ不劣ト。景ガ云ク。彼ノ万餘家ノ内ニ五品タル人亦幾カアルト。仁萩" />
+    <LINE TYPE="本文" X="1936" Y="771" WIDTH="58" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ガ云ク。五品ノ人ナシト。景ガ云ク。九品以上ノ官ノ者亦幾有ルト。仁親ガ云ク。十" />
+    <LINE TYPE="本文" X="1863" Y="762" WIDTH="60" HEIGHT="1715" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="人計也ト。景ガ云。六道ノ内亦如此キ也。天道ヲヱル者ハ万ガ一人モナシ。君ガ縣" />
+    <LINE TYPE="本文" X="1793" Y="775" WIDTH="58" HEIGHT="1703" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ノ内ニ五品ノ人無ガ如シ。人道ヲウル者万ニ數十有。君ガ縣ノ内ニ九品ノ人有ガ如" />
+    <LINE TYPE="本文" X="1723" Y="773" WIDTH="59" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="シ。地獄ニ入レル者數十人有リ。君ガ縣ノ内ニ獄ニ被誡タル者ノ如キ也。但シ鬼及" />
+    <LINE TYPE="本文" X="1652" Y="771" WIDTH="59" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ビ畜生尤モ多カリキ。君ガ縣ノ内役ヲ課ス家ノ如キ也。此災道ノ中ニモ亦差別アリ" />
+    <LINE TYPE="本文" X="1583" Y="768" WIDTH="60" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ其主伴ヲ定ム。其尤モ多シト。仁藏ガ云ク。鬼ノ中ニ死ヌル支有ヤト。景ガ云ク。" />
+    <LINE TYPE="本文" X="1512" Y="761" WIDTH="60" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="死スル支有リト。仁恭ガ云ク。死テハ何ナル道ニカ入ルト。景答テ曰ク。不知。人ノ" />
+    <LINE TYPE="本文" X="1443" Y="762" WIDTH="61" HEIGHT="1709" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="死シテ後ノ支ヲ不知ルガ如シト。仁藷亦問テ云ク。道家章章雄一ハ答有リヤ否ヤト。" />
+    <LINE TYPE="本文" X="1373" Y="762" WIDTH="62" HEIGHT="1700" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="景ガ云ク。道ノ天帝ハ六道ヲ惣ジテ続タリ。此ヲ天禀ト云フ。閻羅王ハ人ノ天子ノ" />
+    <LINE TYPE="本文" X="1304" Y="761" WIDTH="61" HEIGHT="1701" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="如キ也。太山府君尚書ノ如シ。我ガ輩ハ國ノ大州ノ如シ。人間ニ哀無ク適ニ福ヲ" />
+    <LINE TYPE="本文" X="1236" Y="760" WIDTH="61" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="請ヘバ。意能一此ヲ受テ閣羅王ニ下シテ云ク。其月日ヲ以テ其申ス由訴ヲ得タリ。" />
+  <LINE TYPE="本文" X="1169" Y="761" WIDTH="59" HEIGHT="1698" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="宜ク爲ニ理ヲ盡ス。枉濫セシム支無レト。閻羅王敬テ此ヲ奉テ行ヒ給フ。人ノ詔ヲ" />
+    <LINE TYPE="本文" X="1098" Y="760" WIDTH="58" HEIGHT="1696" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="奉ツルガ如シ。理無レバ免ル支ヲ不可求。有レバ必ズ罪ヲ當ル。何ゾ益無カラム" />
+    <SHAPE><POLYGON POINTS="1096,761,1096,2480,2202,2480,2202,761" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.747">
+    <LINE TYPE="本文" X="1002" Y="897" WIDTH="45" HEIGHT="1355" CONF="0.491" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷九鮭仁薪願知冥途事語第卅六四百五十一" />
+    <SHAPE><POLYGON POINTS="1002,897,1002,2252,1047,2252,1047,897" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1002" Y="897" WIDTH="45" HEIGHT="1355" CONF="0.328" />
+  <BLOCK TYPE="柱" X="3783" Y="929" WIDTH="46" HEIGHT="1226" CONF="0.324" />
+</PAGE>
+
+</OCRDATASET>

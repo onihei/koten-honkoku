@@ -1,0 +1,74 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s526.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.940">
+    <LINE TYPE="本文" X="3220" Y="579" WIDTH="45" HEIGHT="1698" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="言。我爲此女。寫法華經講讀供養。救所受苦。妻白言。實如白俺忽免應還。便隨女白而告之曰。速還疾修。廣" />
+  <LINE TYPE="本文" X="3148" Y="579" WIDTH="46" HEIGHT="1697" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="足受詔罷至闕門。卽念欲知召我之人。更還白之。欲知御名。爰告。欲知我我閻羅王。汝國稱地藏菩薩是也。" />
+    <LINE TYPE="本文" X="3073" Y="578" WIDTH="47" HEIGHT="1700" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="卽下右手摩我頂告。我印點故之不逢実。速忽還往。彼手指大如十抱餘。廣足朝臣如之語傳。爲彼死妻奉寫" />
+    <LINE TYPE="本文" X="2997" Y="580" WIDTH="44" HEIGHT="830" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="法花經。講讀供養。追贈福聚贖拔彼苦。斯奇異事矣。" />
+    <LINE TYPE="本文" X="2922" Y="655" WIDTH="44" HEIGHT="1137" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="(宇治拾遺物語卷六廣貴妻の訴に依りて炎魔王宮へ召さるゝ事參閲)" />
+    <SHAPE><POLYGON POINTS="2922,577,2922,2279,3267,2279,3267,577" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.913">
+    <LINE TYPE="タイトル本文" X="2803" Y="694" WIDTH="52" HEIGHT="854" CONF="0.929" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="讃岐國人行冥途還來語 第十七" />
+  <SHAPE><POLYGON POINTS="2803,694,2803,1548,2855,1548,2855,694" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.723">
+    <LINE TYPE="本文" X="2111" Y="346" WIDTH="39" HEIGHT="136" CONF="0.254" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="輓ハ蝶(カ" />
+    <LINE TYPE="割注" X="2066" Y="344" WIDTH="27" HEIGHT="81" CONF="0.467" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="下同ジ" />
+    <SHAPE><POLYGON POINTS="2065,342,2065,483,2152,483,2152,342" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.957">
+    <LINE TYPE="本文" X="2694" Y="546" WIDTH="47" HEIGHT="1740" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="今昔讃岐國香水ノ郡坂田ノ鄕ニ一人ノ富人有ケリ姓ハ綾ノ氏也其 妻又同姓也而ルニ其ノ隣ニ年老タル嫗二人" />
+    <LINE TYPE="本文" X="2617" Y="547" WIDTH="48" HEIGHT="1740" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="有リ共ニ寡シ子无シ極テ貧シ衣食ニ乏シ常ニ此ノ隣ノ富家ニ行テ食ヲ乞テ世ヲ過ス日々ニ行テ不闕ズ必ズ食" />
+    <LINE TYPE="本文" X="2540" Y="551" WIDTH="47" HEIGHT="1729" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ時每ニ來會フ家ノ主此レヲ厭 ム爲ニ夜ノ半每ニ飯ヲ炊テ食フニ猶其ノ時ニモ來會テ食フ然レバ家擧テ此レヲ厭フニ" />
+    <LINE TYPE="本文" X="2464" Y="549" WIDTH="45" HEIGHT="1741" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="家女夫ニ告テ云ク此ノ二人ノ老嫗我レ慈悲ヲ以テ兒ノ如ク養ノ夫ノ云ク此ヨリ後ハ彼等ニ飯ヲ志シテ各ノ自ノ分" />
+    <LINE TYPE="本文" X="2387" Y="551" WIDTH="47" HEIGHT="1735" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ闕テ可與シ功德ノ中ニ自ノ宍村ヲ割テ他ニ施シテ命ヲ救フ最モ勝ル 行也然バ我レ所作ヲ其レニ准ヘム速ニ家ノ" />
+    <LINE TYPE="本文" X="2313" Y="550" WIDTH="45" HEIGHT="1738" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="人ノ分ノ飯ヲ分テ可養ト而ル間家ノ人ノ中ニ一人ノ者有テ主ノ言ニ隨フト云 此ノ老嫗ヲ厭テ不食ズ諸ノ人又" />
+    <LINE TYPE="本文" X="2240" Y="548" WIDTH="45" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="漸ク此レヲ厭テ不養ズ然レバ家女竊ニ我ガ分ノ飯ヲ分テ此レヲ養フニ家ノ人此ノ老嫗ヲ憾テ常ニ 主ニ讒テ云ク家ノ" />
+    <LINE TYPE="本文" X="2161" Y="551" WIDTH="50" HEIGHT="1740" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="人ノ分飯ヲ闕テ此ノ老嫗等ヲ養フガ故食物少クシ家ノ人疲レテ農業可關シ又家業怠 ト云 云〻猶" />
+  <LINE TYPE="本文" X="2086" Y="551" WIDTH="46" HEIGHT="1737" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="飯ヲ與ヘテ此等ヲ養フ而ル間此ノ讒ヅル者ノ家ニ釣ヲ業者有リ海ニ行テ釣 間ニ釣ノ繩ニ喋付テ蜿十貝上タリ家" />
+    <SHAPE><POLYGON POINTS="2086,546,2086,2291,2743,2291,2743,546" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.782">
+    <LINE TYPE="割注" X="1492" Y="431" WIDTH="29" HEIGHT="49" CONF="0.270" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="豕女" />
+  <SHAPE><POLYGON POINTS="1463,336,1463,477,1523,477,1523,336" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="1930" Y="553" WIDTH="42" HEIGHT="1738" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="主此レヲ見テ釣人ニ云ク此ノ蜿我レ買 思フト釣人此レヲ不賣ズ家主釣人ニ敎ヘテ云ク心有ル人ハ塔寺ヲ造リ善" />
+    <LINE TYPE="本文" X="1856" Y="550" WIDTH="43" HEIGHT="1737" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="根ヲ修ス何ゾ此レヲ惜テ不許ルト釣人此レヲ許シテ云ク蜿十貝ハ其ノ直米五斗ト思フト家主云ニ隨テ直ヲ渡テ此レ" />
+    <LINE TYPE="本文" X="1780" Y="549" WIDTH="43" HEIGHT="1740" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="買取テ僧ヲ請ジテ令咒願 テ海ニ放ツ其ノ後此ノ放生セル人從者ト共ニ山ニ入テ薪ヲ伐ルニ枯タル松ノ木ニ登テ錯" />
+    <LINE TYPE="本文" X="1701" Y="551" WIDTH="44" HEIGHT="1731" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="テ木ヨリ落テ死ヌ其ノ人或ル行者ニ詫テ云ク我ガ身死リ云ドモ暫ク燒ク事无シ然レ然レバ行者ノ言ニ隨テ" />
+    <LINE TYPE="本文" X="1624" Y="547" WIDTH="43" HEIGHT="1739" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="此ノ死人ヲ山ヨリ荷ヒ持來テ外ニ置タリ七日ニ至テ活テ妻子ニ語テ云ク我レ死シ時僧五人有テ前ニ行ク俗五人有ヲ" />
+    <LINE TYPE="本文" X="1548" Y="544" WIDTH="45" HEIGHT="1741" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="後ニ行ク其ノ行ク道廣ク平チ 直シキ事墨繩ノ如シ其ノ道ノ左右ニ寶轤ヲ立並タリ前ニ金ノ宮有リ是レハ何ナル宮ソト" />
+    <LINE TYPE="本文" X="1472" Y="545" WIDTH="45" HEIGHT="1741" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="問ヘバ此ノ後ナル俗我ヲ見テ云ク此レハ汝ガ家主ノ生レム爲ル宮也老嫗ヲ養フ功德ニ依テ此ノ宮ヲ造レル也汝デ我" />
+    <LINE TYPE="本文" X="1396" Y="549" WIDTH="48" HEIGHT="1739" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ル知レリ否ト不知ル由ヲ答フ俗ノ云ク我等僧俗十人ハ此レ汝ガ買テ海ニ放チシ所ノ蜿十貝也ト其ノ宮ノ門ノ左右" />
+    <LINE TYPE="本文" X="1322" Y="552" WIDTH="43" HEIGHT="1730" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ニ額ニ角一ツ生タル者有リ大刀ヲ捧テ我ガ頸ヲ切 此ノ僧俗防テ不令切ズ又門ノ左右ニ馥シキ膳ヲ以テ諸ノ人ニ" />
+    <LINE TYPE="本文" X="1250" Y="546" WIDTH="44" HEIGHT="1735" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="令食ム我レ其ノ所ニ居テ七日飢テ口ヨリ焔ヲ出ス此ノ十人ノ僧俗ノ云ク此レ汝ガ老嫗ニ食ヲ不施シテ厭ヒ惱ミシ" />
+  <LINE TYPE="本文" X="1173" Y="545" WIDTH="46" HEIGHT="1738" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="罪ノ致ス所也ト云テ僧俗我ヲ將返ヌト思フ程ニ活レル也ト妻子此レヲ聞テ喜ビ貴ブ事无限シ然バ人ニ食ヲ施スル功" />
+    <LINE TYPE="本文" X="1095" Y="545" WIDTH="49" HEIGHT="1155" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="徳量无シ又不施ザル罪如此シ又放生ノ功徳此ク貴カリケル語リ傳タトヤ" />
+    <LINE TYPE="本文" X="1020" Y="585" WIDTH="45" HEIGHT="828" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="○日本靈異記卷中依不布施與放生而現得善惡報緣" />
+    <LINE TYPE="本文" X="943" Y="584" WIDTH="47" HEIGHT="1698" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="聖武天皇御代。讃岐國香川郡坂田里有一富人。夫妻同姓綾君也。隣有耆嫗各居鰥寡。曾無子息。極窮裸衣" />
+    <LINE TYPE="本文" X="868" Y="582" WIDTH="48" HEIGHT="1702" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="不能活命。綾君之家爲所乞食。日々不闕舗時而逢。主將試之。而每夜半竊起爨。令食於家口猶來相之。合家" />
+    <LINE TYPE="本文" X="792" Y="581" WIDTH="48" HEIGHT="1702" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="怪之。家室告家長曰。此二者嫗駈使非便。我慈悲故入家兒數。長聞之曰。操飯而養。自今已後。各缺自分施" />
+    <SHAPE><POLYGON POINTS="789,549,789,2291,1969,2291,1969,549" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="728" Y="626" WIDTH="37" HEIGHT="258" CONF="0.868" />
+  <BLOCK TYPE="柱" X="3292" Y="621" WIDTH="39" HEIGHT="1371" CONF="0.484" />
+  <BLOCK TYPE="ノンブル" X="724" Y="1882" WIDTH="35" HEIGHT="107" CONF="0.848" />
+  <BLOCK TYPE="ノンブル" X="3298" Y="1881" WIDTH="33" HEIGHT="104" CONF="0.747" />
+  <BLOCK TYPE="ルビ" X="2285" Y="2085" WIDTH="18" HEIGHT="53" CONF="0.621" />
+  <BLOCK TYPE="ルビ" X="2436" Y="2045" WIDTH="17" HEIGHT="49" CONF="0.600" />
+  <BLOCK TYPE="ルビ" X="1820" Y="2214" WIDTH="17" HEIGHT="73" CONF="0.581" />
+  <BLOCK TYPE="ルビ" X="2132" Y="1943" WIDTH="18" HEIGHT="121" CONF="0.561" />
+  <BLOCK TYPE="ルビ" X="1666" Y="1281" WIDTH="17" HEIGHT="92" CONF="0.522" />
+  <BLOCK TYPE="ルビ" X="2740" Y="737" WIDTH="18" HEIGHT="65" CONF="0.475" />
+  <BLOCK TYPE="ルビ" X="1747" Y="1078" WIDTH="18" HEIGHT="38" CONF="0.475" />
+  <BLOCK TYPE="ルビ" X="2666" Y="688" WIDTH="19" HEIGHT="53" CONF="0.471" />
+  <BLOCK TYPE="ルビ" X="2509" Y="1488" WIDTH="18" HEIGHT="690" CONF="0.401" />
+  <BLOCK TYPE="ルビ" X="1787" Y="2211" WIDTH="19" HEIGHT="77" CONF="0.322" />
+  <BLOCK TYPE="ルビ" X="2133" Y="1941" WIDTH="20" HEIGHT="27" CONF="0.317" />
+  <BLOCK TYPE="ルビ" X="2141" Y="1253" WIDTH="19" HEIGHT="719" CONF="0.303" />
+  <BLOCK TYPE="ルビ" X="2354" Y="1731" WIDTH="15" HEIGHT="28" CONF="0.253" />
+</PAGE>
+
+</OCRDATASET>

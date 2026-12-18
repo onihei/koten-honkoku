@@ -1,0 +1,68 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s493.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.892">
+    <LINE TYPE="本文" X="3513" Y="443" WIDTH="72" HEIGHT="251" CONF="0.377" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="下同一本押本元" />
+    <SHAPE><POLYGON POINTS="3513,442,3513,694,3585,694,3585,442" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.871">
+    <LINE TYPE="本文" X="3124" Y="455" WIDTH="37" HEIGHT="199" CONF="0.551" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="レ、一本作シ" />
+    <SHAPE><POLYGON POINTS="3123,455,3123,654,3160,654,3160,455" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.853">
+    <LINE TYPE="タイトル本文" X="3796" Y="902" WIDTH="47" HEIGHT="1340" CONF="0.644" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今 昔物語卷十六 女人淸水觀音素利益語第九百十八" />
+  <SHAPE><POLYGON POINTS="3796,903,3796,2242,3842,2242,3842,903" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3695" Y="769" WIDTH="54" HEIGHT="1696" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="小サキ柴ノ庵有ルニ住ム嫗ノ年來哀レニ當ツル。告テ行ムト思也ト。男ノ云ク。速ニ" />
+    <LINE TYPE="本文" X="3624" Y="768" WIDTH="53" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="行テ可キ告シ。但シ着給ヘル衣コソ極テ見苦シケレト云テ。忽ニ皮子ヲ開テ清氣ナ" />
+    <LINE TYPE="本文" X="3555" Y="771" WIDTH="54" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ル衣一重生□答□取出テ女ニ着セテ。其ノ將行ク。庵ニ行着テ馬ヨリ下ヲ御スルカ" />
+    <LINE TYPE="本文" X="3485" Y="772" WIDTH="55" HEIGHT="1707" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ト云ヘバ。候フトテ出來タリ。女ノ云ク。不思懸ヌ人ノ道ニ値テ去來ト有レバ。具" />
+    <LINE TYPE="本文" X="3416" Y="775" WIDTH="53" HEIGHT="1698" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="メ行ヲ此クト申シテコンハト思テナム。年來哀レニ當リ給ヒツルニ。我モ人モ生テ" />
+    <LINE TYPE="本文" X="3346" Y="768" WIDTH="55" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="亦見ム事難シト云次ケテ泣ク事无限シ。嫗ノ云ク。然バコソ申シヽカ。此ク參リ給" />
+    <LINE TYPE="本文" X="3276" Y="779" WIDTH="54" HEIGHT="1699" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヘバ。空クハ不有シトハ。只疾ク下リ給ヒ子。極テ善キ事也ト。此ノ女何フガナ形見" />
+    <LINE TYPE="本文" X="3206" Y="780" WIDTH="53" HEIGHT="1691" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニ嫗ニ取セムト思ヒ廻スニ。身ニ持タル者无クソ思ハク。父母ニ別ルヽ人モ髪ヲコ" />
+    <LINE TYPE="本文" X="3135" Y="775" WIDTH="53" HEIGHT="1697" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ソ形見ニハスレト思テ。左ノ方ノ髮ヲ一丸ガレ掻出シテ。押シ切テ嫗ニ取スレバ。" />
+    <LINE TYPE="本文" X="3063" Y="768" WIDTH="55" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="嫗此レヲ取テ打泣テ哀レニ思ヒ知タリケル事ト云テ。指ノ崎ニ三纒許卷テ。命无ク" />
+    <LINE TYPE="本文" X="2994" Y="770" WIDTH="53" HEIGHT="1691" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ互ニ値フ事難クトモ。此ノ指ハ世モ失ヒ不侍シ。此レヲ注ニテ尋子給ヘト云ヘ" />
+    <LINE TYPE="本文" X="2926" Y="774" WIDTH="54" HEIGHT="1696" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="バ。女何ニ云フ事トモ不心得ズシテ泣ミク別レヌ。早ウ此ノ男ハ陸奧守ト云クル" />
+    <LINE TYPE="本文" X="2855" Y="768" WIDTH="54" HEIGHT="1705" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="人ノ子ノ。守ノ國ニ有ケル間日來京ニ有テ。心ニ付カム女ヲ求メテ具シテ下ラムト" />
+    <LINE TYPE="本文" X="2787" Y="769" WIDTH="55" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="思テ求ケルニ。不求忍」ズシテ下ルガ。此ヲ打見ルニ只此レ也クリト思フ樣ニテ具" />
+    <LINE TYPE="本文" X="2717" Y="775" WIDTH="53" HEIGHT="1698" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="シテ行ク也クリ。女ハ道スガラ姫ノ事ノミ哀ニ思ヒ出サレテ。泣〻ク行着テ程无ク" />
+    <LINE TYPE="本文" X="2648" Y="769" WIDTH="54" HEIGHT="1697" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="人ヲ上テ尋サセケレドモ。何ニモ而ル庵モ旡シ。姫モ旡シトテ不 容得ザリケレバ" />
+  <SHAPE><POLYGON POINTS="2648,765,2648,2480,3751,2480,3751,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.884">
+    <LINE TYPE="本文" X="1198" Y="450" WIDTH="41" HEIGHT="206" CONF="0.447" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="シ、一本作セ" />
+    <SHAPE><POLYGON POINTS="1198,450,1198,657,1239,657,1239,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2168" Y="771" WIDTH="52" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="失ニケルニヤ。今一度モ不相見デト心苦シク思ケル程ニ。四年畢テ上ケルママニ" />
+    <LINE TYPE="本文" X="2097" Y="770" WIDTH="52" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="自ラ行テ見レバ。有シ岳ハ有レドモ柴ノ庵モ旡シ。哀レニ悲シト思ヒ乍ラ御堂ニ參" />
+    <LINE TYPE="本文" X="2026" Y="773" WIDTH="54" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="テ。此ク不思係ズ乏キ事无クテ有ル。偏ニ觀音ノ御助也ト思テ打見上ゲ奉タレ" />
+    <LINE TYPE="本文" X="1955" Y="775" WIDTH="53" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="バ。御帳ノ東ノ方ニ立給ヘル觀音御ス。其ノ世无畏ノ御手ニ我ガ切テ嫗ニ取セシ髪" />
+    <LINE TYPE="本文" X="1887" Y="776" WIDTH="52" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ纒テ立給ヘルヲ見ニ哀ニ悲キ事无限シ。然バ我ヲ助ケムガ爲ニ嫗ト現ジ給クム" />
+    <LINE TYPE="本文" X="1816" Y="768" WIDTH="52" HEIGHT="1711" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="事ヲ思フニ。堪クテ音モ不惜ズシテザ泣ミク返ニケル。其ノ後夫妻違フ事无" />
+    <LINE TYPE="本文" X="1745" Y="777" WIDTH="51" HEIGHT="1695" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ク身モ乏キ事无シテナム有ケル。觀音ノ助ケ給ハムニハ將ニ愚ナラムヤハ。此クナ" />
+    <LINE TYPE="本文" X="1679" Y="776" WIDTH="45" HEIGHT="437" CONF="0.884" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="ム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1606" Y="816" WIDTH="49" HEIGHT="683" CONF="0.899" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="女人蒙穗積寺觀音利盆語第十。" />
+    <LINE TYPE="本文" X="1533" Y="769" WIDTH="53" HEIGHT="1704" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔。奈良ノ左京九條二坊ニ一人ノ貧女有ケリ。九ノ子ヲ産メリ。家極ヲ貧シクシ" />
+    <LINE TYPE="本文" X="1463" Y="774" WIDTH="52" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="テ世ヲ過スニ便リ旡シ。而ルニ穗積寺ト云フ寺ニ干手觀音在ス。此ノ貧女ノ寺ノ觀" />
+    <LINE TYPE="本文" X="1391" Y="771" WIDTH="53" HEIGHT="1707" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="音ノ御前ニ詣デヽ。心ヲ至シテ申サク。願クハ觀音慈悲ヲ垂レ給テ。我レニ聊ノ便" />
+    <LINE TYPE="本文" X="1320" Y="775" WIDTH="52" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="ヲ施シ給ヘト祈リ請リ。然レドモ一年其ノ驗シ无シ。而ル間大炊ノ天皇ノ御代ニ。" />
+    <LINE TYPE="本文" X="1251" Y="772" WIDTH="54" HEIGHT="1695" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="天平寳字七年ト云フ年ノ十月一日ノ夕暮方ニ。不慮ザル外ニ其ノ貧女ノ妹來テ一" />
+    <LINE TYPE="本文" X="1181" Y="776" WIDTH="54" HEIGHT="1698" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ノ皮横ヲ持來テ。彼ノ姉ニ寄シテ返去ルトテ。足ニ馬ノ屎ヲ塗付テ姉ニ語テ云ク。" />
+    <LINE TYPE="本文" X="1112" Y="771" WIDTH="53" HEIGHT="1710" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="我レ今來テ取ラム程。此レヲ寄シ置ク也ト云テ去ス。其ノ後姉有テ妹ノ來ラムヲ待" />
+  <SHAPE><POLYGON POINTS="1111,764,1111,2483,2219,2483,2219,764" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.673">
+    <LINE TYPE="本文" X="1016" Y="909" WIDTH="43" HEIGHT="1333" CONF="0.663" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷十六 女人蒙穗積寺觀音利益語第十九百十九" />
+    <SHAPE><POLYGON POINTS="1016,909,1016,2236,1059,2236,1059,909" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1016" Y="909" WIDTH="43" HEIGHT="1333" CONF="0.289" />
+  <BLOCK TYPE="ノンブル" X="2405" Y="2858" WIDTH="40" HEIGHT="59" CONF="0.416" />
+  <BLOCK TYPE="ノンブル" X="1018" Y="2097" WIDTH="37" HEIGHT="146" CONF="0.399" />
+  <BLOCK TYPE="ルビ" X="1161" Y="1365" WIDTH="19" HEIGHT="49" CONF="0.332" />
+  <BLOCK TYPE="ルビ" X="2215" Y="2048" WIDTH="24" HEIGHT="28" CONF="0.264" />
+</PAGE>
+
+</OCRDATASET>

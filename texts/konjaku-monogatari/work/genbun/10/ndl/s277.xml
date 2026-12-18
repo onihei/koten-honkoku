@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s277.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="2661" Y="432" WIDTH="37" HEIGHT="179" CONF="0.492" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="體、當作骸" />
+    <SHAPE><POLYGON POINTS="2660,432,2660,611,2699,611,2699,432" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.865">
+    <LINE TYPE="タイトル本文" X="3796" Y="900" WIDTH="54" HEIGHT="1376" CONF="0.787" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十費長房夢習仙法至蓬葉語第十四四百八十八" />
+  <SHAPE><POLYGON POINTS="3796,899,3796,2275,3850,2275,3850,899" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.951">
+    <LINE TYPE="本文" X="3691" Y="769" WIDTH="63" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="テ立テル也タリ。然レバ人ノ打ムト爲ルテ不知ル也ト知ス。亦其ノ鷺ノ食ムト爲" />
+    <LINE TYPE="本文" X="3621" Y="769" WIDTH="63" HEIGHT="1705" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ル賑ヲ見レバ不過シテ有リ。此レ亦一ノ小虫ヲ食ムトシテ鷺ノ伺ヲ不知ズ。其時" />
+    <LINE TYPE="本文" X="3552" Y="773" WIDTH="63" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニ莊子杖ヲ棄テヽ迯テ心ニ思ハク。鷺鰕皆我レヲ密セント爲ル事ヲ不知シテ。各" />
+    <LINE TYPE="本文" X="3483" Y="757" WIDTH="64" HEIGHT="1718" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="他ヲ害セン吏フノミ思フ。我レ亦鷺ヲ打ムト爲ルニ。增サル者有テ我レヲ害セント" />
+    <LINE TYPE="本文" X="3414" Y="757" WIDTH="62" HEIGHT="1717" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="爲ルヲ不知。然レバ不如我レ邊ナント思テ走リ去ヌ。此レ賢キ支也。人如此キ可" />
+    <LINE TYPE="本文" X="3344" Y="765" WIDTH="63" HEIGHT="1705" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ思シ。亦莊子妻ト共ニ水ノ上ヲ見ルニ。水ノ上ニ大キナル一ノ魚浮ビ遊ブ。妻此レ" />
+    <LINE TYPE="本文" X="3276" Y="765" WIDTH="60" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ見テ云ク。此ノ魚定メテ心ニ喜ブ克可有シ。極テ遊ブト。莊子此レヲ聞テ云ク。" />
+    <LINE TYPE="本文" X="3202" Y="757" WIDTH="64" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="汝ハ何デ魚ノ心ヲバ知レルゾト。妻答テ云ク。汝ハ何デ我ガ魚ノ心ヲ知リ不知ヲ" />
+    <LINE TYPE="本文" X="3133" Y="764" WIDTH="61" HEIGHT="1697" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="バ知レルゾト。其ノ時ニ莊子ノ云ク。魚ニ非ザレバ魚ノ心ヲ不知。我レニ非ザレバ" />
+    <LINE TYPE="本文" X="3061" Y="760" WIDTH="61" HEIGHT="1702" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="我ガ心ヲ不知ト。此レ賢キ変也。實ニ親シト云ヘドモ人他ノ心ヲ知ル支無シ。然レ" />
+    <LINE TYPE="本文" X="2998" Y="767" WIDTH="53" HEIGHT="1316" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="バ莊子ハ妻モ心賢ク悟リ深カリケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2927" Y="803" WIDTH="53" HEIGHT="782" CONF="0.681" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="費長房夢習仙法至蓬來語第十四。" />
+    <LINE TYPE="本文" X="2853" Y="755" WIDTH="58" HEIGHT="1699" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。雲旦ノ代ニ費長房ト云フ人有ケリ。道ヲ行ケル間ニ。途中ニ" />
+    <LINE TYPE="本文" X="2781" Y="754" WIDTH="61" HEIGHT="1710" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="枯テ連タル死人ノ骨有リ。行キ違フ人ニ贈ラル。費長房此ヲ見テ哀ノ心ヲ成シテ。" />
+    <LINE TYPE="本文" X="2710" Y="757" WIDTH="59" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="此ノ骨ヲ取テ道邊ヲ去ケテ。土ヲ深ク掘テ令埋メツ。其ノ後費長房ノ夢ニ。誰トモ" />
+    <LINE TYPE="本文" X="2633" Y="753" WIDTH="69" HEIGHT="1710" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="不知ヌ人ノ。氣色人ニモ不似ヌ躰ナル。來テ費長房ニ語テ云ク。我レ死テ後。體道" />
+    <SHAPE><POLYGON POINTS="2628,756,2628,2482,3755,2482,3755,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.300">
+    <LINE TYPE="本文" X="1093" Y="432" WIDTH="44" HEIGHT="247" CONF="0.514" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="貝足、イ本作伴" />
+    <LINE TYPE="本文" X="1065" Y="432" WIDTH="34" HEIGHT="37" CONF="0.360" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="侶" />
+    <SHAPE><POLYGON POINTS="1059,429,1059,682,1142,682,1142,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="2137" Y="758" WIDTH="52" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ中ニ有テ行キ還ル人ニ蹈レツ。可取隱キ人無キニ依テ。如此ク蹈レツルヲ歡" />
+    <LINE TYPE="本文" X="2064" Y="753" WIDTH="54" HEIGHT="1701" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="キ悲ミ思ヒツル間。君此骸ヲ見テ。哀ビノ心ヲ以テ令 埋隱 メ給ヘレバ。我レ喜ビ" />
+    <LINE TYPE="本文" X="1994" Y="749" WIDTH="55" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="思ヒ遣ル声無限シ。我ガ實ノ魂ハ死テ後。天ニ生レテ樂ヲ受ル事無限シ。亦骸ヲ" />
+    <LINE TYPE="本文" X="1925" Y="748" WIDTH="53" HEIGHT="1712" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="護ラムガ爲ニ一ノ魂骸ノ追ヲ不去シテ副ヒ居タリツル也。而ルニ君ノカク令埋" />
+    <LINE TYPE="本文" X="1854" Y="747" WIDTH="55" HEIGHT="1710" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="隱メ給ヘシニ。其ノ喜ビ申サンガ爲ニ參ツル也。我レ此ノ支フ可シ報申樣無シ。但" />
+    <LINE TYPE="本文" X="1785" Y="748" WIDTH="54" HEIGHT="1706" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="我レ苦シ生タリシ時。仙法ヲ習テ行ヒテ其ノ習于今不忘。然レバ其レヲ傳ヘ申サ" />
+    <LINE TYPE="本文" X="1715" Y="754" WIDTH="53" HEIGHT="1702" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ント。費長房答テ云ク。我レ其ノ骸ヲ誰ト不知ト云ヘドモ。道ニ有テ人ニ踏レンヲ" />
+    <LINE TYPE="本文" X="1644" Y="749" WIDTH="53" HEIGHT="1707" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="哀ガ故ニウヅミ隱シツ。而ルニ今來テ仙ノ法ヲ傳ヘ教ヘン支等トス。速ニ我レ可レ" />
+    <LINE TYPE="本文" X="1573" Y="751" WIDTH="54" HEIGHT="1709" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="習シト。然レバユメノ内ニ此レヲ習フ。習ヒ取リツト見テ夢覺ス。其後習ノ如ク行" />
+    <LINE TYPE="本文" X="1506" Y="753" WIDTH="52" HEIGHT="1703" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ズルニ忽ニ身輕ク成テ。即チ虚空ニ飛ニ障リ無シ。此レヨリ後費長房仙ト有ケリ。" />
+    <LINE TYPE="本文" X="1433" Y="753" WIDTH="54" HEIGHT="1707" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="自然ラ道ノ邊ニ骸有テハヅカシク人ニ蹈レンヲバ可埋隱シ。其ノ魂必ズ喜ブ賣" />
+    <LINE TYPE="本文" X="1367" Y="751" WIDTH="49" HEIGHT="613" CONF="0.857" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="也トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1296" Y="797" WIDTH="51" HEIGHT="857" CONF="0.861" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="孔子爲敎盜妬行其家怖返語第十五。" />
+    <LINE TYPE="本文" X="1223" Y="748" WIDTH="54" HEIGHT="1702" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔。雲旦ノ□代ニ柳下惠ト云フ人有ケリ。世ノ賢キ人トソ人ニ重ク被用レタ" />
+    <LINE TYPE="本文" X="1153" Y="756" WIDTH="53" HEIGHT="1697" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="リ。其弟ニ盜跖ト云人有ケリ。一ノ山ノ懐ヲ接トシテ。諸ノ惡ク武キ人ヲ多ク招キ" />
+    <LINE TYPE="本文" X="1083" Y="756" WIDTH="53" HEIGHT="1704" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="集メテ我ガ具足トシテ。他人ノ物ヲバ善惡ヲ不撰我ガ物トス。遊ビ行ニハ此ノ惡" />
+    <LINE TYPE="本文" X="1065" Y="1000" WIDTH="23" HEIGHT="75" CONF="0.328" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING=".." />
+  <SHAPE><POLYGON POINTS="1074,747,1074,2467,2194,2467,2194,747" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.816">
+    <LINE TYPE="タイトル本文" X="991" Y="875" WIDTH="43" HEIGHT="1379" CONF="0.627" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷十孔子爲教盜節行其家語第十五四百八十九" />
+  <SHAPE><POLYGON POINTS="991,877,991,2257,1034,2257,1034,877" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2613" Y="2375" WIDTH="24" HEIGHT="75" CONF="0.371" />
+  <BLOCK TYPE="ルビ" X="1555" Y="2292" WIDTH="22" HEIGHT="124" CONF="0.337" />
+  <BLOCK TYPE="ルビ" X="1065" Y="1000" WIDTH="23" HEIGHT="75" CONF="0.278" />
+</PAGE>
+
+</OCRDATASET>

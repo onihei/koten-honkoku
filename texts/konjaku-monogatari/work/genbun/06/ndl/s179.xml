@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s179.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="タイトル本文" X="3695" Y="936" WIDTH="45" HEIGHT="1368" CONF="0.562" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷六 震旦梁武帝時達磨渡語第三 二百九十二" />
+  <SHAPE><POLYGON POINTS="3695,938,3695,2304,3740,2304,3740,938" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3591" Y="798" WIDTH="56" HEIGHT="1710" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="磨佛陀耶舍ニ語テ宣ハク。汝速ニ震且國ニ行テ法ヲ可傳ト。耶舍師ノ教ニ依テ船" />
+    <LINE TYPE="本文" X="3522" Y="811" WIDTH="55" HEIGHT="1700" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ニ乘テ震旦ニ渡ヌ。法ヲ傳ムト爲ルニ。國ニ比丘數千人有テ各勤行。此耶舍ノ說所" />
+    <LINE TYPE="本文" X="3452" Y="805" WIDTH="55" HEIGHT="1695" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ノ法ヲ聞テ一人トシテ信ズル者無シ。終ニ耶舍ヲ追却シテ廬山ノ東林寺ト云所ニ" />
+    <LINE TYPE="本文" X="3381" Y="802" WIDTH="56" HEIGHT="1712" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="追遣ツ。而ルニ其廬山ニ遠大師ト云止支無キ聖人有リ。其人此ノ耶舍ノ來レルヲ見" />
+    <LINE TYPE="本文" X="3310" Y="802" WIDTH="57" HEIGHT="1707" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。請ジ入テ問テ云ク。汝西ヨリ來レリ。イカナル佛法ヲ以テ此土ニ弘メントシテ" />
+    <LINE TYPE="本文" X="3238" Y="802" WIDTH="57" HEIGHT="1706" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="如此ク追ルヽゾ。其時ニ耶舍言ニ不答シテ我手ヲ捲テ開ク。其後此ノ事疾ヤ否ヤ" />
+    <LINE TYPE="本文" X="3168" Y="807" WIDTH="57" HEIGHT="1710" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ト云フ。遠大師即チ手ヲ拵ルハ煩惱也。聞クハ菩提也ト悟テ。煩惱ト菩提ト一ツ也" />
+    <LINE TYPE="本文" X="3096" Y="804" WIDTH="58" HEIGHT="1710" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ト云吏ヲ知ヌ。其後耶舍其所ニシテ死ス。其時ニ大師達磨遙ニ天竺ニシテ。弟子耶" />
+    <LINE TYPE="本文" X="3025" Y="800" WIDTH="58" HEIGHT="1718" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="舍ガ震旦ニシテ死タル支ヲ空ニ知給テ。自船ニ乘テ震旦ニ渡リ來ル。其時梁ノ武帝" />
+    <LINE TYPE="本文" X="2953" Y="805" WIDTH="60" HEIGHT="1698" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ代也。而ル間武帝大ナル伽藍ヲ建立シテ。數躰ノ佛像ヲ鑄造リ。塔ヲ起テ數部ノ" />
+    <LINE TYPE="本文" X="2885" Y="800" WIDTH="57" HEIGHT="1718" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="經卷ヲ書寫シテ。心ニ思ハク。我殊勝ノ功能ヲ修セリ。此智惠有ラン僧ニ令見テ被" />
+    <LINE TYPE="本文" X="2815" Y="805" WIDTH="58" HEIGHT="1709" CONF="0.837" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="讃被貴ト。此國ニ此比智惠賢ク貴キ聖人ハ誰カ有ト被尋。人有テ申サク。近來天" />
+  <LINE TYPE="本文" X="2749" Y="801" WIDTH="55" HEIGHT="1708" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="竺ヨリ渡レル聖人有。名ヲ達磨ト云フ。智惠賢ク止事無キ聖人也ト。武帝此ヲ聞テ" />
+    <LINE TYPE="本文" X="2676" Y="801" WIDTH="59" HEIGHT="1713" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="心ニ喜テ。其人ヲ召シテ伽藍佛經ノ有樣ヲ令見テ被讃歎。亦貴キ功徳ノ由ヲ聞" />
+    <LINE TYPE="本文" X="2607" Y="806" WIDTH="57" HEIGHT="1710" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="テ彌ヨ殊勝ノ善根修セリト可思也ト思給テ。達磨和尚ヲ召ニ遣ス。和尚即召ニ隨" />
+    <LINE TYPE="本文" X="2537" Y="807" WIDTH="57" HEIGHT="1698" CONF="0.842" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ參リ給ヒヌ。此伽藍ニ迎ヘ入テ堂塔佛經等ヲ令見テ、武帝達磨ニ向テ問テ宣ハ" />
+    <SHAPE><POLYGON POINTS="2536,798,2536,2523,3650,2523,3650,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.676">
+    <LINE TYPE="タイトル本文" X="1708" Y="496" WIDTH="41" HEIGHT="120" CONF="0.558" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ハ、當行" />
+  <SHAPE><POLYGON POINTS="1707,495,1707,616,1749,616,1749,495" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.711">
+    <LINE TYPE="タイトル本文" X="1364" Y="491" WIDTH="41" HEIGHT="246" CONF="0.498" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="宗、當作宋、下同" />
+  <SHAPE><POLYGON POINTS="1364,491,1364,737,1405,737,1405,491" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.963">
+    <LINE TYPE="本文" X="2107" Y="828" WIDTH="73" HEIGHT="1695" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ク。我堂塔ヲ造リ人ヲ度シ。經卷ヲ寫シ佛像ヲ鑄。何ナル功徳カ有ト。遠磨大師答テ" />
+    <LINE TYPE="本文" X="2036" Y="814" WIDTH="75" HEIGHT="1718" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="宣ハク。此功德ニ非ズト。其時ニ武帝思給ハク。和尚此伽藍ノ有樣ヲ見テ定テ讃歎" />
+    <LINE TYPE="本文" X="1964" Y="825" WIDTH="77" HEIGHT="1700" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="シ可貴ト思ニ。氣色糸冷氣ニテカク云ハ頗ル不心得思給テ。亦問テ宜ハク。然ラ" />
+    <LINE TYPE="本文" X="1894" Y="824" WIDTH="75" HEIGHT="1708" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="バ何ヲ以カ功能ニ非ト可知ト。達磨大師答テ云ク。如此塔寺ヲ造テ我殊勝ノ善根" />
+    <LINE TYPE="本文" X="1825" Y="824" WIDTH="74" HEIGHT="1706" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヲ修セリト思ハ。是有爲ノ事也。實ノ功能ニハ非ズ。實ノ功徳ト云ハ。我身ノ内ニ菩" />
+    <LINE TYPE="本文" X="1756" Y="792" WIDTH="73" HEIGHT="1727" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="提ノ種ノ清淨ノ佛ヶ在マスヲ思シ顯シ。以テ實ノ功能トハスル。其ニ比ブレバ此ハ" />
+    <LINE TYPE="本文" X="1684" Y="815" WIDTH="75" HEIGHT="1705" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="功德ノ數ニモ非ズト申シ給フ。武帝此ヲ開給フニ。心ニ不叶思給テ「ハ」何云支ニ" />
+    <LINE TYPE="本文" X="1619" Y="816" WIDTH="69" HEIGHT="1710" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="カ有ム。我レハ並無キ功徳造リタリト思フニ。カク謗ルハ思樣有テ云支也ケリト。" />
+  <LINE TYPE="本文" X="1548" Y="814" WIDTH="72" HEIGHT="1716" CONF="0.861" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="惡キ樣ニ心得給ヒテ。大師ヲ迫却シ給ヒツ。大師被退却テ。錫杖ヲ杖ニ突キテ梁" />
+    <LINE TYPE="本文" X="1475" Y="813" WIDTH="73" HEIGHT="1706" CONF="0.849" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="山ト云所ニ至リ給ヘリ。其所ニシテ會可禪師ト云人ニ値ヌ。此人ニ佛法ヲ皆附屬シ" />
+    <LINE TYPE="本文" X="1407" Y="809" WIDTH="72" HEIGHT="1708" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="給ヒツ。其後達磨大師其所ニシテ死給ヒヌ。然ルニ門徒ノ僧等達磨ヲ棺ニ入テ墓ニ" />
+    <LINE TYPE="本文" X="1337" Y="814" WIDTH="72" HEIGHT="1705" CONF="0.845" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="持行テ置ツ。其後ニ七日ヲ經テ公ノ御便トシテ。宗密ト云テ人他國ヘ行ニ。葱嶺ノ" />
+    <LINE TYPE="本文" X="1267" Y="814" WIDTH="73" HEIGHT="1712" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="土ニシテ一人ノ胡僧ニ値ヌ。片足ニハ草鞋ヲ着タリ。今片足ハ跣也。胡僧宗雲ニ語" />
+    <LINE TYPE="本文" X="1200" Y="816" WIDTH="70" HEIGHT="1706" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="テ云ク。汝可知國ノ王今日失給ヒヌト。宗雲此ヲ聞テ紙ヲ取出シテ此日月ヲ記シ" />
+    <LINE TYPE="本文" X="1130" Y="820" WIDTH="70" HEIGHT="1705" CONF="0.849" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ツ。宗雲日來ヲ經テ王城ニ歸リ來テ聞バ。帝既ニ崩ジ給ヒキト云。其時ニ記セシ所" />
+    <LINE TYPE="本文" X="1062" Y="820" WIDTH="66" HEIGHT="1703" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ノ日月ヲ思ニ違事無シ。彼葱嶺ノ土ニシテ此事ヲ告シ胡僧ヲ誰人ナラムト思フニ。" />
+    <SHAPE><POLYGON POINTS="1054,811,1054,2533,2180,2533,2180,811" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.760">
+    <LINE TYPE="本文" X="969" Y="946" WIDTH="56" HEIGHT="1215" CONF="0.504" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷六震且梁武帝時達磨渡語第三一" />
+    <LINE TYPE="本文" X="966" Y="2142" WIDTH="39" HEIGHT="183" CONF="0.418" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="42" STRING="二百九十三" />
+    <SHAPE><POLYGON POINTS="967,950,967,2324,1024,2324,1024,950" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="969" Y="946" WIDTH="56" HEIGHT="1215" CONF="0.293" />
+  <BLOCK TYPE="ルビ" X="3079" Y="1669" WIDTH="20" HEIGHT="368" CONF="0.303" />
+  <BLOCK TYPE="ルビ" X="1253" Y="2306" WIDTH="20" HEIGHT="69" CONF="0.295" />
+</PAGE>
+
+</OCRDATASET>

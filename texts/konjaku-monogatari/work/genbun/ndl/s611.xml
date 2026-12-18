@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s611.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.692">
+    <LINE TYPE="本文" X="3811" Y="941" WIDTH="42" HEIGHT="1353" CONF="0.742" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷廿六東方行者娶蕪生子語第二千百五十二" />
+  <SHAPE><POLYGON POINTS="3811,941,3811,2294,3853,2294,3853,941" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3705" Y="803" WIDTH="56" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="有シ蕪ヲ見付テナン食ヒタリシ。其ノ日ヨリ心地モ違ヒ此ク成タルゾト云ケレド" />
+    <LINE TYPE="本文" X="3636" Y="810" WIDTH="60" HEIGHT="1692" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="モ。父母不 心得事ナレバ。此レテ何ナル事トモ不」思ゲ尋チ聞ケレドモ。家ノ内ノ" />
+  <LINE TYPE="本文" X="3565" Y="804" WIDTH="61" HEIGHT="1709" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="從者共モ。男ノ邊ニ寄ル事モ更ニ不」見ト云ケレバ。奇異クテ月來ヲ經ル程ニ。月既" />
+    <LINE TYPE="本文" X="3494" Y="813" WIDTH="63" HEIGHT="1689" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ニ滿テ糸嚴シ氣ナル男子ヲ平カニ產ツ。其後。云甲斐无キ事ナレバ。父母此ヲ養テ" />
+    <LINE TYPE="本文" X="3425" Y="802" WIDTH="63" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="過ル程ニ。彼下シ男國ニ年來有上クルニ。人數具シテ返ルトテ其ノ畠ノ所ヲ過クル" />
+    <LINE TYPE="本文" X="3353" Y="814" WIDTH="64" HEIGHT="1695" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ニ。此ノ女子ノ父母亦有シ樣ニ十月許ノ事ナレバ。此ノ畠ノ靑菜引取ラムトテ。從者" />
+    <LINE TYPE="本文" X="3286" Y="797" WIDTH="60" HEIGHT="1700" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="共具シテ畠ニ有クル程ニュ此ノ男其垣邊ヲ過グトテ人ト物語シケルニ。糸高ヤカニ" />
+    <LINE TYPE="本文" X="3214" Y="799" WIDTH="63" HEIGHT="1709" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="云ケル樣。哀レ一トセ國ニ下シ時此ヲ通シ。術ナク開ノ欲クテ難ニ堪カリシカバ。此" />
+    <LINE TYPE="本文" X="3145" Y="808" WIDTH="62" HEIGHT="1700" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ垣ノ内ニ入テ大キナリシ錐一ツヲ取テ。穴ヲ彫テ其レヲ娶テコソ本意ヲ遂テ「垣" />
+    <LINE TYPE="本文" X="3074" Y="796" WIDTH="65" HEIGHT="1711" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="內ニ投入テシカト云ケルテ。此ノ母垣內ニ慥ニ聞テ。娘ノ云事ヲ思ヒ出テ恠ク思" />
+    <LINE TYPE="本文" X="3001" Y="808" WIDTH="66" HEIGHT="1691" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="エケレバ。垣ノ內ヨリ出テ何ニ何ニト問フニ。男ハ難盜タリトテ云ヲ咎メテ云ナリ" />
+    <LINE TYPE="本文" X="2930" Y="803" WIDTH="64" HEIGHT="1704" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="トテ。戯言ニ侍リトテ只邊ニ迯ルヲ。母極テ事共ノ有レバ。必ズ承ラムト思フ事ノ侍" />
+    <LINE TYPE="本文" X="2860" Y="803" WIDTH="66" HEIGHT="1691" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ル也。我君宣ヘト泣ク許ニ云ヘバ。男樣有ル事ニヤ有ルラムト思テ。隱シ可申事ニ" />
+    <LINE TYPE="本文" X="2791" Y="804" WIDTH="64" HEIGHT="1693" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="モ不侍ラ。亦自ラガ爲ニモ重キ犯シニモ不」侍ゾ。只凡夫ノ身ニ侍レバ然ミノ侍シ" />
+    <LINE TYPE="本文" X="2719" Y="803" WIDTH="68" HEIGHT="1688" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ゾ。我ト物語ノ次ニ申ツル也ト云ニ。母此ヲ聞テ涙ヲ流シテ。泣〻男ヲ引ヘテ家ニ" />
+    <LINE TYPE="本文" X="2648" Y="795" WIDTH="67" HEIGHT="1697" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="將行ケバ。男心ハ不」得ドモ。強ニ云ヘバ家ニ行ス。其時ニ女實ニハ然レノ事ノ有レ" />
+    <SHAPE><POLYGON POINTS="2648,797,2648,2511,3761,2511,3761,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.838">
+    <LINE TYPE="タイトル本文" X="2198" Y="461" WIDTH="43" HEIGHT="235" CONF="0.442" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ム、原元、今意" />
+  <SHAPE><POLYGON POINTS="2197,461,2197,696,2241,696,2241,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2155" Y="787" WIDTH="66" HEIGHT="1691" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="バ。其兒ヲ其コニ見合セムト思フ也ト云テ。子ヲ將出テ見ルニ。此ノ男ニ露違タル" />
+    <LINE TYPE="本文" X="2087" Y="776" WIDTH="67" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="所无ク似タリ。其時ニ男モ哀ニ思テ。然バ此ル宿世モ有ケリ。此ハ何ガシ可」侍キト" />
+    <LINE TYPE="本文" X="2016" Y="778" WIDTH="69" HEIGHT="1705" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="云クレバ。女今ハ只何ガニモ其ノ御心也ト。兒ノ母ヲ呼出テ見スレバ。下衆乍モ糸" />
+    <LINE TYPE="本文" X="1946" Y="775" WIDTH="68" HEIGHT="1708" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="淨氣也。女ノ年甘許ナル也。兒モ五六歳許ニテ糸嚴シ氣ナル男子也。男此ヲ見テ思" />
+    <LINE TYPE="本文" X="1874" Y="782" WIDTH="68" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="フ樣。我レ京ニ返上テ有ンニ。指ル父母類親 モ可 憑キ 只此許宿世有ル事" />
+    <LINE TYPE="本文" X="1808" Y="777" WIDTH="66" HEIGHT="1701" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="也。只此レヲ妻ニテ此ニ留ナムト深ク思ヒ取テ。ヤガテ其女ヲ妻トシテ其ナム住ク" />
+    <LINE TYPE="本文" X="1739" Y="781" WIDTH="66" HEIGHT="1697" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ル。此レ希有ノ事也。然レバ男女不 髪ト云ヘドモ身ノ內ニ淫入スレバ。此ナム子ヲ" />
+    <LINE TYPE="本文" X="1682" Y="774" WIDTH="58" HEIGHT="721" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="生クルトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1611" Y="818" WIDTH="57" HEIGHT="662" CONF="0.906" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="美濃國因幡河出水流人語第三。" />
+    <LINE TYPE="本文" X="1526" Y="772" WIDTH="73" HEIGHT="1714" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。美濃固ニ因幡河ト云大ナル河有リ。雨降テ水出ル時ニハ量リ光ク出ル河也。然" />
+    <LINE TYPE="本文" X="1457" Y="779" WIDTH="72" HEIGHT="1704" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="レバ其ノ河邊ニ住ム人ハ。水出ル時ニ登テ居ル所トテ。家ノ天井ヲ强ク造テ。敷板" />
+    <LINE TYPE="本文" X="1388" Y="783" WIDTH="70" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ樣ニ固メテ置テ。水出レバ其ノ上ニ登テ。物ヲモシテ食ナドメゾ有ナル。男ハ船" />
+    <LINE TYPE="本文" X="1320" Y="780" WIDTH="68" HEIGHT="1700" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニモ乘リ游ヲモ接ナドシテ行ク。幼キ者女ナドヲバ。其ノ天井ニ置テゾ有ケル。" />
+    <LINE TYPE="本文" X="1249" Y="769" WIDTH="71" HEIGHT="1715" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="下衆ハ其ノ天井ヲバココトゾ云ケル。而ルニ此テ廿年成ヌ。其ノ因幡河量无ク出" />
+    <LINE TYPE="本文" X="1177" Y="775" WIDTH="70" HEIGHT="1703" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="タリクル時。其ノ天井ノ上ニ女二三人童部四五人ヲ登セ置タリクル家ノ。水ノ宜キ" />
+    <LINE TYPE="本文" X="1105" Y="771" WIDTH="70" HEIGHT="1707" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="時ニヨツ柱ノ根モ不淨デ立テリケレ。天井モ過テ遙ニ高ク水上ニクレバ。殘ル家" />
+    <SHAPE><POLYGON POINTS="1105,769,1105,2487,2221,2487,2221,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.336">
+    <LINE TYPE="本文" X="1020" Y="904" WIDTH="49" HEIGHT="943" CONF="0.524" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語第廿六因幡河出水流人語第三" />
+  <SHAPE><POLYGON POINTS="1020,904,1020,1847,1069,1847,1069,904" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1020" Y="904" WIDTH="49" HEIGHT="943" CONF="0.706" />
+  <BLOCK TYPE="柱" X="3811" Y="941" WIDTH="42" HEIGHT="1353" CONF="0.294" />
+  <BLOCK TYPE="ノンブル" X="1014" Y="2098" WIDTH="35" HEIGHT="179" CONF="0.808" />
+</PAGE>
+
+</OCRDATASET>

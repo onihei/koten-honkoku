@@ -1,0 +1,51 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s601.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="タイトル本文" X="3841" Y="893" WIDTH="41" HEIGHT="1364" CONF="0.681" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿五源頼信朝臣貴平忠恒語第九千百三十二" />
+  <SHAPE><POLYGON POINTS="3841,893,3841,2257,3882,2257,3882,893" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.987">
+    <LINE TYPE="本文" X="3735" Y="757" WIDTH="54" HEIGHT="1707" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="惟基ハ先祖ノ敵也。共レガ候ハム前ニ下リ跪キテナム否不候マシキト。亦渡ニ船旡" />
+    <LINE TYPE="本文" X="3667" Y="767" WIDTH="51" HEIGHT="1694" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="クシテ何カ一人ハ參ラムト云ケレバ。船ヲ下樣ニ趣クル也タリ。守此レヲ見テ云" />
+    <LINE TYPE="本文" X="3594" Y="767" WIDTH="53" HEIGHT="1691" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ク。此ノ海ヲ廻リテ寄ラバ日來經ナムトス。然レバ迯ニモナム亦不寄マジキ搆ヲモ" />
+    <LINE TYPE="本文" X="3525" Y="767" WIDTH="52" HEIGHT="1692" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="シテム。今日ノ内ニ寄テ責ムコソ。彼奴ハ安ノ外ニテ迷ハヌ。其レニ船ハ皆隱シタ" />
+    <LINE TYPE="本文" X="3453" Y="764" WIDTH="53" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ。何ガセムト爲ルト若干ノ軍共ニ仰スル時ニ。軍共ノ申サク。他ノ事不不」候ハ。廻" />
+    <LINE TYPE="本文" X="3386" Y="763" WIDTH="52" HEIGHT="1707" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テナム寄ラセ可給キト。守ノ云ク。賴信坂東ハ此度ナム始テ見ル。然レバ這ノ案内" />
+    <LINE TYPE="本文" X="3314" Y="760" WIDTH="54" HEIGHT="1697" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="可如キニ非ズ。然レドモ家ノ傳ヘニテ聞キ置クル事有リ。此ノ海ニハ淺キ道堤ノ" />
+    <LINE TYPE="本文" X="3245" Y="759" WIDTH="53" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="如クニテ。廣サ一丈許ニテ直ク渡リタリ。深サ馬ノ太腹ニナム立ツナル。其ノ道ハ" />
+    <LINE TYPE="本文" X="3174" Y="760" WIDTH="52" HEIGHT="1711" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="定メテ此ノ程ニコソ渡タラメ。此ノ軍ノ中ニ論旡ク其ノ道知タル者有ラム。然ハ前" />
+    <LINE TYPE="本文" X="3105" Y="772" WIDTH="53" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ打テ渡レ。賴信其レニ付テ渡ラムト云テ。馬ヲ掻早メテ打寄ケレバ。眞髮ノ高文" />
+  <LINE TYPE="本文" X="3035" Y="769" WIDTH="53" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ト云者有テ。己レ皮々罷リ行ク渡リ也。前馬仕ラムト云テ。葦ヲ一束從者ニ持セテ" />
+    <LINE TYPE="本文" X="2964" Y="759" WIDTH="53" HEIGHT="1716" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="打下シテ。尻ニ葦ヲ突差々々渡リケレバ。此レヲ見テ他ノ軍共モ悉ク渡リクルニ。遊" />
+    <LINE TYPE="本文" X="2894" Y="768" WIDTH="52" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ク所二所ゾ有クル。軍共五六百人計渡リニケレバ。其ノ次ニナム守ハ渡ケル。多ノ" />
+    <LINE TYPE="本文" X="2824" Y="762" WIDTH="52" HEIGHT="1711" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="軍ノ中ニ三人許ナム此ノ道ヲバ知タリケル。其ノ外ハ露開ニダニ不聞リクレバ。此" />
+    <LINE TYPE="本文" X="2755" Y="773" WIDTH="52" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ノ守殿ハ此ノ度ニソ此方ハ見給フラヌ。其レニ我等ダニ不知ニ。何ガデ此ク知リ給" />
+    <LINE TYPE="本文" X="2685" Y="775" WIDTH="52" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ヒケム。尚人ニハ勝レタル兵也トナム皆思テ恐デ合ケル。然テ渡リ持行クニ。忠恒" />
+    <SHAPE><POLYGON POINTS="2681,759,2681,2478,3789,2478,3789,759" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2142" Y="781" WIDTH="63" HEIGHT="1684" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ハ海ヲ廻テゾ寄來ヲ責メ給ハム。船ハ取隱シタレバ否渡リ不給ト。此ノ淺キ道ハ" />
+    <LINE TYPE="本文" X="2071" Y="772" WIDTH="64" HEIGHT="1698" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="タ否不被知。我ノミコソ知タレ。廻ラム程ニ日來經バ迯ナムニハ。否責メ不」給ハラ" />
+    <LINE TYPE="本文" X="2000" Y="771" WIDTH="65" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ムト。靜ニ思テ軍調ヘ居タル程ニ。家ノ廻ニ有ル郞等走ラセ來テ告テ云ク。常陸殿" />
+    <LINE TYPE="本文" X="1932" Y="776" WIDTH="62" HEIGHT="1695" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ハ。此ノ海ノ中ニ淺キ道ノ有ケルヨリ。若干ノ軍ヲ引具メ既ニ渡リ御スルハ。何ガセ" />
+    <LINE TYPE="本文" X="1857" Y="769" WIDTH="66" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="サセ給ハムト爲ルト。横ナハリタル音以テ周章云クレバ。忠恒兼テノ支度大キニ違" />
+    <LINE TYPE="本文" X="1787" Y="767" WIDTH="65" HEIGHT="1701" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ウテ。我レハ被責スルニコソ有ナレ。今ハ術无シ術旡シ進テムト云テ。忽ニ名符ヲ" />
+    <LINE TYPE="本文" X="1721" Y="761" WIDTH="61" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="書テ丈差ニ差テ怠状ヲ具メ。郎等ヲ以テ小船ニ乘セテ向テ寄セタリクレバ。守此レ" />
+    <LINE TYPE="本文" X="1651" Y="768" WIDTH="62" HEIGHT="1700" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ見テ名符ヲ令」取テ云ク。此許名符ニ怠状ヲ副テ奉レルバ。既ニ□シニタル也。" />
+    <LINE TYPE="本文" X="1581" Y="759" WIDTH="64" HEIGHT="1707" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="其レヲ强ニ責メ可レ欝キニ非ズト。速ニ此レテ取テ可返キ也ト云テ。馬ヲ取テ返シ" />
+    <LINE TYPE="本文" X="1511" Y="762" WIDTH="65" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="クレバ。軍共モ皆返リニケリ。其後ヨリナム此ノ守ヲハ艶ス極ノ兵也ナリト知テ。" />
+    <LINE TYPE="本文" X="1440" Y="759" WIDTH="69" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="人彌ヨ恐ヂ怖レタリ。其ノ守ノ子孫止事无キ兵トシテ。公ケニ仕リテ。于今榮皆テ" />
+    <LINE TYPE="本文" X="1385" Y="751" WIDTH="52" HEIGHT="618" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="有トナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1307" Y="804" WIDTH="58" HEIGHT="728" CONF="0.909" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="依頼信言平貞道切人頭語第十。" />
+    <LINE TYPE="本文" X="1228" Y="755" WIDTH="70" HEIGHT="1717" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。源願光朝臣ノ家ニソ。客人數來テ酒呑ミ遊クルニ。弟ノ頼信朝臣モ有ケリ。其" />
+    <LINE TYPE="本文" X="1159" Y="766" WIDTH="68" HEIGHT="1679" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="レニ頼光朝臣ノ郎等ニ平貞道ト云兵有ケリ。其ノ日貞道瓶子ヲ取テ出來タリケル" />
+    <LINE TYPE="本文" X="1085" Y="767" WIDTH="69" HEIGHT="1692" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ニ。頼信朝臣客人共モ聞クニ。高ヤカニ貞道ヲ呼ビ向ケテ云樣。駿河國ニ有ル」ト" />
+    <SHAPE><POLYGON POINTS="1086,757,1086,2481,2206,2481,2206,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="タイトル本文" X="993" Y="895" WIDTH="54" HEIGHT="1370" CONF="0.809" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷廿五依頼信言平貞道切入頭語第十千百三十三" />
+  <SHAPE><POLYGON POINTS="993,894,993,2265,1047,2265,1047,894" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,68 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s785.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.560">
+    <LINE TYPE="タイトル本文" X="3276" Y="449" WIDTH="27" HEIGHT="73" CONF="0.455" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING=" " />
+  <SHAPE><POLYGON POINTS="3276,449,3276,522,3302,522,3302,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="本文" X="3826" Y="935" WIDTH="49" HEIGHT="1328" CONF="0.633" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷卅一鎭西人玉度羅島語第十二・千五百十" />
+    <SHAPE><POLYGON POINTS="3826,935,3826,2263,3874,2263,3874,935" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3713" Y="809" WIDTH="69" HEIGHT="1688" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ハ可レ恐キ事ニハ非ザリケリ。但シ此ル不知メ所ナレバ此奴共ニ被致モゾ爲ル。" />
+    <LINE TYPE="本文" X="3642" Y="797" WIDTH="72" HEIGHT="1701" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="人ノ員極テ多カメリ。近クハ不」寄シト思テ彌ヨ船ヲ差去テ見クルニ。此奴共海際" />
+    <LINE TYPE="本文" X="3573" Y="803" WIDTH="72" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ニ來テ船ヲ差シ去ヲ見テ。海ニ只下ニ下クル時ニ。船ノ者共本ヨリ皆兵ニテ弓箭兵" />
+    <LINE TYPE="本文" X="3507" Y="791" WIDTH="69" HEIGHT="1709" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="仗ヲ各具シタリケレバ。手毎ニ弓箭ヲ取テ箭ヲ番テ何者共ノ此ク追テハ來ルブ。近" />
+    <LINE TYPE="本文" X="3438" Y="796" WIDTH="71" HEIGHT="1692" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ク寄來バ射テムト云ケレバ。此奴其皆身ノ術モ不爲ズ。弓箭モ不持ザリタリ。船ノ" />
+    <LINE TYPE="本文" X="3367" Y="787" WIDTH="69" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="者共ハ多クノ人皆手毎ニ弓筒ヲ取テ有クレバニヤ。物モ不」云ズシテ打見遣セテ。" />
+    <LINE TYPE="本文" X="3293" Y="788" WIDTH="73" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="暫許有テ皆由樣へ返入ニタリ。其ノ時ニ船ノ者共此ハ何ニカ思テ此奴共追ヒ來ル" />
+    <LINE TYPE="本文" X="3223" Y="792" WIDTH="74" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="不知ザリケレバ。恐レヲ成シテ遙ニ差去ニケリ。然テ鎭西ニ返リテ後此ノ事ヲ" />
+    <LINE TYPE="本文" X="3154" Y="785" WIDTH="70" HEIGHT="1705" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="普ク人ニ語クレバ。其ノ中ニ年老タリケル者此レヲ聞テ云ク。其レハ度羅ノ島ト云" />
+    <LINE TYPE="本文" X="3081" Y="792" WIDTH="73" HEIGHT="1698" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="フ所ニヨソ有ナシ。其ノ島ノ人ハ人ノ形チニテハ有レドモ。人ヲ食ト爲ル所也。然" />
+    <LINE TYPE="本文" X="3015" Y="792" WIDTH="70" HEIGHT="1688" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="レバ案内不知ズシテ人共ノ島ニ行スレバ。然集リ來テ人ヲ捕ヘテ。只逆シテ食ス" />
+    <LINE TYPE="本文" X="2945" Y="791" WIDTH="69" HEIGHT="1688" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ルト」ソ開侍リシカ。其逆ノ心賢クテ近ク不寄セデ迯タルニコソ有ナレ。近ク寄ナ" />
+    <LINE TYPE="本文" X="2873" Y="787" WIDTH="71" HEIGHT="1687" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="マシカバ。百千ノ弓筋有リトモ。取付ナムニハ不ニ叶ズシテ皆彼逆ナマシト。船ニ" />
+    <LINE TYPE="本文" X="2803" Y="780" WIDTH="74" HEIGHT="1695" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="有シ者共此レヲ聞テ。奇異ク思テナム彌ヨ怖レタル。此ニ依テ人ノ中ニモ弊キ者ノ" />
+    <LINE TYPE="本文" X="2735" Y="780" WIDTH="74" HEIGHT="1697" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="人ニ不似ズ。弊キ物ナア食フ者ヲベ度羅人トハ云也タリ。只□思フニ此ク聞テ" />
+  <LINE TYPE="本文" X="2666" Y="777" WIDTH="72" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="後ゾ度羅人ト云フ事ヲバ知ケル。此ノ事ハ鎭西ノ人京ニ上タリケルガ語タルヲ。聞" />
+    <SHAPE><POLYGON POINTS="2670,777,2670,2501,3779,2501,3779,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.617">
+    <LINE TYPE="タイトル本文" X="1576" Y="435" WIDTH="27" HEIGHT="63" CONF="0.481" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="白し" />
+  <SHAPE><POLYGON POINTS="1576,435,1576,498,1603,498,1603,435" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.761">
+    <LINE TYPE="本文" X="1407" Y="440" WIDTH="44" HEIGHT="206" CONF="0.667" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="ノ、一本作ク" />
+    <SHAPE><POLYGON POINTS="1407,440,1407,647,1451,647,1451,440" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.524">
+    <LINE TYPE="本文" X="1133" Y="431" WIDTH="34" HEIGHT="241" CONF="0.531" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="有ラント、一本" />
+    <LINE TYPE="本文" X="1096" Y="399" WIDTH="36" HEIGHT="175" CONF="0.516" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="旡、當行" />
+    <SHAPE><POLYGON POINTS="1095,392,1095,671,1167,671,1167,392" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.950">
+    <LINE TYPE="本文" X="2169" Y="761" WIDTH="50" HEIGHT="598" CONF="0.842" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="繼デ此ク語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2091" Y="810" WIDTH="54" HEIGHT="684" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="通大峯僧行酒泉郷語第十三。" />
+    <LINE TYPE="本文" X="2012" Y="761" WIDTH="64" HEIGHT="1712" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。佛ノ道ヲ行フ僧有ケリ。大峰ト云フ所ヲ通クル間ニ。道ヲ踏違テ何クトモ不" />
+    <LINE TYPE="本文" X="1943" Y="762" WIDTH="63" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="思エズ谷ノ方樣ニ行ケル程ニ。大ナル人郷ニ出ニケリ。僧喜ト思テ人ノ家ニ立寄" />
+    <LINE TYPE="本文" X="1873" Y="764" WIDTH="65" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ。此ノ卿ハ何ナル所ゾナド問ハムト思テ行ク程ニ。其ノ郷ノ中ニ泉有リ。石ナドヲ" />
+    <LINE TYPE="本文" X="1804" Y="760" WIDTH="62" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="以テ疊ムデ微妙クシテ。上ヘニ尿ヲ造リ覆タリ。僧此レヲ見テ此ノ泉ヲ飮ムト思テ" />
+    <LINE TYPE="本文" X="1734" Y="757" WIDTH="63" HEIGHT="1704" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="寄タルニ。其ノ泉ノ色頗ル黄バミタリ。何ナレバ此ノ泉ハ黄バミタルニカ有ラムト" />
+    <LINE TYPE="本文" X="1662" Y="760" WIDTH="62" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="思テ吉ク見レバ。此ノ泉早ウ水ニハ非ズノ酒ノ涌出ル也タリ。僧奇異ト思テ守リ立" />
+    <LINE TYPE="本文" X="1592" Y="761" WIDTH="61" HEIGHT="1699" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="テル程ニ。郷ヨリ人數出來テ。此ハ何ナル人ノ來レルゾト聞クレバ。僧大峰ヲ通ツ" />
+    <LINE TYPE="本文" X="1521" Y="767" WIDTH="64" HEIGHT="1685" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ル程ニ道ヲ踏違ヘテ。思ヒ不懸ズシテ此ク來レル由ヲ答フ。一ノ人有テ去來給ヘ" />
+    <LINE TYPE="本文" X="1455" Y="762" WIDTH="59" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ト云テ僧ヲ將行クバ。僧我レニモ非デ此ハ何クハ將行ニカ有ラム。我ヲ致シニ將行" />
+    <LINE TYPE="本文" X="1381" Y="763" WIDTH="61" HEIGHT="1695" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ニヤ有テムト思ヘドモ。可レ餘キ事ニ非子バ此ノ伯フ人ノ後ニ立テ行ク程ニ。大キ" />
+    <LINE TYPE="本文" X="1314" Y="761" WIDTH="59" HEIGHT="1704" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="ナル家ノ極ク膵ハヽシ氣ナルニ將行ヌ。其ノ家主ニヤ有ラム。長シキ男出來テ。僧" />
+    <LINE TYPE="本文" X="1243" Y="762" WIDTH="62" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="ニ來レル樣ヲ問ヘバ。僧前ノ如ク答フ。其ノ後僧ヲ呼上テ物ナド食ハセテ。此ノ家" />
+    <LINE TYPE="本文" X="1171" Y="754" WIDTH="61" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="主若キ男ヲ呼出テ。此ノ人具シテ例ノ所ハ將行ト云ヘバ。僧此レハ此ノ郷ノ長者ナ" />
+    <LINE TYPE="本文" X="1103" Y="751" WIDTH="57" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="47" STRING="ドニテ有ナメリト。我レヲバ何ナル所ヘ將行ムト爲ラムト「有ラムト」怖シク思フ" />
+    <SHAPE><POLYGON POINTS="1102,749,1102,2487,2217,2487,2217,749" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.773">
+    <LINE TYPE="本文" X="1007" Y="889" WIDTH="46" HEIGHT="1359" CONF="0.622" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="48" STRING="今昔物語卷卅一通大峯僧行酒泉郷語第十三千五百十一" />
+    <SHAPE><POLYGON POINTS="1007,891,1007,2247,1053,2247,1053,891" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

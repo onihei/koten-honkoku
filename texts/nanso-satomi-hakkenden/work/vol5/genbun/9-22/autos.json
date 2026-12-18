@@ -1,0 +1,138 @@
+[
+ {
+  "page": "s006L",
+  "j1": 23,
+  "j2": 29,
+  "ndl": "",
+  "opus": "第百三十二回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s007L",
+  "j1": 67,
+  "j2": 68,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s008L",
+  "j1": 1,
+  "j2": 2,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s008L",
+  "j1": 50,
+  "j2": 51,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s008L",
+  "j1": 473,
+  "j2": 474,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s010L",
+  "j1": 458,
+  "j2": 459,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s017R",
+  "j1": 564,
+  "j2": 565,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s018R",
+  "j1": 254,
+  "j2": 255,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s019R",
+  "j1": 128,
+  "j2": 129,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s019L",
+  "j1": 565,
+  "j2": 587,
+  "ndl": "",
+  "opus": "开も大半は篙工柁師と、行擔に隷たる夫役のみ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s021L",
+  "j1": 437,
+  "j2": 449,
+  "ndl": "",
+  "opus": "、开も故なきにあらねども",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s022L",
+  "j1": 303,
+  "j2": 311,
+  "ndl": "",
+  "opus": "、泊船なる旅客を",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s023L",
+  "j1": 525,
+  "j2": 531,
+  "ndl": "",
+  "opus": "聶き憑めば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s024R",
+  "j1": 265,
+  "j2": 273,
+  "ndl": "",
+  "opus": "、と尋思をしつゝ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s027R",
+  "j1": 562,
+  "j2": 585,
+  "ndl": "",
+  "opus": "刃を奪拿まくすれども、水中なれば身も稍疲れて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s029R",
+  "j1": 324,
+  "j2": 331,
+  "ndl": "",
+  "opus": "、必是伏姫上の",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s029R",
+  "j1": 403,
+  "j2": 409,
+  "ndl": "",
+  "opus": "开も水中に、",
+  "rule": "opus:ndl-drop"
+ }
+]

@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s711.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="本文" X="2871" Y="472" WIDTH="39" HEIGHT="178" CONF="0.486" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ノ、一本元" />
+    <SHAPE><POLYGON POINTS="2870,473,2870,650,2910,650,2910,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.880">
+    <LINE TYPE="キャプション" X="3880" Y="931" WIDTH="41" HEIGHT="1403" CONF="0.573" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿八右近馬塲殿上人種合語第卅五千三百五十二" />
+    <SHAPE><POLYGON POINTS="3880,932,3880,2334,3920,2334,3920,932" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="3772" Y="805" WIDTH="57" HEIGHT="1687" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ニ頼方何カニ思ヒ忘ニケルニカ有ラム。木ハ極ク心賢キ兵ニテ思エ有クルニ。其レ" />
+    <LINE TYPE="本文" X="3701" Y="799" WIDTH="58" HEIGHT="1697" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヨリ後ハ兵ノ思ニサヘ劣テ。嗚呼ノ名ヲ取テゾ有ケル。此レヲ思フニ兵ニテハ有ケ" />
+    <LINE TYPE="本文" X="3629" Y="798" WIDTH="60" HEIGHT="1702" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="レドモ。心ノ送クレテ愚也ケルニコソハ有ラヌ。然レバ人何事也トモ急ト思ヒ無" />
+    <LINE TYPE="本文" X="3568" Y="799" WIDTH="48" HEIGHT="864" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="シテ可爲キ也トナム。語リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="3492" Y="838" WIDTH="57" HEIGHT="638" CONF="0.820" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="右近馬塲殿上人種合語第卅五。" />
+  <LINE TYPE="本文" X="3421" Y="791" WIDTH="61" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔。後一條ノ院ノ天皇ノ御代ニ。殿上人藏人有ル限員ヲ盡メ。方ヲ分テ種合セ爲" />
+    <LINE TYPE="本文" X="3351" Y="792" WIDTH="60" HEIGHT="1703" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ル事有クリ。二人ノ頭ヲ左右ノ首トシテ書分チテケリ。其ノ頭ハ左ハ頭ノ弁藤原ノ" />
+    <LINE TYPE="本文" X="3282" Y="784" WIDTH="61" HEIGHT="1707" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="重尹。右ハ頭ノ中將源ノ顯基ノ朝臣等也。此ク書分テ後ハ互ニ挑ム事无限シ。日ヲ" />
+    <LINE TYPE="本文" X="3210" Y="785" WIDTH="62" HEIGHT="1712" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="定メテ北野ノ右近ノ馬塲ニシテ可有キ由ヲ契リツ。而ル間方人共各世ノ中ニ難シ" />
+    <LINE TYPE="本文" X="3139" Y="788" WIDTH="64" HEIGHT="1718" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="有キ物ヲバ。諸宮諸院寺〻國〻京田舍ト无ク。心ヲ盡クシ肝モ迷ハシテ求メ騷キ合" />
+    <LINE TYPE="本文" X="3068" Y="794" WIDTH="63" HEIGHT="1705" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="タル事物ニ似ズ。殿上人藏人ノミニ非ズ。藏人所ノ衆出納小舍人ニ至ルマデ書分チ" />
+    <LINE TYPE="本文" X="2999" Y="793" WIDTH="64" HEIGHT="1698" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="タリケレバ。其レモ皆世〻ノ歒ノ如ク行合リ。所々モ書分テ後ハ物ヲダニ不云合" />
+    <LINE TYPE="本文" X="2927" Y="790" WIDTH="64" HEIGHT="1712" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="有ケル。何况ヤ殿上人藏人ハ兄弟得意ナル人ナレドモ。左右ニ別ニケレバ挑ム事只" />
+    <LINE TYPE="本文" X="2852" Y="791" WIDTH="69" HEIGHT="1714" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="思ヒ可遣シ。此ク爲ル程ニ既ニ其ノ日ニ成タレバ。右近ノ馬塲ノ大臣屋ニ各ノ渡" />
+    <LINE TYPE="本文" X="2785" Y="795" WIDTH="63" HEIGHT="1706" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="リヌ。殿上人ハ微妙キ補妄ニテ車ニ乘リ列テ。集會ノ所ヨリ渡ス。其ノ集會ノ所ヲ" />
+    <LINE TYPE="本文" X="2717" Y="797" WIDTH="63" HEIGHT="1705" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="バ兼テヨリ定メタリケレバ各宵ニ集ニケリ。其ノ所ヨリ大臣屋ヘ渡ル有樣不可ニ" />
+    <SHAPE><POLYGON POINTS="2719,787,2719,2508,3835,2508,3835,787" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.808">
+    <LINE TYPE="タイトル本文" X="1616" Y="458" WIDTH="41" HEIGHT="228" CONF="0.289" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="若、恐當作差、" />
+  <LINE TYPE="本文" X="1583" Y="456" WIDTH="38" HEIGHT="73" CONF="0.265" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="下同" />
+    <SHAPE><POLYGON POINTS="1584,454,1584,686,1658,686,1658,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2155" Y="790" WIDTH="72" HEIGHT="1705" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="云盡ヘズ。大臣屋ノ前ニ坪ヨリ東ニ南北向樣ニ。錦ノ平屋ヲ卯酉ニ長ク立テ。同錦ノ" />
+    <LINE TYPE="本文" X="2084" Y="784" WIDTH="72" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="網ヲ引廻シテ。其ノ內ニ種合セノ物共ヲバ悉ク取置タリ。出納小舍人ナド平旅ノ內" />
+    <LINE TYPE="本文" X="2011" Y="791" WIDTH="73" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ニテ皆此レヲ俸ツ。殿上人ハ大臣屋ノ中ノ間ヲ分テ。左ハ南。右ハ北ニ別レテ皆着" />
+    <LINE TYPE="本文" X="1939" Y="780" WIDTH="76" HEIGHT="1715" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="並ス。獵人所ノ衆瀧口モ皆別レテ皆看並ス。藏人所ノ左右ニ居ス。坪ヨリ西ニハ其" />
+    <LINE TYPE="本文" X="1867" Y="788" WIDTH="76" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レモ南北ニ向樣ニ勝負ノ舞ノ新ニ。錦ノ平無ヲ立テ其ノ內ニ樂器ヲ儲ク。舞人樂人" />
+    <LINE TYPE="本文" X="1797" Y="779" WIDTH="76" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="等各居タリ。其ノ高ミニハ京中ノ上中下見物ニ市ヲ成タリ。女車立不」敢ス所无シ。" />
+    <LINE TYPE="本文" X="1730" Y="778" WIDTH="73" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="其ノ中ニ關白殿忍デ女車ノ樣ニテ坪ヨリ東ノ左ノ方屋ノ面ノ都ニ立テ御覽ヲク" />
+    <LINE TYPE="本文" X="1656" Y="780" WIDTH="78" HEIGHT="1709" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="リ。而ル間既ニ其ノ時ニ成スレバ。大臣屋ノ前ニシテ次弟ニ座ヲ敷テ日聞キ吻有" />
+    <LINE TYPE="本文" X="1585" Y="784" WIDTH="80" HEIGHT="1702" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="テ。物可咲ク云フ者ヲ。各備テ其塵ニ向樣ニ居テ員テ可シ若キ物ノ風流。財ヲ盡シテ" />
+    <LINE TYPE="本文" X="1516" Y="777" WIDTH="74" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="金銀ヲ以テ莊レリ。亦員着座ニ居ヌレバ。既ニ合スルニ互ニ勝負有ル間。言ヲ盡シ" />
+    <LINE TYPE="本文" X="1448" Y="776" WIDTH="74" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="論ズル事共多カリ。半許ニ成ル程ニ左ノ方ヨリ。近衞舍人下野ノ公忠ガ盛ノ御隨身" />
+    <LINE TYPE="本文" X="1376" Y="784" WIDTH="73" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ニテ有ケル時ニ。左ノ發馬ノ裝束ノ微妙キヲ着セテ。艶ヌ馬ニ微妙キ平文ノ移ヲ" />
+    <LINE TYPE="本文" X="1307" Y="777" WIDTH="75" HEIGHT="1709" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="置テ。其レニ乘セテ方屋ノ南ヨリ馬塲ニ打出タリ。實ニ諸ノ人此ヲ見ルニ尤モ興" />
+    <LINE TYPE="本文" X="1236" Y="775" WIDTH="75" HEIGHT="1711" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="有リ。坪ノ内ニ打廻テ鞭ヲ取リ直シテ立タテル程ニ。右ノ方屋ヨリ打出タル者有" />
+    <LINE TYPE="本文" X="1165" Y="779" WIDTH="77" HEIGHT="1697" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="リ。見レバ老法師ノ極氣ナルニ□タル冠ヲセサセテ。狗ノ耳垂タル樣ナル老懸ヲセ" />
+    <LINE TYPE="本文" X="1095" Y="776" WIDTH="74" HEIGHT="1708" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="サセテ。右ノ競馬ノ裝束ノ舊ク弊キヲセサセテ。枯鮭ヲ太刀ニ帶ケテ裝束テモ片唱" />
+  <SHAPE><POLYGON POINTS="1096,770,1096,2501,2227,2501,2227,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.793">
+    <LINE TYPE="本文" X="1003" Y="911" WIDTH="61" HEIGHT="1404" CONF="0.601" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷廿八右近馬塲段上人種合語第卅五千三百五十三" />
+    <SHAPE><POLYGON POINTS="1003,910,1003,2315,1064,2315,1064,910" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2842" Y="1240" WIDTH="24" HEIGHT="72" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="2830" Y="2414" WIDTH="24" HEIGHT="67" CONF="0.294" />
+</PAGE>
+
+</OCRDATASET>

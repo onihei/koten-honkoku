@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s053.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.771">
+    <LINE TYPE="タイトル本文" X="2835" Y="467" WIDTH="71" HEIGHT="247" CONF="0.569" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="x字イ本此下有" />
+  <SHAPE><POLYGON POINTS="2836,467,2836,714,2905,714,2905,467" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.805">
+    <LINE TYPE="本文" X="3709" Y="936" WIDTH="50" HEIGHT="1260" CONF="0.541" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語む一佛夷母惱彌許出家給語第十九四十" />
+    <SHAPE><POLYGON POINTS="3708,935,3708,2201,3759,2201,3759,935" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="3598" Y="795" WIDTH="69" HEIGHT="1710" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ獄卒ニ問テ云ク。何ゾ此邊ニ入ル人無ゾト。獄卒ノ云ク。閻浮提ニ有ル佛ノ弟難" />
+    <LINE TYPE="本文" X="3529" Y="794" WIDTH="69" HEIGHT="1711" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="院出家ノ功德ヲ以テ朝利天ニ生テ。天ノ命盡テ終ニ此ノ地獄ニ墮ムトス。此故ニ我" />
+    <LINE TYPE="本文" X="3462" Y="800" WIDTH="67" HEIGHT="1705" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="レ今鐘ヲ吹テ彼ノ難陀ヲ待也ト。難陀此事ヲ聞テ怖ルヽ事無限テ佛ニ申サク。願" />
+    <LINE TYPE="本文" X="3391" Y="795" WIDTH="68" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="クハ我ヲ速ニ閻浮提ニ將返リ給テ擁護シ給ヘト。佛難陀ニ宣ハク。汝惑ヲ持テ天ノ" />
+    <LINE TYPE="本文" X="3321" Y="792" WIDTH="68" HEIGHT="1712" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="願ヲ修セコト。難陀ノ申サク。我レ今ハ天ニ生レムト不＿ハ只我レヲ此地獄ニ落" />
+    <LINE TYPE="本文" X="3253" Y="799" WIDTH="65" HEIGHT="1697" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シ給フ事無レト。御難陀ト共ニ閻浮提ニ返リ給テ。難陀ノ爲メニ一七日ノ内ニ法ヲ" />
+    <LINE TYPE="本文" X="3190" Y="794" WIDTH="60" HEIGHT="1257" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="説テ。阿羅漢果ヲ證シメ給テケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3123" Y="836" WIDTH="57" HEIGHT="735" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="佛夷母僑曇彌許出家給語第十九。" />
+  <LINE TYPE="本文" X="3041" Y="790" WIDTH="72" HEIGHT="1715" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。橘瑩彌ト云ハ釋迦佛ノ夷母也。摩耶夫人ノ弟也。佛迦雜羅衞國ニ在マス時。儒" />
+    <LINE TYPE="本文" X="2971" Y="786" WIDTH="73" HEIGHT="1712" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="奥彌佛ニ白シテ言ク。我レ聞ク女人精進ナレバ。沙門ノ四果ヲ可得ト。願クハ我レ" />
+    <LINE TYPE="本文" X="2901" Y="786" WIDTH="68" HEIGHT="1719" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="佛ノ法律ヲ受ケ出家セムト思フト。佛ノ宣ハク。汝更ニ出家ヲ願フ攷無レト。儒學" />
+    <LINE TYPE="本文" X="2830" Y="786" WIDTH="71" HEIGHT="1719" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="彌如此ノ三度申スニ。佛更ニ不許給。僧公彌此ヲ聞テ歎キ悲テ去ス。其後亦佛" />
+    <LINE TYPE="本文" X="2761" Y="791" WIDTH="70" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="迦羅羅衞國ニ在マス時。怪參彌如ノ出家セムト申スニ。佛又不許給。諸ノ比丘" />
+    <LINE TYPE="本文" X="2695" Y="792" WIDTH="65" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ト共ニ此國ニ在マス事三月。終ニ國ヲ出テ去リ給フ時。偖曇彌諸ノ老タル女ト共ニ" />
+    <LINE TYPE="本文" X="2621" Y="789" WIDTH="68" HEIGHT="1717" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="尙ヲ出家ノ事ヲ申サムトテ佛ヲ追テ行クニ。佛俄ニ留リ給ヒヌ。悟曇彌如シ前ノ」出" />
+    <LINE TYPE="本文" X="2551" Y="787" WIDTH="68" HEIGHT="1717" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="家セムト申スニ。佛又不許給ハ。儒曇彌出テ門ノ外ニ居テ。垢穢ノ衣ヲ着テ顏良甚" />
+    <SHAPE><POLYGON POINTS="2554,784,2554,2508,3675,2508,3675,784" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2172" Y="795" WIDTH="51" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ダ裏ヘテ啼泣ス。阿難此ヲ見テ問テ云ク。汝デ何ノ故ニ如此ノ有ゾト。悟覺彌答" />
+    <LINE TYPE="本文" X="2102" Y="797" WIDTH="52" HEIGHT="1709" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="テ云ク。我レ女人ナルガ故ニ出家ヲ不得シテ欺キ悲ム也ト。阿難ノ云ク。汝暫ク待" />
+    <LINE TYPE="本文" X="2034" Y="793" WIDTH="50" HEIGHT="1714" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="給ヘ。我佛ニ申サムト云テ入ス。阿難佛ニ白シテ言サク。我佛ニ隨ヒ奉テ聞クニ。女" />
+    <LINE TYPE="本文" X="1963" Y="795" WIDTH="53" HEIGHT="1710" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="人モ精進ナレバ沙門ノ四果ヲ可得シ。今橋公彌ハ至レル心ヲ以テ。出家ヲ求メ法" />
+    <LINE TYPE="本文" X="1894" Y="793" WIDTH="50" HEIGHT="1714" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="律ヲ受ムト思ヘリ。願クハ佛此ヲ許シ給ヘト。佛ノ宣ハク。此立願事無レ。女人ハ我" />
+    <LINE TYPE="本文" X="1822" Y="794" WIDTH="53" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="法ノ中ニ沙門ト成豆無ルベシ。其故ハ女人出家シテ淸淨ニ梵行ヲ修セバ。佛法ヲ" />
+    <LINE TYPE="本文" X="1752" Y="799" WIDTH="51" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="シテ久ク住セム事非シ。譬バ人ノ家ニ多少ノ男子ヲ生ゼルハ此ヲ以テ家ノ榮トス。" />
+    <LINE TYPE="本文" X="1682" Y="794" WIDTH="52" HEIGHT="1715" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="此男子ニ佛ヲ修行セシメテ。世ニ佛法ヲ久ク持タシムベキ也。其ノ女人ニ出家ヲ許" />
+    <LINE TYPE="本文" X="1609" Y="796" WIDTH="53" HEIGHT="1712" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="セラバ。女人男子ヲ生ズル支絕スベキガ故ニ出家ヲ不 許也ト。阿難又申サク。懦曇" />
+    <LINE TYPE="本文" X="1540" Y="793" WIDTH="52" HEIGHT="1713" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="彌ハ多ク善ノ心有リ。先ヅ佛始テ生レ給フ時ハ受取テ養育シ奉テ。既ニ長大ニ至シ" />
+    <LINE TYPE="本文" X="1471" Y="793" WIDTH="53" HEIGHT="1716" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="奉ルゾ。佛ノ言ハク。慘譽彌實ニ善ノ心多シ。又我ニ恩有リ。今我佛ト成テ又我レ彼" />
+    <LINE TYPE="本文" X="1401" Y="798" WIDTH="54" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ思有リ。彼ハ偏ヘニ我徳ニ依ルガ故ニ。三寶ニ歸依シ四諦ヲ信ジ五戒ヲ持テリ。" />
+    <LINE TYPE="本文" X="1332" Y="794" WIDTH="51" HEIGHT="1702" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="但シ女人沙門ト成ムト思ハヾ。八敬ノ法ヲ學ビ行フベシ。譬ベ水ヲ防ニハ堤ヲ強ク" />
+    <LINE TYPE="本文" X="1263" Y="792" WIDTH="51" HEIGHT="1717" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="築テ水ヲ漏シメザル也。若シ法律ニ入ムト思ハヾ能ク精進セコト。阿難明ラカニ佛" />
+    <LINE TYPE="本文" X="1191" Y="805" WIDTH="52" HEIGHT="1704" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ語ヲ受テ禮シテ。門ノ外ニ出テ悟曇彌ニ傳シム。汝今ハ歎キ悲シム事無カレ。佛" />
+    <LINE TYPE="本文" X="1122" Y="793" WIDTH="52" HEIGHT="1719" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="汝ガ出家ヲ許シ給フベシト。懦曇彌此ヲ聞テ大歡喜シテ。即出家シテ戒ヲ受テ比丘" />
+  <SHAPE><POLYGON POINTS="1119,789,1119,2515,2225,2515,2225,789" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.741">
+    <LINE TYPE="本文" X="1025" Y="931" WIDTH="42" HEIGHT="1293" CONF="0.592" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷一 佛夷母橋全 四十一" />
+    <SHAPE><POLYGON POINTS="1025,932,1025,2224,1067,2224,1067,932" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1025" Y="931" WIDTH="42" HEIGHT="1293" CONF="0.324" />
+  <BLOCK TYPE="柱" X="3709" Y="936" WIDTH="50" HEIGHT="1260" CONF="0.319" />
+  <BLOCK TYPE="ノンブル" X="3710" Y="2128" WIDTH="34" HEIGHT="72" CONF="0.310" />
+</PAGE>
+
+</OCRDATASET>

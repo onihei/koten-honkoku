@@ -1,0 +1,52 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s289.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.828">
+    <LINE TYPE="タイトル本文" X="3793" Y="940" WIDTH="49" HEIGHT="1334" CONF="0.671" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷十盜人入國王倉盜財殺父語第卅三五百十二" />
+  <SHAPE><POLYGON POINTS="3794,937,3794,2273,3842,2273,3842,937" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3690" Y="799" WIDTH="62" HEIGHT="1719" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="此ノ盜人。搆ヘテ吉ク乾キタル木ノ。少シモ火ニ指シ寄セ浮リ無燃スベキヲ車ニ積" />
+    <LINE TYPE="本文" X="3619" Y="802" WIDTH="60" HEIGHT="1715" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="テ。牛ヲ係テ遣リ持テ行ク間ニ。此ノ死人ノ遑ヲ過ルニ。暗キ程ニ誤タル樣ニ以成" />
+    <LINE TYPE="本文" X="3548" Y="807" WIDTH="63" HEIGHT="1709" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="シテ。此死人ノ上ニ係クツ。車遣ル人ノ云ク。我レ極タル誤ヲイタセリ。速ニ人ヲ呼" />
+    <LINE TYPE="本文" X="3476" Y="797" WIDTH="63" HEIGHT="1716" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="テ具シテ取ラムト云テ棄テ去ス。此ノ護ル者共吉ク醉テ。頭ヲ逆ニシテ皆寢入テ臥" />
+    <LINE TYPE="本文" X="3406" Y="804" WIDTH="66" HEIGHT="1709" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ。此ノ事ヲ何モ不」知。然レバ見咎ムル人モ無キ程ニ。火ヲ燃シテ道ヲ行ク人。此" />
+    <LINE TYPE="本文" X="3333" Y="807" WIDTH="69" HEIGHT="1705" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ノ死人ノ邊ヲ火ヲ打チ振テ過ルニ。火ヲ打チ係テ過ギヌ。護ル者共皆寢入テ不知" />
+    <LINE TYPE="本文" X="3266" Y="800" WIDTH="67" HEIGHT="1713" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ル程ニ死人皆焼クヌ。護ル者共醒テ死人ナクシテ灰ノミ有テ□等咎ヲ蒙テ類" />
+    <LINE TYPE="本文" X="3194" Y="794" WIDTH="67" HEIGHT="1706" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="被取ナムト恐ヂ迷フト云ヘ共。國王ニ此ノヨシヲ申ス。國王此ノ護ル者共ヲ咎メ" />
+  <LINE TYPE="本文" X="3126" Y="793" WIDTH="64" HEIGHT="1708" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="給フ事無クシテ宣ハク。此ノ盜人極テ賢キ者也ト宣フ。亦其ノ國ノ習トシテ。本ヨ" />
+    <LINE TYPE="本文" X="3056" Y="801" WIDTH="65" HEIGHT="1708" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="リ父母ヲ葬テ三日ガ内ニ必ズ浴ムル河有リ。其ノ河ヲ必ズ浴ムトスラム。然レバ今" />
+    <LINE TYPE="本文" X="2987" Y="798" WIDTH="62" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="日ヨリ三日ガ間ニ。其ノ河ヲ浴ム者ヲ。必ズ捕テ進コト宣旨ヲ被下ス。人付テ護ル" />
+    <LINE TYPE="本文" X="2915" Y="796" WIDTH="64" HEIGHT="1707" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ト見バ定メテ不浴。然レバ可掬キ軍ヲバ遠ク置テ。若キ女ヲ一人河ノ邊ニ居ヘテ" />
+    <LINE TYPE="本文" X="2846" Y="793" WIDTH="62" HEIGHT="1717" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="可令見シ。出來テ河浴ムル者アラバ。女ノ告ムニ隨テ圍ヒ寄テ可レ搦シト被定" />
+    <LINE TYPE="本文" X="2775" Y="797" WIDTH="64" HEIGHT="1709" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヌ。然レバ女一人ヲ置テ令離ル間ニ。一人ノ男出來テ其女ニ睦レテ二人臥シタリ。" />
+    <LINE TYPE="本文" X="2705" Y="792" WIDTH="64" HEIGHT="1707" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="興キ上リテ男ノ云ク。極テ熱シ。汗漱ガムト云テ。河ニ下テ水ヲ浴テ上リテ。亦女ト" />
+    <LINE TYPE="本文" X="2638" Y="789" WIDTH="62" HEIGHT="1705" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="吉ク契リ。其ノ所ニ行會ハムト古ク云置テ去ス。女ハ只河ヲ浴ムルコト思テ。人ニ" />
+    <SHAPE><POLYGON POINTS="2638,789,2638,2525,3757,2525,3757,789" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.963">
+    <LINE TYPE="本文" X="2088" Y="807" WIDTH="57" HEIGHT="1711" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="モ不告テ三日過ヌ。國王何モ尋子給フニ更ニ河浴ムル人無シト申ス。國王極テ怪" />
+    <LINE TYPE="本文" X="2018" Y="802" WIDTH="59" HEIGHT="1714" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="文也トテ。其ノ女ニ此ノ事ヲ尋テ問ヒ給フニ。女ノ申サク。更ニ來テ河浴ムル者無。" />
+    <LINE TYPE="本文" X="1947" Y="804" WIDTH="62" HEIGHT="1705" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="只一人ノ男來テ。夫妻ト可成契ヲ語テ。二人臥シテ後ニ。熱シ汗漱ガムト云テ。河ヲ" />
+    <LINE TYPE="本文" X="1878" Y="803" WIDTH="61" HEIGHT="1717" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="下テ上テ行キ去ルトテ。其ノ所ニ行キ會ハムト申シ去ニシ者ナム有リシ。其ヲバ態" />
+    <LINE TYPE="本文" X="1810" Y="805" WIDTH="61" HEIGHT="1709" CONF="0.833" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ト水浴ムルトモ不思リシ也。國王此レヲ聞テ只其ナメリ。此レガ謀リヿニ毎度ニ" />
+    <LINE TYPE="本文" X="1741" Y="800" WIDTH="60" HEIGHT="1716" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="負ル事ハ極メテ嫉キ事也トテ。其ノ女ヲ縮メ置テ。他ノ男ニモ不＿レ令被母" />
+    <LINE TYPE="本文" X="1673" Y="808" WIDTH="59" HEIGHT="1711" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ヌ。若シ其ノ男ノ子ヲモヤ懐妊セル事モヤ有ルト云フ疑ヒナルベシ。其ノ疑ヒモ驗" />
+    <LINE TYPE="本文" X="1603" Y="809" WIDTH="58" HEIGHT="1702" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ク此ノ女懷妊シヌ。國王喜ビ給フ支無限シ。月滿テ子既ニ生レヌ。其ノ國ノ習ヒト" />
+    <LINE TYPE="本文" X="1533" Y="813" WIDTH="59" HEIGHT="1702" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ソ本ヨリ我ガ子ノ生レタルテバ。此レハ我ガ子ト不」知子ドモ三日ガ內ニ行會テ。" />
+    <LINE TYPE="本文" X="1463" Y="804" WIDTH="58" HEIGHT="1715" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="必ズ父其ノ子ノ口ヲ吸フ支有リ。然レバ此ノ女若シ懷妊シテ子產シタラム。其ノ子" />
+    <LINE TYPE="本文" X="1391" Y="808" WIDTH="59" HEIGHT="1709" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ノ口ヲ吸ハム者ヲ搦メムガ爲ニ。女ニ他ノ男ヲバ不令嫁シテ被置タル也タリ。" />
+    <LINE TYPE="本文" X="1323" Y="799" WIDTH="59" HEIGHT="1719" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="然レバ其ノ生レタル子ヲ母ニ令抱メテ市ニ被出ス。若シ男出來テ此ノ子ノ口吸" />
+    <LINE TYPE="本文" X="1253" Y="801" WIDTH="58" HEIGHT="1718" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="フ支有ラバ。必ズ可令擢シトテ護セラルニ。更ニ來テ子ノ口吸フ男無シ。而ル間" />
+    <LINE TYPE="本文" X="1184" Y="810" WIDTH="59" HEIGHT="1698" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="一人ノ男來 餅ヲ持タリ。此ノ子ヲ見テ。極テ嚴シキ子カナ。此ノ餅令食メ" />
+    <LINE TYPE="本文" X="1114" Y="804" WIDTH="58" HEIGHT="1713" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ントテ。餅嚼テ兒ニ呑セヌ。此レハ母モ只我子嚴ミテ物ヲ呑ルナリト思テ止ス。搦" />
+    <LINE TYPE="本文" X="1041" Y="802" WIDTH="59" HEIGHT="1714" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="メムズル者共モ然ノ如ク思テ不憫。母モ亦見知タル支モ無シ。國王亦尋ヲ問ヒ給" />
+  <SHAPE><POLYGON POINTS="1036,798,1036,2527,2148,2527,2148,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.770">
+    <LINE TYPE="タイトル本文" X="947" Y="901" WIDTH="49" HEIGHT="1376" CONF="0.599" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="一今昔物語卷十 盜人入國王倉盜財殺父語第卅五百十三" />
+  <SHAPE><POLYGON POINTS="948,930,948,2275,996,2275,996,930" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1166" Y="1719" WIDTH="24" HEIGHT="340" CONF="0.260" />
+</PAGE>
+
+</OCRDATASET>

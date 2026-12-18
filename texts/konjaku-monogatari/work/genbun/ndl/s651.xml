@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s651.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="本文" X="3077" Y="476" WIDTH="39" HEIGHT="209" CONF="0.434" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="出、據一本補" />
+    <LINE TYPE="本文" X="3009" Y="477" WIDTH="41" HEIGHT="204" CONF="0.516" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ラ、一本作テ" />
+    <SHAPE><POLYGON POINTS="3009,474,3009,684,3116,684,3116,474" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.823">
+    <LINE TYPE="本文" X="3800" Y="936" WIDTH="43" HEIGHT="1397" CONF="0.742" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿七 近江安義檣鬼數人語第十三 千二百三十二" />
+    <SHAPE><POLYGON POINTS="3800,936,3800,2335,3843,2335,3843,936" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3697" Y="802" WIDTH="51" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ノ組ヲ以テ上ヲ強ク封結ニシテ。頼信ニ預ケテ此レ持行テ置タレトテ給ヒタリケ" />
+    <LINE TYPE="本文" X="3625" Y="802" WIDTH="52" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="レバ。頼信餌袋ヲ取テ下部ニ持セテ朱雀院ニ行ニタリ。東ノ對ノ南面ヲヒラキテ火" />
+    <LINE TYPE="本文" X="3556" Y="798" WIDTH="52" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ナド燃シテ。賴信大臣ノ渡給フヲ待ケル程ニ。夜漸ク深更テ大臣遲ク御ケレバ。賴" />
+    <LINE TYPE="本文" X="3484" Y="795" WIDTH="54" HEIGHT="1699" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="信待兼テ傍ニ弓胡録ヲ立テ。其ノ餌袋ヲ抑テ居タリケルニ眠タカリクレバ。寄臥タ" />
+    <LINE TYPE="本文" X="3413" Y="795" WIDTH="54" HEIGHT="1707" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="リケル程ニ寢入ニケリ。然レバ大臣ノ御スルヲモ不知ザリケルニ。大臣御シテ入" />
+    <LINE TYPE="本文" X="3341" Y="797" WIDTH="55" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ賴信ガ寢タルヲ驚カシ給ケル時ニ。賴信驚テ手迷ヲシテ釼ヲ差テ弓胡錄ヲ取テ" />
+    <LINE TYPE="本文" X="3272" Y="793" WIDTH="53" HEIGHT="1711" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="外ノ方ニ出ス。其ノ後家ノ子ノ君達大臣ノ前ニ集リ居テ。徒然ナルニトテ其ノ餌袋" />
+    <LINE TYPE="本文" X="3201" Y="801" WIDTH="54" HEIGHT="1703" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ取寄セテ開テ見ルニ。餌袋ノ内ニ座許モ入タル物无シ。然レバ賴信ヲ召テ被問" />
+    <LINE TYPE="本文" X="3134" Y="802" WIDTH="52" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ルニ。賴信ガ申ス樣。賴信ガ白地目ヲ仕リ餌袋ニ目ヲ放チ候バコソ人ニハ被取候" />
+    <LINE TYPE="本文" X="3062" Y="807" WIDTH="55" HEIGHT="1699" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ハメ。殿ヲ罷出ツルニ餌袋ヲ給ハリテ。殿ノ下部ニ持セテ終道目不ヲ放候ス。此ニ取" />
+    <LINE TYPE="本文" X="2992" Y="798" WIDTH="54" HEIGHT="1709" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="入レテハヤガテ此ヲ抑テ候クル物ヲ。何デカ失候ハシ。然ラバ賴信ガ抑テ寢入テ候" />
+    <LINE TYPE="本文" X="2922" Y="801" WIDTH="54" HEIGHT="1696" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ツル程ニ。鬼ナンドノ取テケルニヤ候ラムト云クレバ。皆人恐デ騷ケリ。實ニ此レ" />
+    <LINE TYPE="本文" X="2851" Y="796" WIDTH="53" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="希有ノ事トゾ其ノ時ノ人云クル。譬ヒ持セタリケル下部盜取トモ少ナドヲコソ取" />
+    <LINE TYPE="本文" X="2781" Y="802" WIDTH="53" HEIGHT="1705" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ラヌ。其レニ跡形モ无ク物入タル氣モ无クナム有ケル。正シク頼信ガ語シヲ聞テ此" />
+    <LINE TYPE="本文" X="2715" Y="805" WIDTH="45" HEIGHT="438" CONF="0.877" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ク語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2643" Y="845" WIDTH="50" HEIGHT="656" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="近江國安義檣鬼瞰人語第十三。" />
+    <SHAPE><POLYGON POINTS="2644,793,2644,2506,3750,2506,3750,793" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.831">
+    <LINE TYPE="本文" X="2010" Y="464" WIDTH="37" HEIGHT="176" CONF="0.472" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ナ、一本元" />
+    <SHAPE><POLYGON POINTS="2009,464,2009,640,2047,640,2047,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2188" Y="786" WIDTH="62" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。近江ノ守□ノ□ト云ケル人其ノ國ニ有ケル間。舘ニ若キ男共ノ勇タル數" />
+    <LINE TYPE="本文" X="2120" Y="785" WIDTH="63" HEIGHT="1704" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="居テ。昔今ノ物語ナドシテ碁双六ヲ打。万ノ遊ヲシテ物食酒飮ナドシケル次デニ。" />
+    <LINE TYPE="本文" X="2051" Y="784" WIDTH="61" HEIGHT="1708" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="此ノ國ニ安義ノ橋ト云フ橋ハ。古ヘハ人行ケルヲ何ニ云ヒ傳タルニカ。今ハ行ク人" />
+    <LINE TYPE="本文" X="1982" Y="785" WIDTH="60" HEIGHT="1700" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="不過ズト云ヒ出デ。入行ク事无シナド一人ガ云クレバ。オソハエタル者ノ口聞キ" />
+    <LINE TYPE="本文" X="1910" Y="779" WIDTH="62" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="邇々シク。然ル方ニ思エ有ケル者ノ云ク。彼ノ安義ノ橋ノ事實トモ不思ズヤ有ケ" />
+    <LINE TYPE="本文" X="1839" Y="789" WIDTH="62" HEIGHT="1692" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ム。己レシモ其ノ橋ハ渡ナムカシ。極シキ鬼也トモ此ノ御舘ニ有ル一ノ鹿毛ニダニ" />
+    <LINE TYPE="本文" X="1768" Y="783" WIDTH="62" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="乘タラバ渡ナムト。其ノ時ニ殘ノ者共皆有ル限心ヲ一ニシテ云ク。此レ糸吉キ事" />
+    <LINE TYPE="本文" X="1697" Y="782" WIDTH="63" HEIGHT="1705" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="也。直ク可行キ道テ。此ル事ヲ云ヒ出テヨリ横道スルニ實驗首モ知ラム。亦此ノ主" />
+    <LINE TYPE="本文" X="1629" Y="789" WIDTH="59" HEIGHT="1690" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ心コノ程モ見ムト勵マシケレバ。此男彌ヨ被早テ諍ヒ立ニケリ。此ク云ヒ立ニ" />
+    <LINE TYPE="本文" X="1561" Y="785" WIDTH="58" HEIGHT="1702" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="タル事ナレバ互ニ強ク諍フテ。守此ノ事ヲ聞テ糸□ク啌ハ何事ヲ云ゾト問クレバ。" />
+    <LINE TYPE="本文" X="1488" Y="777" WIDTH="62" HEIGHT="1712" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="然々ノ事ヲ申ス也ト集テ答ケレバ。守糸益无キ事ヲモ靜ケル男カナ。馬ニ於テハ早" />
+    <LINE TYPE="本文" X="1420" Y="784" WIDTH="62" HEIGHT="1702" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ク得ヨト云ケレバ。此ノ男物狂シキ戯事ニ候フ。傍痛ク候フト云クレバ。異者共集" />
+    <LINE TYPE="本文" X="1349" Y="782" WIDTH="64" HEIGHT="1704" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ弊ミシ弱ミシト勵マセバ。男ノ云ク。橋ヲ渡ラム事ノ難キニハ非ズ。御馬ヲ欲ガ" />
+    <LINE TYPE="本文" X="1282" Y="784" WIDTH="62" HEIGHT="1697" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ル樣ナルガ傍痛キ也ト。異者共日高ク成ヌ遲々シト云テ。馬ニ移置テ引出デ取セタ" />
+    <LINE TYPE="本文" X="1213" Y="784" WIDTH="62" HEIGHT="1697" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="レバ。男響□ルヽ樣ニハ思ユレドモ。云ヒ立ニタル事ナレバ此ノ馬ノ尻ノ方ニ油ヲ" />
+    <LINE TYPE="本文" X="1145" Y="779" WIDTH="57" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="多ク塗テ。腹帶強ク結デ鞭手ニ貫入レテ。裝束輕ビヤカニシテ馬ニ乘テ行クニ。既" />
+  <SHAPE><POLYGON POINTS="1144,775,1144,2492,2249,2492,2249,775" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.790">
+    <LINE TYPE="本文" X="1049" Y="911" WIDTH="51" HEIGHT="1408" CONF="0.675" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷廿七安義橋鬼敬人語第十三千二百三十三" />
+    <SHAPE><POLYGON POINTS="1050,911,1050,2319,1099,2319,1099,911" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s250.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.842">
+    <LINE TYPE="タイトル本文" X="3251" Y="477" WIDTH="42" HEIGHT="191" CONF="0.311" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="テ、據柳本補" />
+  <SHAPE><POLYGON POINTS="3251,477,3251,668,3293,668,3293,477" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.714">
+    <LINE TYPE="本文" X="3767" Y="936" WIDTH="50" HEIGHT="1360" CONF="0.674" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="全昔物語走九柳智感玉冥途歸來語第卅一四百三十四" />
+    <SHAPE><POLYGON POINTS="3768,938,3768,2299,3816,2299,3816,938" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.345">
+    <LINE TYPE="本文" X="2695" Y="509" WIDTH="37" HEIGHT="153" CONF="0.262" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="CON" />
+    <LINE TYPE="割注" X="2603" Y="472" WIDTH="34" HEIGHT="245" CONF="0.404" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="A. TORE" />
+  <SHAPE><POLYGON POINTS="2602,472,2602,718,2734,718,2734,472" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="3661" Y="797" WIDTH="60" HEIGHT="1708" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="リ。亦自福業アルニ依テ未ダ死ニ不及バ。何ゾ忽可死クムヤト。王ノ宣ク。此ヲ勘" />
+    <LINE TYPE="本文" X="3591" Y="798" WIDTH="57" HEIGHT="1702" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="アルニ實ニイフガゴトク也。タヾシ汝イマダ死不當。然バ忽ニ不可死。只權ニコ" />
+    <LINE TYPE="本文" X="3521" Y="804" WIDTH="57" HEIGHT="1703" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ノ官府ニ來ツ。録吏ヲ可判ト。智威命ニ可隨ヨシヲ受ツ。更ニ智威ヲ引テ退テ直" />
+    <LINE TYPE="本文" X="3451" Y="802" WIDTH="57" HEIGHT="1702" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ニ至ル。書ニ五人ノ判官アリ。智感ヲ加ヘテ六人トソ。其廳ノ支ヲ見レバコレ長キ" />
+    <LINE TYPE="本文" X="3381" Y="793" WIDTH="57" HEIGHT="1705" CONF="0.813" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="屋三間ニ座セリ。各床案アリ。ハナハダ務ムル支繁シ。西ノ頭ニ一ノ座ノ所空クシ" />
+    <LINE TYPE="本文" X="3310" Y="794" WIDTH="60" HEIGHT="1712" CONF="0.817" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="テ判官ナシ。吏智感ヲ引テ其座ニ令着ツ。郡吏有テ文書簿帳ヲ持來テ智感ニ與フ。" />
+    <LINE TYPE="本文" X="3239" Y="793" WIDTH="59" HEIGHT="1711" CONF="0.809" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="案ノ上ニ置テ吏退テ階下ニ立ツ。智感コノ故ヲトフ。吏氣惡シクテ智感ヲ逼ム。" />
+    <LINE TYPE="本文" X="3170" Y="792" WIDTH="58" HEIGHT="1711" CONF="0.827" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="然バ遙ニ案ノ中ノ文ヲ以テ答フ。智感其案ヲ省ミ讀ムニ人間ノ書ノゴトキ也。シカ" />
+    <LINE TYPE="本文" X="3098" Y="800" WIDTH="58" HEIGHT="1703" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ル間コノ判勾ノ人々ノ爲ニ酒食アリ。諸ノ判官來テコレヲ食ス。智感亦此ニ就ス。" />
+    <LINE TYPE="本文" X="3029" Y="796" WIDTH="59" HEIGHT="1704" CONF="0.833" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ソノトキニ諸ノ判官ノ云。君ハ既ニ權官也。コレヲ不可食ト。智威此言ニ隨テ不" />
+    <LINE TYPE="本文" X="2961" Y="794" WIDTH="56" HEIGHT="1703" CONF="0.774" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="食。日暮ニナリテ吏智感ヲ送テ家ニ令返ムト思フニ活ス。其後日暮ニイタリヌレ" />
+  <LINE TYPE="本文" X="2893" Y="798" WIDTH="58" HEIGHT="1711" CONF="0.826" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ベ。更來テ智感ヲ迎ヘテ彼所ニ至リヌ。明ヌレバ亦我家ニカヘラシム。此畫夜ノ支" />
+    <LINE TYPE="本文" X="2818" Y="794" WIDTH="60" HEIGHT="1713" CONF="0.809" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="也。夜ハ冥途ノ事ヲ判ジ。晝ハ縣饑ニ臨テ常ノ事トス。如此クスル支スデニ一年餘" />
+    <LINE TYPE="本文" X="2750" Y="793" WIDTH="55" HEIGHT="1712" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="也。シカルニ智感冥途ニアル間廊ニユクニ。堂ノ西ノ方ニシテ一ノ女人ヲ見ル。年" />
+    <LINE TYPE="本文" X="2677" Y="793" WIDTH="58" HEIGHT="1709" CONF="0.802" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="四十許ナリ。形チ端正ニシテ美麗ナリ。衣服鮮カニシテ吉キ人ニ似タリ。立テ涙ヲ" />
+    <LINE TYPE="本文" X="2608" Y="789" WIDTH="57" HEIGHT="1718" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="流ス。智感コレヲ見テ問テイハク。此何人ゾト。女人答テ云ク。妾ハ是豫州ノ司倉譽" />
+    <SHAPE><POLYGON POINTS="2605,791,2605,2512,3727,2512,3727,791" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.836">
+    <LINE TYPE="タイトル本文" X="1496" Y="473" WIDTH="40" HEIGHT="195" CONF="0.309" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="日、據柳本補" />
+  <SHAPE><POLYGON POINTS="1496,473,1496,668,1536,668,1536,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.322">
+    <LINE TYPE="タイトル本文" X="1217" Y="474" WIDTH="39" HEIGHT="191" CONF="0.268" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="名、據柳本補" />
+  <SHAPE><POLYGON POINTS="1142,471,1142,667,1256,667,1256,471" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="2177" Y="796" WIDTH="56" HEIGHT="1715" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="軍ノ妻也。ワレ被捕テコノ所ニ來レリ。夫子ニ既ニ別レヌ。是ニ依テ悲ミ困ム也" />
+    <LINE TYPE="本文" X="2107" Y="800" WIDTH="58" HEIGHT="1702" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ト。智感此支ヲ吏ニトフ。吏ノ云ク。官案記セルニ依テ。可キ召問」支有テ捕ヘテ來レ" />
+    <LINE TYPE="本文" X="2036" Y="801" WIDTH="58" HEIGHT="1700" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ル也。其夫ノ支ヲ令證ムガ故也ト。智威此ヲ聞テ女人ニ問テイハク。君我ヲシラズ" />
+    <LINE TYPE="本文" X="1966" Y="798" WIDTH="59" HEIGHT="1713" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ヤ。我ハ長擧縣ノ令也。可被勘問支有テ君ヲメシタル也。夫ノ妄ヲ令證ムガ故" />
+    <LINE TYPE="本文" X="1896" Y="795" WIDTH="58" HEIGHT="1716" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="也。君夫ヲヒク夏ナカレ。夫司倉ト共ニ死ストモ。君ガ爲ニ盆不有ト。女人ノ云。實" />
+    <LINE TYPE="本文" X="1826" Y="807" WIDTH="59" HEIGHT="1698" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニワシ夫ヲヒクコト不有。官ノ逼メム支ヲ恐ルヽ也ト。智感ノ云。君夫ヲヒク事ナ" />
+    <LINE TYPE="本文" X="1756" Y="802" WIDTH="60" HEIGHT="1706" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="クバ被逼レム恐レナカラムト。女人コノ支ヲ聞畢ヌ。其後智感州ニ返テ先ヅ司倉" />
+    <LINE TYPE="本文" X="1685" Y="804" WIDTH="59" HEIGHT="1698" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ妻ヲ問フ。何ナル病カアルト。司倉ノ云ク。ワガ妻イマダ年若クノ病ニ患ヘナシ" />
+    <LINE TYPE="本文" X="1613" Y="798" WIDTH="59" HEIGHT="1702" CONF="0.805" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ト。智感其見シ所ノ吏ヲ告グ。妻ノ着タリシ衣服ナラビニ形有樣ヲカタル。且勸メ" />
+    <LINE TYPE="本文" X="1544" Y="800" WIDTH="57" HEIGHT="1708" CONF="0.838" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="テ善根ヲ令」修セ。司倉コレヲ聞テ家ヲ忌ギ還テミルニ。妻機ヲ織テ居タリ。ソノ患" />
+    <LINE TYPE="本文" X="1471" Y="807" WIDTH="60" HEIGHT="1687" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ヘナシ。シカレバ司倉甚ダ此支ヲ不信シテ有間ニ。十餘日ヲヘテ司倉ノ妻俄ニ" />
+    <LINE TYPE="本文" X="1402" Y="794" WIDTH="59" HEIGHT="1709" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="病ヲ受テ死ヌ。ソノ時ニ司倉始テ恐ヂ怖テ善根ヲ修ス。其ノチ亦豫州ノ官二人袂滿" />
+    <LINE TYPE="本文" X="1331" Y="796" WIDTH="59" HEIGHT="1708" CONF="0.804" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="テ京ノ選ニ可趣シト知テ。智感ニ語テイハク。君ハ判官トシテ冥途ニ通ゼリ。我等" />
+  <LINE TYPE="本文" X="1264" Y="791" WIDTH="57" HEIGHT="1716" CONF="0.829" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="選ニ何ナル官ヲカ得ントスルトトフ。智威冥曹ニイタリテソノ姓名ヲ以テ少録克" />
+    <LINE TYPE="本文" X="1193" Y="794" WIDTH="61" HEIGHT="1711" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="ニトフ。少錄支ノイハク。其名并ビ簿封ジテ石ノ函ノ中ニ置ケリ。二三日有テ其" />
+    <LINE TYPE="本文" X="1123" Y="789" WIDTH="58" HEIGHT="1715" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="事ヲ答ヘント。其期ニ至テ少餘支來テ答フ。具ニ今年可得キ所ノ官ノ名ヲ云。智感" />
+    <SHAPE><POLYGON POINTS="1110,790,1110,2518,2235,2518,2235,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.342">
+    <LINE TYPE="本文" X="1029" Y="934" WIDTH="47" HEIGHT="1004" CONF="0.426" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷九柳智感至冥途歸來語第卅一" />
+    <LINE TYPE="本文" X="1029" Y="2118" WIDTH="41" HEIGHT="181" CONF="0.443" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="47" STRING="四百三十五" />
+    <SHAPE><POLYGON POINTS="1029,937,1029,2294,1075,2294,1075,937" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="1029" Y="2118" WIDTH="41" HEIGHT="181" CONF="0.252" />
+</PAGE>
+
+</OCRDATASET>

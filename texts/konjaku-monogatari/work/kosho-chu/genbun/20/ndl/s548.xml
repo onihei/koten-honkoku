@@ -1,0 +1,75 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s548.jpg" WIDTH="3995" HEIGHT="2661">
+  <LINE TYPE="本文" X="3279" Y="649" WIDTH="32" HEIGHT="254" CONF="0.252" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷二十" />
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="3207" Y="603" WIDTH="40" HEIGHT="1693" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="うまつるに、さることもうけ給はらずと、みな〳〵申し候へばおぼつかなく思ひ給へて、まゐり候ひつ" />
+  <LINE TYPE="本文" X="3129" Y="605" WIDTH="42" HEIGHT="1693" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="るなり。なほ御祈候はんこそよく候はめと申しければ、左大將のたまふやう、尤もしかるべきことなり。" />
+    <LINE TYPE="本文" X="3053" Y="603" WIDTH="41" HEIGHT="1698" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="されどおのが思ふやうは、大將のつゝしむべしと申すなるに、おのれもつゝしまば、右大將のためにあ" />
+    <LINE TYPE="本文" X="2977" Y="601" WIDTH="42" HEIGHT="1694" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="しうもこそあれ。かの大將は、才もかしこくいまずかり。年もわかし。ながくおほやけにつかうまつるべ" />
+    <LINE TYPE="本文" X="2903" Y="601" WIDTH="40" HEIGHT="1695" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="き人なり。おのれにおきては、させることもなし。年も老いたり。いかにもなれ、何條ことかあらんとお" />
+    <LINE TYPE="本文" X="2830" Y="605" WIDTH="40" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="もへば、いのらぬなりとのたまひければ、僧都ほろ〳〵とうちなきて、百千の御祈にまさるらん。この御" />
+    <LINE TYPE="本文" X="2752" Y="604" WIDTH="44" HEIGHT="1698" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="心の定にては、事のおそり更に候はじといひてまかでぬ。されば實にことなくて、大臣になりて、七十餘" />
+    <LINE TYPE="本文" X="2679" Y="601" WIDTH="37" HEIGHT="356" CONF="0.926" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="までなんおはしける。" />
+    <SHAPE><POLYGON POINTS="2681,599,2681,2304,3252,2304,3252,599" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="2556" Y="715" WIDTH="54" HEIGHT="1037" CONF="0.950" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="下毛野敦行從我門出死人語第四十四" />
+  <SHAPE><POLYGON POINTS="2556,715,2556,1752,2610,1752,2610,715" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="2449" Y="564" WIDTH="44" HEIGHT="1737" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="今昔右近ノ將監下毛野ノ敦行ト云フ近衞舍人有リ若ヨリ思ニ止事无カリ者也見ル目ヨリ始テ馬ニ乘ル事ナム微妙カ" />
+    <LINE TYPE="本文" X="2379" Y="563" WIDTH="42" HEIGHT="1735" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="カ朱雀院ノ御代ヨリ公ニ仕リテ村上ノ御代ヲ盛ニ艶ス會人ニテ有ケル而ル間漸ク年積テ老ニ臨ム時ニ法師ニ成テ" />
+    <LINE TYPE="本文" X="2303" Y="565" WIDTH="45" HEIGHT="1730" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="西ノ京ノ家ニ住ム間家ノ隣ニ有ケル人俄ニ死 此ノ敦行入道此レヲ訪ム爲ニ彼ノ家ノ門ニ行テ其ノ死人ノ子ニ" />
+    <LINE TYPE="本文" X="2226" Y="565" WIDTH="46" HEIGHT="1736" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="會テ祖ノ死ノ間ノ事共ヲ訪ヒ云ケル其ノ云ク此ノ死人ヲ將出爲ルニ此ノ家ノ門ノ極テ惡キ方ニ當テ侍レド然" />
+    <LINE TYPE="本文" X="2149" Y="565" WIDTH="47" HEIGHT="1737" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="テ何ガハ可爲トテ方惡クト此ノ門ヨリ可出キニ傳ルニ入道此レヲ聞テ云ク其レハ極テ惡キ事ニ侍ナレ其達" />
+  <LINE TYPE="本文" X="2075" Y="568" WIDTH="44" HEIGHT="1726" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ノ御爲ニ尤モ可忌キ事也然レバ己ガ家ノ隔ノ垣ヲ令壞メテ己ガ方ヨリ出シ進リ給ヘ心直ク御シテ年來己ガ爲ニ事ニ" />
+    <SHAPE><POLYGON POINTS="2075,562,2075,2303,2493,2303,2493,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.833">
+    <LINE TYPE="本文" X="1311" Y="350" WIDTH="28" HEIGHT="133" CONF="0.302" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="只一本只々" />
+    <LINE TYPE="本文" X="1281" Y="353" WIDTH="29" HEIGHT="78" CONF="0.279" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="ニ作ル" />
+    <SHAPE><POLYGON POINTS="1280,350,1280,483,1339,483,1339,350" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.510">
+    <LINE TYPE="本文" X="1006" Y="353" WIDTH="29" HEIGHT="135" CONF="0.294" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="福有テ一本" />
+    <LINE TYPE="本文" X="975" Y="352" WIDTH="28" HEIGHT="123" CONF="0.263" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="福カニテ一" />
+    <LINE TYPE="割注" X="949" Y="353" WIDTH="21" HEIGHT="48" CONF="0.485" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="竹ル" />
+  <SHAPE><POLYGON POINTS="948,351,948,494,1036,494,1036,351" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.946">
+    <LINE TYPE="本文" X="1900" Y="556" WIDTH="57" HEIGHT="1729" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="觸レテ情坐 然レバ此ル時ニ其ノ恩ヲ報ジ不申ダバ何事ヲ以テカ報ジ申サム爲ルト死人ノ子共此レヲ聞テ云ク糸" />
+    <LINE TYPE="本文" X="1825" Y="560" WIDTH="60" HEIGHT="1727" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="不便ナル事宣フ人ノ御家ノ方ヨリ死人ヲ將通サム事ハ急テ可有事ニモ非ズ忌ム方也ト云フト 只此ノ門ヨリ將" />
+    <LINE TYPE="本文" X="1749" Y="558" WIDTH="57" HEIGHT="1731" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="出キ也ト入道ノ云ク其達僻事ナ不宣ヒソ只己ガ門ヨリ出進リ給ヘト云テ返ヌ家ニ行テ子共ヲ呼チ云ク隣ノ主ノ死" />
+    <LINE TYPE="本文" X="1669" Y="557" WIDTH="59" HEIGHT="1727" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="給カル哀レニ糸惜サレ訪ガム爲ニ行ク其ノ主達ヲ云ツ樣ハ死人ヲ可將出キ門ノ忌ノ方ニテ有ドモ門ハ" />
+    <LINE TYPE="本文" X="1595" Y="567" WIDTH="59" HEIGHT="1724" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="一ツ有レバ其ヨリ將出サメ云ツシ我レ極テ糸惜ク思ヒツ依テ我ヲ我テ我ガ我ガ我ガ方ヨリ將出セト云テ來ル妻子共" />
+    <LINE TYPE="本文" X="1520" Y="557" WIDTH="58" HEIGHT="1735" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="聞テ希有ノ事ヲモ宜ケ人カナ極テ穀ヲ斷チ世ヲ弃タル聖人也ト云ツト此ル事云フ人ヤ有ル人ヲ哀ビ身ヲ不思ズト云" />
+    <LINE TYPE="本文" X="1448" Y="562" WIDTH="57" HEIGHT="1728" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ヒ乍ラ我ガ家ノ門ヨリ隣人ノ死人ノ車出ス人ヤ有ケル糸奇異キ事也ト口々ニ居並ヲ云ヒ合ヘリ其ノ時ニ入道ガ云ク" />
+    <LINE TYPE="本文" X="1374" Y="559" WIDTH="59" HEIGHT="1736" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="汝達等僻事ナ云ヒ合ヒソ只我ガ任セテ有レ汝達等ガ賢キ思ヒニ我レ世モ不 劣リ然レバ墓无キ祖ニハ隨フコ吉キ事" />
+    <LINE TYPE="本文" X="1302" Y="561" WIDTH="56" HEIGHT="1733" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ナレ只爲ム樣ヲ見ヨ物ヲ忌ミ キ者命短ク子孫无シ物忌ヲ不 爲メ物ハ吉ク命ヲ持チ子孫榮ニ只人ハ恩ヲ思ヒ知" />
+    <LINE TYPE="本文" X="1226" Y="561" WIDTH="61" HEIGHT="1730" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ身ヲ不顧ズ恩ヲ報ズル人トハ云フ天道モ其ルヲ哀ビ給フラ彼ノ死人生タリ時ハ事ニ觸レテ我ニ情ケ有キ何テシ其ノ" />
+    <LINE TYPE="本文" X="1149" Y="559" WIDTH="58" HEIGHT="1733" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="恩ヲ不報サ由无シ事ヲ不云ソト云テ從者ヲ呼テ中ノ檜垣ヲ只壞ニ令壞テ其リ死人ノ車令出ケル其ノ後此ノ" />
+    <LINE TYPE="本文" X="1074" Y="560" WIDTH="59" HEIGHT="1734" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="事世ニ聞ニテ可然人モ下姓ノ人モ入道ヲ讚メ貴ケリ實ニ此レヲ思フニ難有ク慈悲廣大也ケル心也天道此レヲ哀ミ" />
+    <LINE TYPE="本文" X="993" Y="558" WIDTH="64" HEIGHT="1733" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="給ヒケル其ノ後入道ノ身ニ恙ガ无クテ九十許ニ死ニケ其ノ子孫皆命長ガク福有テ于今其ノ下毛野ノ氏舍人ノ中ニ" />
+    <LINE TYPE="本文" X="922" Y="563" WIDTH="56" HEIGHT="1236" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="繁昌セリ然レバ此レヲ見聞ク人此レヲ知テ人ノ爲ニ情可有キ也トヤ" />
+    <LINE TYPE="本文" X="847" Y="600" WIDTH="46" HEIGHT="789" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="宇治拾遺物語卷二厚行死人を家より出だす事" />
+  <LINE TYPE="本文" X="773" Y="601" WIDTH="53" HEIGHT="1696" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="むかし、右近の將監下野厚行といふものありけり。競馬によくのりけり。帝王よりはじめ奉りて、おぼえ" />
+    <SHAPE><POLYGON POINTS="748,555,748,2297,1960,2297,1960,555" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3279" Y="649" WIDTH="32" HEIGHT="254" CONF="0.766" />
+  <BLOCK TYPE="柱" X="948" Y="351" WIDTH="88" HEIGHT="143" CONF="0.415" />
+  <BLOCK TYPE="柱" X="708" Y="650" WIDTH="45" HEIGHT="1362" CONF="0.293" />
+  <BLOCK TYPE="ノンブル" X="720" Y="1905" WIDTH="33" HEIGHT="103" CONF="0.779" />
+  <BLOCK TYPE="ノンブル" X="3279" Y="1903" WIDTH="31" HEIGHT="101" CONF="0.773" />
+  <BLOCK TYPE="ルビ" X="2117" Y="1678" WIDTH="18" HEIGHT="75" CONF="0.637" />
+  <BLOCK TYPE="ルビ" X="1943" Y="687" WIDTH="18" HEIGHT="58" CONF="0.552" />
+  <BLOCK TYPE="ルビ" X="1359" Y="1800" WIDTH="19" HEIGHT="35" CONF="0.496" />
+  <BLOCK TYPE="ルビ" X="1497" Y="1387" WIDTH="19" HEIGHT="78" CONF="0.479" />
+  <BLOCK TYPE="ルビ" X="1878" Y="1348" WIDTH="20" HEIGHT="223" CONF="0.458" />
+  <BLOCK TYPE="ルビ" X="2423" Y="1351" WIDTH="17" HEIGHT="41" CONF="0.457" />
+  <BLOCK TYPE="ルビ" X="2190" Y="2225" WIDTH="19" HEIGHT="28" CONF="0.430" />
+  <BLOCK TYPE="ルビ" X="1646" Y="1419" WIDTH="19" HEIGHT="26" CONF="0.305" />
+  <BLOCK TYPE="ルビ" X="2119" Y="1312" WIDTH="24" HEIGHT="430" CONF="0.263" />
+  <BLOCK TYPE="ルビ" X="2187" Y="566" WIDTH="14" HEIGHT="61" CONF="0.255" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,130 @@
+[
+ {
+  "page": "s169R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "三二六",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s169R",
+  "j1": 8,
+  "j2": 14,
+  "ndl": "",
+  "opus": "第百七十七回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s169L",
+  "j1": 270,
+  "j2": 271,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s170R",
+  "j1": 360,
+  "j2": 365,
+  "ndl": "",
+  "opus": "其理あり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s171R",
+  "j1": 197,
+  "j2": 201,
+  "ndl": "",
+  "opus": "目堅宗、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s174L",
+  "j1": 44,
+  "j2": 57,
+  "ndl": "",
+  "opus": "今さら告るは面伏なれども、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s174L",
+  "j1": 69,
+  "j2": 79,
+  "ndl": "",
+  "opus": "目堅宗とやらンが、數",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s175L",
+  "j1": 160,
+  "j2": 161,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s176R",
+  "j1": 151,
+  "j2": 160,
+  "ndl": "",
+  "opus": "と言丁寧に諫れば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s178R",
+  "j1": 121,
+  "j2": 122,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s179L",
+  "j1": 120,
+  "j2": 121,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s179L",
+  "j1": 148,
+  "j2": 159,
+  "ndl": "",
+  "opus": "崇もあらば爭何はせん。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s182L",
+  "j1": 564,
+  "j2": 570,
+  "ndl": "",
+  "opus": "悔かるべし。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s188R",
+  "j1": 213,
+  "j2": 218,
+  "ndl": "",
+  "opus": "又堅宗は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s190R",
+  "j1": 342,
+  "j2": 343,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s192R",
+  "j1": 411,
+  "j2": 412,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

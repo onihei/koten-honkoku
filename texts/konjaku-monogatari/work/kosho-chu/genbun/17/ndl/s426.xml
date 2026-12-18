@@ -1,0 +1,74 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s426.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.766">
+    <LINE TYPE="割注" X="2862" Y="349" WIDTH="35" HEIGHT="143" CONF="0.826" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="官首ハ貫首" />
+    <LINE TYPE="割注" X="2821" Y="351" WIDTH="38" HEIGHT="137" CONF="0.756" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="以設カ下同" />
+  <SHAPE><POLYGON POINTS="2819,349,2819,492,2898,492,2898,349" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.739">
+    <LINE TYPE="割注" X="2646" Y="347" WIDTH="33" HEIGHT="130" CONF="0.820" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="鬼ニノ下一" />
+    <LINE TYPE="割注" X="2610" Y="347" WIDTH="34" HEIGHT="132" CONF="0.736" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="本女ヲ免シ" />
+    <LINE TYPE="割注" X="2594" Y="347" WIDTH="33" HEIGHT="132" CONF="0.558" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="遣レト我ガ" />
+  <LINE TYPE="割注" X="2563" Y="347" WIDTH="32" HEIGHT="128" CONF="0.784" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="身ニノ十一" />
+    <LINE TYPE="割注" X="2538" Y="347" WIDTH="26" HEIGHT="81" CONF="0.793" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="字アリ" />
+    <SHAPE><POLYGON POINTS="2537,346,2537,479,2679,479,2679,346" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="本文" X="3217" Y="566" WIDTH="45" HEIGHT="1728" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="リ伏タリ心ノ内ニ恐ヂ怖レ思フ事无限シ而ル間一人ノ端嚴ナル小僧出來テ云ク此レ地藏菩薩也此ノ男ハ我ガ爲ニ" />
+    <LINE TYPE="本文" X="3139" Y="562" WIDTH="48" HEIGHT="1736" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="恩ヲ施セル者也我レ有情ヲ利益ガ爲ニ彼ノ近江ノ國ノ江邊大ナル龜ノ身有リシ海人ノ爲ニ被引捕テ命" />
+    <LINE TYPE="本文" X="3064" Y="563" WIDTH="47" HEIGHT="1732" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ被 此ノ男慈ノ心ヲ發シテ龜買取テ命ヲ助ケテ江ノ中ニ放テキ然レバ速ニ此ノ男可免放シト官人此レヲ" />
+    <LINE TYPE="本文" X="2989" Y="558" WIDTH="46" HEIGHT="1740" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="聞テ男ヲ免シツ其ノ後小僧男ニ告テ宣ハク汝デ早ク本國ニ返テ努々善根ヲ修シテ惡業ヲ可止シト宣テ道ヲ敎テ合" />
+    <LINE TYPE="本文" X="2914" Y="564" WIDTH="45" HEIGHT="1736" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="返ル間ニ見レバ年廿餘許ナル女人ノ形ヲ美麗ナル縛リ二人ノ鬼前後ニ有テ打チ追テ來ル男此レヲ見テ問テ云ク汝ヂ何" />
+    <LINE TYPE="本文" X="2838" Y="564" WIDTH="45" HEIGHT="1730" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ所ノ人ゾト女泣々ク答ヘテ云ク我レハ筑前ノ國宗方ノ郡ノ官首ノ娘也俄ニ父母ヲ離レテ獨リ暗キ道ニ入テ鬼ニ被" />
+    <LINE TYPE="本文" X="2765" Y="559" WIDTH="44" HEIGHT="1736" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="打追」テ來ル也ト男此レヲ聞テ哀ミ悲テ此ノ小僧ニ申シテ云ク我レハ年既ニ半ニ過ギテ殘ノ命幾ニ非ズ此ノ女ハ年未" />
+    <LINE TYPE="本文" X="2693" Y="560" WIDTH="45" HEIGHT="1731" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ダ幼 シ行末ハ遙也然レバ我レヲ此ノ女ニ替テ女ヲ免シ遣レト小僧此レヲ聞テ宣ハク汝ガ心極メテ慈悲有リ我ガ身ニ" />
+    <LINE TYPE="本文" X="2619" Y="554" WIDTH="45" HEIGHT="1744" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="替テ人ヲ助クル事此レ難有キ事也此レニ依テ共ニ請免宣テ鬼ニ訴テ共ニ被免ヌ女泣々ク喜テ男ニ向テ深キ契" />
+    <LINE TYPE="本文" X="2541" Y="559" WIDTH="46" HEIGHT="1734" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ成シテ道ヲ別レテ去ヌ如此ク語ル其ノ後程ヲ經テ彼ノ冥途シ見シ所ノ女ヲ尋ムト思テ筑紫ニ行ヌ彼ノ女ノ冥途ニ" />
+    <LINE TYPE="本文" X="2464" Y="557" WIDTH="46" HEIGHT="1737" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="テ云ヒシ如クニ筑前ノ國宗方ノ郡ノ官首ガ家ニ至テ尋ルニ貫首ノ娘年若シ有リ病ヲ受テ死テ二三日許ヲ經テ活タリ" />
+    <LINE TYPE="本文" X="2391" Y="558" WIDTH="43" HEIGHT="1739" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ト人語ル男此レヲ聞テ其ノ娘ニ彼ノ冥途ノ事ヲ令云入 ム娘此レヲ聞テ迷出タリ男娘ヲ見ルニ冥途ニテ見シニ不逢" />
+    <LINE TYPE="本文" X="2314" Y="555" WIDTH="45" HEIGHT="1742" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ズ娘亦男ヲ見ルニ冥途ニテ見シニ不違ズ然レバ互ニ淚ヲ流シテ泣キ悲ヲ冥途ノ事ヲ語ケリ其ノ後互ニ契ヲ成シテ男本" />
+    <LINE TYPE="本文" X="2239" Y="553" WIDTH="46" HEIGHT="925" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="國ニ返リ各道心ヲ發シテ地藏菩薩ニ仕語リタトヤ" />
+    <LINE TYPE="本文" X="2169" Y="666" WIDTH="39" HEIGHT="341" CONF="0.733" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="(第三條註文ヲ見ヨ)" />
+    <SHAPE><POLYGON POINTS="2169,556,2169,2301,3292,2301,3292,556" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.514">
+    <LINE TYPE="本文" X="2096" Y="594" WIDTH="39" HEIGHT="461" CONF="0.817" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="雜談集卷九萬物精靈の事" />
+    <SHAPE><POLYGON POINTS="2096,594,2096,1055,2135,1055,2135,594" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="1934" Y="633" WIDTH="41" HEIGHT="1687" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="江州甲賀郡ニ、マヅシキ男有ケルガ、慈悲有ル物ニテ、湖ヨリ大ナル龜ヲ引アゲテ、網人殺サントシケル" />
+    <LINE TYPE="本文" X="1860" Y="633" WIDTH="46" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ヲ、布ヲモテ買テ、湖ヘ放チテケリ。龜三度ミカヘリテ、男ヲ見ケル。其後頓死シテ、炎魔王宮ヘ參リテ、" />
+    <LINE TYPE="本文" X="1783" Y="631" WIDTH="45" HEIGHT="1698" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="地獄ヘッカハサルベカリケルニ、地藏ノ御坐テ、炎王ニ、我鱗ヲ救ハンタメ、日本江州ノ湖ニ、龜ニナリ" />
+  <LINE TYPE="本文" X="1711" Y="634" WIDTH="47" HEIGHT="1688" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="テ侍リシガ、スデニ可被殺シヲ、口ヤシナフベキ布ニテ買テ、タスケテ侍リ、大ナル奉功ノ者也。我ニユ" />
+    <LINE TYPE="本文" X="1639" Y="637" WIDTH="45" HEIGHT="1690" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ルシタビ候ヘト申給ケレバ、許サレテ具シテ返給ケルニ、ワカキ女人ノ形ヨロシキヲ、獄卒二三人縛リ" />
+    <LINE TYPE="本文" X="1564" Y="635" WIDTH="45" HEIGHT="1686" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ、追立テ行クヲ見テ、地藏ニ申ケル、我ハ五十ニアマリ侍レバ、イクホド命不可有。彼ノ女人ニカヘ" />
+    <LINE TYPE="本文" X="1487" Y="636" WIDTH="45" HEIGHT="1690" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="テ、アレヲ御助アレト申ケレバ、具シテ返テ、炎王ニ此事申給ケレバ、王大ニ感ジテ、二人トモニユルサ" />
+    <LINE TYPE="本文" X="1412" Y="640" WIDTH="45" HEIGHT="1682" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="レケル。サテ女人ニ問フニ、我ハ筑前國ノ宗方郡ニ貫首ト云者ノ女也ト答ケル。中有ノ形ニタガハザリ" />
+    <LINE TYPE="本文" X="1334" Y="636" WIDTH="42" HEIGHT="521" CONF="0.934" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="ケリト、宇治ノ物語ニ有之云々。" />
+    <SHAPE><POLYGON POINTS="1333,630,1333,2331,1972,2331,1972,630" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="1217" Y="741" WIDTH="49" HEIGHT="1037" CONF="0.947" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="墮越中立山地獄女蒙地藏助語第廿七" />
+  <SHAPE><POLYGON POINTS="1217,741,1217,1778,1266,1778,1266,741" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.920">
+    <LINE TYPE="本文" X="1112" Y="590" WIDTH="47" HEIGHT="1743" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔佛ノ道ヲ修行スル僧有ケリ名ヲバ延好ト云フ越中ノ國立山ト云フ所ニ參テ籠タル夜ル丑時許ニ人ノ景ノ樣ナル者" />
+    <LINE TYPE="本文" X="1038" Y="592" WIDTH="52" HEIGHT="1739" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="出來ル延好恐ヂ怖ルヽ間此ノ景ノ樣ナル者泣キ悲テ延好ニ告テ云ク我レハ此レ京ノ七條ノ邊ニ有リシ女人也七條" />
+    <LINE TYPE="本文" X="959" Y="597" WIDTH="51" HEIGHT="1733" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ハ□西ノ洞院 立テ行ケバ西北ノ邊ニ一ト云フ家也我ガ父母兄弟于今其ノ所ニ有リ而ルニ我レ果報既ニ盡テ" />
+    <LINE TYPE="本文" X="885" Y="593" WIDTH="49" HEIGHT="1740" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="極テ若クシ死テ此ノ山ノ地獄ニ墮タリ而ルニ我レ生タリ時祇陀林ノ地藏講ニ參 事只一兩度也其ノ外ニ更ニ一座" />
+    <LINE TYPE="本文" X="811" Y="594" WIDTH="49" HEIGHT="1733" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ノ善根ヲ不造ズ而ルニ今ノ地藏菩薩此ノ地獄ニ來リ給テ日夜三時我ガ苦ニ代リ給フ願聖人彼ノ我ガ本ノ家ニ" />
+  <SHAPE><POLYGON POINTS="752,592,752,2333,1159,2333,1159,592" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="746" Y="675" WIDTH="31" HEIGHT="256" CONF="0.782" />
+  <BLOCK TYPE="柱" X="3294" Y="649" WIDTH="35" HEIGHT="1349" CONF="0.344" />
+  <BLOCK TYPE="ノンブル" X="3294" Y="1922" WIDTH="26" HEIGHT="79" CONF="0.785" />
+  <BLOCK TYPE="ノンブル" X="753" Y="1959" WIDTH="29" HEIGHT="82" CONF="0.709" />
+  <BLOCK TYPE="ルビ" X="2807" Y="1917" WIDTH="19" HEIGHT="73" CONF="0.675" />
+  <BLOCK TYPE="ルビ" X="1826" Y="1288" WIDTH="18" HEIGHT="356" CONF="0.604" />
+  <BLOCK TYPE="ルビ" X="1759" Y="2011" WIDTH="16" HEIGHT="71" CONF="0.559" />
+  <BLOCK TYPE="ルビ" X="1828" Y="1291" WIDTH="22" HEIGHT="360" CONF="0.485" />
+  <BLOCK TYPE="ルビ" X="2496" Y="2248" WIDTH="17" HEIGHT="41" CONF="0.318" />
+  <BLOCK TYPE="ルビ" X="2739" Y="719" WIDTH="16" HEIGHT="20" CONF="0.263" />
+</PAGE>
+
+</OCRDATASET>

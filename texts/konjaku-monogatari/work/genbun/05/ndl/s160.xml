@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s160.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.712">
+    <LINE TYPE="本文" X="3544" Y="506" WIDTH="42" HEIGHT="185" CONF="0.437" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="テ、或當作ハ" />
+    <SHAPE><POLYGON POINTS="3544,505,3544,691,3586,691,3586,505" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="キャプション" X="3675" Y="968" WIDTH="66" HEIGHT="1357" CONF="0.673" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今若物語卷五獅子哀後子割肉與蠶語第十四二百五十四" />
+    <SHAPE><POLYGON POINTS="3676,968,3676,2326,3741,2326,3741,968" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3567" Y="830" WIDTH="78" HEIGHT="1699" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="テ可餓死。爲シ方ヲ思ヒ廻スニ。猿ノ思ヒ得ル樣ハ。此ノ山ノ洞ニ一ノ獅子住ム。" />
+    <LINE TYPE="本文" X="3495" Y="825" WIDTH="84" HEIGHT="1706" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="此ノ子共ノ吏ヲ此ノ獅子ニ云付ア。我等ヲ山野ニ出テ菜蘊ヲ拾テ子共ヲ養ヒ。我等" />
+    <LINE TYPE="本文" X="3426" Y="828" WIDTH="81" HEIGHT="1692" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ガ命ヲモ助ムト思ヒ得テ。獅子ノ洞ニ行キテ獅子ニ云ク。獅子ハ諸ノ獸ノ王ニ在マ" />
+    <LINE TYPE="本文" X="3358" Y="831" WIDTH="81" HEIGHT="1699" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ス。然レバ猪ノ獸ヲバ尤モ可。哀給」キ也。其レニ我モ獸ノ端也。可ニ哀給キ内也。而" />
+    <LINE TYPE="本文" X="3284" Y="827" WIDTH="83" HEIGHT="1703" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ルニ我レ二人ノ子ヲ生ゼリ。幼ケナカリシ時ニハ一ヲバ背ニ負ヒ。一ツラバ腹ニ懷" />
+    <LINE TYPE="本文" X="3218" Y="822" WIDTH="86" HEIGHT="1707" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ。山野ニ行テ菓城ヲ捨テ。子共ヲモ養ヒ我等ガ命ヲモ助ケキ。其レニ子共漸ク勢" />
+    <LINE TYPE="本文" X="3143" Y="819" WIDTH="85" HEIGHT="1710" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="長シテ後ハ。負ヒ懷クニモ不堪テ山野ニ難ニ罷出シ。然レバ既ニ子共モ我身モ共" />
+    <LINE TYPE="本文" X="3077" Y="824" WIDTH="85" HEIGHT="1700" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ル命絕ナムトス。亦然リトテ子共ヲ置テ罷行バ。諸ノ獸ノ爲ニ極テ我命モ可ニ絕ヌ。" />
+    <LINE TYPE="本文" X="3004" Y="815" WIDTH="86" HEIGHT="1711" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="粟瞳ヲ拾ハムガタヌニ由野ニ罷出タラム間。此ノ子共ヲ獅子ニ預ケ奉ラム。其ノ程" />
+    <LINE TYPE="本文" X="2936" Y="810" WIDTH="84" HEIGHT="1710" CONF="0.854" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="平安ニ護リテ置給ハント。獅子答テ云ク。汝ガ云所モ可然也。速ニ子共ヲ將來テ我" />
+    <LINE TYPE="本文" X="2869" Y="815" WIDTH="87" HEIGHT="1692" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ガ前ニ可置シ。汝等ガ遣ラム間ニ我可レ護シト受ケツ。猿喜テ子共テ獅子ノ前ニ" />
+    <LINE TYPE="本文" X="2800" Y="808" WIDTH="82" HEIGHT="1700" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="置テ。心安ク山野ニ走リ出テ菓獵ヲ拾ヒ行ク。獅子ハ猿ノ二ノ子ヲ置テアカラ目モ" />
+    <LINE TYPE="本文" X="2727" Y="812" WIDTH="82" HEIGHT="1694" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="セズ籠リ居タル程ニ。獅子聊ニ居眠リタル程ニ。一ツノ驚來テ桐ノ前ナル木ニ隱レ" />
+    <LINE TYPE="本文" X="2656" Y="807" WIDTH="83" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="居ラ。少シ隙モアラバ此ノ猿ノ子共ヲ取テ去ナント思ヒ居タル程ニ。獅子ノ居眠タ" />
+    <LINE TYPE="本文" X="2586" Y="814" WIDTH="81" HEIGHT="1693" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ルヲ見テ。飛來テ左右ノ足ヲ以テ。猿ノ二ノ子ヲ斷ミ取テ。木ニ居テ發ヒテントス" />
+  <LINE TYPE="本文" X="2515" Y="814" WIDTH="83" HEIGHT="1694" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ル裡ニ。獅子驚テ見ルニ。猿ノ子共乍ニ不見。驚キ騒テ洞ヲ出テ見ルニ。向ナル木" />
+    <SHAPE><POLYGON POINTS="2518,809,2518,2536,3642,2536,3642,809" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2081" Y="826" WIDTH="79" HEIGHT="1693" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ニ一ノ鷺居テ。此ノ猿ノ子二ツテ左右ノ足ヲ以テ一ツヽ頗ミ取テ。抑へテ既ニ於テ" />
+    <LINE TYPE="本文" X="2008" Y="821" WIDTH="85" HEIGHT="1701" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ムトス。獅子此ヲ見テ騷ギ迷テ。彼ノ本ノ本ニ行テ鷲ニ向テ云ク。汝ハ鳥ノ王也。我" />
+    <LINE TYPE="本文" X="1940" Y="822" WIDTH="83" HEIGHT="1697" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="は獸の王也。互に心可有し。其れに此の洞の傍なる猶來て云様は。菓蔵を拾て子共" />
+    <LINE TYPE="本文" X="1869" Y="820" WIDTH="84" HEIGHT="1691" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ養ヒ我命ヲモ助ムトスルニ。二ノ子共ノ不審キニ依テ思ヒ煩フヲ。山野ニ罷出タ" />
+    <LINE TYPE="本文" X="1797" Y="815" WIDTH="87" HEIGHT="1692" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ラム程此ノ二ノ子共義トテナム預クテ罷出タルヲ。居眠シテ侍リツル裡ニ。此等ヲ" />
+    <LINE TYPE="本文" X="1730" Y="809" WIDTH="88" HEIGHT="1703" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="取テ御坐ニケル。其レ我レニ免シ給ヘ。既ニ芟請ヲシテ此等ヲ失ヒテムズル事ノ。" />
+    <LINE TYPE="本文" X="1659" Y="807" WIDTH="86" HEIGHT="1695" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="我ガ肝心ヲ捌ク樣ニ思ヘル也。亦我ガ更聞テ給ザルベキニ非ズ。我ガ忿ヲ成シテ" />
+    <LINE TYPE="本文" X="1591" Y="803" WIDTH="84" HEIGHT="1705" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="吠ニ甦ラムニハ。汝迷モ平カニ御座シナムヤハト。慾答テ云ク。宜フ所尤モ裁也。" />
+  <LINE TYPE="本文" X="1514" Y="801" WIDTH="87" HEIGHT="1702" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="然レドモ此ノ盆ノ子ラハ。我ガ今日ノ食ニ罷當タル也。此ヲ返シ申シテハ。亦我ガ" />
+    <LINE TYPE="本文" X="1448" Y="801" WIDTH="89" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今日ノ命可經。獅子ノ御吏ヲ恐シク忝ク思モ命ヲ思故也。然ラバ不可ニ返申ス。此" />
+    <LINE TYPE="本文" X="1378" Y="807" WIDTH="85" HEIGHT="1701" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="レ命ヲ助ケムガ爲也ト。獅子亦云ク。宜フ吏亦執リ也。然ラバ此ノ猿ノ子ノ代ニ我" />
+    <LINE TYPE="本文" X="1309" Y="804" WIDTH="86" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ガ瓷材ヲ與ヘン。其ヲ食シテ今日ノ命ヲ助ケ給ヘト云テ。我ガ劔ノ樣ナル爪ヲ以" />
+    <LINE TYPE="本文" X="1243" Y="802" WIDTH="83" HEIGHT="1696" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ア。我ガ股ノ肉村ヲ圍ミ取テ。猿ノ二ツガ大サニ丸ガシテ蚤ニ與ヘツ。其ノ稜猿ノ" />
+    <LINE TYPE="本文" X="1173" Y="794" WIDTH="84" HEIGHT="1698" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="子ヲ乞ニ。當然レバ何デカ返ザラント云テ返シツ。獅子ノ猿ノ子二ヲ得テ。血完ニ" />
+    <LINE TYPE="本文" X="1105" Y="795" WIDTH="82" HEIGHT="1702" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="成テ本ノ洞ニ還リヌ。其ノ時ニ此ノ猿ノ母菓ヲ拾ヒ集メテ還リ來タリ。獅子有ツ" />
+    <LINE TYPE="本文" X="1039" Y="800" WIDTH="77" HEIGHT="1696" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ル支ヲ猿ニ語レバ。猿淚ヲ流ス克雨ノ如シ。獅子ノ云ク。汝ガ云亥ノ重キニハ非ズ。" />
+    <SHAPE><POLYGON POINTS="1041,795,1041,2530,2161,2530,2161,795" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.795">
+    <LINE TYPE="タイトル本文" X="949" Y="929" WIDTH="61" HEIGHT="1366" CONF="0.480" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷五獅子良猿子割肉典蠶語第十四二百五十五" />
+  <SHAPE><POLYGON POINTS="949,929,949,2295,1010,2295,1010,929" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="949" Y="929" WIDTH="61" HEIGHT="1366" CONF="0.295" />
+  <BLOCK TYPE="柱" X="3544" Y="506" WIDTH="42" HEIGHT="185" CONF="0.280" />
+  <BLOCK TYPE="ノンブル" X="3544" Y="506" WIDTH="42" HEIGHT="185" CONF="0.277" />
+  <BLOCK TYPE="ルビ" X="2644" Y="1811" WIDTH="26" HEIGHT="50" CONF="0.382" />
+  <BLOCK TYPE="ルビ" X="1641" Y="2378" WIDTH="24" HEIGHT="70" CONF="0.378" />
+</PAGE>
+
+</OCRDATASET>

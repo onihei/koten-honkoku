@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s345.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.817">
+    <LINE TYPE="タイトル本文" X="2754" Y="466" WIDTH="43" HEIGHT="229" CONF="0.271" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="鹽燒、據押木補" />
+  <LINE TYPE="本文" X="2680" Y="465" WIDTH="44" HEIGHT="194" CONF="0.257" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="死、據押本補" />
+    <SHAPE><POLYGON POINTS="2680,463,2680,696,2797,696,2797,463" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.759">
+    <LINE TYPE="本文" X="3735" Y="940" WIDTH="61" HEIGHT="1380" CONF="0.710" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十二紀伊國人佐佛助存命語第十四六百二十四" />
+    <SHAPE><POLYGON POINTS="3735,939,3735,2319,3795,2319,3795,939" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3624" Y="802" WIDTH="78" HEIGHT="1707" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="以テ朝暮ノ業トス。而ルニ紀麿二ノ人ヲ仕フ。一人ヲ紀臣馬養ト云フ。其ノ國ノ安" />
+    <LINE TYPE="本文" X="3552" Y="801" WIDTH="81" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="師ノ郡ノ吉備ノ郷ノ人也。一人ハ中臣ノ連祖父麿ト云フ。同ジ國ノ海部ノ郡ノ濱中" />
+    <LINE TYPE="本文" X="3479" Y="807" WIDTH="79" HEIGHT="1687" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ鄕ノ人也。此ノ二ノ人紀麗ニ随テ。年來ノ間晝夜ニ懃ニ被駈テ過ルニ。網ヲ持テ" />
+    <LINE TYPE="本文" X="3411" Y="797" WIDTH="80" HEIGHT="1702" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="海ニ出テ魚ヲ曳キ捕ルヲ優トス。而ル間寳龜六年ト云フ年六月十六日ニ。風大キニ" />
+    <LINE TYPE="本文" X="3344" Y="796" WIDTH="78" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="吹ヲ兩多ク降ル。此レニ依テ高鹽上テ。大小ノ諸ノ本多ク河ヨリ流レ下ル。其ノ時" />
+    <LINE TYPE="本文" X="3269" Y="809" WIDTH="82" HEIGHT="1687" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ紀扈此ノ馬養祖父麿二人ノ從者ヲ遺テ。其ノ流ルヽ本ヲ令取ム。此二人主命ニ" />
+    <LINE TYPE="本文" X="3200" Y="795" WIDTH="80" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="隨テ河ニ臨テ多ノ木ヲ取テ。筏ヲ編テ其ノ筏ニ乘テ下ス間ニ。河ノ水甚ダ大ニ荒ク" />
+    <LINE TYPE="本文" X="3130" Y="800" WIDTH="80" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="シテ忽ニ彼ヲ編メル細切レテ既ニ寝解ケヌ。然レバ二ノ人共ニ海ニ被押出」ヲ。一" />
+    <LINE TYPE="本文" X="3061" Y="801" WIDTH="80" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ人各一ノ木ヲ取テ。其シニ乘テ海ニ浮テ漂フ。然レドモ二ノ人互ニ知ル事无シ。" />
+    <LINE TYPE="本文" X="2990" Y="792" WIDTH="80" HEIGHT="1710" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="永ク陸ニ可」若キ便无キニ依テ。忽ニ死ムト爲ル事ヲ歎キ悲ムデ。音ヲ擧テ釋迦牟" />
+    <LINE TYPE="本文" X="2917" Y="792" WIDTH="81" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="尼佛我ヲ助ク給ヘト念ジテ叫ブト云ヘドモ。更ニ助クル人无シ。而ル間五日ヲ經タ" />
+    <LINE TYPE="本文" X="2847" Y="795" WIDTH="80" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="リ。不多飮食」ザルニ依テ力旡クソ目不見ズ。東西ヲ思ユル事无シ。而ル間祖父暦五" />
+    <LINE TYPE="本文" X="2777" Y="793" WIDTH="78" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="日ト云フ夕に。不慮ざる外に淡路ノ國ノ南面に田野ノ浦ト云フ所ニ。鹽燒ク海人" />
+    <LINE TYPE="本文" X="2704" Y="792" WIDTH="81" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ住ム所に至り着す。馬養ハ六日ト云フ寅卯ノ時許。亦同ジ所ニ至リ着ヌ。鹽撿人" />
+    <LINE TYPE="本文" X="2640" Y="787" WIDTH="75" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="此等ヲ見テ事ノ有樣ヲ問ニ。共ニ死人ノ如クシテ言語モ不及ズ。暫ク有テ氣ノ下" />
+  <LINE TYPE="本文" X="2567" Y="797" WIDTH="77" HEIGHT="1697" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ニ云ク。我等ハ此レ紀伊ノ国ノ日高メ郡ノ人也。主ノ命ニ依テ木ヲ取ラムガ爲ニ復" />
+    <SHAPE><POLYGON POINTS="2570,786,2570,2515,3708,2515,3708,786" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.733">
+    <LINE TYPE="割注" X="1303" Y="469" WIDTH="34" HEIGHT="193" CONF="0.640" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="0,000000000000000000000" />
+  <LINE TYPE="割注" X="1253" Y="461" WIDTH="42" HEIGHT="171" CONF="0.810" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="亦、一本元、" />
+    <SHAPE><POLYGON POINTS="1252,461,1252,662,1335,662,1335,461" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2064" Y="793" WIDTH="63" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ニ乘テ流レヲ下シ間。河ノ水荒クシテ筏ノ繩切レテ壊レニシカバ。海ニ被押出テ" />
+    <LINE TYPE="本文" X="1994" Y="790" WIDTH="65" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="各一ノ木ヲ取テ。其レニ乘テ浪ニ浮テ日來ヲ經ル間。不慮ザル外ニ夢ノ如ク此ノ" />
+    <LINE TYPE="本文" X="1922" Y="791" WIDTH="68" HEIGHT="1707" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="所ニ來レル也ト。海人等此レヲ聞テ。哀ムデ此レヲ養フニ。日來ヲ經テ漸ク力付テ例" />
+    <LINE TYPE="本文" X="1853" Y="793" WIDTH="66" HEIGHT="1705" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ノ如ク成ヌ。海人等其ノ國ノ司トシテ 」ト云フ人其ノ時ニ國ニ有リ。此ノ由" />
+    <LINE TYPE="本文" X="1784" Y="789" WIDTH="62" HEIGHT="1706" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ申スニ。國ノ司此ノ二人ヲ呼テ此レテ見テ。悲ビ助テ粮ヲ與ヘテ養ツ聞ニ。祖父麿" />
+    <LINE TYPE="本文" X="1713" Y="782" WIDTH="66" HEIGHT="1708" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="歎キテ云ク。我レ年來致生ノ人ニ随テ罪ヲ造ル事无量シ。今亦其ノ所ニ返リ至ナ" />
+    <LINE TYPE="本文" X="1643" Y="790" WIDTH="66" HEIGHT="1707" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="バ。本ノ如クニ被駈テ猶致生ノ業不止ラシ。然レバ我レ此ノ國ニ留テ彼ノ所へ永" />
+    <LINE TYPE="本文" X="1574" Y="789" WIDTH="64" HEIGHT="1701" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ク不行ジト云テ。國分寺ニ行テ其ノ寺ノ僧ニ随テ住ヌ。馬養ハ二月ヲ經テ。妻子ヲ" />
+    <LINE TYPE="本文" X="1505" Y="783" WIDTH="64" HEIGHT="1710" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="戀スルガ爲ニ本ノ所ニ返リ至ル。妻子此レヲ見テ驚キ恠ムデ云ク。汝ヂ海ニ入テ兩" />
+    <LINE TYPE="本文" X="1432" Y="782" WIDTH="64" HEIGHT="1706" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ死スト知テ。我等七々日ノ法事ヲ儲テ沒後ヲ訪フ。而ルニ不慮ザル外ニ何トノ" />
+    <LINE TYPE="本文" X="1363" Y="783" WIDTH="64" HEIGHT="1710" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="活テ返來レルゾ。若シ此レ夢カ。若此レ魂カト。馬養妻子ニ向テ具ニ事ノ有樣ヲ陳" />
+    <LINE TYPE="本文" X="1294" Y="787" WIDTH="64" HEIGHT="1704" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="テ亦云ク。我レハ汝等ガ戀サニ依テ返來ル。祖父ハ敏生ヲ止ムガ爲ニ彼ノ國ニ留" />
+    <LINE TYPE="本文" X="1226" Y="788" WIDTH="62" HEIGHT="1700" CONF="0.842" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="テ。國分寺ニ住テ道テ修ス。我モ亦可然シト。妻子此レヲ聞テ悲ビ喜ブ事无限シ。" />
+  <LINE TYPE="本文" X="1155" Y="780" WIDTH="64" HEIGHT="1711" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="馬養其後世ヲ歇テ。心ヲ發シテ山ニ入テ佛ノ道ヲ修行ス。此レヲ見聞ク人奇異ノ事" />
+    <LINE TYPE="本文" X="1085" Y="780" WIDTH="64" HEIGHT="1713" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="也ト。此レヲ思フニ。海ニ入テ日來漂ト云ヘドモ遂ニ命ヲ生キ身ヲ存スル事ハ。此" />
+    <LINE TYPE="本文" X="1013" Y="784" WIDTH="68" HEIGHT="1704" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="レ偏ニ釋迦如來ヲ念ジ奉レル廣大ノ恩徳也。亦此ノ二ノ人信ヲ深ク至セルガ故也。" />
+    <SHAPE><POLYGON POINTS="1012,778,1012,2502,2128,2502,2128,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.746">
+    <LINE TYPE="本文" X="918" Y="909" WIDTH="52" HEIGHT="1378" CONF="0.695" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷十二紀伊國人依佛助存命語第十四六百二十五" />
+    <SHAPE><POLYGON POINTS="918,910,918,2286,970,2286,970,910" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

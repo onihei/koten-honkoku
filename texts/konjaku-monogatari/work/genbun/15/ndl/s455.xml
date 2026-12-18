@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s455.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="本文" X="3568" Y="481" WIDTH="40" HEIGHT="241" CONF="0.390" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="此レ、恐當作止" />
+    <LINE TYPE="本文" X="3529" Y="479" WIDTH="39" HEIGHT="245" CONF="0.461" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ク、一本此下有" />
+    <LINE TYPE="本文" X="3465" Y="478" WIDTH="42" HEIGHT="247" CONF="0.409" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="傳ヘ云々、古鈔" />
+    <LINE TYPE="本文" X="3424" Y="483" WIDTH="35" HEIGHT="135" CONF="0.279" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="本作傳巾" />
+    <SHAPE><POLYGON POINTS="3425,478,3425,727,3609,727,3609,478" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.733">
+    <LINE TYPE="本文" X="3733" Y="941" WIDTH="45" HEIGHT="1366" CONF="0.629" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔物語卷十五法廣寺平珍往生語第十七八百四十四" />
+    <SHAPE><POLYGON POINTS="3733,940,3733,2308,3778,2308,3778,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="本文" X="3625" Y="808" WIDTH="51" HEIGHT="1698" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニ乘テ。昔シ造レリシ所ノ彌陀ノ和讃ヲ誦シテ西ニ向テ行クト見ケリ。夢覺テ後女" />
+    <LINE TYPE="本文" X="3555" Y="798" WIDTH="54" HEIGHT="1703" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="昔シ生レム所ヲ示セト契リシテ此レ・告タル也ト思テ。涙ヲ流シテ喜ビ貴ビクリト" />
+    <LINE TYPE="本文" X="3487" Y="805" WIDTH="49" HEIGHT="547" CONF="0.778" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="ナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3416" Y="848" WIDTH="50" HEIGHT="581" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="法廣寺僧平珍往生語第十七。" />
+    <LINE TYPE="本文" X="3345" Y="796" WIDTH="52" HEIGHT="1710" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。法廣寺ト云フ寺有リ。其ノ寺ニ平珍ト云フ僧住ケリ。幼時ヨリ修行ヲ好テ當" />
+    <LINE TYPE="本文" X="3278" Y="810" WIDTH="51" HEIGHT="1689" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ニ山林ヘ參リ。不 至ザル靈驗所无シ。如此ク修行シテ年積テ。平珍老ニ臨テ一ノ" />
+    <LINE TYPE="本文" X="3208" Y="798" WIDTH="53" HEIGHT="1709" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="寺ヲ起テ住ス。其ノ寺中ニ別ニ小サキ堂ヲ造テ極樂淨土ノ相ヲ現ジテ。常ニ心ヲ至" />
+    <LINE TYPE="本文" X="3138" Y="805" WIDTH="52" HEIGHT="1690" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="シテ禮拜恭敬シテ自ラ思ハク。我此ノ功徳ニ依テ命終ラム時。形不替ズメ極樂ニ" />
+    <LINE TYPE="本文" X="3067" Y="800" WIDTH="53" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="往生セムト懃ニ願ヒケリ。遂ニ命終ラムト爲ル時ニ臨テ。平珍弟子共ニ勸メテ念佛" />
+    <LINE TYPE="本文" X="2997" Y="803" WIDTH="53" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="三昧ヲ令修ム。而ル間一人ノ弟子ヲ呼テ告テ云ク。我レ只今空ノ中ニ音樂ノ音近" />
+    <LINE TYPE="本文" X="2928" Y="804" WIDTH="53" HEIGHT="1693" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ク聞ユ。定メテ此レ彌陀如來ノ我レヲ迎ヘ給フ相ナメリト云テ。淨キ衣ヲ着テ西ニ" />
+    <LINE TYPE="本文" X="2854" Y="799" WIDTH="55" HEIGHT="1697" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="向テ端坐シテ。掌ヲ合テ念佛ヲ唱ヘテ失ニタリ。弟子等此レヲ見テ泣ミク貴ビ悲ム" />
+    <LINE TYPE="本文" X="2786" Y="804" WIDTH="53" HEIGHT="1696" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="デ。彌コ念佛ヲ唱ヘケリ。此レヲ聞ク人皆不」貴ズト云フ事无カリケリトナム。語リ" />
+    <LINE TYPE="本文" X="2718" Y="801" WIDTH="47" HEIGHT="303" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2648" Y="847" WIDTH="50" HEIGHT="586" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="如意寺僧增祐徃生語第十八。" />
+    <LINE TYPE="本文" X="2574" Y="796" WIDTH="54" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔〻播磨ノ國賀古ノ郡蜂目ノ郷ニ増祐ト云フ僧有クリ。幼クシテ出家シテ本國ヲ" />
+    <SHAPE><POLYGON POINTS="2571,797,2571,2511,3686,2511,3686,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.801">
+    <LINE TYPE="本文" X="1752" Y="431" WIDTH="72" HEIGHT="244" CONF="0.351" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="前ニ、一本此下" />
+    <SHAPE><POLYGON POINTS="1750,429,1750,676,1825,676,1825,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="2091" Y="757" WIDTH="74" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="去テ東ニ入テ。如意寺ト云フ所ニ住シテ佛道ヲ修行シテ。佛ヲ念ツ經ヲ讀テ更ニ他" />
+    <LINE TYPE="本文" X="2023" Y="765" WIDTH="73" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ事无シ。而ル開天延四年ト云フ年ノ正月ノ頃。增祐身ニ小疳ノ病有テ飮食スル事" />
+    <LINE TYPE="本文" X="1949" Y="758" WIDTH="76" HEIGHT="1701" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="例ニ不似ズ。其ノ時ニ傍人ノ夢ニ。此ノ寺ノ中ニ西ノ方ニ一ノ非有リ。其ノ邊ニ三" />
+    <LINE TYPE="本文" X="1878" Y="765" WIDTH="76" HEIGHT="1695" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ス車有リ。人此ヲ見テ問テ云ク。此レ何ゾノ車ゾト。車ニ付タル人答ヲ云ク。此車" />
+    <LINE TYPE="本文" X="1810" Y="768" WIDTH="72" HEIGHT="1691" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ハ増祐聖人ヲ迎ヘムガ爲來レル所ノ車也ト云フト見テ夢覺ス。其後程ヲ經テ亦事" />
+    <LINE TYPE="本文" X="1739" Y="766" WIDTH="76" HEIGHT="1690" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ。彼の前に夢に見し事初ハ 井の下に有しに。此ノ度ハ増祐聖人ノ房ノ前ニ有リ" />
+    <LINE TYPE="本文" X="1668" Y="752" WIDTH="76" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ト見テ。夢覺テ後增祐聖人ニ此ノ事ヲ告ケリ。而ル間其ノ月ノ晦日ニ成テ。增祐弟" />
+    <LINE TYPE="本文" X="1600" Y="720" WIDTH="75" HEIGHT="1731" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ子ヲ呼テ語テ云ク。我レ既ニ死ナルト爲ル事近ク來レリ。早ク非ノ具ヲ可儲シト。" />
+    <LINE TYPE="本文" X="1530" Y="755" WIDTH="74" HEIGHT="1706" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="弟子此レヲ聞テ驚キ恠シム間ニ。寺ノ僧等此ノ事ヲ聞テ增祐ガ房ニ皆集リ來テ。智" />
+    <LINE TYPE="本文" X="1460" Y="752" WIDTH="75" HEIGHT="1706" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="慧有ル者ハ相共ニ法文ノ義理ヲ談テテ令聞メ。亦世間ノ无常ナル事ヲ語テ令開" />
+    <LINE TYPE="本文" X="1391" Y="758" WIDTH="73" HEIGHT="1701" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ム。增祐此ヲ聞テ彌コ道心ヲ發ス。而ル間ニ遂ニ增結命終ラムト爲ル時ニ臨テ「弟" />
+    <LINE TYPE="本文" X="1321" Y="750" WIDTH="73" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="子ノ僧有テ其ノ寺ヲ五六町許去テ。一ノ大ナル穴ヲ抛テ增祐ガ卵ノ所トス。然レバ" />
+    <LINE TYPE="本文" X="1254" Y="750" WIDTH="71" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="増福其ノ所ニ至テ。穴ノ中ニ入テ念佛ヲ唱ヘテ失ニタリ。此ノ時ニ其ノ寺ノ南ノ方" />
+    <LINE TYPE="本文" X="1184" Y="756" WIDTH="73" HEIGHT="1690" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ニ人多ク音ヲ擧テ念佛ヲ唱フ。寺ノ人此ヲ聞テ驚キ恠ムデ尋ヲ見ルニ。念佛ヲ唱フ" />
+    <LINE TYPE="本文" X="1112" Y="756" WIDTH="74" HEIGHT="1696" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="ル人元カリクリ。亦人ニ問フニ然ル事无シト答ヘクリ。然レバ此レ増祐ガ死ヌル時" />
+    <LINE TYPE="本文" X="1042" Y="760" WIDTH="73" HEIGHT="1686" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="ニ當レリ。此レヲ思フニ。化人ノ所作ト知テ寺ノ人皆貴ビケリトナム。語リ傳ヘタ" />
+  <SHAPE><POLYGON POINTS="1043,742,1043,2467,2163,2467,2163,742" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.728">
+    <LINE TYPE="本文" X="953" Y="885" WIDTH="54" HEIGHT="1359" CONF="0.476" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷十五如意寺増結往生語第十八八百四十五" />
+    <SHAPE><POLYGON POINTS="953,885,953,2244,1007,2244,1007,885" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="953" Y="885" WIDTH="54" HEIGHT="1359" CONF="0.311" />
+  <BLOCK TYPE="ノンブル" X="951" Y="2065" WIDTH="36" HEIGHT="178" CONF="0.317" />
+</PAGE>
+
+</OCRDATASET>

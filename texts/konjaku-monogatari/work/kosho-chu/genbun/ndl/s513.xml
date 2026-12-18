@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s513.jpg" WIDTH="3995" HEIGHT="2661">
+  <LINE TYPE="本文" X="3276" Y="641" WIDTH="31" HEIGHT="254" CONF="0.266" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷二十" />
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="本文" X="3201" Y="593" WIDTH="40" HEIGHT="565" CONF="0.803" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="作意從之降伏天狗。少時平復云々。" />
+    <LINE TYPE="タイトル本文" X="3125" Y="595" WIDTH="38" HEIGHT="338" CONF="0.644" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="古事談第三僧行篇" />
+    <LINE TYPE="本文" X="3046" Y="595" WIDTH="50" HEIGHT="1700" CONF="0.944" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="貞觀七年比。染殿皇后爲天狗被惱。稍經數月。諸有驗僧侶無敢能降之者。天狗放言云。自非三世諸佛出現" />
+    <LINE TYPE="本文" X="2967" Y="595" WIDTH="50" HEIGHT="1700" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="者誰降我。今知我名云々。爰相應和尚應召參入。兩三日祗候無有其驗。還於本山奉對無動寺不動明王。啓" />
+    <LINE TYPE="本文" X="2896" Y="596" WIDTH="45" HEIGHT="1698" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="白事由愁恨祈請。其時明王背而向西。和尚隨坐西。明王又背而向東。和尚又隨坐東。明王忽背而如元向南。" />
+    <LINE TYPE="本文" X="2821" Y="598" WIDTH="48" HEIGHT="1700" CONF="0.941" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="和尙忽坐南。流淚彈指稽首。和尙白而言。相應奉戴明王更無他念。而今有何犯過相背如此乎。願垂悲悲愍" />
+    <LINE TYPE="本文" X="2743" Y="597" WIDTH="48" HEIGHT="1699" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="可告示云々。胡跪合掌奉念明王本誓。合眼之間。非夢非覺明王示云。我依生々加護之本誓。有難去之事。今" />
+    <LINE TYPE="本文" X="2667" Y="597" WIDTH="48" HEIGHT="1701" CONF="0.942" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="顯說其本緣。昔紀僧正眞濟存生之日。持我明咒而今以邪執。故墮天狗道看惱皇后。爲本誓護彼天狗。仍以" />
+    <LINE TYPE="本文" X="2593" Y="598" WIDTH="47" HEIGHT="1700" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="我咒難縛彼天狗也。以大威德兄加持者。得結縛之便歟云々。此告之後不堪感淚。頭面接足禮拜恭敬。後日" />
+    <LINE TYPE="本文" X="2519" Y="600" WIDTH="47" HEIGHT="1698" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="依召復參。任明王教誡之旨。奉加持之間縛天狗。自今已後不可復來由。歸伏之後解脫之。則皇后復尋常云" />
+    <LINE TYPE="本文" X="2444" Y="599" WIDTH="37" HEIGHT="53" CONF="0.851" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="云。" />
+    <LINE TYPE="本文" X="2366" Y="604" WIDTH="43" HEIGHT="1063" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="宇治拾遺物語卷十五相應和尚上都卒天事付染殿の后奉祈事" />
+    <LINE TYPE="本文" X="2288" Y="600" WIDTH="47" HEIGHT="1699" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="今はむかし、叡山無動寺に相應和尙といふ人おはしけり。比良山の西に、葛川の三瀧といふ所にも通ひ" />
+    <LINE TYPE="本文" X="2214" Y="602" WIDTH="45" HEIGHT="1699" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="て行ひ給ひけり。その瀧にて不動尊に申し給はく、我を負ひて都率の內院、彌勒菩薩の御許にゐて行き" />
+    <LINE TYPE="本文" X="2141" Y="600" WIDTH="46" HEIGHT="1701" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="給へと、あながちに申しければ、極めて難き事なれど、強ひて申す事なればゐて行くべし。その尻を洗" />
+    <LINE TYPE="本文" X="2068" Y="611" WIDTH="45" HEIGHT="1693" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="へと仰せければ、瀧の尻にて水あみ尻よく洗ひて、明王の頭に乘りて都率天にのぼり給ふ。こゝに內院" />
+    <SHAPE><POLYGON POINTS="2067,592,2067,2305,3221,2305,3221,592" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="本文" X="1905" Y="604" WIDTH="42" HEIGHT="1695" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="の門の額に、妙法蓮華と書かれたり。明王のたまはく、これへ參入の者はこの經を誦して入る。誦せざれ" />
+    <LINE TYPE="本文" X="1829" Y="599" WIDTH="43" HEIGHT="1703" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ば入らずとのたまへば、遙に見上げて、相應のたまはく、我この經よみは讀み奉る。誦する事いまだかな" />
+    <LINE TYPE="本文" X="1757" Y="601" WIDTH="43" HEIGHT="1697" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="はずと。明王、さては口惜しき事なり。その義ならば參入叶ふべからず。歸りて法華經を誦して後參り給" />
+    <LINE TYPE="本文" X="1680" Y="605" WIDTH="41" HEIGHT="1693" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="へとて、搔き負ひ給ひて、葛川へ歸り給ひければ、泣き悲しみ給ふ事かぎりなし。さて本尊の御前にて經" />
+    <LINE TYPE="本文" X="1603" Y="596" WIDTH="41" HEIGHT="1701" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="を誦し給ひて後、本意を遂げ給ひけりとなん。その不動尊は、今に無動寺におはします。等身の像にてぞ" />
+    <LINE TYPE="本文" X="1526" Y="595" WIDTH="42" HEIGHT="1702" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="まし〳〵ける。その和尙、かやうに奇特の效驗おはしれば、染殿の后、ものゝけに惱み給ひけるを、或人" />
+    <LINE TYPE="本文" X="1451" Y="594" WIDTH="41" HEIGHT="1699" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="申しけるは、慈覺大師の御弟子に、無動寺の相應和尚と申すこそ、いみじき行者にて侍れと申しければ、" />
+    <LINE TYPE="本文" X="1377" Y="594" WIDTH="40" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="めしにつかはす。卽ち御使に連れて參りて中門に立てり。人々見れば、長高き僧の鬼の如くなるが、信濃" />
+    <LINE TYPE="本文" X="1304" Y="592" WIDTH="40" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="布を衣に着、榲の平足駄をはきて、大木樓子の念珠を持てり。その體、御前に召し上ぐべきものにあら" />
+    <LINE TYPE="本文" X="1231" Y="592" WIDTH="41" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ず。無下の下種法師にこそとて、たゞ簀子の邊に立ちながら加持申すべしと各申して、御階の勾欄のも" />
+    <LINE TYPE="本文" X="1153" Y="592" WIDTH="42" HEIGHT="1700" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="とにて、立ちながら候へと仰せ下だしければ、御階の東の脇の勾欄に立ちながら、押しかゝりて祈り奉" />
+    <LINE TYPE="本文" X="1075" Y="594" WIDTH="42" HEIGHT="1699" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="る。宮は寢殿の母屋に臥し給ふ。いと苦しげなる御聲、時々御簾の外に聞ゆ。和尚わづかにその御聲を聞" />
+    <LINE TYPE="本文" X="1001" Y="591" WIDTH="40" HEIGHT="1700" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="きて、高聲に加持し奉る。その聲、明王も現じ給ひぬと、御前に候ふ人々、身の毛よだちておぼゆ。しばし" />
+    <LINE TYPE="本文" X="924" Y="591" WIDTH="43" HEIGHT="1699" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="あれば、宮紅の御衣二つばかりに押しつゝまれて、鞠の如く簾の中よりころび出でさせ給うて、和尙の" />
+    <LINE TYPE="本文" X="850" Y="591" WIDTH="42" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="前の簀子に投げ置きたてまつる。人々さわぎて、いと見苦し。内へ入れ奉りて、和尙も御前に候へといへ" />
+    <LINE TYPE="本文" X="774" Y="590" WIDTH="42" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ども、和尚、かゝる乞兒の身にて候へば、いかでか罷り上るべきとて、更にのぼらず。はじめ召し上げら" />
+    <LINE TYPE="本文" X="707" Y="639" WIDTH="35" HEIGHT="1359" CONF="0.318" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語集 卷二十 一〇一九" />
+  <SHAPE><POLYGON POINTS="719,591,719,2301,1949,2301,1949,591" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3276" Y="641" WIDTH="31" HEIGHT="254" CONF="0.733" />
+  <BLOCK TYPE="柱" X="708" Y="640" WIDTH="34" HEIGHT="252" CONF="0.619" />
+  <BLOCK TYPE="ノンブル" X="3282" Y="1900" WIDTH="28" HEIGHT="102" CONF="0.854" />
+  <BLOCK TYPE="ノンブル" X="707" Y="1893" WIDTH="30" HEIGHT="107" CONF="0.400" />
+  <BLOCK TYPE="ルビ" X="818" Y="893" WIDTH="18" HEIGHT="61" CONF="0.591" />
+  <BLOCK TYPE="ルビ" X="1271" Y="2026" WIDTH="16" HEIGHT="80" CONF="0.572" />
+  <BLOCK TYPE="ルビ" X="1416" Y="1747" WIDTH="19" HEIGHT="43" CONF="0.521" />
+  <BLOCK TYPE="ルビ" X="967" Y="1423" WIDTH="16" HEIGHT="36" CONF="0.467" />
+  <BLOCK TYPE="ルビ" X="1344" Y="799" WIDTH="19" HEIGHT="502" CONF="0.464" />
+  <BLOCK TYPE="ルビ" X="1348" Y="796" WIDTH="17" HEIGHT="42" CONF="0.435" />
+</PAGE>
+
+</OCRDATASET>

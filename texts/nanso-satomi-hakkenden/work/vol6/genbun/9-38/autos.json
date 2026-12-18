@@ -1,0 +1,74 @@
+[
+ {
+  "page": "s027R",
+  "j1": 8,
+  "j2": 14,
+  "ndl": "",
+  "opus": "第百六十五回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s028L",
+  "j1": 64,
+  "j2": 65,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s028L",
+  "j1": 513,
+  "j2": 514,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s034R",
+  "j1": 445,
+  "j2": 450,
+  "ndl": "",
+  "opus": "もせず殺し",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s035R",
+  "j1": 176,
+  "j2": 177,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s035R",
+  "j1": 306,
+  "j2": 312,
+  "ndl": "",
+  "opus": "と苛立れば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s036R",
+  "j1": 240,
+  "j2": 241,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s037L",
+  "j1": 236,
+  "j2": 246,
+  "ndl": "",
+  "opus": "只是一騎の敵に怕て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s039R",
+  "j1": 490,
+  "j2": 491,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

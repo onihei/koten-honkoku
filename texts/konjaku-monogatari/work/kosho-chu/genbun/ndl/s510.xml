@@ -1,0 +1,79 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s510.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="本文" X="3195" Y="574" WIDTH="48" HEIGHT="1728" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="シニ此ク被召テ參タル也此レ大 理也今ニ至テハ大ニ懲リ候ヒヌ助ケ給ヘト音ヲ擧テ叫ビ喧ウシ此ノ加持スル人々" />
+    <LINE TYPE="本文" X="3121" Y="567" WIDTH="48" HEIGHT="1740" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="然レバ云テ各喜ケリ此レヲ天皇聞シ食シテ速ニ捕テ獄ニ給ハシ定メ有ラシ別ノ仰セ有テ只追ヒ迯ス 仰セ有テ追ヒ被" />
+    <LINE TYPE="本文" X="3048" Y="574" WIDTH="47" HEIGHT="1733" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="出レバ法師喜ビヲ成シテ迯ゲ失ヶ若干ノ人此レヲ見テ且ハ咲ヒ且ハ偲ケリ御惱ヲ喩シテ奉タリ程ハ佛ノ如クニ被" />
+    <LINE TYPE="本文" X="2972" Y="571" WIDTH="49" HEIGHT="1730" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="貴ジカ追ヒ被出ル時ハ糸悲シ氣也然レバ此樣ノ者祭タル者ハ靈驗揭焉ナル樣ナル遂ニハ不被現ヌ樣无シ此レニ" />
+  <LINE TYPE="本文" X="2895" Y="567" WIDTH="51" HEIGHT="1739" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="付テモ此ク加持シ現ハ々ヲゾ世ノ人皆貴ビケ其ノ後其ノ法師何ガ成￣知レル人无シ彼ノ高山ニ其ノ天" />
+    <LINE TYPE="本文" X="2819" Y="570" WIDTH="49" HEIGHT="681" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="狗祭タル所ノ跡子今有ナリト語リ傳ヘタトヤ" />
+    <SHAPE><POLYGON POINTS="2823,567,2823,2308,3244,2308,3244,567" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.938">
+    <LINE TYPE="タイトル本文" X="2703" Y="722" WIDTH="52" HEIGHT="917" CONF="0.929" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="仁和寺成典僧正値尼天狗語第五" />
+  <SHAPE><POLYGON POINTS="2703,722,2703,1639,2755,1639,2755,722" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.865">
+    <LINE TYPE="割注" X="2604" Y="362" WIDTH="36" HEIGHT="141" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="大僧正一本" />
+    <LINE TYPE="割注" X="2581" Y="364" WIDTH="30" HEIGHT="103" CONF="0.797" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="大字ナシ" />
+  <SHAPE><POLYGON POINTS="2581,361,2581,504,2640,504,2640,361" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.832">
+    <LINE TYPE="割注" X="2381" Y="365" WIDTH="32" HEIGHT="137" CONF="0.830" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="夜ハノ二字" />
+  <SHAPE><POLYGON POINTS="2352,364,2352,502,2414,502,2414,364" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="本文" X="2594" Y="568" WIDTH="46" HEIGHT="1746" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="今昔仁和寺ニ成典僧正ト云フ人有ケリ俗姓ハ藤原ノ氏廣澤ノ寛朝大僧正ヲ師シ眞言ノ密法受ケ學テ年來行法" />
+    <LINE TYPE="本文" X="2520" Y="569" WIDTH="48" HEIGHT="1743" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="怠ル事无 僧正マデ成上タル人也然レバ其ノ人仁和寺ニ行ヒテ居タル同仁和寺ノ内ノ辰巳ノ角ニ圓堂ト云フ寺有" />
+    <LINE TYPE="本文" X="2442" Y="572" WIDTH="50" HEIGHT="1735" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="リ其ノ寺ニハ天狗有トテ人極テ恐ツル所也而ルニ此ノ僧正夜ル其ノ堂ニ只獨リ佛前ニ居テ行法ヲ修シテ居カリケ堂ノ" />
+    <LINE TYPE="本文" X="2365" Y="570" WIDTH="50" HEIGHT="1740" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="戶ノ迫ヨリ頭ニ帽子ヲ着タル尼ノ臨 シ僧正夜ハ何ゾノ尼ノ此ハ臨カニ有ラム思フ程ニ尼急ト入リ來テ僧正ノ傍ニ置" />
+    <LINE TYPE="本文" X="2288" Y="573" WIDTH="48" HEIGHT="1737" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="タル三衣筥ヲ取テ迯テ行サレ僧正追ヒ繼ギテ行ク尼堂ノ後戶ヨリ出テ後ニ高キ槻木有ルニ上テ居サレ僧正此レヲ見" />
+    <LINE TYPE="本文" X="2213" Y="573" WIDTH="48" HEIGHT="1736" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="上テ加持時ニ尼被加持テ不堪大シ木ノ末ヨリ土ニ落ニテ僧正寄テ三衣筥ヲ奪ヒ返シテ僧正" />
+    <LINE TYPE="本文" X="2139" Y="571" WIDTH="48" HEIGHT="1733" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="奪ヒ取尼ハ三衣筥ノ片端引キ破テ取テ迯テ迯ケ其ノ尼ノ上リ木于今ニ有リ其ノ尼ヲバ尼天狗ト云フ也トナ" />
+    <LINE TYPE="本文" X="2064" Y="573" WIDTH="51" HEIGHT="230" CONF="0.781" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="語リ傳 トヤ" />
+  <SHAPE><POLYGON POINTS="2064,567,2064,2313,2640,2313,2640,567" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="本文" X="1935" Y="607" WIDTH="37" HEIGHT="374" CONF="0.856" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="元亨釋書卷十感進篇" />
+  <LINE TYPE="本文" X="1858" Y="604" WIDTH="46" HEIGHT="1697" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="釋成典。居仁和寺學密教。一時魔魅伺之。典誦理趣般若。魅鬼斃于階下。萬壽十年。朝廷尊其德。賜封戸七" />
+    <LINE TYPE="本文" X="1783" Y="604" WIDTH="44" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="十二。長曆二年爲僧正。長久五年十月二十五日卒。年八十四。仁海法師。供弘法大師像有年。誓曰。竊聞大" />
+    <LINE TYPE="本文" X="1706" Y="605" WIDTH="46" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="師入金剛定。恐有分身。不必孤坐。願知其人。一夕夢大師告曰。僧正成典其一也。海夢中間。以何爲驗。答" />
+    <LINE TYPE="本文" X="1633" Y="610" WIDTH="44" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="曰。彼左脚下有黑子。海走典所見脚。果有黑子。海下地拜之。典問之。海告所由。典色不動曰。長和皇子出刹" />
+    <LINE TYPE="本文" X="1559" Y="606" WIDTH="44" HEIGHT="1042" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="利種。智行兼全。是大師之後身。汝其禮之。長和皇子性信法師也。" />
+    <SHAPE><POLYGON POINTS="1560,601,1560,2308,1969,2308,1969,601" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="タイトル本文" X="1438" Y="716" WIDTH="56" HEIGHT="1102" CONF="0.950" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="佛眼寺仁照阿闍梨房詫天狗女來語第六" />
+  <SHAPE><POLYGON POINTS="1438,716,1438,1818,1494,1818,1494,716" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="割注" X="1093" Y="360" WIDTH="54" HEIGHT="143" CONF="0.795" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="帷一本帷子" />
+    <SHAPE><POLYGON POINTS="1091,360,1091,504,1147,504,1147,360" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.946">
+    <LINE TYPE="本文" X="1327" Y="566" WIDTH="48" HEIGHT="1739" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="今昔京ノ東山ニ佛眼寺ト云フ所有リ其ニ仁照阿闍梨ト云フ人住ケリ極テ貴 僧也年來其ノ寺ニ行ヒテ寺ヲ出ル" />
+    <LINE TYPE="本文" X="1247" Y="567" WIDTH="53" HEIGHT="1739" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="事モ无クシ有ケル程ドニ思ヒ不懸ズ七條邊ニ有ケル薄打ツ者ノ妻ノ女ノ年卅餘四十許也カ此ノ阿闍梨ノ房ニ來ル" />
+    <LINE TYPE="本文" X="1173" Y="565" WIDTH="51" HEIGHT="1739" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="餌袋ニ干飯ヲ入レテ堅キ鹽和布ナド具シテ持來テ阿闍梨ニ奉テ云フ樣自然ラ承シ貴ク御ス聞テ仕ラム志有テ" />
+  <LINE TYPE="本文" X="1100" Y="567" WIDTH="52" HEIGHT="1740" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="參タル也御帷ナド庄メテ奉ラム事ハ安ク仕テ 事吉ク云テ返リ去ヌ其ノ後阿闍梨何クノ女ノ此クハ來タリツル怪テ" />
+    <LINE TYPE="本文" X="1026" Y="568" WIDTH="50" HEIGHT="1741" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="思ケル廿日許有テ亦前ノ女來タリ亦餌袋ニ精タル米ヲ入レテ折橫ニ餅可シ然キ菓子共ナド入テ下衆女ニ頂カセ持來" />
+    <LINE TYPE="本文" X="948" Y="571" WIDTH="51" HEIGHT="1740" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="タリ如此クシ來ル事既ニ度々ニ成シ阿闍梨實ニ我ヲ貴ブ志ノ有レバ此クハ不絕ズ來ル也テ哀レニ思テ有ルニ亦" />
+    <LINE TYPE="本文" X="872" Y="570" WIDTH="50" HEIGHT="1732" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="七月許ニ此ノ女瓜桃ナド持セテ來レリ其ノ間此ノ房ノ法師原京ニ行テ皆无シ阿闍梨只一人有ルヲ見テ此ノ女房ノ" />
+    <LINE TYPE="本文" X="792" Y="571" WIDTH="50" HEIGHT="1733" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="云ク此ノ御房ニハ人モ不候ヌヤ人氣モ不見ヌノ阿闍梨ノ云ク一二人有ル法師原ノ要事有テ京ニ行ヌル也今返リ" />
+    <SHAPE><POLYGON POINTS="758,564,758,2310,1376,2310,1376,564" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3274" Y="651" WIDTH="35" HEIGHT="258" CONF="0.876" />
+  <BLOCK TYPE="柱" X="725" Y="653" WIDTH="35" HEIGHT="256" CONF="0.825" />
+  <BLOCK TYPE="ノンブル" X="729" Y="1909" WIDTH="34" HEIGHT="105" CONF="0.802" />
+  <BLOCK TYPE="ノンブル" X="3274" Y="650" WIDTH="34" HEIGHT="1365" CONF="0.321" />
+  <BLOCK TYPE="ルビ" X="1371" Y="1130" WIDTH="18" HEIGHT="29" CONF="0.500" />
+  <BLOCK TYPE="ルビ" X="1295" Y="1347" WIDTH="18" HEIGHT="31" CONF="0.499" />
+  <BLOCK TYPE="ルビ" X="1069" Y="1229" WIDTH="19" HEIGHT="46" CONF="0.498" />
+  <BLOCK TYPE="ルビ" X="1141" Y="831" WIDTH="19" HEIGHT="86" CONF="0.476" />
+  <BLOCK TYPE="ルビ" X="2415" Y="641" WIDTH="24" HEIGHT="1284" CONF="0.471" />
+  <BLOCK TYPE="ルビ" X="2410" Y="643" WIDTH="19" HEIGHT="38" CONF="0.450" />
+  <BLOCK TYPE="ルビ" X="1143" Y="837" WIDTH="24" HEIGHT="1386" CONF="0.390" />
+  <BLOCK TYPE="ルビ" X="1071" Y="1232" WIDTH="25" HEIGHT="978" CONF="0.374" />
+  <BLOCK TYPE="ルビ" X="2412" Y="641" WIDTH="22" HEIGHT="463" CONF="0.309" />
+</PAGE>
+
+</OCRDATASET>

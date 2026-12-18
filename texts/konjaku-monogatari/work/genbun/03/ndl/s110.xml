@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s110.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.816">
+    <LINE TYPE="タイトル本文" X="3656" Y="491" WIDTH="40" HEIGHT="240" CONF="0.258" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="中ニ、此下恐脱" />
+  <SHAPE><POLYGON POINTS="3622,487,3622,733,3697,733,3697,487" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="本文" X="3729" Y="948" WIDTH="43" HEIGHT="1335" CONF="0.836" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷三天人得法眼淨語常具天孟人語百五十四" />
+  <SHAPE><POLYGON POINTS="3729,947,3729,2283,3772,2283,3772,947" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="3624" Y="806" WIDTH="54" HEIGHT="1718" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="魚ノ腹ノ中ニ・有リ。願クハ父我ヲ害スル支無カレト。父此ヲ開テ驚テ魚ノ腹ヲ開" />
+    <LINE TYPE="本文" X="3554" Y="815" WIDTH="57" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="テ見ルニ縛拘紐有リ。抱テ出シツ。身ニ損無シ。其後漸ク長大シテ佛ノ御許ニ詣テ。" />
+    <LINE TYPE="本文" X="3482" Y="807" WIDTH="58" HEIGHT="1709" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="出家ノ羅漢果ヲ得テ三明六通ヲ具タリ。御弟子トナリ年百六十ニ至ルニ。身病有ル" />
+    <LINE TYPE="本文" X="3415" Y="807" WIDTH="56" HEIGHT="1685" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="支無シ。此レ皆前生ニ藥ヲ施タル故也トゾ。佛說給ケルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3352" Y="854" WIDTH="51" HEIGHT="565" CONF="0.907" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="天人聞法得法眼淨語第。" />
+    <LINE TYPE="本文" X="3274" Y="805" WIDTH="58" HEIGHT="1718" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。天竺佛祇園精舍ニ在ケル時ニ。一ノ天人來リ下タリ。佛此天人ヲ見給テ。四幡" />
+    <LINE TYPE="本文" X="3203" Y="815" WIDTH="59" HEIGHT="1706" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ法ヲ説テ令開給。天人此法ヲ聞ニ依テ忽チ法眼淨ヲ得タリ。其時ニ阿難佛ニ白" />
+    <LINE TYPE="本文" X="3137" Y="810" WIDTH="54" HEIGHT="1708" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シテ言サク。何ノ故有テ此天人ニ四諦ノ法ヲ令説明給テ法眼淨ヲ令得給フゾ" />
+    <LINE TYPE="本文" X="3065" Y="806" WIDTH="56" HEIGHT="1713" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ト。佛呵難ニ告テ宣ハク。此天人ハ須達長者此精舍ヲ造リシ間ニ。一人ノ奴婢ヲ以" />
+    <LINE TYPE="本文" X="2995" Y="810" WIDTH="55" HEIGHT="1697" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="テ寺ノ庭ヲ令拂ハ。道路ヲ令拂治」キ。其ノ善根ニ依テ奴婢死シテ何利天ニ生レ" />
+    <LINE TYPE="本文" X="2925" Y="811" WIDTH="57" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヌ。此天人ハ彼奴婢也。此故ニ來下テ我ヲ見。法ヲ聞テ法眼淨ヲ得ル也ト説給ケリ。" />
+    <LINE TYPE="本文" X="2854" Y="802" WIDTH="56" HEIGHT="1717" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="然レバ不發シテ人ノ言ニ隨テ寺ノ庭ヲ掃治シタル功徳既ニ如此シ。何况ヤ自心" />
+    <LINE TYPE="本文" X="2787" Y="812" WIDTH="52" HEIGHT="1651" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ專ニシテ寺ノ庭ヲ掃治シタラム人ノ功徳可ニ思遣トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2721" Y="852" WIDTH="50" HEIGHT="398" CONF="0.905" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="常具天盖人語第。" />
+  <LINE TYPE="本文" X="2647" Y="802" WIDTH="56" HEIGHT="1710" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。天竺ニ一人ノ人有リ。其ノ人ノ上ニ常ニ天盖有リ。諸ノ人此ヲ見テ奇異ノ思" />
+    <LINE TYPE="本文" X="2576" Y="812" WIDTH="54" HEIGHT="1682" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ヲナシテ而モ佛ニ聞奉テ云ク。此人何ナル業有テカ常ニ天盖有ルゾト。佛説テ宣ハ" />
+    <SHAPE><POLYGON POINTS="2577,801,2577,2531,3680,2531,3680,801" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2072" Y="815" WIDTH="60" HEIGHT="1697" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ク。此人ハ前生ニ貧シキ家ニ生シテ下賤ノ人ニ有リキ。世ヲ過シ命ヲ助ケムガ爲ニ" />
+    <LINE TYPE="本文" X="2005" Y="809" WIDTH="61" HEIGHT="1703" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="路邊ニ住シテ有シ時雨降リシニ。其ノ前ヨリ人雨ニ濕テ過ギ行キ。其行ク人ヲ留テ" />
+    <LINE TYPE="本文" X="1932" Y="809" WIDTH="63" HEIGHT="1698" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="舊ク破タル笠ヲ與タリキ。其ニ依テ其ノ人不濡シテ過ヌ。其ノ功徳ニ依テ今生ニ" />
+    <LINE TYPE="本文" X="1860" Y="808" WIDTH="64" HEIGHT="1696" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="常ニ天蓋ヲ具セル果報ヲ得タル也ト説給タリ。此ヲ以テ思フニ。善キ笠ヲ以テ僧ニ" />
+    <LINE TYPE="本文" X="1798" Y="808" WIDTH="54" HEIGHT="1136" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="供養セラム功徳ヲ可思遣トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1729" Y="851" WIDTH="50" HEIGHT="447" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="樹提伽長者福報語第。" />
+  <LINE TYPE="本文" X="1648" Y="805" WIDTH="64" HEIGHT="1713" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。天竺ノ國王ノ宮ノ前ニ大ナル事車輪ノ如ナル華及ビ手申自然ラ降ル。國王此" />
+    <LINE TYPE="本文" X="1580" Y="814" WIDTH="62" HEIGHT="1699" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ見テ諸ノ大臣公卿ト共ニ喜デ云。此ハ天ノ此ノ國ヲ感ジ給テ天ノ華天ノ手巾ヲ" />
+    <LINE TYPE="本文" X="1511" Y="803" WIDTH="61" HEIGHT="1707" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="降シ給也ト喜ビ合タリ。其ノ國ニ一人ノ長者有リ。樹提伽ト云フ。此ノ人此ノ事ヲ" />
+    <LINE TYPE="本文" X="1440" Y="805" WIDTH="65" HEIGHT="1709" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="不喜。然レバ國王問テ云ク。何ゾ此事ヲ見テ汝一人不喜ビゾト。長者答テ云ク。" />
+    <LINE TYPE="本文" X="1366" Y="804" WIDTH="67" HEIGHT="1713" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="此花ハ我家ノ後ノ國ニ多ク開キ榮タル花ノ中ニ。落テ萎タルヲ自然ラ風ノ吹キ持" />
+    <LINE TYPE="本文" X="1298" Y="803" WIDTH="64" HEIGHT="1711" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="來タル也。又資ノ手巾多カルガ中ニ。下劣ナルヲ自然ラ風ノ吹來バ也。此ヲ聞テ。國" />
+    <LINE TYPE="本文" X="1227" Y="802" WIDTH="64" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="王ヨリ始メ大臣公卿奇異ノ思ヲ成ス。此ニ依テ國王大臣公卿百官ヲ引將テ相提伽" />
+    <LINE TYPE="本文" X="1159" Y="804" WIDTH="62" HEIGHT="1707" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="長者ノ家ニ行シテ如此ノ不思議ノ事等ヲ見ムト思テ。先ヅ長者ニ云ク。汝ヂ前立" />
+    <LINE TYPE="本文" X="1086" Y="803" WIDTH="64" HEIGHT="1707" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ家ニ可行ク。我レ汝ガ家ニ可行ク。其儲ヲ可禁也ト。長者ノ云。我家ニ衣服財" />
+    <LINE TYPE="本文" X="1016" Y="797" WIDTH="64" HEIGHT="1714" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="寶富殿等皆自然ヲ有ル事ナリ。更ニ前立テ御儲ヲ不可營ト。國王此ヲ聞テ彌コ奇" />
+    <SHAPE><POLYGON POINTS="1016,800,1016,2526,2133,2526,2133,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.701">
+    <LINE TYPE="本文" X="928" Y="951" WIDTH="43" HEIGHT="780" CONF="0.737" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷玉樹提伽長者福報語" />
+    <SHAPE><POLYGON POINTS="928,951,928,1731,970,1731,970,951" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.277">
+    <LINE TYPE="本文" X="925" Y="2132" WIDTH="33" HEIGHT="139" ORDER="38" STRING="百十十五" />
+  <SHAPE><POLYGON POINTS="925,2132,925,2271,958,2271,958,2132" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="928" Y="951" WIDTH="43" HEIGHT="780" CONF="0.415" />
+  <BLOCK TYPE="ノンブル" X="925" Y="2132" WIDTH="33" HEIGHT="139" CONF="0.756" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s134.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.583">
+    <LINE TYPE="本文" X="3470" Y="464" WIDTH="73" HEIGHT="46" CONF="0.334" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="字拔" />
+    <LINE TYPE="本文" X="3493" Y="471" WIDTH="51" HEIGHT="246" CONF="0.452" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="拔、此下恐脫出" />
+    <SHAPE><POLYGON POINTS="3469,464,3469,718,3545,718,3545,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.830">
+    <LINE TYPE="本文" X="3640" Y="930" WIDTH="58" HEIGHT="1298" CONF="0.619" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷四無若天親ノ二菩薩傳法語第廿六二百二" />
+    <SHAPE><POLYGON POINTS="3640,930,3640,2228,3698,2228,3698,930" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.880">
+    <LINE TYPE="本文" X="2603" Y="460" WIDTH="40" HEIGHT="192" CONF="0.613" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="天、恐當作世" />
+    <SHAPE><POLYGON POINTS="2603,460,2603,652,2643,652,2643,460" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3529" Y="799" WIDTH="76" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="デ水ヲ飮テ喉ヲ潤ヘコト思食ナメリト思テ比丘ニ與ルニ。比丘水ヲバ不ケ飮シテ衣" />
+    <LINE TYPE="本文" X="3463" Y="798" WIDTH="75" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ノ類ヨリ針ヲ抜、デヽ箱ニ入レテ遣奉ル。針ヲ大師ニ奉ルナメリト思フ所ニ。箱ヲ" />
+    <LINE TYPE="本文" X="3389" Y="798" WIDTH="77" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="バ針ヲ作入置キ給フ。カク忝クナガリ呼ビ入レ給フ吏不ニ心得ト。大師嘲笑テ宣" />
+    <LINE TYPE="本文" X="3318" Y="798" WIDTH="79" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ハク。汝ガ智甚ダ愚也。中天竺ノ比丘遙ニ來テ法ヲ可傳キ由テ云フ。我レ其ノ答ヲ" />
+    <LINE TYPE="本文" X="3247" Y="788" WIDTH="77" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="不云シテ。箱ニ水ヲ入テ與フル事ハ。水入タル器ハ雖小モ万里ノ景ハ浮ブ亥也。" />
+    <LINE TYPE="本文" X="3178" Y="787" WIDTH="78" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="我ガ智惠ハ小キ箱ノ水ノ如クナレドモ。汝デ万里ノ智惠ノ景ヲ此ノ小キ箱ニ浮ベ" />
+    <LINE TYPE="本文" X="3107" Y="790" WIDTH="77" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="コトテ。箱ニ水ヲ入レテ與フル也。其レニ來レル聖人空ニ我ガ心ヲ知テ。針ヲ拔出" />
+    <LINE TYPE="本文" X="3038" Y="790" WIDTH="76" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="デヽ箱ニ入ルヽ又ハ。我ガ針許ノ智惠ヲ以テ。汝ガ遙ノ大海ノ底ヲ極メ知ラント云" />
+    <LINE TYPE="本文" X="2967" Y="792" WIDTH="79" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="フ心也。年來我レニ相ヒ謂ヘリト云ヘドモ。智惠薄クシテ此ノ心ヲ不悟ズ。中天竺" />
+    <LINE TYPE="本文" X="2896" Y="791" WIDTH="78" HEIGHT="1695" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ聖人ハ遙ノ所ヨリ來レリト云ヘドモ。我ガ心ノ内ヲ善ク知レリ。智惠有ルト無キ" />
+    <LINE TYPE="本文" X="2828" Y="789" WIDTH="75" HEIGHT="1693" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ト勝劣遙ニ隔タリト宣フヲ開クニ。肝心ヲ碎クガ如ク思フ。然面モ大師ノ言ニ依テ" />
+    <LINE TYPE="本文" X="2757" Y="782" WIDTH="76" HEIGHT="1703" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="此ノ聖人可ニ入給キ出ケ申ス。聖人入テ大師ニ會ヒ奉ル。瓶ノ水ヲ寫ガ如シ。法ヲ" />
+    <LINE TYPE="本文" X="2686" Y="782" WIDTH="78" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="習ヒ傳ヘテ本國ニ送テ弘メケリ。智惠有ルト無キト。心利ト遲キト。顯ハニ騷キ物" />
+    <LINE TYPE="本文" X="2644" Y="780" WIDTH="53" HEIGHT="712" CONF="0.854" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="也ケリトナン。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2568" Y="827" WIDTH="58" HEIGHT="683" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="無着天親ノ二菩薩傳法語第廿六。" />
+    <LINE TYPE="本文" X="2478" Y="780" WIDTH="79" HEIGHT="1707" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。天竺ニ佛涅槃ニ入給テ後九百年ノ時。中天竺ノ阿輸遮國ト云フ所ニ。無着菩" />
+    <SHAPE><POLYGON POINTS="2479,778,2479,2499,3609,2499,3609,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2040" Y="773" WIDTH="68" HEIGHT="1715" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="闢ト申ス聖人御クリ。智惠甚深クシテ。弘磐廣大也。夜ハ兜學天ニ昇テ彌勒ノ御許" />
+    <LINE TYPE="本文" X="1969" Y="786" WIDTH="71" HEIGHT="1700" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ參テ大乘ノ法ヲ習ヒ奉リ。晝ハ圓浮提ニ下テ衆生ノ爲ニ法ヲ弘ム。亦其ノ弟ニ世" />
+    <LINE TYPE="本文" X="1899" Y="776" WIDTH="70" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="親菩薩ト申ス聖人御坐クリ。北天竺ニ丈夫國ト云フ國ニ住シ給フ。智廣クシテ心ニ" />
+    <LINE TYPE="本文" X="1832" Y="773" WIDTH="72" HEIGHT="1703" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="哀ビ有リ。但シ東洲ヨリ皆順慮念者ト申ス佛ノ御弟子來テ。此ノ世親菩薩ニ小乘ノ" />
+    <LINE TYPE="本文" X="1759" Y="774" WIDTH="73" HEIGHT="1709" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="法ヲ教フ。然レバ年來小乘ノ法ヲ好ンデ。大乘ノ法ト云吏ヲ不知ズ。兄ノ無着菩薩" />
+    <LINE TYPE="本文" X="1691" Y="770" WIDTH="71" HEIGHT="1712" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="遙ニ此ノ心ヲ知ラ。搆ヘテ大乘ニ勸メ入ト思給テ。我ガ門徒ノ弟子ヲ一人語ヒテ。" />
+    <LINE TYPE="本文" X="1619" Y="763" WIDTH="70" HEIGHT="1720" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="彼ノ世親ノ御スル所ニ遣テ宜ク。速ニ此ノ所ニ可ニ來給」シトテ。弟子大師ノ命ニ隨" />
+    <LINE TYPE="本文" X="1550" Y="778" WIDTH="70" HEIGHT="1702" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ丈夫國ニ行キ至テ世親ニ無着ノ命ヲ語ル。世親無着ノ命ニ隨テ行カント爲ル間。" />
+    <LINE TYPE="本文" X="1474" Y="770" WIDTH="71" HEIGHT="1712" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="夜ル無着ノ弟子ノ比丘。門ノ外ニシテ十地經ト云フ大乘ノ文ヲ誦ヲ。其時ニ世親此" />
+    <LINE TYPE="本文" X="1405" Y="781" WIDTH="70" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ文ヲ開クニ。其深ニシテ心ノ及ブ所ニ非ズ。爰ニ思ハク。我レ年來拙クシテ。如キ" />
+    <LINE TYPE="本文" X="1336" Y="771" WIDTH="68" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="此ノ」甚深ノ大乘ヲ不 開シテ小乘ヲ好テ譬ヘリ。大乘ヲ誹謗セル罪無量ナラン。誹" />
+  <LINE TYPE="本文" X="1266" Y="769" WIDTH="69" HEIGHT="1712" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="謗ノ視リ偏ニ舌ヨリ發レリ。舌ヲ以テ罪ノ根本トス。我レ今此ノ舌ヲ切リ捨ント思" />
+    <LINE TYPE="本文" X="1196" Y="781" WIDTH="69" HEIGHT="1688" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ヒテ。利キ刀ヲ取テ自ラ舌ヲ切ラントス。其ノ時ニ無看菩薩神通ノ力ヲ以テ。遙ニ" />
+    <LINE TYPE="本文" X="1125" Y="771" WIDTH="69" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="此ノ皮ヲ見テ手ヲ指延テ。舌ヲ切ラント爲ルニ手ヲ捕ヘテ不令切ズ。其ノ間ヲ計" />
+    <LINE TYPE="本文" X="1053" Y="780" WIDTH="70" HEIGHT="1700" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ルニ三由旬也。即來テ傍ニ立テ無者世親ニ敎ヘテ宣ハク。汝ガ舌切ラント爲ル吉(極" />
+    <LINE TYPE="本文" X="986" Y="777" WIDTH="67" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="テ愚也。其レ大乘ノ教法ハ眞實ノ理也。諸ノ佛此レテ讀シ給フ。諸ノ聖衆亦此ヲ貴" />
+    <SHAPE><POLYGON POINTS="987,765,987,2490,2110,2490,2110,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.823">
+    <LINE TYPE="本文" X="896" Y="909" WIDTH="54" HEIGHT="1292" CONF="0.632" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷四無若天親ノ二菩薩傳法語第廿六二百三" />
+    <SHAPE><POLYGON POINTS="896,908,896,2200,950,2200,950,908" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3469" Y="464" WIDTH="76" HEIGHT="254" CONF="0.261" />
+  <BLOCK TYPE="ノンブル" X="3470" Y="464" WIDTH="73" HEIGHT="46" CONF="0.470" />
+</PAGE>
+
+</OCRDATASET>

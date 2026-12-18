@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s424.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="本文" X="3202" Y="555" WIDTH="45" HEIGHT="1183" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="よみがへりて後は、殺生をながくたちて、地藏菩薩につかうまつりけり。" />
+  <SHAPE><POLYGON POINTS="3202,555,3202,1738,3247,1738,3247,555" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.786">
+    <LINE TYPE="割注" X="2979" Y="308" WIDTH="31" HEIGHT="141" CONF="0.825" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="千包靈驗記" />
+    <LINE TYPE="割注" X="2949" Y="308" WIDTH="33" HEIGHT="139" CONF="0.819" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="介親ニ作ル" />
+  <SHAPE><POLYGON POINTS="2949,307,2949,453,3012,453,3012,307" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="タイトル本文" X="3086" Y="665" WIDTH="51" HEIGHT="850" CONF="0.955" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="養造地藏佛師得活人語第廿五" />
+  <SHAPE><POLYGON POINTS="3086,665,3086,1515,3137,1515,3137,665" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2971" Y="514" WIDTH="55" HEIGHT="1743" CONF="0.941" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="今昔因幡ノ國高草ノ郡野坂ノ鄕ニ一ノ寺有リ名ヲバ國隆寺ト云フ彼ノ國ノ前ノ介□千包ト云フ人ノ建立ノ寺也" />
+    <LINE TYPE="本文" X="2896" Y="516" WIDTH="52" HEIGHT="1742" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="此ノ別當ナル僧有テ佛師ヲ呼テ宿願有ルニ依テ地藏菩薩ノ像ヲ合造シム而ル間此ノ別當ノ僧ノ妻他ノ男ニ被 奪" />
+    <LINE TYPE="本文" X="2819" Y="516" WIDTH="57" HEIGHT="1742" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="取テ失ヌ然レバ別當ノ僧心ヲ迷ハシ肝ヲ失ヒテ東西南北ヲ尋ネ求メ騷グ間ニ此ノ地藏菩薩ヲ造奉ラル事ヲモ不知ス" />
+  <LINE TYPE="本文" X="2746" Y="521" WIDTH="52" HEIGHT="1738" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="テ忘ヌ然レバ佛師共ニ其ノ所ニ來ルト云檀越ノ俸テ无キニ依テ物食コト无シ既ニ餓ヌ而ルニ專當ノ法師有リ佛" />
+    <LINE TYPE="本文" X="2670" Y="520" WIDTH="54" HEIGHT="1740" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="師共ノ物不 食ヲ見テ善心有テ食物ヲ膳テ佛師共ヲ養テ日來ヲ經ル程ニ木造ハ既ニ成テ未ダ綵色シ不奉ザル間" />
+    <LINE TYPE="本文" X="2595" Y="527" WIDTH="56" HEIGHT="1732" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ニ此ノ專當ノ法師俄ニ身ニ病ヲ受テ死ヌ妻子泣キ悲ムト云甲斐元 クシ棺ニ入レテ傍ラニ置テ不弄スシ朝暮ニ見" />
+    <LINE TYPE="本文" X="2522" Y="527" WIDTH="51" HEIGHT="1731" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ル間六日ト云フ未時許ニ俄ニ此ノ棺ノ動ク妻恐レ乍ラ怪テ寄テ開テ見レバ死人既ニ活タリ喜テ水ヲ以テ口ニ入ル漸ク" />
+    <LINE TYPE="本文" X="2446" Y="523" WIDTH="53" HEIGHT="1733" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="程ヲ經テ死人起居テ妻子ニ語テ云ク我レ死シ時忽ニ猛ク恐シキ大鬼二人來テ我ヲ捕ヘテ廣野ニ將出デテ追ヒ持行ク" />
+    <LINE TYPE="本文" X="2371" Y="522" WIDTH="55" HEIGHT="1737" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="問一人ノ小僧出來レリ形チ端嚴也此ノ我ヲ捕ハタ鬼共ニ宣ハク汝デ鬼共此ノ法師ヲ免セ我レハ此レ地藏菩薩也ト二" />
+    <LINE TYPE="本文" X="2297" Y="524" WIDTH="54" HEIGHT="1735" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="人ノ鬼此レヲ聞テ地ニ跪テ法師ヲ免シ畢ヌ其ノ時ニ小僧法師ニ語テ宣ク汝ヂ我レヲ不知ヤ彼ノ因幡ノ國ノ國隆寺ニ" />
+    <LINE TYPE="本文" X="2222" Y="524" WIDTH="54" HEIGHT="1736" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="我ガ像ヲ造リシ間檀越事有ルニ依テ我ガ像ヲ造ル事ヲ忘レタ而ルニ汝其ノ佛師共ヲ養テ我ガ像ヲ令造タリ汝デ必ズ" />
+    <LINE TYPE="本文" X="2149" Y="528" WIDTH="54" HEIGHT="1732" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="綵色シテ可供養シ彼ノ檀越ハ更ニ造リ造リ遂ル事不有ヲ努々汝此レヲ可遂シト宣ヲ敎ヘテ返シ遣スト思フ程ニ" />
+    <LINE TYPE="本文" X="2080" Y="529" WIDTH="50" HEIGHT="1730" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="活レ語ル妻子此レヲ聞テ淚ヲ流シテ悲ビ貴ブ事无限シ其ノ後小財ヲ投テ其ノ地藏菩薩ノ像ヲ綵色シ奉テ供養シ" />
+    <SHAPE><POLYGON POINTS="2079,515,2079,2268,3026,2268,3026,515" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.956">
+    <LINE TYPE="本文" X="1919" Y="534" WIDTH="50" HEIGHT="1732" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="奉テ其ノ地藏菩薩彼ノ國隆寺ニ安置シテ于 今在スト此レヲ思フニ地藏菩薩ノ誓ヒ他ニ勝レ給ヘリ心有ヲム人ハ專" />
+    <LINE TYPE="本文" X="1844" Y="542" WIDTH="44" HEIGHT="458" CONF="0.873" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ニ可念奉シム語リ傳 トヤ" />
+  <LINE TYPE="本文" X="1772" Y="576" WIDTH="39" HEIGHT="374" CONF="0.918" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="○地藏菩薩靈驗記卷上" />
+    <LINE TYPE="本文" X="1703" Y="576" WIDTH="52" HEIGHT="1695" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="因幡州高草ノ郡野坂ノ鄕有古寺、國隆寺ト號ス。因幡ノ前司介親ガ建立ノ寺ナリ。後ニ寺ノ別當坊ヲ去" />
+    <LINE TYPE="本文" X="1630" Y="581" WIDTH="55" HEIGHT="1692" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="テ寺ニ栖テ、佛師ヲ請ジテ本尊ヲ作ラシム。爰ニ別當ノ妻、竊ニ他ノ男ノ爲ニ勾引セラレテ、跡ヲ削リ隱" />
+    <LINE TYPE="本文" X="1551" Y="581" WIDTH="58" HEIGHT="1694" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="レ了ル。別當心神迷ヒ、佛ノ所ヲ捨テ尋ネ求ム。郡邑ニ於テ巳ニ十日ヲ經テ、佛師等旦越ナキニヨリテ飢" />
+    <LINE TYPE="本文" X="1471" Y="575" WIDTH="58" HEIGHT="1696" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="餓ス。更ニ方便ナシ。爰ニ彼ノ寺ノ專當法師、見テ善心ヲ發シ、佛師等ニ供養シテ、地藏尊ノ像ヲ造リ了" />
+    <LINE TYPE="本文" X="1401" Y="583" WIDTH="53" HEIGHT="1681" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ヌ。サレドモ彩色ノ供養ニ不及。其ノ後專當法師俄ニ受病、日來惱亂シテ命終リヌ。妻子悲啼シテ既ニ" />
+    <LINE TYPE="本文" X="1324" Y="580" WIDTH="57" HEIGHT="1694" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="入棺シ了ル。其ノ妻戀慕フコト甚シケレバ、棺ヲ留テ朝夕ニ相見ル。十六日ノ未ノ剋ニ至テ棺ノ中ニ動" />
+    <LINE TYPE="本文" X="1249" Y="582" WIDTH="53" HEIGHT="1686" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ク。偸ニ棺ヲ開イテコレヲ見レバ、卽チ蘇ヘリケル。妻女水ヲ以テ面ニ瀧グコト半時バカリシテ、口ニモ" />
+    <LINE TYPE="本文" X="1171" Y="581" WIDTH="58" HEIGHT="1690" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="亦含シム。漸ク棺ノ後ヨリ人ニ向テ語テ曰ク、猛惡ノ大鬼二人來リテ、我ヲ捕テ曠路ニ入ル、疾キコト" />
+    <LINE TYPE="本文" X="1099" Y="580" WIDTH="57" HEIGHT="1687" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="如電。スデニ呵責ヲ受テ阿鼻獄ニ赴ク。其ノ途中ニ、白色ノ衣袈裟ノ僧ヲ見ル。彼ノ僧立テ、件ノ鬼王ニ" />
+    <LINE TYPE="本文" X="1024" Y="581" WIDTH="58" HEIGHT="1695" CONF="0.941" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="向フテ曰ク、我ニ彼ノ法師ヲ吾ニ得サセヨ。吾ハ是レ當國ノ國隆寺ニ所造地藏菩薩ナリ。專當法師ノ助" />
+    <LINE TYPE="本文" X="948" Y="586" WIDTH="58" HEIGHT="1692" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ニヨリテ造畢セリ。吾ガ未性ニ於テ利益ヲ成ベシ。此ノ恩ノ爲メニ請受ル所ナリトノ玉イケレバ、二鬼" />
+    <LINE TYPE="本文" X="871" Y="580" WIDTH="60" HEIGHT="1698" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="手ヲ合セテ許シ奉ヌ。小僧語テ曰ク、汝早ク舊里ニ皈リテ、我ガ像ヲ彩色スベシ。善哉々々、善男子ト、摩" />
+    <LINE TYPE="本文" X="798" Y="585" WIDTH="61" HEIGHT="1694" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="頂手ヲ放テ去給フ。覺テ卽チ活セリ。人心ヅキテ後ニ、他ニ向テ此事ヲ語リ淚ヲ拭ヒ、卽チ發心シテ、彼" />
+    <SHAPE><POLYGON POINTS="788,536,788,2281,1970,2281,1970,536" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3271" Y="588" WIDTH="33" HEIGHT="253" CONF="0.885" />
+  <BLOCK TYPE="柱" X="733" Y="627" WIDTH="33" HEIGHT="255" CONF="0.859" />
+  <BLOCK TYPE="ノンブル" X="3286" Y="1861" WIDTH="28" HEIGHT="80" CONF="0.881" />
+  <BLOCK TYPE="ノンブル" X="751" Y="1905" WIDTH="29" HEIGHT="74" CONF="0.808" />
+  <BLOCK TYPE="ルビ" X="2575" Y="1728" WIDTH="15" HEIGHT="91" CONF="0.653" />
+  <BLOCK TYPE="ルビ" X="2792" Y="1274" WIDTH="19" HEIGHT="294" CONF="0.548" />
+  <BLOCK TYPE="ルビ" X="2717" Y="1132" WIDTH="15" HEIGHT="53" CONF="0.546" />
+  <BLOCK TYPE="ルビ" X="2799" Y="1550" WIDTH="21" HEIGHT="483" CONF="0.349" />
+  <BLOCK TYPE="ルビ" X="2794" Y="1274" WIDTH="23" HEIGHT="755" CONF="0.318" />
+  <BLOCK TYPE="ルビ" X="1874" Y="720" WIDTH="18" HEIGHT="208" CONF="0.263" />
+  <BLOCK TYPE="ルビ" X="2120" Y="570" WIDTH="14" HEIGHT="51" CONF="0.258" />
+</PAGE>
+
+</OCRDATASET>

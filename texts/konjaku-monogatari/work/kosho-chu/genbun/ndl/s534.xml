@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s534.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.573">
+    <LINE TYPE="本文" X="3214" Y="640" WIDTH="35" HEIGHT="121" CONF="0.553" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ルベシ。" />
+    <LINE TYPE="本文" X="3139" Y="711" WIDTH="42" HEIGHT="1265" CONF="0.803" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="(本書卷十三第四十二條。同第四十三條。及ビ卷十四第一條。同第四條等參閱)" />
+    <SHAPE><POLYGON POINTS="3140,641,3140,1980,3252,1980,3252,641" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="3016" Y="744" WIDTH="56" HEIGHT="1103" CONF="0.955" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="奈良馬庭山寺僧依邪見受馳身語 第廿四" />
+  <SHAPE><POLYGON POINTS="3016,744,3016,1847,3072,1847,3072,744" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.812">
+    <LINE TYPE="割注" X="2919" Y="386" WIDTH="32" HEIGHT="144" CONF="0.693" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="智リ一本智" />
+  <LINE TYPE="割注" X="2893" Y="386" WIDTH="27" HEIGHT="112" CONF="0.775" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="惠ニ作ル" />
+    <SHAPE><POLYGON POINTS="2893,385,2893,533,2952,533,2952,385" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="2905" Y="593" WIDTH="47" HEIGHT="1733" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="今昔奈良ニ馬庭山寺ト云フ所有リ其ノ山寺ニ一人ノ僧住ケリ年來其ノ所ニ住テ懃ニ勤メ行フト云智リ无ガ故ニ" />
+    <LINE TYPE="本文" X="2830" Y="593" WIDTH="49" HEIGHT="1732" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="邪見ノ心深クシ人ニ物ヲ惜テ與フル事无 此クテ年來ヲ經ルニ僧既ニ老ニ臨テ身ニ病ヲ受テ遂ニ命終ラム爲ル時ニ" />
+    <LINE TYPE="本文" X="2757" Y="594" WIDTH="46" HEIGHT="1738" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="弟子ヲ呼テ告ヲ云ク我レ死テ後三年ニ至テ此ノ坊ノ戶ヲ開ク事无カレ云テ卽チ死ヌ其ノ後弟子師ノ遺言ノ如ク坊" />
+    <LINE TYPE="本文" X="2684" Y="596" WIDTH="47" HEIGHT="1737" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ノ戶ヲ開ク事无クシ見ルニ七日ヲ經テ大 毒地有テ其ノ坊ノ戶ニ蟠レリ弟子此レヲ見テ恐デ怖レテ思ハク此ノ毒蛇" />
+    <LINE TYPE="本文" X="2608" Y="598" WIDTH="49" HEIGHT="1728" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ハ必ズ我ガ師ノ邪見ニ依テ成リ給ヘル也ケリ師ノ遺言有テ三年ハ坊ノ戶ヲ不可開ズト云師ヲ敎化セム思テ忽ニ" />
+    <LINE TYPE="本文" X="2532" Y="592" WIDTH="46" HEIGHT="1732" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="坊ノ戶ヲ開テ見レバ壺屋ノ内ニ錢卅貫ヲ隱シ納メリ弟子此レヲ見テ其ノ錢ヲ以テ忽ニ大寺ニ持行テ誦經ニ行テ師ノ" />
+    <LINE TYPE="本文" X="2456" Y="592" WIDTH="46" HEIGHT="1735" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="罪報ヲ訪フ實ニ師ノ錢ヲ貪テ此レヲ惜ムニ依テ毒蛇ノ身ヲ受テ返テ其ノ錢ヲ守ル也 知ヌ此レニ依テ三年坊ノ戶ヲ" />
+    <LINE TYPE="本文" X="2379" Y="594" WIDTH="50" HEIGHT="1739" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="不可開 遺言シケ也ケリ此レヲ思フニ極メテ愚ナル事也生タリ時錢ヲ惜シト云トモ其ノ錢ヲ供" />
+    <LINE TYPE="本文" X="2300" Y="592" WIDTH="54" HEIGHT="1016" CONF="0.829" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="養シ功徳ヲ修ラ當ニ毒鮑ノ身ヲ受ルヤ人語リ傳タトヤ" />
+  <LINE TYPE="本文" X="2235" Y="631" WIDTH="38" HEIGHT="568" CONF="0.871" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="○日本靈異記卷中因慳貪成大蛇緣" />
+    <LINE TYPE="本文" X="2156" Y="632" WIDTH="46" HEIGHT="1700" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="聖武天皇御世。諾樂京馬庭山寺一僧常住。其僧臨命終時。告弟子言。我死之後至于三年。室戸莫開。然死後" />
+    <LINE TYPE="本文" X="2082" Y="629" WIDTH="45" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="經七々日。在大毒蛇伏其室戶。弟子知因。敎化而開室戶見之。錢卅貫隱藏也。取其錢以爲誦經。修善贈福矣。" />
+    <SHAPE><POLYGON POINTS="2080,591,2080,2333,2953,2333,2953,591" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.929">
+    <LINE TYPE="本文" X="1930" Y="595" WIDTH="43" HEIGHT="1301" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="誠知貪錢因隱得大馳身。返護其錢也。雖見須彌頂。不得見欲山頂者。其斯謂之矣。" />
+  <SHAPE><POLYGON POINTS="1930,595,1930,1897,1973,1897,1973,595" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.949">
+    <LINE TYPE="タイトル本文" X="1810" Y="708" WIDTH="53" HEIGHT="853" CONF="0.957" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="古京人打乞食感現報語 第廿五" />
+  <SHAPE><POLYGON POINTS="1810,708,1810,1561,1863,1561,1863,708" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="1704" Y="554" WIDTH="47" HEIGHT="1739" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="今昔古京ノ時ニ一ノ人有ケリ心愚因果ヲ不 信リ而ル間乞食ノ僧有テ其ノ人ノ室ニ至レリ其ノ人乞食ヲ見テ" />
+    <LINE TYPE="本文" X="1628" Y="554" WIDTH="47" HEIGHT="1741" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="塡ヲ成シテ打ムト爲レバ乞食迯テ田ノ水ノ中ニ走リ入ルヲ此ノ人追テ打ツ時ニ乞食侘ヲ持ツ所ノ咒ヲ誦シテ本尊助ケ" />
+    <LINE TYPE="本文" X="1551" Y="553" WIDTH="46" HEIGHT="1745" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="給ヘト念ズ而ル間此ノ人忽ニ被縛ス然バ俄ニ東西ニ走轉テ倒レ迷フ乞食ノ僧ハ迯テ去ヌ其ノ人ニ二人ノ子有ケリ父" />
+    <LINE TYPE="本文" X="1471" Y="558" WIDTH="51" HEIGHT="1738" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ガ被縛タル見テ此レヲ助ケ ム思テ僧ノ坊ニ行テ貴キ僧ヲ請ズル僧ノ云ク何ニ依テ請スル僧此ノ由ヲ具ニ答フル僧此レテ" />
+    <LINE TYPE="本文" X="1396" Y="557" WIDTH="47" HEIGHT="1742" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="恐レテ不行ズ然シト二人ノ子父ヲ助 爲强ニ敬テ請ヌ其ノ間ニ父狂ヒ迷フ事无限シ而ルニ僧法花" />
+    <LINE TYPE="本文" X="1319" Y="556" WIDTH="49" HEIGHT="1743" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="經ノ普門品ノ初ノ段ヲ誦シケ忽ニ縛被解 父心ヲ至シ信ヲ發シテ僧ヲ禮拜シテ僧ヲ禮拜恭敬シケ然" />
+    <LINE TYPE="本文" X="1248" Y="560" WIDTH="46" HEIGHT="880" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レバ努々乞食ヲ傍リ打ツ事戯ニテ可ム語リ傳ヘタトヤ" />
+  <LINE TYPE="本文" X="1171" Y="595" WIDTH="43" HEIGHT="756" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="○日本靈異記卷上惡人逼乞食僧而現得惡報緣" />
+    <LINE TYPE="本文" X="1095" Y="594" WIDTH="44" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="昔故京時。有一愚人不信因果。見僧乞食忿而欲擊。時僧走入田水。追而報(執?)之。僧不得忍以咒縛之。愚" />
+    <LINE TYPE="本文" X="1019" Y="593" WIDTH="45" HEIGHT="1701" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="人顛沛東西狂走。僧卽棄去不得眄瞻。其人有二子欲解父縛。便詣僧房勸請禪師。禪師問知其狀。而不肯行。" />
+    <LINE TYPE="本文" X="941" Y="593" WIDTH="45" HEIGHT="1513" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="二子懃重拜敬請救父厄。其師乃徐行。誦觀音品初段。竟卽得解脫。然後乃發信心。廻邪入正也。" />
+    <SHAPE><POLYGON POINTS="941,554,941,2301,1753,2301,1753,554" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.902">
+    <LINE TYPE="タイトル本文" X="820" Y="709" WIDTH="55" HEIGHT="1099" CONF="0.926" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="白髮部猪麿打破乞食鉢感現報語第廿六" />
+  <SHAPE><POLYGON POINTS="820,709,820,1808,875,1808,875,709" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3284" Y="679" WIDTH="34" HEIGHT="256" CONF="0.870" />
+  <BLOCK TYPE="柱" X="721" Y="639" WIDTH="34" HEIGHT="256" CONF="0.839" />
+  <BLOCK TYPE="柱" X="3214" Y="640" WIDTH="35" HEIGHT="121" CONF="0.505" />
+  <BLOCK TYPE="ノンブル" X="3279" Y="1934" WIDTH="33" HEIGHT="105" CONF="0.887" />
+  <BLOCK TYPE="ノンブル" X="724" Y="1896" WIDTH="34" HEIGHT="98" CONF="0.850" />
+  <BLOCK TYPE="ノンブル" X="3214" Y="640" WIDTH="35" HEIGHT="121" CONF="0.267" />
+  <BLOCK TYPE="ルビ" X="1598" Y="1363" WIDTH="17" HEIGHT="74" CONF="0.584" />
+  <BLOCK TYPE="ルビ" X="1365" Y="1357" WIDTH="21" HEIGHT="31" CONF="0.515" />
+  <BLOCK TYPE="ルビ" X="1289" Y="799" WIDTH="21" HEIGHT="52" CONF="0.510" />
+  <BLOCK TYPE="ルビ" X="1673" Y="1337" WIDTH="21" HEIGHT="551" CONF="0.408" />
+</PAGE>
+
+</OCRDATASET>

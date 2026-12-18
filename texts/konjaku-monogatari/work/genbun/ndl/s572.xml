@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s572.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="タイトル本文" X="3158" Y="437" WIDTH="38" HEIGHT="178" CONF="0.285" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="見、イ本元" />
+  <SHAPE><POLYGON POINTS="3158,437,3158,615,3196,615,3196,437" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.750">
+    <LINE TYPE="本文" X="3815" Y="895" WIDTH="39" HEIGHT="1343" CONF="0.669" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿四 敦忠南殿櫻讀和歌語第卅二千七十四" />
+    <SHAPE><POLYGON POINTS="3816,895,3816,2225,3853,2225,3853,895" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="3711" Y="770" WIDTH="49" HEIGHT="1697" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ニテ。居タリツル菌ニ移リ香姫ナバ取去ク疎シ。此テ内ニハ參ズヤ參ズヤト人ヲ以" />
+    <LINE TYPE="本文" X="3640" Y="762" WIDTH="51" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="テ見セサセ給フ。殿上口ノ方ニ前追音シテ參レバ。此ニ參タリト申セバ。疾〻ト被』" />
+    <LINE TYPE="本文" X="3570" Y="760" WIDTH="53" HEIGHT="1702" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="仰ル。道風ハ筆ヲ濕シ儲テ御前ニ候フ。亦可然キ上途部殿上人數御前ニ候フ。而ル" />
+    <LINE TYPE="本文" X="3500" Y="759" WIDTH="52" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="間伊衞少將物ヲ被ギテ。殿上ノ戸許ニ被物ヲバ落シ置テ。文ヲ御前ニ持來テ奉ル。" />
+    <LINE TYPE="本文" X="3428" Y="760" WIDTH="54" HEIGHT="1711" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="天皇此レヲ披テ御覽ズルニ。先ヅ書樣ニ微妙シクテ道風ガ甚タルニ露不 劣。御息" />
+    <LINE TYPE="本文" X="3359" Y="759" WIDTH="51" HEIGHT="300" CONF="0.840" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="所此ク書タリ。" />
+    <LINE TYPE="本文" X="3295" Y="860" WIDTH="43" HEIGHT="1453" CONF="0.759" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="チリチラズキカマホシキヲアルサトノハナミテカヘルヒトモアハナム" />
+  <LINE TYPE="本文" X="3223" Y="761" WIDTH="51" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="天皇此ヲ御覽ジテ目出タガラセ給フ。御前ニ候フ人〻ニ此レ見ヨトテ給ハセタレ" />
+    <LINE TYPE="本文" X="3149" Y="769" WIDTH="55" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="バ。可咲キ音共ヲ以テ詠ズルニイトヾ歌見テ微妙ク聞ユル事无限リ。度〻詠テ後" />
+    <LINE TYPE="本文" X="3081" Y="772" WIDTH="51" HEIGHT="1574" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニナム道風書クル。然レバ御息所尚微妙キ歌讀也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3010" Y="807" WIDTH="52" HEIGHT="778" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="敦忠中納言南殿櫻讀和歌語第卅二。" />
+    <LINE TYPE="本文" X="2939" Y="758" WIDTH="51" HEIGHT="1717" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。小野宮ノ大キ大臣左大臣ニテ御座ケル時。三月ノ中旬ノ比。公事ニ依テ内ニ參" />
+    <LINE TYPE="本文" X="2870" Y="770" WIDTH="52" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="リ給テ陣ノ座ニ御座ケルニ。上達部二三人許參リ會テ候ハレケルニ。南殿ノ御前ノ" />
+    <LINE TYPE="本文" X="2800" Y="766" WIDTH="53" HEIGHT="1713" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="櫻ノ器ノ大キニ神サビテ艶ヌガ。枝モ庭マデ差覆テ悉ク榮テ。庭ニ隙无ク散リ積" />
+    <LINE TYPE="本文" X="2731" Y="771" WIDTH="52" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ。風ニ吹キ被立ツヽ水ノ浪ナドノ樣ニ見エクルヲ。大臣艶ス趣キ物カナ。例ハ極" />
+    <LINE TYPE="本文" X="2662" Y="768" WIDTH="52" HEIGHT="1700" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ク瑩ケド糸此ル年ハ无キ者ヲ。土御門ノ中納言ノ被參コカシ。此レヲ見セバヤト" />
+    <SHAPE><POLYGON POINTS="2660,758,2660,2477,3761,2477,3761,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2129" Y="770" WIDTH="64" HEIGHT="1714" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="宣フ程ニ。遙ニ上達部ノ前ヲ追フ音有リ。官人ヲ召テ此ノ前ハ誰ガ被」參ルゾト問" />
+    <LINE TYPE="本文" X="2057" Y="779" WIDTH="66" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヒ給ヒケレバ。土御門ノ權中納言ノ參ラセ給フ也ト申クレバ。大臣極ク興有ル事カ" />
+    <LINE TYPE="本文" X="1988" Y="778" WIDTH="62" HEIGHT="1704" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ナト喜ビ給フ程ニ。中納言參テ座ニ居ルヤ遲キト。大臣此ノ花ノ庭ニ散タル樣ハ何" />
+    <LINE TYPE="本文" X="1919" Y="776" WIDTH="64" HEIGHT="1699" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ガ見給フト有クレバ。中納言現ニ離ブ候フト申シ給フニ。大臣然ラバ遲クコン侍レ" />
+    <LINE TYPE="本文" X="1848" Y="777" WIDTH="65" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ト有クレバ。中納言心ニ思ヒ給ヒケル樣。此大臣ハ只今ノ和歌ニ極タル人ニ御座" />
+    <LINE TYPE="本文" X="1777" Y="776" WIDTH="69" HEIGHT="1700" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ス。其レニ墓ミシクモ旡カラム事ヲ面无ク打出デタラムハ。有ラムコリハ極ク弊カ" />
+    <LINE TYPE="本文" X="1710" Y="777" WIDTH="63" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ルベシ。然リトテ止事无キ人ノ此ク責メ給フ事ヲ。冷クテ止ムモ便元カルベシト思" />
+    <LINE TYPE="本文" X="1650" Y="777" WIDTH="51" HEIGHT="743" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="テ。袖ヲ掻疏ヒテ此ナム申シ上ケル。" />
+    <LINE TYPE="本文" X="1573" Y="859" WIDTH="56" HEIGHT="1371" CONF="0.844" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="トノモリノトモノミヤツコ心アラバコノ春バカリアサギヨメスナ" />
+  <LINE TYPE="本文" X="1496" Y="772" WIDTH="67" HEIGHT="1696" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ト。大臣此レヲ聞給テ極ク讃メ給テ。此ノ返シ更ニ否不」爲シ劣タラムニ長キ名ナル" />
+    <LINE TYPE="本文" X="1425" Y="773" WIDTH="65" HEIGHT="1690" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ベシ。然リトテ増サラム事ハ可有キ事ニモ非ズトテ。只舊歌ヲ思ニ盆サムト思給ヒ" />
+    <LINE TYPE="本文" X="1355" Y="769" WIDTH="65" HEIGHT="1704" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ。忠房ガ唐ヘ行クトテ讀タリケル歌ヲナム語リ給クル。此ノ權中納言ハ本院ノ大" />
+    <LINE TYPE="本文" X="1286" Y="762" WIDTH="63" HEIGHT="1707" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="臣ノ在原ノ北方ノ腹ニ生セ給ヘル子也。年ハ四十許ニテ形チ有樣美麗ニナム有ク" />
+    <LINE TYPE="本文" X="1219" Y="769" WIDTH="64" HEIGHT="1688" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ル。人柄モ吉カリクレバ世ノ思ニモ花ヤカニテナム。名ラバ敦忠トゾ云ケル。□" />
+    <LINE TYPE="本文" X="1146" Y="770" WIDTH="64" HEIGHT="1695" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ通クレバ亦本院ノ中納言トモ云クリ。和歌ヲ讀ム事人ニ勝タリクルニ。此ル歌ヲ" />
+    <LINE TYPE="本文" X="1085" Y="759" WIDTH="58" HEIGHT="1231" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="讀出タレバ。極ク世ニ被讃クリトナム。語リ傳ヘタルトヤ。" />
+    <SHAPE><POLYGON POINTS="1087,760,1087,2483,2194,2483,2194,760" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.793">
+    <LINE TYPE="本文" X="983" Y="898" WIDTH="52" HEIGHT="1331" CONF="0.675" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿四敦忠南殿櫻讀和歌語第卅二千七十五" />
+    <SHAPE><POLYGON POINTS="983,898,983,2230,1035,2230,1035,898" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3815" Y="895" WIDTH="39" HEIGHT="1343" CONF="0.389" />
+  <BLOCK TYPE="柱" X="983" Y="898" WIDTH="52" HEIGHT="1331" CONF="0.292" />
+  <BLOCK TYPE="ノンブル" X="3889" Y="2201" WIDTH="18" HEIGHT="21" CONF="0.402" />
+  <BLOCK TYPE="ノンブル" X="3819" Y="2087" WIDTH="32" HEIGHT="145" CONF="0.299" />
+  <BLOCK TYPE="ルビ" X="1630" Y="811" WIDTH="23" HEIGHT="227" CONF="0.577" />
+  <BLOCK TYPE="ルビ" X="3131" Y="1589" WIDTH="22" HEIGHT="71" CONF="0.315" />
+</PAGE>
+
+</OCRDATASET>

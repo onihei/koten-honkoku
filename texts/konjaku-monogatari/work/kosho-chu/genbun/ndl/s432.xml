@@ -1,0 +1,72 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s432.jpg" WIDTH="3995" HEIGHT="2661">
+  <LINE TYPE="本文" X="3263" Y="648" WIDTH="32" HEIGHT="256" CONF="0.306" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷十七" />
+  <TEXTBLOCK CONF="0.957">
+    <LINE TYPE="本文" X="3186" Y="603" WIDTH="43" HEIGHT="1689" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="りて、計らざるに上總守になりにけり。江國最前の得分をもて、千部の經を始めてけり。その夜の夢に、" />
+    <LINE TYPE="本文" X="3111" Y="602" WIDTH="44" HEIGHT="1693" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="貴僧枕に來ていはく、よきかな〳〵、汝一乘の轉讀企つることをとて、感淚を流しておはしましてけり。" />
+  <LINE TYPE="本文" X="3036" Y="601" WIDTH="44" HEIGHT="1695" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="時重、かく仰せらるゝは、誰にておはしますぞと尋ね申しければ、貴僧、われは一乘の守護十禪師なりと" />
+    <LINE TYPE="本文" X="2959" Y="600" WIDTH="41" HEIGHT="696" CONF="0.925" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="答へさせ給ひて、歌をなん詠じたまひける" />
+    <LINE TYPE="本文" X="2886" Y="765" WIDTH="40" HEIGHT="928" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="一乘の御法をたもつ人のみぞ三世の佛の師とはなりぬる" />
+    <LINE TYPE="本文" X="2816" Y="602" WIDTH="40" HEIGHT="1395" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="時重、かたじけなくたふとく覺えて、生死をばいかでかはなれ候ふべきと申しければ" />
+    <LINE TYPE="本文" X="2740" Y="754" WIDTH="41" HEIGHT="977" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="極樂の道のしるべは身をさらぬ心ひとつのなほきなりけり" />
+    <LINE TYPE="本文" X="2663" Y="605" WIDTH="41" HEIGHT="1015" CONF="0.941" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="さてかへらせ給ひけるが、立ちかへりて、又詠ぜさせ給ひける" />
+    <LINE TYPE="本文" X="2591" Y="753" WIDTH="38" HEIGHT="1016" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="朝夕の人のうへにも見聞くらんむなしき空のけぶりとぞなる" />
+    <LINE TYPE="本文" X="2516" Y="602" WIDTH="42" HEIGHT="1355" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="無常を悟るべきよしを終には示してさり給ひにけり。あはれにたふときことなり。" />
+    <LINE TYPE="本文" X="2440" Y="676" WIDTH="41" HEIGHT="850" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="(新續古今和歌集釋敎部。玉葉和歌集釋敎部等參閱)" />
+    <SHAPE><POLYGON POINTS="2441,598,2441,2295,3278,2295,3278,598" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.946">
+    <LINE TYPE="タイトル本文" X="2320" Y="714" WIDTH="53" HEIGHT="975" CONF="0.949" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="比叡山僧依虛空藏助得智語 第卅三" />
+  <SHAPE><POLYGON POINTS="2320,714,2320,1689,2373,1689,2373,714" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="2211" Y="561" WIDTH="46" HEIGHT="1738" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="今昔比叡ノ山ニ若キ僧有ケリ出家後學問ノ志ハ有リト云遊ビ戯ニ心ヲ入テ學問スル事无シ纔ニ法華經許ヲ" />
+    <LINE TYPE="本文" X="2135" Y="563" WIDTH="48" HEIGHT="1738" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="受習ヒ奉レリ然ルニ尚チ學問ノ志シ有 シ常ニ法輪ニ詣テ虚空藏菩薩ニ祈リ申ケリ然忽ニ思ヒ立テ學問スル事无" />
+  <LINE TYPE="本文" X="2065" Y="563" WIDTH="44" HEIGHT="1735" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ケレ何ニ事モ不知ヌ僧ニテ有ケル僧此ノ事ヲ歎キ悲チ九月許ニ法輪ニ詣メ疾ク返ラム爲ルニ寺ノ僧共ノ相知ル有テ物" />
+    <SHAPE><POLYGON POINTS="2063,562,2063,2302,2258,2302,2258,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.825">
+    <LINE TYPE="本文" X="1711" Y="348" WIDTH="28" HEIGHT="130" CONF="0.280" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="入テハ入ヌ" />
+    <SHAPE><POLYGON POINTS="1679,348,1679,478,1739,478,1739,348" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="1920" Y="555" WIDTH="46" HEIGHT="1740" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="語リス間ニ日漸ク暮方ニ成タレ忿ギ返ルニ西ノ京ノ程ニテ日暮ヌ然レバ知ル人ヲ尋スル其ノ家主田舍ニ行ニヶ留主ノ" />
+  <LINE TYPE="本文" X="1850" Y="555" WIDTH="50" HEIGHT="1745" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="下女ヨリ外ニ人无シ然レバ亦知ル所ノ有サル尋ムガ爲ニ行ク道ニ唐門屋ノ家有リ其ノ門ニ泊メ數多着タル若キ女ノ淸" />
+    <LINE TYPE="本文" X="1776" Y="554" WIDTH="50" HEIGHT="1746" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="氣ナル立テリ僧立寄テ其ノ女ニ云ク山ヨリ法輪ニ詣テ罷リ返ルニ日暮 シ此ノ夜許リ此ノ殿ニ宿シ給ヒテム女暫ク立" />
+    <LINE TYPE="本文" X="1699" Y="556" WIDTH="51" HEIGHT="1744" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="給ベシ申テ返リ來ムト云テ入ヌ即チ出來テ云ク極メテ安キ事也疾ク入給ヘト僧貴テ入テ放出ノ方ニ火燃シテ居ヘツ見" />
+    <LINE TYPE="本文" X="1621" Y="562" WIDTH="53" HEIGHT="1743" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="レバ四尺ノ屏風ノ淸氣ナル立タリ高麗端ノ疊二三帖許敷タリ卽チ淸氣ナル女拍袴着タル高坏ニ食物ヲ居ヘテ持テ來" />
+    <LINE TYPE="本文" X="1547" Y="560" WIDTH="56" HEIGHT="1747" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="タリ皆食ヒ酒ナド呑テ手打洗テ居タル内ヨリ遣戶ヲ開テ几帳ヲ立テ女房ノ音ニテ云ク此レハ何ナル人ノ此ハ入給ハル僧" />
+    <LINE TYPE="本文" X="1473" Y="560" WIDTH="53" HEIGHT="1749" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="山ヨリ法輪ニ參テ罷リ返ルニ日ノ暮テ此ク宿レル由ヲ答フ女ノ云ク常ニ法輪ニ參リ給サル其ノ次ニハ入給ハカ云テ遣" />
+    <LINE TYPE="本文" X="1402" Y="558" WIDTH="52" HEIGHT="1743" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="戶ヲ閉テ入ヌ遣戶ハ立ツシ几帳ノ手ニテ立不被畢ヌニ其ノ後漸ク夜深更テ僧外ニ出ル南面ノ蔀ノ前ヲ干行テ" />
+    <LINE TYPE="本文" X="1328" Y="557" WIDTH="51" HEIGHT="1748" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="見レバ蔀ニ穴有リ其ヨリ望ケバ主ト思シキ女有リ短キ燈臺ヲ取リ寄テ雙紙ヲ見テ臥タリ年甘餘許ノ女也形チ美麗ニ姿" />
+    <LINE TYPE="本文" X="1249" Y="558" WIDTH="51" HEIGHT="1742" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="嚴キ事並无シ紫苑色ノ綾ノ衣ヲ着テ臥タリ髪衣ノ裾ニ曲タル程長ク見ユ前ニ女房二人許几帳ノ後ニ寢タリ其ヨリ去" />
+    <LINE TYPE="本文" X="1173" Y="560" WIDTH="54" HEIGHT="1742" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ女童一人寢タリ此ノ物取テ食ツル者ヲメ内ノ可カシ事无限シ二階ニ蒔繪ノ櫛ノ箱置散火散火取ニ空薫" />
+    <LINE TYPE="本文" X="1091" Y="559" WIDTH="57" HEIGHT="1743" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="スク聞ニ僧此ノ主ノ女ヲ見ルニ諸ノ事不思ズ成ヌ成ヌ我レ何ナル宿世有テ此ノ宿此ノ人ヲ見付" />
+    <LINE TYPE="本文" X="1022" Y="559" WIDTH="50" HEIGHT="1742" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ不遂ズバ世ニ生テ可有クモ不思エデ人皆ナ靜セリ此ノ人モ寢ルヲ思フ程ニ此ノ立不畢竟ヲ開テ和ラ拔" />
+    <LINE TYPE="本文" X="951" Y="560" WIDTH="48" HEIGHT="1740" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="足ニ寄テ傍ニ副ヒ臥スニ女吉ク寢入ニ 露不知ズ近ク寄タル馥サ驚テ云ムト思フニ極メテ忙シ只佛ヲ念ツ奉ル衣" />
+    <LINE TYPE="本文" X="877" Y="562" WIDTH="52" HEIGHT="1735" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ引開テ懷ニ入ルニ此ノ人驚テ此レハ誰ゾト云ヘバ然々也ト云フニ女ノ云ク貴キ人ト思テコ宿シ奉ツレ此ク御レ悔 カ" />
+    <LINE TYPE="本文" X="798" Y="561" WIDTH="54" HEIGHT="1737" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING=" 僧近付ムト爲ルト云女衣ヲ身ニ纒テ馴レ睦ブル事无シ而ル間僧辛苦惱亂スル事无限シ然人ノ聞カム事ヲ" />
+    <SHAPE><POLYGON POINTS="798,553,798,2308,1963,2308,1963,553" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="730" Y="651" WIDTH="34" HEIGHT="255" CONF="0.869" />
+  <BLOCK TYPE="柱" X="3263" Y="648" WIDTH="32" HEIGHT="256" CONF="0.719" />
+  <BLOCK TYPE="ノンブル" X="739" Y="1928" WIDTH="30" HEIGHT="85" CONF="0.805" />
+  <BLOCK TYPE="ノンブル" X="3267" Y="1922" WIDTH="29" HEIGHT="82" CONF="0.721" />
+  <BLOCK TYPE="ルビ" X="1372" Y="828" WIDTH="17" HEIGHT="121" CONF="0.625" />
+  <BLOCK TYPE="ルビ" X="1667" Y="1119" WIDTH="23" HEIGHT="827" CONF="0.604" />
+  <BLOCK TYPE="ルビ" X="1297" Y="1352" WIDTH="22" HEIGHT="947" CONF="0.585" />
+  <BLOCK TYPE="ルビ" X="926" Y="1110" WIDTH="23" HEIGHT="1178" CONF="0.581" />
+  <BLOCK TYPE="ルビ" X="1750" Y="1858" WIDTH="19" HEIGHT="239" CONF="0.578" />
+  <BLOCK TYPE="ルビ" X="1451" Y="1608" WIDTH="21" HEIGHT="614" CONF="0.527" />
+  <BLOCK TYPE="ルビ" X="1674" Y="1872" WIDTH="18" HEIGHT="70" CONF="0.497" />
+  <BLOCK TYPE="ルビ" X="1595" Y="1092" WIDTH="24" HEIGHT="1013" CONF="0.477" />
+  <BLOCK TYPE="ルビ" X="1217" Y="999" WIDTH="19" HEIGHT="49" CONF="0.467" />
+  <BLOCK TYPE="ルビ" X="1902" Y="1880" WIDTH="15" HEIGHT="38" CONF="0.389" />
+  <BLOCK TYPE="ルビ" X="995" Y="1119" WIDTH="20" HEIGHT="577" CONF="0.378" />
+  <BLOCK TYPE="ルビ" X="1149" Y="2061" WIDTH="18" HEIGHT="62" CONF="0.305" />
+  <BLOCK TYPE="ルビ" X="2178" Y="1851" WIDTH="17" HEIGHT="31" CONF="0.285" />
+  <BLOCK TYPE="ルビ" X="835" Y="898" WIDTH="18" HEIGHT="43" CONF="0.273" />
+  <BLOCK TYPE="ルビ" X="2179" Y="1121" WIDTH="19" HEIGHT="758" CONF="0.250" />
+</PAGE>
+
+</OCRDATASET>

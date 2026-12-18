@@ -1,0 +1,72 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s461.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.809">
+    <LINE TYPE="割注" X="2562" Y="357" WIDTH="45" HEIGHT="144" CONF="0.506" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="極惡一本猛" />
+  <LINE TYPE="割注" X="2545" Y="361" WIDTH="29" HEIGHT="101" CONF="0.739" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="惡ニ作ル" />
+    <SHAPE><POLYGON POINTS="2544,357,2544,502,2607,502,2607,357" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="本文" X="3159" Y="563" WIDTH="57" HEIGHT="1735" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="菩薩ノ裝束ヲ十具許令持タリ只笛笙ナド吹ク人共ヲ少々隱ノ方ニ遣シテ菩薩ノ裝束ヲ着セテ新發ノ出" />
+    <LINE TYPE="本文" X="3085" Y="563" WIDTH="64" HEIGHT="1724" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="來テ道心ノ事共云フ程ニ池ノ西ニ有ル山ノ後ヨリ笛笙ナド吹テ面白ク樂ヲ調ヘテ來レト云ヒ樂バ樂ヲ調ヘテ漸ク來タル" />
+  <LINE TYPE="本文" X="3009" Y="564" WIDTH="64" HEIGHT="1733" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="新發此レハ何ノ樂ゾト怪シメ聖人達不知ヌ貌ニテ何ソノ樂ニヤ有ラム極樂ノ迎ヲ來ルハ此樣ニヤ聞ユテ念佛唱ハム" />
+    <LINE TYPE="本文" X="2932" Y="565" WIDTH="59" HEIGHT="1733" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="云テ聖人達并ニ弟子共十人許諸音ニ貴キ音ヲシ念佛ヲ唱シ新發手ヲ摺リ入テ貴ブ事无限シ而ル間新發居タル" />
+    <LINE TYPE="本文" X="2858" Y="563" WIDTH="59" HEIGHT="1741" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="障紙ヲ曳開テ見レバ金色ノ菩薩金蓮華ヲ捧テ漸ク寄リ御ス新發此レヲ見付テ音ヲ放テ泣テ板敷ヨリ丸ヒ降テ禮ム聖" />
+    <LINE TYPE="本文" X="2782" Y="565" WIDTH="60" HEIGHT="1735" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="人達モ此レヲ貴ビ禮ム菩薩樂ヲ引キ調ヘテ返ヌ其ノ後新發上ヲ云ク極タル功德ノ限ヲモ令レ遣メ給 量モ无ク" />
+    <LINE TYPE="本文" X="2705" Y="565" WIDTH="61" HEIGHT="1742" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="生類ヲ熬シタ人也其ノ罪ヲ滅セ 爲ニ今ハ堂ヲ造テ自ノ罪ヲモ滅シ彼等モ救ヒ侍ラム云テ忽ニ堂造リ始メケ聖人達" />
+    <LINE TYPE="本文" X="2640" Y="570" WIDTH="52" HEIGHT="1737" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ハ亦ノ日ノ曉ニソ多々ヲ出テ山ニ返 ケ其ノ後其ノ堂ヲ造畢ヲ供養シテ所謂ル多々ノ寺ハ其ヨリ始メテ造タル堂共也" />
+    <LINE TYPE="本文" X="2565" Y="567" WIDTH="58" HEIGHT="1733" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="此レヲ思フニ出家ハ機緣有ル事トハ云ヒ乍ラ子ノ源賢ガ心極テ難 有ク貴シ亦佛ノ如クナ聖人達ノ勸ク此ノ極惡ノ" />
+    <LINE TYPE="本文" X="2485" Y="566" WIDTH="49" HEIGHT="750" CONF="0.913" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="者モ善心ニ飜ヘテ出家スル也ナリト語リ傳ル トヤ" />
+    <SHAPE><POLYGON POINTS="2487,560,2487,2308,3223,2308,3223,560" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.670">
+    <LINE TYPE="タイトル本文" X="2410" Y="606" WIDTH="41" HEIGHT="341" CONF="0.657" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="古事談第四勇士篇" />
+  <SHAPE><POLYGON POINTS="2410,606,2410,947,2451,947,2451,606" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.845">
+    <LINE TYPE="本文" X="2336" Y="605" WIDTH="57" HEIGHT="1704" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="前攝津守滿仲、於 多田宅出家之日、同出家者、男十六人女三十餘人云々。件日、惠心僧都爲戒師。受戒" />
+    <LINE TYPE="本文" X="2265" Y="609" WIDTH="51" HEIGHT="1693" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="之時、第一不殺生戒、眠而不 稱 保由、自第二戒 皆稱保由。其夜夜半、新發只一人、密々向僧都宿所" />
+  <LINE TYPE="本文" X="2195" Y="609" WIDTH="56" HEIGHT="1701" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="云々。第一戒之時、心中ニハ深雖存保由、家人以下アナヅリモゾシ侍トテ候。眠體不稱保由、定御不" />
+    <LINE TYPE="本文" X="2118" Y="608" WIDTH="57" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="審候ツラントテ、爲令申子細所令參也云々。此出家者、子息源賢法眼、父子之罪業深重ヲ見ツピ" />
+    <LINE TYPE="本文" X="2052" Y="614" WIDTH="47" HEIGHT="1691" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ、惠心僧都、院源座主ナドノ若カリケルヲ、心ヲ合テ自然ナル體シテ、多田ノ家ニ將行、以便宜可" />
+    <SHAPE><POLYGON POINTS="2053,604,2053,2310,2399,2310,2399,604" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="1930" Y="611" WIDTH="38" HEIGHT="1077" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="修小佛事之由、勤テ令演說ノ間忽發心、俄所遂出家云々。" />
+    <LINE TYPE="本文" X="1860" Y="602" WIDTH="41" HEIGHT="491" CONF="0.759" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="寶物集卷七源滿仲發心ノ事" />
+    <LINE TYPE="本文" X="1772" Y="602" WIDTH="55" HEIGHT="1698" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="源滿仲ハ、アマリニ罪ヲ造ル事ヲ悲ミテ、法師子ノ源賢ト申スガ、延曆寺ニ侍リケルガ、惠心僧都ヤ院源" />
+    <LINE TYPE="本文" X="1697" Y="603" WIDTH="52" HEIGHT="1694" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="座主ナドノ、未ダ若カリケル比、心ヲ合セテ談ヒテ、攝津國多田ト云所ナル家ニ具シテ行キテ、物語シケ" />
+    <LINE TYPE="本文" X="1627" Y="606" WIDTH="51" HEIGHT="1693" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ル次ニ、法文ノ奥義ヲ說カセテ、生死無常ナド申シ聞セケレバ、頓ニ道心ヲ發シテ、卽チ法師ニナリテ、" />
+    <LINE TYPE="本文" X="1557" Y="599" WIDTH="51" HEIGHT="1695" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="夏飼ノ鷹三百許放チ、其外又多クノ網ドモヲ燒捨テタリケリ。妙莊嚴王ノ二子ノ例也。善知識ト申スベ" />
+    <LINE TYPE="本文" X="1484" Y="601" WIDTH="50" HEIGHT="1379" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="キ也。世ノ人、多田新發意トゾ申シケル。同ジ日法師ニナル郞等、六十人ゾ侍リケル。" />
+    <SHAPE><POLYGON POINTS="1484,599,1484,2302,1968,2302,1968,599" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.947">
+    <LINE TYPE="タイトル本文" X="1367" Y="712" WIDTH="57" HEIGHT="668" CONF="0.950" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="六宮姬君夫出家語 第五" />
+  <SHAPE><POLYGON POINTS="1367,713,1367,1380,1424,1380,1424,713" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="1256" Y="558" WIDTH="52" HEIGHT="1738" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="今昔六ノ宮ト云フ所ニ住ケル舊キ宮原ノ子ニ兵部ノ大輔□ト云フ人有ケリ心□ニシ舊メカシサレ世ニ指出モ" />
+    <LINE TYPE="本文" X="1183" Y="559" WIDTH="55" HEIGHT="1735" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="不爲デ父ノ宮ノ家ノ木高クシ大ヲ荒パレ殘タル東ノ對ニソ住ケル年ハ五十餘ニ成ル娘一人有ケリ年十餘歲許ニ" />
+    <LINE TYPE="本文" X="1106" Y="554" WIDTH="55" HEIGHT="1743" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="形チ美麗シ髪ヨリ始メテ姿樣體此レハ弊シト見ル所无シ心バヘ嚴シテ氣ハヒ勞タシ此ク微妙ナレ可然キ君達ヲ" />
+    <LINE TYPE="本文" X="1027" Y="559" WIDTH="55" HEIGHT="1731" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="合露愚ニ可思ニ非ズ此ク美麗ナシ世ニ人モ不知知ザリケ殊ニ云ステモ无マ、何デカ進テモ云ハム云フ人有ラ" />
+  <LINE TYPE="本文" X="957" Y="555" WIDTH="54" HEIGHT="1739" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="以テ舊メカシク思ヒ靜メテ有ケル高キ翔ヒモ令爲バヤ思ヒ不懸ズ然レバ父モ母モ心ニ懸テ只二" />
+    <LINE TYPE="本文" X="879" Y="554" WIDTH="54" HEIGHT="1741" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="人ノ中ニ臥セテ敎フル事ナム有ケル乳母ノ心ハ打チ可解クモ无シ可相思キ兄弟モ无シ然レバ後メタ无ク思フ 事无" />
+    <LINE TYPE="本文" X="803" Y="554" WIDTH="56" HEIGHT="1739" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="限シ只父母此レヲ歎キ泣ヨリ外ノ事无シ而ル間父モ母モ墓无ク打次キテ失サレ姫君ノ心只思ヒ可遣ベシ哀レニ悲" />
+    <SHAPE><POLYGON POINTS="792,553,792,2298,1309,2298,1309,553" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="749" Y="637" WIDTH="32" HEIGHT="257" CONF="0.876" />
+  <BLOCK TYPE="柱" X="3233" Y="644" WIDTH="32" HEIGHT="255" CONF="0.833" />
+  <BLOCK TYPE="ノンブル" X="3249" Y="1920" WIDTH="30" HEIGHT="82" CONF="0.862" />
+  <BLOCK TYPE="ノンブル" X="741" Y="1920" WIDTH="27" HEIGHT="82" CONF="0.808" />
+  <BLOCK TYPE="ルビ" X="3069" Y="1899" WIDTH="18" HEIGHT="68" CONF="0.648" />
+  <BLOCK TYPE="ルビ" X="922" Y="1973" WIDTH="20" HEIGHT="52" CONF="0.611" />
+  <BLOCK TYPE="ルビ" X="1151" Y="1187" WIDTH="22" HEIGHT="444" CONF="0.566" />
+  <BLOCK TYPE="ルビ" X="846" Y="1561" WIDTH="20" HEIGHT="178" CONF="0.548" />
+  <BLOCK TYPE="ルビ" X="2835" Y="2040" WIDTH="19" HEIGHT="28" CONF="0.454" />
+  <BLOCK TYPE="ルビ" X="1010" Y="563" WIDTH="24" HEIGHT="898" CONF="0.383" />
+  <BLOCK TYPE="ルビ" X="1670" Y="633" WIDTH="25" HEIGHT="1068" CONF="0.357" />
+  <BLOCK TYPE="ルビ" X="1006" Y="1127" WIDTH="18" HEIGHT="48" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="2528" Y="737" WIDTH="24" HEIGHT="489" CONF="0.306" />
+</PAGE>
+
+</OCRDATASET>

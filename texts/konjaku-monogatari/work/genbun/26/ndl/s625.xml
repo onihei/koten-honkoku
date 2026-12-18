@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s625.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.800">
+    <LINE TYPE="本文" X="3800" Y="926" WIDTH="43" HEIGHT="1325" CONF="0.567" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷廿六飛騨國猿神止生贄語第八千百八十" />
+    <SHAPE><POLYGON POINTS="3801,927,3801,2252,3842,2252,3842,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3696" Y="787" WIDTH="52" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="神ナラバヨモ刀モ立ジヤ。腹ニ突立テ試ント云テ。塵許棲ル樣ニスルニ。猿叫テ手ヲ" />
+    <LINE TYPE="本文" X="3625" Y="787" WIDTH="52" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="摺ニ。男然ラバ二三ノ御子ト云フ猿疾召出セト云バ。其ニ隨テカヾメクハ。二三ノ" />
+    <LINE TYPE="本文" X="3556" Y="787" WIDTH="53" HEIGHT="1709" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="御子ト云猿出來タリ。亦我ヲ切ラントシツル猿召セトイヘバ。亦カヾメクバ其猿出" />
+    <LINE TYPE="本文" X="3485" Y="788" WIDTH="53" HEIGHT="1702" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="來ヌ。其猿ヲ以テ葛ヲ折ニ遣テ。二三ノ御子ヲ縛テ結付ツ。亦其猿ヲモ縛テ。己我ヲ" />
+    <LINE TYPE="本文" X="3417" Y="789" WIDTH="51" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="切ントシツレ共。此ク隨ハヾ命ラバ不斷。今日ヨリ後案内モ知ヌ人ノ爲ニ墨ヲ成" />
+    <LINE TYPE="本文" X="3347" Y="794" WIDTH="51" HEIGHT="1703" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="シ。不 吉事ヲモ至サバ其時ニナン。シヤ命ハ斷テント爲ト云フ。瑞籬ノ内ヨリ皆引" />
+  <LINE TYPE="本文" X="3275" Y="790" WIDTH="53" HEIGHT="1706" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="出メ木ノ本ニ結付ツ。然テ人ノ食物共シタル火ノ殘テ有ケルヲ取テ。寳倉共ニ次第" />
+    <LINE TYPE="本文" X="3204" Y="800" WIDTH="53" HEIGHT="1691" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ニ付渡セバ。此社ヨリ鄕ノ家村ハ遠ク去タレバ。此ク爲事共ヲモ否不知ヲ有ケル" />
+    <LINE TYPE="本文" X="3135" Y="802" WIDTH="53" HEIGHT="1689" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ。社ノ方ニ火ノ高ク燃上タリケルヲ見テ。鄕ノ者共此ハ何ナル事ゾト怪ミ騷クレ" />
+    <LINE TYPE="本文" X="3063" Y="801" WIDTH="54" HEIGHT="1692" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ドモ。本コリ此祭ノ後三日ガ程ハ家ノ門ヲモ閑籠テ。人一人モ外ニ出ル事光リケレ" />
+    <LINE TYPE="本文" X="2994" Y="802" WIDTH="54" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="バ。騷キ迷ヒ乍ラ出テ見ル人モ无シ。此生贄ヲ出シツル家主ハ。我生贄ノ何ナル事" />
+    <LINE TYPE="本文" X="2924" Y="806" WIDTH="53" HEIGHT="1692" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ有ニカト靜心旡怖シク思ヒ居タリ。此生贄ノ妻ハ我男ノ刀乞取テ隱メ持タリツ" />
+    <LINE TYPE="本文" X="2854" Y="805" WIDTH="51" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ル怪カリツルニ合セテ。此ク火ノ出來タルハ彼ガ爲態ナラント思テ。怖シクモ不審" />
+    <LINE TYPE="本文" X="2781" Y="805" WIDTH="53" HEIGHT="1700" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="クモ思フ程ニ。此生贄ノ男此猿四ヲ縛テ前ニ追立テ。裸ナル者ノ髻放タルガ葛ヲ帶" />
+    <LINE TYPE="本文" X="2712" Y="809" WIDTH="51" HEIGHT="1698" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニノ。刀ヲ指テ杖ヲ突テ郷ニ來テ。家〻ノ門ヲ隔ツヽ見レバ。郷ノ家〻ノ人此ヲ見" />
+    <LINE TYPE="本文" X="2639" Y="806" WIDTH="53" HEIGHT="1704" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ。彼生贄ノ御子達ヲ縛テ前ニ追立テ來ルハ何ナル事ゾ。此ハ神ニモ増タリケル人" />
+    <SHAPE><POLYGON POINTS="2637,785,2637,2508,3752,2508,3752,785" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2142" Y="802" WIDTH="67" HEIGHT="1683" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヲ生費ニ出シタリクルニコソ有クレ。神ヲダニ此ス。增テ我等ラバ唯ヤセムズラム" />
+    <LINE TYPE="本文" X="2067" Y="796" WIDTH="73" HEIGHT="1696" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ト恐テ迷ヒタリ。而ル間生贄男ノ家ニ行テ。門ヲ開コト叫クレ共音モ不爲ヲ。只" />
+    <LINE TYPE="本文" X="1995" Y="791" WIDTH="75" HEIGHT="1701" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="開コ。コモ惡事不有。不 開ハ中ミ惡キ事有ナント。疾ク開コト門ヲ踏立レバ。舅出" />
+    <LINE TYPE="本文" X="1926" Y="789" WIDTH="76" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="來テ娘ヲ呼出メ。此ハ極キ神ニモ增タリケル人ニコソ有クレ。若我子ヲバ惡トヤ思" />
+    <LINE TYPE="本文" X="1855" Y="796" WIDTH="72" HEIGHT="1689" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="フラム。和者門ヲ開テ云諺ヘヨト云ヘバ。凄怖シ乍ラ凄シク思テ。門ヲ細目ニ開タ" />
+    <LINE TYPE="本文" X="1782" Y="794" WIDTH="78" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="レバ。押開ルニ麥立レハ疾ク入テ。其聽東取テ得サセコト云ヘバ。妻即返入テ狩衣" />
+    <LINE TYPE="本文" X="1713" Y="787" WIDTH="76" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="徳島帽子ナド取出タレバ。猿共ヲバ家戸ノ許ニ強ク結付ア。戸口ニテ裝束ノ弓相録" />
+    <LINE TYPE="本文" X="1643" Y="790" WIDTH="75" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ有クルヲ乞出テ。其ヲ負テ男ヲ呼出テ云ク。此ヲ神ト云テ年毎ニ人ヲ食セケル" />
+    <LINE TYPE="本文" X="1572" Y="784" WIDTH="79" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="事。糸奇異シキ事也。此ハ猿丸ト云チ。人ノ家ニモ兼テ飼ハ被伺フ。人ニノミ被レ接" />
+    <LINE TYPE="本文" X="1502" Y="791" WIDTH="80" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ有者ヲ。案内モ不知ノ此ニ年來生タル人ヲ食セツラン事極テ愚也。己ガ此ニ侍" />
+    <LINE TYPE="本文" X="1434" Y="791" WIDTH="78" HEIGHT="1696" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ラン限ハ此ニ被接ル事有マシ。只己ニ任セテ見給ヘト云テ。猿ノ耳ヲ痛ク揃バ。念" />
+    <LINE TYPE="本文" X="1364" Y="792" WIDTH="78" HEIGHT="1694" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="シ居タル程糸可唆ニ此人ニハ隨ヒタリクル者ニコソ有クレト見ルニ。憑シク成テ云" />
+    <LINE TYPE="本文" X="1292" Y="792" WIDTH="80" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ク。己等ハ更ニ此ル案内モ不ヲ知侍」クリ。今ハ君ヲコソハ神ト仰ギ奉テ身ヲ任セ奉" />
+    <LINE TYPE="本文" X="1221" Y="789" WIDTH="78" HEIGHT="1696" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ラヌ。只仰ノマヽト云テ手ヲ摺バ。去來給へ。有シ大領ノ許ヘト云テ。舅具ノ猿丸其" />
+    <LINE TYPE="本文" X="1154" Y="788" WIDTH="76" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ前ニ追立テ行テ門ヲ叩クニ。其モ不ニ開ク。舅ト有テ此只開給ヘ。可申事有。不ニ關" />
+    <LINE TYPE="本文" X="1084" Y="781" WIDTH="75" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="給バ中々惡キ事有ナント云。恐シケレバ大領出來テ恐〻門ヲ開テ。此生贄ヲ見テ" />
+  <SHAPE><POLYGON POINTS="1084,781,1084,2492,2209,2492,2209,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.367">
+    <LINE TYPE="タイトル本文" X="997" Y="919" WIDTH="50" HEIGHT="980" CONF="0.400" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷廿六飛騨國猿神止生後語第八" />
+    <LINE TYPE="本文" X="988" Y="2104" WIDTH="44" HEIGHT="166" CONF="0.414" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="千百八十一" />
+    <SHAPE><POLYGON POINTS="991,920,991,2267,1048,2267,1048,920" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="997" Y="919" WIDTH="50" HEIGHT="980" CONF="0.629" />
+  <BLOCK TYPE="柱" X="3800" Y="926" WIDTH="43" HEIGHT="1325" CONF="0.297" />
+  <BLOCK TYPE="ノンブル" X="3806" Y="2114" WIDTH="34" HEIGHT="138" CONF="0.374" />
+  <BLOCK TYPE="ノンブル" X="988" Y="2104" WIDTH="44" HEIGHT="166" CONF="0.340" />
+</PAGE>
+
+</OCRDATASET>

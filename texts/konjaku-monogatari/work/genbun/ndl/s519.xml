@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s519.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="本文" X="2883" Y="448" WIDTH="40" HEIGHT="240" CONF="0.432" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="其、一本作其々" />
+    <SHAPE><POLYGON POINTS="2882,448,2882,688,2923,688,2923,448" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.828">
+    <LINE TYPE="本文" X="3815" Y="913" WIDTH="44" HEIGHT="1331" CONF="0.754" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十六旡縁僧仕觀音成乞食聟語第卅四九百七十" />
+    <SHAPE><POLYGON POINTS="3816,913,3816,2243,3859,2243,3859,913" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3712" Y="782" WIDTH="52" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ノ財多カリ。世ニ可有キ物ハ皆有リ。女此レヲ心得ル樣。此レハ盜人也ケリ。居所" />
+    <LINE TYPE="本文" X="3642" Y="780" WIDTH="54" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ノ旡クテ此ノ塔ノ内ニ竊ニ居タル也ケリト思フニ。怖シキ事无限シ。觀音助ケ給" />
+    <LINE TYPE="本文" X="3572" Y="782" WIDTH="54" HEIGHT="1691" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ヘト念ジ奉ル。見レバ此ノ尼戶ヲ細目ニ開テ臨テ人ノ无キ陳ヲ量テ。桶ヲ戴テ出デ" />
+    <LINE TYPE="本文" X="3501" Y="772" WIDTH="55" HEIGHT="1706" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="行ス。水汲ミニ行ナメリト見ユ。女此ノ間ニ尼ノ不返來ヌ前ニ出デヽ迯ナムト思" />
+    <LINE TYPE="本文" X="3431" Y="778" WIDTH="54" HEIGHT="1692" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="フ心付テ。此ノ得サセタル綾絹等許ヲ懷ニ指入テ外ニ出ニケレバ。走ルガ如クシテ" />
+    <LINE TYPE="本文" X="3363" Y="771" WIDTH="53" HEIGHT="1704" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="迯ヌ。尼返テ見ルニ旡ケレバ。迯ニケリト思ヘドモ可迫キ方无クレバ。然テ止ヌ。" />
+    <LINE TYPE="本文" X="3291" Y="768" WIDTH="56" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="女ハ此ノ物共ヲ懷ニ指入テ京ノ方ニ行ニ。京中ヲバ憚リ思テ五條京極渡リニ髭ニ" />
+    <LINE TYPE="本文" X="3221" Y="769" WIDTH="55" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="知タル人ノ有ケル小家ニ立入タルニ。西ノ方ヨリ人多ク通ル。盜人ヲ捕テ行クト云" />
+    <LINE TYPE="本文" X="3149" Y="769" WIDTH="55" HEIGHT="1701" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="合タレバ。戸ノ隊ヨリ和ラ臨クニ。我レト寢タリサル男ヲ搦テ放免□者ノ長共ノ" />
+    <LINE TYPE="本文" X="3079" Y="769" WIDTH="57" HEIGHT="1711" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="將行ク也ケリ。女此レテ見ルニ半バ死ヌル心地ス。早ク思ヒシ如ク盜人也ケリ。其" />
+    <LINE TYPE="本文" X="3009" Y="775" WIDTH="54" HEIGHT="1698" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="レヲ搦テ八坂ノ塔ニ物共實錄セムトテ將行ク也ケリ。此ヲ思フニ。其ニ有テシカバ" />
+    <LINE TYPE="本文" X="2941" Y="770" WIDTH="52" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="何ナラマシト思フニ。身ノ置キ所无シ。此レニ付テモ觀音ノ助ケ給ケル也ト思フニ。" />
+    <LINE TYPE="本文" X="2870" Y="768" WIDTH="53" HEIGHT="1702" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="哀レニ悲キ事无限シ。女程ヲ過シテ京ニ入テ。其ノ後其・ノ物共ヲ少シハ賣ナドシ" />
+    <LINE TYPE="本文" X="2802" Y="771" WIDTH="52" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ。其レヲ木トシテ便出來テ。夫ナド儲テ有付テ過シケリ。觀音ノ靈驗ノ不思議ナ" />
+    <LINE TYPE="本文" X="2731" Y="773" WIDTH="52" HEIGHT="1396" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ル事此クナム有ケル。此レモ糸近キ事也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2660" Y="816" WIDTH="52" HEIGHT="987" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="无縁僧仕清水觀音成乞食聟得便語第卅四。" />
+  <SHAPE><POLYGON POINTS="2660,769,2660,2481,3765,2481,3765,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.876">
+    <LINE TYPE="本文" X="2067" Y="456" WIDTH="40" HEIGHT="249" CONF="0.467" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="女、一本作女房" />
+    <SHAPE><POLYGON POINTS="2067,456,2067,705,2107,705,2107,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="本文" X="1616" Y="449" WIDTH="72" HEIGHT="248" CONF="0.350" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="所モ、此下恐悦" />
+    <SHAPE><POLYGON POINTS="1613,449,1613,697,1688,697,1688,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2177" Y="772" WIDTH="61" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。元緣也クル小僧ノ常ニ淸水ニ參ル有クリ。法花經ヲゾ暗ニ思エテ誦クル。其ノ" />
+    <LINE TYPE="本文" X="2107" Y="775" WIDTH="64" HEIGHT="1710" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="音甚ダ貴シ。此ク常ニ淸水ニ參テ申ケル樣ハ。我レニ少ノ便給ヘトゾ惣ニ願ケル。" />
+    <LINE TYPE="本文" X="2037" Y="772" WIDTH="62" HEIGHT="1711" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="例ノ如ク淸水ニ參テ御前ニシテ經ヲ讀ミ居タルニ。糸淸氣ナル若キ女・傍ニ有リ。" />
+    <LINE TYPE="本文" X="1968" Y="772" WIDTH="64" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="可然キ人ノ娘ナドトハ不見子ドモ。其ノ女童部ナド有ベカシクテ具シタリ。此ノ" />
+    <LINE TYPE="本文" X="1897" Y="771" WIDTH="63" HEIGHT="1714" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="女僧ニ云ク。此クテ見レバ常ニ參リ給フヲ貴シト思フニ。何コニ御スル人ゾト。僧" />
+    <LINE TYPE="本文" X="1824" Y="779" WIDTH="64" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ云ク。指ル住所モ无クテ迷ヒ行ク法師也ト。女ノ云ク。京ニ御スルカト。僧ノ云" />
+    <LINE TYPE="本文" X="1754" Y="776" WIDTH="65" HEIGHT="1698" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ク。京ニハ知タル人ダニ旡シ。此ノ東渡ニナム候フト。女ノ云ク。日暮スレバ今夜ハ" />
+    <LINE TYPE="本文" X="1683" Y="770" WIDTH="67" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="不 返給ハ ジ。亦物ナド食所ロ无クバ我ガ家ニ御シナムヤ。此ノ近キ所也ト。僧日" />
+    <LINE TYPE="本文" X="1611" Y="770" WIDTH="65" HEIGHT="1711" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="暮ヌレバ可ニ行宿」キ所モ・糸惠ク候フ事也ト云テ行ス。清水ノ下ノ方ニ糸淸氣ニ造" />
+    <LINE TYPE="本文" X="1543" Y="776" WIDTH="63" HEIGHT="1696" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="タル小キ家也。入テ客居ト思シキ所ニ居タレバ。程无ク食物ヲ糸淸氣ニシテ取出タ" />
+    <LINE TYPE="本文" X="1472" Y="770" WIDTH="65" HEIGHT="1701" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="リ。心慓キ事无限シ。僧此ル所ヲ儲ツル喜キ事也ト思テ。其ノ夜留テ經ヲ讀居ク" />
+  <LINE TYPE="本文" X="1403" Y="771" WIDTH="64" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="リ。如此ク度ミ行ヌル程ニ。此ノ女ヲ見ルニ夫有リモ不見コレズ。此ノ僧未ダ女ニ" />
+    <LINE TYPE="本文" X="1333" Y="776" WIDTH="63" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="モ不觸ザリタル僧也クレドモ。夜ル留リタル間ニ此ク懃ニ含レバ。此レ觀音ノ給" />
+    <LINE TYPE="本文" X="1264" Y="773" WIDTH="62" HEIGHT="1698" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="タル也クリト思テ。此レ妻ニシテムト思ウテ。夜ル竊ニ這寄タルニ。女貴キ人カト" />
+    <LINE TYPE="本文" X="1191" Y="774" WIDTH="63" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ヨソ思ケルニ。此ク御ケルナド云テ辭ル事モ无クレバ。遂ニ近付ニケリ。其ノ後日" />
+    <LINE TYPE="本文" X="1121" Y="769" WIDTH="62" HEIGHT="1711" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="來ヲ經ル程ニ見レバ。器量キ魚物ノ饗膳ヲ調テ外ヨリ持來タリ。僧此レハ何ゾト問" />
+    <SHAPE><POLYGON POINTS="1101,767,1101,2484,2237,2484,2237,767" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.742">
+    <LINE TYPE="本文" X="1026" Y="902" WIDTH="52" HEIGHT="1358" CONF="0.747" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷十六 旡緣僧仕觀音成乞食聟語第卅四 九百七十一" />
+  <SHAPE><POLYGON POINTS="1027,902,1027,2260,1078,2260,1078,902" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

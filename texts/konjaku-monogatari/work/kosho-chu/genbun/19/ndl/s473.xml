@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s473.jpg" WIDTH="3995" HEIGHT="2661">
+  <LINE TYPE="本文" X="3254" Y="654" WIDTH="35" HEIGHT="255" CONF="0.357" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語集 卷十九" />
+    <TEXTBLOCK CONF="0.900">
+    <LINE TYPE="本文" X="3277" Y="1926" WIDTH="29" HEIGHT="84" CONF="0.253" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="九三八" />
+  <LINE TYPE="本文" X="3182" Y="609" WIDTH="62" HEIGHT="1698" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ば、けふあすともしらぬ身にまかりなりにたれば、このしらがの少しのこりたるを剃りて、御弟子にな" />
+    <LINE TYPE="本文" X="3111" Y="609" WIDTH="58" HEIGHT="1697" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="らんと思ふなりといへば、僧目おしすりて、いとたふときことかな。さらばとく〳〵とて、小桶なりつる" />
+    <LINE TYPE="本文" X="3033" Y="611" WIDTH="64" HEIGHT="1699" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="は湯なりけり。その湯にて頭あらひて剃りて、戒さづけつれば、又佛をがみ奉りてまかり出でぬ。その後" />
+    <LINE TYPE="本文" X="2960" Y="612" WIDTH="60" HEIGHT="1697" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="又こと事なし。さはこの翁の法師になるを隨喜して、大衆もあつまり給ひて、新佛の出でさせ給ふこと" />
+    <LINE TYPE="本文" X="2885" Y="613" WIDTH="60" HEIGHT="1694" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="はあるにこそありけれ。出家隨分の功德とは、今にはじめたる事にはあらねども、まして若くさかりな" />
+    <LINE TYPE="本文" X="2809" Y="612" WIDTH="59" HEIGHT="1507" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="らん人の、よく道心おこして、隨分にせんものの功德、これにていよ〳〵推しはかられたり。" />
+    <SHAPE><POLYGON POINTS="2808,607,2808,2312,3257,2312,3257,607" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="タイトル本文" X="2690" Y="727" WIDTH="61" HEIGHT="913" CONF="0.949" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="越前守藤原孝忠侍出家語第十三" />
+  <SHAPE><POLYGON POINTS="2690,727,2690,1640,2751,1640,2751,727" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.364">
+    <LINE TYPE="本文" X="2581" Y="576" WIDTH="64" HEIGHT="1733" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="今昔越前ノ守藤原ノ孝忠ト云フ人有ケリ其ノ任國ニ有ケル間ニ極テ身貧カ 侍ノ夜ル晝ル懃ニ被仕ケル有ケリ冬ノ" />
+    <LINE TYPE="本文" X="2507" Y="579" WIDTH="64" HEIGHT="1732" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="比ニテ有ケル帷一ツヲ着タリル雪ノ降ケル日早朝ニ此ノ侍ノ男淨 護法ノ付タル者ノ樣ニ振ケル守見テ汝ヂ和歌讀メ" />
+    <LINE TYPE="本文" X="2437" Y="580" WIDTH="61" HEIGHT="1737" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="此ク可咲ク降ル雪ト云サシ此ノ侍何ニヲ題ニテ可レ仕ゾト云ウレ汝ガ裸ナル由ヲ題 シ讀メト守云フニ侍程无ク振ヒ音" />
+    <LINE TYPE="本文" X="2362" Y="582" WIDTH="37" HEIGHT="86" CONF="0.836" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ擧テ" />
+    <LINE TYPE="本文" X="2289" Y="778" WIDTH="48" HEIGHT="1082" CONF="0.838" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ハダカナルワガミニカヽル白雪ハウチフルヘドモキエセザリケリ" />
+    <LINE TYPE="本文" X="2206" Y="581" WIDTH="65" HEIGHT="1737" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ト讀 守此レヲ聞テ極ジク讃メ感ジテ我ガ着ケル綿衣ヲ脫テ取セテ亦北ノ方モ哀レニ讀タリ感ジテ薄色ノ衣ノ微妙" />
+    <LINE TYPE="本文" X="2132" Y="582" WIDTH="68" HEIGHT="1738" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ取リ侍此ノ二ノ衣ヲ搔キ抱テ立テ去ヌ侍ニ出 ケ多クノ居並タル侍共此レヲ見テ驚キ怪ビテ問ケレ侍事ノ有樣" />
+    <LINE TYPE="本文" X="2063" Y="584" WIDTH="63" HEIGHT="1732" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ヲ答ヘケ侍共モ此クト聞テ集テ讃メ感ジケ其ノ後此ノ侍ヒ二三日不見ザリケ守聞キ怪ビテ尋サセケ更ニ尋得ル事无カ" />
+    <LINE TYPE="本文" X="1919" Y="584" WIDTH="45" HEIGHT="1737" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ケレ此ノ衣ヲ得テ迯ニケル早ウ此ノ侍ハ館ノ北山ニ□ト云フ貴キ山寺ノ有サル止事无キ聖人住タリ其ノ聖" />
+    <LINE TYPE="本文" X="1845" Y="581" WIDTH="48" HEIGHT="1737" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="人ノ許ニ行キテ此ノ得タル衣ヲ二ツ乍ラ聖人ニ渡シテ云ク己レ年ハ既ニ罷老ヌ身ノ貧サハ年ヲ經テ增ル今ハ此ノ生ノ" />
+    <LINE TYPE="本文" X="1765" Y="581" WIDTH="51" HEIGHT="1743" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="事益无キ身ニ候 助ヲ思ヒ給テ出家シ候ナム思給 思給 戒師ニ可奉キ物ノ露不候 ハ" />
+    <LINE TYPE="本文" X="1693" Y="581" WIDTH="46" HEIGHT="1741" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="成シテ候七ツ此ク思ヒ不懸メ物ヲ主ノ給テ候ヘバ无限ク喜ク思給テ喜ビ乍ラ此レヲ布施ニ奉ル也然テ法師ニ成サセ" />
+    <LINE TYPE="本文" X="1618" Y="581" WIDTH="48" HEIGHT="1742" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="給ヘト涙ニ噎テ泣々ク云ケシ聖人極テ貴キ事也ト云テ令出家ヲ戒ヲ授ケツ其ノ後其ノ所ヲ出テ何方ヘ行クト不云" />
+    <LINE TYPE="本文" X="1542" Y="586" WIDTH="49" HEIGHT="1732" CONF="0.830" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ズシ失ニケ館ノ者共自然ラ此ノ事ヲ傳ヘ聞テ守ニ某ハ早ウ然テケル候ヒケ云ヒヲ聞テ返々ス哀カリ人ヲ" />
+    <LINE TYPE="本文" X="1464" Y="580" WIDTH="50" HEIGHT="1737" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="東西南北ニ分テ尋サケ遂ニ有所モ不知シテ止 リ然レバ人モ不知ヌ深キ不知ヌ深キ山寺ヲ" />
+    <LINE TYPE="本文" X="1391" Y="580" WIDTH="49" HEIGHT="1706" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="年來深ク思ヒ取事ヲ露其ノ氣色ヲ人ニ不令見ザリ極テ難有キ心也シト聞ク人讃メ貴ヒケル語リ傳ルタトヤ" />
+    <LINE TYPE="本文" X="1319" Y="620" WIDTH="42" HEIGHT="679" CONF="0.902" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="宇治拾遺物語卷十二高忠の侍歌よむ事" />
+    <LINE TYPE="本文" X="1243" Y="617" WIDTH="43" HEIGHT="1703" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="今はむかし、高忠といひける越前守の時に、いみじく不幸なりける侍の、夜晝まめなるが、冬なれど帷子" />
+    <LINE TYPE="本文" X="1167" Y="618" WIDTH="43" HEIGHT="1697" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="をなんきたりける。雪のいみじくふる日、侍歌よめ。をかしうふる雪かなといへば、この侍、何を題にて" />
+    <LINE TYPE="本文" X="1093" Y="615" WIDTH="41" HEIGHT="1591" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="仕るべきぞと申せば、はだかなるよしをよめといふに、ほどもなくふるふ聲をさゝげてよみあぐ" />
+    <LINE TYPE="本文" X="1020" Y="769" WIDTH="39" HEIGHT="1130" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="はだかなるわが身にかゝるしら雪はうちはらへども消えせざりけり" />
+    <LINE TYPE="本文" X="944" Y="618" WIDTH="41" HEIGHT="1700" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="とよみければ、守いみじくほめて、きたりける衣をぬぎてとらす。北の方もあはれがりて、うす色の衣の" />
+    <LINE TYPE="本文" X="869" Y="620" WIDTH="43" HEIGHT="1700" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="いみじうかうばしきをとらせたりければ、二つながら取りて、かいわぐみて脇にはさみて立ちさりぬ。" />
+    <LINE TYPE="本文" X="795" Y="614" WIDTH="41" HEIGHT="1703" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="侍に行きたれば、居なみたる侍ども見て、おどろきあやしがりてとひけるに、かくときゝてあさましが" />
+    <SHAPE><POLYGON POINTS="760,576,760,2330,2650,2330,2650,576" /></SHAPE>
+    </TEXTBLOCK>
+    <BLOCK TYPE="柱" X="730" Y="658" WIDTH="33" HEIGHT="257" CONF="0.870" />
+  <BLOCK TYPE="柱" X="3254" Y="654" WIDTH="35" HEIGHT="255" CONF="0.649" />
+  <BLOCK TYPE="ノンブル" X="732" Y="1936" WIDTH="29" HEIGHT="85" CONF="0.814" />
+  <BLOCK TYPE="ノンブル" X="3277" Y="1926" WIDTH="29" HEIGHT="84" CONF="0.482" />
+  <BLOCK TYPE="ルビ" X="2268" Y="2247" WIDTH="20" HEIGHT="71" CONF="0.643" />
+  <BLOCK TYPE="ルビ" X="1285" Y="2248" WIDTH="16" HEIGHT="71" CONF="0.620" />
+  <BLOCK TYPE="ルビ" X="2568" Y="1876" WIDTH="18" HEIGHT="55" CONF="0.565" />
+  <BLOCK TYPE="ルビ" X="1662" Y="738" WIDTH="19" HEIGHT="56" CONF="0.477" />
+  <BLOCK TYPE="ルビ" X="1887" Y="2032" WIDTH="22" HEIGHT="34" CONF="0.451" />
+  <BLOCK TYPE="ルビ" X="1738" Y="1467" WIDTH="20" HEIGHT="58" CONF="0.432" />
+  <BLOCK TYPE="ルビ" X="1799" Y="2045" WIDTH="21" HEIGHT="73" CONF="0.275" />
+</PAGE>
+
+</OCRDATASET>

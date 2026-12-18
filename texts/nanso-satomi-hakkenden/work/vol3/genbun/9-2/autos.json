@@ -1,0 +1,146 @@
+[
+ {
+  "page": "s228L",
+  "j1": 212,
+  "j2": 224,
+  "ndl": "",
+  "opus": "その禍鬼の來路を推せば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s228L",
+  "j1": 320,
+  "j2": 330,
+  "ndl": "",
+  "opus": "賢妻忠臣刃に伏しぬ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s228L",
+  "j1": 459,
+  "j2": 501,
+  "ndl": "",
+  "opus": "與に理を推て、いはざることを得ざる也。みづから念ひ給はずや。と最懇切に諭したる、理り",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s229R",
+  "j1": 126,
+  "j2": 167,
+  "ndl": "",
+  "opus": "條も射出さず、反て長談緩語して、この儘立も別るゝを、知る者ありて、主君に稟さば、忽",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s233L",
+  "j1": 258,
+  "j2": 259,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s234R",
+  "j1": 62,
+  "j2": 67,
+  "ndl": "",
+  "opus": "二十個の、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s234R",
+  "j1": 522,
+  "j2": 530,
+  "ndl": "",
+  "opus": "は咸風下に在り、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s234L",
+  "j1": 115,
+  "j2": 122,
+  "ndl": "",
+  "opus": "ず、敵にも怕れ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s234L",
+  "j1": 191,
+  "j2": 200,
+  "ndl": "",
+  "opus": "都て五十餘名あり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s235R",
+  "j1": 28,
+  "j2": 33,
+  "ndl": "",
+  "opus": "この故に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s238R",
+  "j1": 418,
+  "j2": 460,
+  "ndl": "",
+  "opus": "さら天を怨んや。と喞言がましくうち不娛て、心ともなく後方なる、戰粟庫を見かへりて、剛",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s241R",
+  "j1": 191,
+  "j2": 195,
+  "ndl": "",
+  "opus": "怕れて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s244R",
+  "j1": 504,
+  "j2": 510,
+  "ndl": "",
+  "opus": "牌を建添て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s244L",
+  "j1": 446,
+  "j2": 455,
+  "ndl": "",
+  "opus": "寇ながらも那毎は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s244L",
+  "j1": 518,
+  "j2": 524,
+  "ndl": "",
+  "opus": "瘥りぬとて。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s244L",
+  "j1": 535,
+  "j2": 544,
+  "ndl": "",
+  "opus": "、即便近習們に就て",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s244L",
+  "j1": 576,
+  "j2": 577,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s247R",
+  "j1": 580,
+  "j2": 584,
+  "ndl": "",
+  "opus": "孝嗣は、",
+  "rule": "opus:ndl-drop"
+ }
+]

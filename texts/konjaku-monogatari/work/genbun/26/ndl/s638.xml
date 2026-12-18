@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s638.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.850">
+    <LINE TYPE="割注" X="3742" Y="476" WIDTH="66" HEIGHT="230" CONF="0.489" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="原宇治拾遺所、" />
+    <SHAPE><POLYGON POINTS="3735,476,3735,708,3809,708,3809,476" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.785">
+    <LINE TYPE="本文" X="3827" Y="944" WIDTH="44" HEIGHT="1322" CONF="0.695" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿六利仁從京敦賀將行五位語第十七千二百六" />
+    <SHAPE><POLYGON POINTS="3827,944,3827,2266,3871,2266,3871,944" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.807">
+    <LINE TYPE="本文" X="2962" Y="471" WIDTH="45" HEIGHT="248" CONF="0.257" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="オコシ、原闕、據" />
+    <SHAPE><POLYGON POINTS="2931,468,2931,719,3008,719,3008,468" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3712" Y="805" WIDTH="64" HEIGHT="1689" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="セ給ヒシカバ。何ナル事ニカト思ヒ候ヒシ程ニ。御自ラ被仰樣。己ハ狐ナリ。別ノ" />
+    <LINE TYPE="本文" X="3643" Y="798" WIDTH="64" HEIGHT="1698" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="事ニモ不 候。此畫三津ノ濱ニテ。殿ノ俄ニ京ヨリ下ラセ給ケルニ會奉タリツレバ。" />
+    <LINE TYPE="本文" X="3571" Y="798" WIDTH="65" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="迯候ツレドモ否不迯得デ被捕奉タリツルニ。被仰ル樣。汝今日ノ内ニ我家ニ行" />
+    <LINE TYPE="本文" X="3503" Y="796" WIDTH="66" HEIGHT="1710" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="着テ云ム樣ハ。客人具シ奉テナン俄ニ下ルヲ。明日ノ巳時ニ馬二疋ニ鞍置テ。男共高" />
+    <LINE TYPE="本文" X="3436" Y="795" WIDTH="63" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="島ノ爲リニ參リ合ヘト云ヘ。若今日ノ内ニ行着テ不云バ。辛キ目見センズルゾト" />
+    <LINE TYPE="本文" X="3366" Y="793" WIDTH="64" HEIGHT="1702" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="被仰ツル也。男共速ニ出立テ參レ。遲ク參テハ我勘當蒙ナムトテ。怖ヂ騒セ給ツレ" />
+    <LINE TYPE="本文" X="3292" Y="801" WIDTH="67" HEIGHT="1702" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="バ。事ニモ候ヌ事也トテ。男共ニ召仰候ツレバ。立所ニ例樣ニ成セ給テ。其後鳥ト共" />
+    <LINE TYPE="本文" X="3224" Y="802" WIDTH="65" HEIGHT="1699" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ニ參リツル也ト。利仁此ヲ聞テ頬咲テ。五位ニ見合スレバ。五位奇異ト思タリ。物ナド" />
+    <LINE TYPE="本文" X="3152" Y="794" WIDTH="65" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="食畢テ急立テ行程ニ。暗〻ニゾ家ニ行着タル。此見ヨ實也タリトテ家ノ内騷ギ鳴ル。" />
+    <LINE TYPE="本文" X="3082" Y="792" WIDTH="65" HEIGHT="1704" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="五位馬ヨリ下テ家ノ樣ヲ見ニ。膵ハヽシキ事物ニ不」似。本着タリシ衣二ツガ上ニ。" />
+    <LINE TYPE="本文" X="3011" Y="791" WIDTH="64" HEIGHT="1700" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="利仁ガ宿直物ヲ着タレドモ。身ノ内シ透タリケレバ極ク寒氣ナルニ。長横ニ火多ク" />
+    <LINE TYPE="本文" X="2942" Y="790" WIDTH="63" HEIGHT="1701" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="カコシテ鼻厚ク數タルニ。菓子食物ナド儲タル樣微妙也。道ノ程寒ク御マスラン" />
+    <LINE TYPE="本文" X="2871" Y="794" WIDTH="63" HEIGHT="1697" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="トヲ。練色ノ衣ノ綿厚ヲ三ツ引重テ打覆タレバ。樂ト云バ愚也ヤ。食喰ナドメ靜リ" />
+    <LINE TYPE="本文" X="2800" Y="792" WIDTH="62" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="テ後。舅有仁出來テ。此ハ何ニ俄ニハ下セ給ヒテ。御使ノ樣物狂ハキ上俄病給フ。糸" />
+    <LINE TYPE="本文" X="2728" Y="793" WIDTH="65" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="不便ノ事也トイヘバ。利仁打咲テ試ムト思給ヘテ申タリツル事ヲ。實ニ詣來テ告候" />
+    <LINE TYPE="本文" X="2661" Y="792" WIDTH="61" HEIGHT="1705" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ヒケルニコソト云へバ。舅モ咲テ希有ノ事也トテ。抑モ具シ奉ラセ給ヒタナル人ト" />
+  <SHAPE><POLYGON POINTS="2659,788,2659,2507,3776,2507,3776,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="2173" Y="782" WIDTH="62" HEIGHT="1696" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ハ。此御マス殿ノ御事カト問ヘバ。利仁然ニ候。暑巧粥ニ未ダ不」飽ト被仰レバ。飽" />
+    <LINE TYPE="本文" X="2105" Y="770" WIDTH="62" HEIGHT="1704" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="セ奉ラントテ將奉タル也ト云ヘバ。眞安キ物ニモ飽セ不 給クル哉トテ戯レバ。五" />
+    <LINE TYPE="本文" X="2036" Y="760" WIDTH="66" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="位東山ニ湯涌タリトテ人ヲ謀出テ。此ク宣フ也ナド云ヘバ。ニテ夜少シ深更スレバ" />
+    <LINE TYPE="本文" X="1961" Y="765" WIDTH="67" HEIGHT="1711" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="風モ這入ヌ。五位モ寢所ト思シキ所ニ入テ寢ムト爲ルニ。其ニ綿四五寸許有直垂" />
+    <LINE TYPE="本文" X="1892" Y="761" WIDTH="67" HEIGHT="1714" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="有。本ノ術ハ六倍ク。亦何ノ有ニヤ痒キ所モ出來ニタレバ。皆脫棄テ練色ノ衣三ガ" />
+    <LINE TYPE="本文" X="1822" Y="763" WIDTH="67" HEIGHT="1715" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="上ニ此直垂ヲ引着テ。臥タル心地未ダ不警ニ。汗水ニテ臥タルニ傍ニ人ノ入氣色" />
+    <LINE TYPE="本文" X="1753" Y="764" WIDTH="65" HEIGHT="1717" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="有。誰ゾト問ヘバ女音ニテ御足參レト候ヘバ。參リ候ヒツルト云氣ヒ不懼バ。搔寄" />
+    <LINE TYPE="本文" X="1685" Y="766" WIDTH="66" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="テ風ノ入所ニ臥セタリ。而ル間物高ク云音ハ何ゾト聞バ。男ノ同デ云樣。此邊ノ下" />
+    <LINE TYPE="本文" X="1617" Y="762" WIDTH="65" HEIGHT="1716" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="人承ハレ。明旦ノ卯時ニ切口三寸長サ五尺ノ暑預各一筋ツヽ持參レト云也ケリ。奇" />
+    <LINE TYPE="本文" X="1549" Y="758" WIDTH="64" HEIGHT="1721" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="異クモ云哉ト聞テ寢入ス。未ダ曉ニ間バ庭ニ莚敷音ス。何態爲ニカ有ムト聞ニ。夜" />
+    <LINE TYPE="本文" X="1478" Y="758" WIDTH="66" HEIGHT="1720" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="曉テ種上タルニ見レバ。長筵ヲゾ四五枚敷クル。何ノ析ニカ有ムト思フ程ニ。下衆" />
+    <LINE TYPE="本文" X="1410" Y="759" WIDTH="64" HEIGHT="1717" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="男ノ本ノ樣ナル物ヲ一筋打置テ去ヌ。其後打次キ持來ツヽヽ置ヲ見レバ。實ニ日三四" />
+    <LINE TYPE="本文" X="1340" Y="759" WIDTH="63" HEIGHT="1714" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="寸許ノ署預ノ長サ五六尺許ナルヲ持來テ置。巳時マデ置クレバ居タル屋許ニ置積" />
+    <LINE TYPE="本文" X="1270" Y="768" WIDTH="64" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ツ。夜前叫ビシハ早ウ其恐ニ有下人ノ限リニ物云ヒ聞スル人呼ノ。岳トテ有墓ノ上" />
+    <LINE TYPE="本文" X="1200" Y="770" WIDTH="65" HEIGHT="1702" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ニ云也タリ。只其音ノ及ブ限ノ下人共ノ持來タルダニ然許多カリ。何况ヤ去タル" />
+    <LINE TYPE="本文" X="1128" Y="758" WIDTH="67" HEIGHT="1714" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="從者共ノ多キ可思遣。奇異ト見居タル程ニ。五斛納釜共五ツ六ツ程搔持來テ。俄" />
+  <SHAPE><POLYGON POINTS="1114,757,1114,2482,2237,2482,2237,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.678">
+    <LINE TYPE="本文" X="1031" Y="885" WIDTH="54" HEIGHT="1352" CONF="0.726" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今皆物語卷廿六利仁從京敦賀將行五位語第十七千二百七" />
+  <SHAPE><POLYGON POINTS="1032,886,1032,2239,1085,2239,1085,886" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3827" Y="2125" WIDTH="32" HEIGHT="139" CONF="0.275" />
+</PAGE>
+
+</OCRDATASET>

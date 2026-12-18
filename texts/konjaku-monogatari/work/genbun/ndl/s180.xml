@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s180.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.664">
+    <LINE TYPE="本文" X="3144" Y="504" WIDTH="74" HEIGHT="248" CONF="0.581" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="行出來、恐當作" />
+    <SHAPE><POLYGON POINTS="3143,504,3143,753,3218,753,3218,504" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.362">
+    <LINE TYPE="本文" X="3697" Y="983" WIDTH="45" HEIGHT="1364" CONF="0.655" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷六行出家佛舍利語第四二百九十四" />
+  <SHAPE><POLYGON POINTS="3697,985,3697,2336,3742,2336,3742,985" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.935">
+    <LINE TYPE="本文" X="3591" Y="832" WIDTH="55" HEIGHT="1698" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="達磨和尙也ケリト知テ。朝庭ノ百官ト並ニ達磨門徒ノ僧等ト。相共ニ實否ヲ知ラム" />
+    <LINE TYPE="本文" X="3521" Y="838" WIDTH="56" HEIGHT="1700" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ガ爲ニ。彼遠磨ノ墓ニ行テ棺ヲ開テ見ルニ。達磨ノ身不見給。只棺ノ中ニ履ノ片足" />
+    <LINE TYPE="本文" X="3450" Y="840" WIDTH="58" HEIGHT="1700" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノミ有。此ヲ見テ葱嶺ノ土ニ値タリシ胡僧ハ。定テ達磨ノ草鞋ノ片足ヲ着テ。天竺" />
+    <LINE TYPE="本文" X="3380" Y="837" WIDTH="59" HEIGHT="1704" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヘ返リ給ケル也タリ。片足ヲ弃ルト有ハ。震且ノ人ニ此令知ガ故也タリト皆人知" />
+    <LINE TYPE="本文" X="3310" Y="832" WIDTH="60" HEIGHT="1712" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ヌ。然レバ國擧テ止支無キ聖人也クリト云支ヲ知テ貴ブ支無限。此達磨和尚ハ南" />
+    <LINE TYPE="本文" X="3244" Y="831" WIDTH="56" HEIGHT="1373" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="天竺ノ大波羅門國ノ國王ノ第三ノ子也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3174" Y="821" WIDTH="54" HEIGHT="933" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="康僧會三藏至胡國行出家佛舍利語第四。" />
+  <LINE TYPE="本文" X="3100" Y="825" WIDTH="57" HEIGHT="1711" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔。天竺ニ康僧會三藏ト申ス聖人在マシケリ。佛法植ムガ爲ニ雲見ヘ渡リケル" />
+    <LINE TYPE="本文" X="3030" Y="835" WIDTH="58" HEIGHT="1702" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ。胡國ト云所ヘ行ヌ。其國ノ王三藏ヲ見テ未ダ三寳ヲ不知クレバ。怪テ何人ゾト" />
+    <LINE TYPE="本文" X="2959" Y="826" WIDTH="58" HEIGHT="1713" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="問ニ。三藏答テ宣ハク。我ハ西國ノ釋迦佛ノ御弟子也。佛法ヲ傳ヘンガ爲ニ雲且國" />
+    <LINE TYPE="本文" X="2890" Y="829" WIDTH="57" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヘ渡ル間來レル也ト。王ノ宣ハク。其釋迦佛今ニ在マスヤ否ヤ。三藏答テ宣ハク。釋" />
+    <LINE TYPE="本文" X="2819" Y="827" WIDTH="59" HEIGHT="1712" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="迦佛ハ諸ノ衆生ノ爲ニ法ヲ説キ置テ。早ク涅槃ニ入給ヒニキ。王ノ宜ハク。汝釋迦" />
+    <LINE TYPE="本文" X="2751" Y="823" WIDTH="56" HEIGHT="1717" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="佛ノ弟子ト名ノルト云ヘドモ、其佛ハ早ク涅槃ニ入給ヒニケリ。然レバ誰ヲ以テ師" />
+    <LINE TYPE="本文" X="2680" Y="833" WIDTH="59" HEIGHT="1701" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="トハ憑ムゾト。三歳答ア宣ハク。釋迦佛涅槃ニ入給ヒニキト云ヘドモ。舍利ヲ殘シ" />
+    <LINE TYPE="本文" X="2611" Y="826" WIDTH="58" HEIGHT="1709" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ衆生ヲ導キ給ヘリト。國王宣ハク。然ラバ其舍利ハ相具シ奉レリヤト。三藏答テ" />
+    <LINE TYPE="本文" X="2540" Y="822" WIDTH="60" HEIGHT="1717" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="宣ハク。舍利ハ天竺ニ在マス。我不相具奉ト。國王ノ宣ハク。汝云フ支毎支不當" />
+    <SHAPE><POLYGON POINTS="2539,818,2539,2544,3666,2544,3666,818" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.513">
+    <LINE TYPE="本文" X="2126" Y="509" WIDTH="73" HEIGHT="249" CONF="0.512" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ヲ、此上恐脫何" />
+    <SHAPE><POLYGON POINTS="2127,509,2127,759,2199,759,2199,509" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="2112" Y="829" WIDTH="68" HEIGHT="1709" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="バ我不」信・ヲ以テカ舍利ノ有無ヲ知ラムト。三藏答テ宜ハク。舍利不具奉ラズト" />
+    <LINE TYPE="本文" X="2041" Y="834" WIDTH="69" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="云ドモ。祈リ奉ラバ自然ラ出御スル者也。王ノ宣ハク。然ラバ汝此所ニシテ舍利ヲ" />
+    <LINE TYPE="本文" X="1971" Y="832" WIDTH="70" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="祈リ出セト。三藏祈可出事由ヲ受給ヒツ。王ノ宣ハク。汝若シ舍利ヲ不 祈出ス" />
+    <LINE TYPE="本文" X="1903" Y="829" WIDTH="67" HEIGHT="1711" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="何ト。三藏ノ答へ給ハク。舍利ヲ不。新出奉バ此身ノ頭ヲ可被取也ト。然ラバ今" />
+    <LINE TYPE="本文" X="1834" Y="829" WIDTH="65" HEIGHT="1710" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="日ヨリ始テ七日ヲ限テ可 祈山王ノ仰ニ依テ始ム。三藏紺瑠璃ノ壺ヲ机ノ上ニ置" />
+    <LINE TYPE="本文" X="1765" Y="833" WIDTH="66" HEIGHT="1707" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ。華ヲ散ジ香ヲ燒テ祈申シ給フニ七日過ヌ。國王ノ宣ハク。舍利出給ヘリヤ何ト。" />
+    <LINE TYPE="本文" X="1694" Y="832" WIDTH="68" HEIGHT="1710" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="三藏今七日ヲ可被延ト申シ給ヘバ。七日ヲ延テ祈給ニ。亦七日ニ滿スレドモ舍利" />
+    <LINE TYPE="本文" X="1627" Y="832" WIDTH="66" HEIGHT="1709" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="不見給。國王亦何ト問給フニ。三藏今七日ヲ可被延由ヲ申シ給フ。隨テ七日ヲ被" />
+  <LINE TYPE="本文" X="1557" Y="841" WIDTH="66" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ延ス。其時ニ三藏誠ノ心ヲ發シテ禮拜恭敬シテ祈給程。六日ト云曉瑠璃ノ壺ノ内" />
+    <LINE TYPE="本文" X="1485" Y="839" WIDTH="68" HEIGHT="1699" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ大ナル金利一粒現ヲ給ヘリ。壺ノ内ヨリ光ヲ放ツ。其時ニ三藏舍利出給ヘル由ヲ" />
+    <LINE TYPE="本文" X="1416" Y="830" WIDTH="65" HEIGHT="1709" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="國王ニ申給フ。國王驚テ其所ニ行テ見給フニ。實瑠璃ノ壺ノ内ニ丸カナル白キ玉" />
+    <LINE TYPE="本文" X="1344" Y="830" WIDTH="68" HEIGHT="1709" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="有。驚テ壺ノ內ヲ見玉フニ。壺ノ內ヨリ白キ光ヲ放ツ。國王此ヲ見テ宣ハク。汝ガ祈" />
+    <LINE TYPE="本文" X="1275" Y="828" WIDTH="66" HEIGHT="1704" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="出セル所ノ合利實否難知。何ヲ以テカ實ノ舍利ト可知ト。康僧會ノ宜ハク。實ノ" />
+    <LINE TYPE="本文" X="1204" Y="826" WIDTH="67" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="佛合利ハ却燒ノ火ニモ不被燒。金剛ノ杵ニモ不被碎ト。國王ノ宣ハク。然ラバ" />
+    <LINE TYPE="本文" X="1132" Y="825" WIDTH="70" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="舍利ノ實否ヲ試ント也。此時三藏舍利ニ向テ誓テ云ク。我大師釋迦如來涅槃ニ入給" />
+    <LINE TYPE="本文" X="1065" Y="826" WIDTH="64" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="テ久ク成ヌレド。滅後ノ衆生ヲ利益セムト誓置給ヘリ。願ハ威力ヲ施シテ廣靈驗ヲ" />
+    <SHAPE><POLYGON POINTS="1060,823,1060,2543,2181,2543,2181,823" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.431">
+    <LINE TYPE="本文" X="969" Y="956" WIDTH="51" HEIGHT="1372" CONF="0.452" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷六行出家佛舍利語第四二百九十五" />
+    <SHAPE><POLYGON POINTS="969,955,969,2326,1019,2326,1019,955" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2588" Y="2403" WIDTH="24" HEIGHT="105" CONF="0.285" />
+</PAGE>
+
+</OCRDATASET>

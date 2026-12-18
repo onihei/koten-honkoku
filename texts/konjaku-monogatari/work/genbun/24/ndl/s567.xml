@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s567.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.801">
+    <LINE TYPE="タイトル本文" X="3306" Y="451" WIDTH="39" HEIGHT="246" CONF="0.265" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="彈ク、此下恐脫" />
+  <LINE TYPE="割注" X="3271" Y="455" WIDTH="31" HEIGHT="69" CONF="0.737" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ニ字" />
+    <SHAPE><POLYGON POINTS="3270,451,3270,696,3346,696,3346,451" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.709">
+    <LINE TYPE="本文" X="3830" Y="907" WIDTH="38" HEIGHT="1328" CONF="0.698" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿四 玄象琵琶爲鬼被取語第廿四 千六十四" />
+  <SHAPE><POLYGON POINTS="3830,907,3830,2243,3868,2243,3868,907" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="本文" X="2735" Y="460" WIDTH="38" HEIGHT="229" CONF="0.409" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニゾ、一本作テ" />
+    <SHAPE><POLYGON POINTS="2735,460,2735,689,2773,689,2773,460" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3721" Y="776" WIDTH="52" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="デ人ニモ不告シテ。濶姿ニテ只一人沓許ヲ雇テ。小舍人童一人ヲ具シテ衛門ノ陣" />
+    <LINE TYPE="本文" X="3652" Y="783" WIDTH="52" HEIGHT="1697" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ出テ南樣ニ行クニ。尚南ニ此音有リ。近キニコソ有クレト思テ行クニ朱雀門ニ至" />
+    <LINE TYPE="本文" X="3583" Y="784" WIDTH="53" HEIGHT="1696" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ヌ。尚同ジ樣ニ南ニ聞ユ。然レバ朱雀ノ大路ヲ南ニ向テ行ク。心ニ思ハク「此ハ玄象" />
+    <LINE TYPE="本文" X="3516" Y="782" WIDTH="51" HEIGHT="1690" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ人ノ盜テ□樓觀ニノ密ニ彈ニコソ有スレト思テ。急ギ行テ樓觀ニ至リ着テ聞ク" />
+    <LINE TYPE="本文" X="3446" Y="781" WIDTH="53" HEIGHT="1690" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ。尙南ニ糸近ク聞ユ。然レバ尙南ニ行ニ既ニ羅城門ニ至ヌ。門ノ下ニ立テ開クニ" />
+  <LINE TYPE="本文" X="3377" Y="771" WIDTH="52" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="門ノ上ノ層ニ玄象ヲ彈也タリ。博雅此ヲ聞クニ奇異ク思テ。此ハ人ノ彈ニハ非ジ。" />
+    <LINE TYPE="本文" X="3306" Y="773" WIDTH="52" HEIGHT="1711" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="定メテ鬼チドノ彈ク コソハ有ラメト思程ニ。彈止メ暫ク有テ亦彈ク。其ノ時ニ博" />
+    <LINE TYPE="本文" X="3236" Y="774" WIDTH="52" HEIGHT="1697" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="雅ノ云ク。此誰ガ彈給フゾ。玄象日來失セテ天皇求メ尋サセ給フ間。今夜淸凉殿ニ" />
+    <LINE TYPE="本文" X="3168" Y="778" WIDTH="51" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="シテ聞クニ南ノ方ニ此音有リ。仍テ尋テ來レル也ト。其時ニ彈止テ天井ヨリ下ルヽ" />
+    <LINE TYPE="本文" X="3097" Y="772" WIDTH="52" HEIGHT="1713" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="物有リ。怖シクテ立去テ見レバ 玄象ニ繩ヲ付テ下シタリ。然レバ博雅恐レ乍ラ此" />
+    <LINE TYPE="本文" X="3028" Y="778" WIDTH="53" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ取テ內ニ返リ參テ。此由ヲ奏シテ玄象ヲ奉タリケレバ。天皇極ク感ゼサセ給テ。" />
+    <LINE TYPE="本文" X="2956" Y="772" WIDTH="54" HEIGHT="1713" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="鬼ノ取タリケル也トナム被仰ケル。此ヲ聞ク人皆博雅ヲナム讃クル。其玄象于今" />
+    <LINE TYPE="本文" X="2886" Y="775" WIDTH="54" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="公財トシテ世ノ傳ハリ物ニテ內ニ有リ。此玄象ハ生タル者ノ樣ニゾ有ル。弊ク彈テ" />
+    <LINE TYPE="本文" X="2814" Y="775" WIDTH="54" HEIGHT="1711" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="不彈負セレバ。腹立テ不鳴ナリ。亦塵居テ不申ル時ニモ腹立テ不鳴ナリ。其氣" />
+    <LINE TYPE="本文" X="2744" Y="776" WIDTH="54" HEIGHT="1710" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="色現ニゾ見ユナリ。或ル時ニハ内裏ニ燒亡有ニモ。人不取出ト云ヘドモ玄象自然" />
+    <LINE TYPE="本文" X="2677" Y="782" WIDTH="51" HEIGHT="1249" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヲ出テ庭ニ有リ。此奇異ノ事共也トナム。語リ傳ヘタルトヤ。" />
+    <SHAPE><POLYGON POINTS="2674,770,2674,2486,3775,2486,3775,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2155" Y="823" WIDTH="58" HEIGHT="873" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="三善淸行宰相與紀長谷雄口論語第廿五。" />
+  <LINE TYPE="本文" X="2074" Y="770" WIDTH="69" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="今昔。延喜ノ御時ニ參議三參淸行ト云人有リ。其時ニ紀長谷雄ノ中納言秀才ニテ有" />
+    <LINE TYPE="本文" X="2005" Y="776" WIDTH="65" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="クルニ。清行ノ宰相ト聊ニ口論有クリ。清行ノ宰相長谷雄ヲ云ク。元才ノ博士ハ古" />
+    <LINE TYPE="本文" X="1935" Y="782" WIDTH="64" HEIGHT="1691" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヨリ今ニ至ルマデ世ニ旡シ。但シ和主ノ時ニ始マル也ト。長谷雄此ヲ聞クト云ヘド" />
+    <LINE TYPE="本文" X="1861" Y="778" WIDTH="69" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="モ更ニ答フル事无カリクリ。此ヲ開ク人思ハク。然許止事无キ學生ナル長谷雄ヲ禁" />
+    <LINE TYPE="本文" X="1791" Y="776" WIDTH="68" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="カ云ケムハ。淸行ノ宰相事ノ外ノ者ニコソ有ケレトゾ讃メ残シクル。況ヤ長谷雜答" />
+    <LINE TYPE="本文" X="1723" Y="778" WIDTH="67" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="フル事无カリクレバ理ト思クルニヤ。其時ニ亦□ノ孝言ト云フ大外記有クリ。止事" />
+    <LINE TYPE="本文" X="1656" Y="768" WIDTH="66" HEIGHT="1697" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="元カリクル學生也。彼ノ口論ノ事ヲ聞テ云ケルハ。能ノ昨合ハ被』非臥タリト云ヘ" />
+    <LINE TYPE="本文" X="1584" Y="768" WIDTH="70" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ドモ不弊。他ノ獸ハ不寄付事也トゾ云クル。此ハ長谷雄。淸行ノ宰相ニコソ此被」" />
+    <LINE TYPE="本文" X="1513" Y="769" WIDTH="69" HEIGHT="1695" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="云ハメ。他ノ學生ハ思ヒ懸ラムヤト云心ナルベシ。此ヲ開ク人現ニ然ル事也トナム" />
+    <LINE TYPE="本文" X="1447" Y="768" WIDTH="65" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="云ケル。然レバ長谷雄實ニ止事无キ博士ナレドモ。尙淸行宰相ニハ劣タルニヨソ。" />
+    <LINE TYPE="本文" X="1373" Y="763" WIDTH="68" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="其後長谷雄中納言マデ成上テ有ケルニ。大納言ノ關有ルニ依テ此ヲ望ムトテ。長谷" />
+    <LINE TYPE="本文" X="1305" Y="767" WIDTH="66" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ詣テ觀音ニ祈申シケル夜ノ夢ニ示シテ宣ハク。汝デ文章ノ人タルニ依テ他國ヘ" />
+    <LINE TYPE="本文" X="1231" Y="762" WIDTH="68" HEIGHT="1712" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="可レ遣キ也ト見テ夢覺ヌ。何ナル示現ニカ有ラムト恠ミ思テ京ニ返クリ。其後長谷" />
+    <LINE TYPE="本文" X="1165" Y="761" WIDTH="65" HEIGHT="1713" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="雄ノ中納言幾程ヲ不經ノ死ニケリ。然レバ示現ノ如ク他國ニ生レニケリトヅ人" />
+    <LINE TYPE="本文" X="1095" Y="763" WIDTH="63" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="疑ヒケル。世ニ紀中納言ト云此レ也。彼ノ清行ノ宰相ハ延喜ノ代ノ人ナレバ前ニ失" />
+    <SHAPE><POLYGON POINTS="1096,761,1096,2491,2209,2491,2209,761" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.778">
+    <LINE TYPE="本文" X="998" Y="901" WIDTH="52" HEIGHT="1330" CONF="0.735" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷廿四 淸行與長谷雄口論語第廿五千六十五" />
+    <SHAPE><POLYGON POINTS="998,901,998,2232,1050,2232,1050,901" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3830" Y="907" WIDTH="38" HEIGHT="1328" CONF="0.403" />
+  <BLOCK TYPE="ノンブル" X="3831" Y="2092" WIDTH="36" HEIGHT="142" CONF="0.510" />
+  <BLOCK TYPE="ルビ" X="2721" Y="877" WIDTH="22" HEIGHT="68" CONF="0.293" />
+</PAGE>
+
+</OCRDATASET>

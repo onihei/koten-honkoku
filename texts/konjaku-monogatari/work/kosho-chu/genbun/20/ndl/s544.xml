@@ -1,0 +1,75 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s544.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.826">
+    <LINE TYPE="本文" X="3326" Y="679" WIDTH="30" HEIGHT="254" CONF="0.610" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集卷二十" />
+  <LINE TYPE="本文" X="3234" Y="636" WIDTH="54" HEIGHT="1695" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="祀。爰有人伉儷忿々送物。彩帛三車見之晒心。兼近親隨語許可。閨裏交通。其夜閨内有音。而言痛哉三遍。" />
+    <LINE TYPE="本文" X="3158" Y="635" WIDTH="54" HEIGHT="1697" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="父母聞之相談之曰。未效而痛忍猶寐矣。明日曉起。家母叩戶驚喚不答。怪聞見。唯遺頭一指自餘皆喩。父母" />
+    <LINE TYPE="本文" X="3082" Y="632" WIDTH="55" HEIGHT="1699" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="見之慷慄惆慄。曙乎送娉妻之彩帛。返成畜骨。載之三車。亦返成呉朱臾木也。八方人聞集。臨見之无不怪" />
+    <LINE TYPE="本文" X="3004" Y="631" WIDTH="57" HEIGHT="1700" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="也。韓筥入頭。初七日朝。置三寶前以爲齋食。乃疑突表先現。彼歌是表也。或言神怪或言鬼啖。覆思之猶是" />
+    <LINE TYPE="本文" X="2945" Y="631" WIDTH="39" HEIGHT="376" CONF="0.796" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="過去怨。斯亦奇異事也。" />
+    <SHAPE><POLYGON POINTS="2951,629,2951,2334,3318,2334,3318,629" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.884">
+    <LINE TYPE="割注" X="2843" Y="380" WIDTH="32" HEIGHT="132" CONF="0.838" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="得目次及一" />
+    <LINE TYPE="割注" X="2815" Y="382" WIDTH="29" HEIGHT="136" CONF="0.819" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="本感ニ作ル" />
+  <SHAPE><POLYGON POINTS="2815,380,2815,519,2876,519,2876,380" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.945">
+    <LINE TYPE="タイトル本文" X="2819" Y="745" WIDTH="56" HEIGHT="909" CONF="0.940" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="石川沙彌造惡業得現報語 第卅八" />
+  <SHAPE><POLYGON POINTS="2819,745,2819,1655,2875,1655,2875,745" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.949">
+    <LINE TYPE="本文" X="2702" Y="589" WIDTH="57" HEIGHT="1735" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔石川沙彌ト云フ者有ケリ幼 剃リ云不受戒ズシ其ノ名无シ只世ニ石川ノ沙彌ト云フ其ノ故ハ" />
+    <LINE TYPE="本文" X="2627" Y="590" WIDTH="57" HEIGHT="1733" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="其ノ沙彌ノ妻河内ノ國石川ノ郡ノ人ナル依テ沙彌其ニ住バ云フ也ケリ形チ僧也ト云ド心ニ盜賊ヲ好ム或時ニハ塔" />
+    <LINE TYPE="本文" X="2553" Y="592" WIDTH="56" HEIGHT="1735" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ造ルト云テ詐ヲ成シテ人ニ財ヲ乞取テ妻ニ與テ魚鳥ヲ令買メテ食スル業トス或ル時ハ攝津ノ國ノ豐島ノ郡ニ住シテ" />
+    <LINE TYPE="本文" X="2478" Y="587" WIDTH="57" HEIGHT="1744" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="春米寺ノ塔ノ柱ヲ斫燒ク世ニ佛法ヲ壞リ犯セル人實ニ誰カ此ノ人ニ過ム而ル間ニ島下ノ郡ノ味木ノ里ニ至テ忽ニ身" />
+    <LINE TYPE="本文" X="2402" Y="592" WIDTH="58" HEIGHT="1734" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ニ病ヲ受ケ音ヲ擧テ叫テ云ク熱キヲ云テ地ヲ離レテ踴ル事三尺許也其ノ邊ノ人皆集リ來テ此レヲ見テ沙彌ニ問テ" />
+    <LINE TYPE="本文" X="2329" Y="589" WIDTH="54" HEIGHT="1740" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="云ク汝ヂ何故有テ此タ叫ゾト沙彌答テ云ク地獄ノ火此ニ來テ我ガ身ヲ燒ク然レバ叫ブ也ト其ノ後卽チ死ニヶ思フニ何" />
+    <LINE TYPE="本文" X="2256" Y="585" WIDTH="53" HEIGHT="1722" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="許ノ苦ヲ受ラム哀ナル事也トゾ見聞ク人皆悲ビ云ケリ心ニ任テ罪ヲ造ル者ハ新タニ此ノ報ヲ感ズル也然レバ人此レヲ" />
+    <LINE TYPE="本文" X="2187" Y="585" WIDTH="47" HEIGHT="586" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="知テ罪ヲ造ル事无カレト語リ傳ヘタトヤ" />
+  <LINE TYPE="本文" X="2110" Y="624" WIDTH="48" HEIGHT="829" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="○日本靈異記卷上邪見假名沙彌斫燈塔木得惡報緣" />
+    <SHAPE><POLYGON POINTS="2109,587,2109,2329,2761,2329,2761,587" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.813">
+    <LINE TYPE="割注" X="838" Y="367" WIDTH="27" HEIGHT="132" CONF="0.780" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="有ル一本ナ" />
+  <LINE TYPE="割注" X="810" Y="368" WIDTH="28" HEIGHT="106" CONF="0.797" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="ルニ作ル" />
+    <SHAPE><POLYGON POINTS="810,366,810,496,866,496,866,366" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="1891" Y="622" WIDTH="46" HEIGHT="1695" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="石川沙彌者。自度无名。其俗姓亦未詳。所以號名石川沙彌者。以其婦河内國石川郡人也。其雖假容於沙門。" />
+    <LINE TYPE="本文" X="1817" Y="622" WIDTH="44" HEIGHT="1696" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="而繋心於賊盜。或詐稱造塔。乞歛人之財物。退與其婦買雜物而嗽之。或住攝津國島下郡春米寺。斫燈塔柱。" />
+  <LINE TYPE="本文" X="1745" Y="621" WIDTH="42" HEIGHT="1698" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="汚法誑人莫過斯甚。終到島下郡味木里。忽得病氣。聲叫言熱々乎々。踴離于地一二尺許。衆人集見。或問之" />
+    <LINE TYPE="本文" X="1668" Y="622" WIDTH="44" HEIGHT="1698" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="曰。何故如此叫。答云。地獄之火來燒我身。受苦如此也。不可故問。卽日命終。烏呼哀哉。罪報不空何不愼" />
+    <LINE TYPE="本文" X="1588" Y="620" WIDTH="46" HEIGHT="1492" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="歟。炎經云。若見有人。修行善者名見天人。修行惡者名見地獄。何以故定受報故者。斯謂之矣。" />
+    <SHAPE><POLYGON POINTS="1590,617,1590,2322,1937,2322,1937,617" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="1470" Y="733" WIDTH="51" HEIGHT="856" CONF="0.953" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="清瀧河奧聖人成慢悔語第卅九" />
+  <SHAPE><POLYGON POINTS="1470,733,1470,1589,1521,1589,1521,733" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.940">
+    <LINE TYPE="本文" X="1362" Y="579" WIDTH="44" HEIGHT="1735" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="今昔淸瀧河ノ奧ニ菴ヲ造テ年來行フ僧有ケリ水瓶ニ水ヲ入レ ム思フ時ハ水瓶ヲ飛テ此ノ河水ヲ汲セテ年ヲ經レバ" />
+    <LINE TYPE="本文" X="1287" Y="578" WIDTH="44" HEIGHT="1735" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="此許ノ行人ハ不有 自ラ時々思クル時モ有ケリ然ル暢ノ心有ルハ惡キ事トモ智リ无キガ故ニ不知ズ而ル間時々" />
+  <LINE TYPE="本文" X="1209" Y="577" WIDTH="46" HEIGHT="1739" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="其ノ菴ノ水上ヨリ水瓶飛ビ來テ水ヲ汲ム僧此レヲ見テ何ナル者此ノ上ニハ在テ此クハ水ヲ汲ニカ有ラ 嫌シク思ユ 尋" />
+    <LINE TYPE="本文" X="1132" Y="580" WIDTH="44" HEIGHT="1737" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ムト思フ心付タ而ル間例ノ水瓶來テ水ヲ汲テ行ク其ノ時ニ僧水瓶ノ行ク方ヲ指テ見次ニ行クニ河ニ副テ上樣五六十" />
+    <LINE TYPE="本文" X="1055" Y="575" WIDTH="42" HEIGHT="1743" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="町許登ル見レバ僅ニ菴見ニ近ク寄テ見レバ三間許ノ菴也持佛堂及ビ寢所ナド有リ菴ノ體極テ貴氣也菴ノ前ニ橘ノ木" />
+    <LINE TYPE="本文" X="977" Y="575" WIDTH="43" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="有リ其ノ下ニ行道ノ跡踏ミ付ツタ閼伽棚ノ下ニ花柄多ク積タリ菴ノ上ニモ庭ニモ苔陳无ク生ヒテ年久シク神ヲル事" />
+    <LINE TYPE="本文" X="900" Y="575" WIDTH="44" HEIGHT="1738" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="无限シ和ラ寄テ窓ノ有ヨリ臨ケバ文机ノ上ニ法文共置キ散シタ經置キ奉レリ不斷香ノ香菴ノ内ニ滿テ馥キ事无限" />
+    <LINE TYPE="本文" X="824" Y="577" WIDTH="44" HEIGHT="1731" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="シ吉ク見レバ年七十許有ル僧ノ極テ貴氣ナル獨鈷ヲ捲テ脇足ニ押シ懸リテ眠リ入タリ此ノ僧此レヲ見テ此レ何者ナラ" />
+    <LINE TYPE="本文" X="748" Y="572" WIDTH="44" HEIGHT="1741" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="試ムト思テ和ラ寄テ竊ニ火界ノ咒ヲ讀テ加持ス菴ノ聖人睡リ乍ラ散杖ヲ取テ香水ニ差シ浸シテ四方ニ灑グ其ノ香" />
+    <SHAPE><POLYGON POINTS="733,571,733,2319,1407,2319,1407,571" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="682" Y="658" WIDTH="34" HEIGHT="254" CONF="0.790" />
+  <BLOCK TYPE="柱" X="3326" Y="679" WIDTH="30" HEIGHT="254" CONF="0.423" />
+  <BLOCK TYPE="ノンブル" X="3312" Y="1936" WIDTH="32" HEIGHT="103" CONF="0.839" />
+  <BLOCK TYPE="ノンブル" X="679" Y="1913" WIDTH="36" HEIGHT="97" CONF="0.831" />
+  <BLOCK TYPE="ルビ" X="1176" Y="2119" WIDTH="19" HEIGHT="93" CONF="0.678" />
+  <BLOCK TYPE="ルビ" X="1332" Y="580" WIDTH="21" HEIGHT="872" CONF="0.650" />
+  <BLOCK TYPE="ルビ" X="1330" Y="1387" WIDTH="19" HEIGHT="65" CONF="0.555" />
+  <BLOCK TYPE="ルビ" X="870" Y="1350" WIDTH="17" HEIGHT="54" CONF="0.554" />
+  <BLOCK TYPE="ルビ" X="2681" Y="1349" WIDTH="19" HEIGHT="29" CONF="0.534" />
+  <BLOCK TYPE="ルビ" X="950" Y="991" WIDTH="17" HEIGHT="35" CONF="0.523" />
+  <BLOCK TYPE="ルビ" X="1257" Y="2090" WIDTH="16" HEIGHT="51" CONF="0.515" />
+</PAGE>
+
+</OCRDATASET>

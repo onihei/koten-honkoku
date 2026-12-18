@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s671.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.807">
+    <LINE TYPE="本文" X="3353" Y="450" WIDTH="49" HEIGHT="246" CONF="0.694" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="鋤、一本此上右" />
+    <LINE TYPE="本文" X="3299" Y="450" WIDTH="63" HEIGHT="247" CONF="0.586" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="齒字、押本鋤作" />
+    <SHAPE><POLYGON POINTS="3298,449,3298,698,3402,698,3402,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.885">
+    <LINE TYPE="タイトル本文" X="3800" Y="911" WIDTH="44" HEIGHT="1391" CONF="0.797" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿七於播磨國印雨野數猪語第卅六千二百七十二" />
+  <SHAPE><POLYGON POINTS="3800,910,3800,2304,3844,2304,3844,910" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="3700" Y="782" WIDTH="49" HEIGHT="1690" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ男ノ居タル菴ノ傍糸近ク只來ニ來レバ。氣六借キ事无限シ。然テ此ノ菴ヨリ二" />
+    <LINE TYPE="本文" X="3630" Y="779" WIDTH="49" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="三段許ヲ去テ死人ノ棺ヲ持來テ葬送ス。然レバ此ノ男彌ヨ音モ不爲デ不動デ居" />
+    <LINE TYPE="本文" X="3560" Y="780" WIDTH="51" HEIGHT="1693" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="タリ。若シ人ナド見付テ問ハヾ。有ノマヽニ西ノ國ヨリ上ル者ノ。日ノ暮レテ菴ニ" />
+    <LINE TYPE="本文" X="3489" Y="772" WIDTH="51" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="宿レル由ヲ云ハムナド思テ有ルニ。亦葬送爲ル所ハ兼テヨリ皆其ノ傭シテ驗キ物" />
+    <LINE TYPE="本文" X="3420" Y="780" WIDTH="51" HEIGHT="1700" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヲ。此レハ盡ル然モ不見ザリツレバ。極テ恠キ事カナト思ヒ居タル程ニ。多ノ人集" />
+    <LINE TYPE="本文" X="3351" Y="779" WIDTH="51" HEIGHT="1700" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="リ立並テ皆葬畢テツ。其ノ後亦・鋤鍬ナド持タル下衆共。員不知ズ出來テ墓ヲ具築" />
+    <LINE TYPE="本文" X="3283" Y="785" WIDTH="50" HEIGHT="1694" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニ築テ。其ノ上ニ卒都婆ヲ持來テ起ツ。程无ク皆拈畢テ後ニ多ノ人皆返ス。此ノ男其" />
+    <LINE TYPE="本文" X="3211" Y="785" WIDTH="51" HEIGHT="1688" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ノ後中〻ニ頭毛太リテ怖シキ事无限シ。夜ノ疾ク明ヨカシト心モト无ク思ヒ居タ" />
+  <LINE TYPE="本文" X="3142" Y="778" WIDTH="50" HEIGHT="1698" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ルニ。怖シキマヽニ此ノ墓ノ方ヲ見遣テ居タリ。見レバ此ノ墓ノ上動ク樣ニ見ユ。" />
+    <LINE TYPE="本文" X="3072" Y="775" WIDTH="51" HEIGHT="1703" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="僻目カト思テ吉ク見レバ現ニ動ク。何デ動クニカ有ラム奇異キ事カナト思フ程ニ。" />
+    <LINE TYPE="本文" X="3003" Y="772" WIDTH="51" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="動ク所ヨリ只出ニ出ヅル物有リ。見レバ裸ナル人ノ土ヨリ出テ。眩身ナドニ火ノ付" />
+    <LINE TYPE="本文" X="2933" Y="777" WIDTH="51" HEIGHT="1693" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="タルヲ吹掃ヒツヽ。立走テ此ノ男ノ居タル菴ノ方樣ニ只來ニ來ル也クリ。暗ケレバ" />
+    <LINE TYPE="本文" X="2863" Y="772" WIDTH="51" HEIGHT="1699" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="何物トハ否不見ズ。器量ク大キヤカナル物也。其ノ時ニ男ノ思ハク。葬送ノ所ニハ" />
+    <LINE TYPE="本文" X="2794" Y="777" WIDTH="53" HEIGHT="1702" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="必ズ鬼有ナリ。其ノ鬼ノ我レヲ瞰ハムトテ來ニコソ有クレ。何樣ニテモ我ガ身ハ今" />
+    <LINE TYPE="本文" X="2721" Y="787" WIDTH="52" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ハ限リ也クリト思フニ。同死ニヲ此ノ菴ハ狹ケレバ入ナバ惡カリナム。不」入ヌ前" />
+    <LINE TYPE="本文" X="2651" Y="787" WIDTH="51" HEIGHT="1686" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ニ鬼ニ走リ向テ切テムト思テ。大刀ヲ拔テ菴ヨリ踊出テ。鬼ニ走リ向テ鬼ヲフツト" />
+    <SHAPE><POLYGON POINTS="2651,772,2651,2481,3752,2481,3752,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.534">
+    <LINE TYPE="本文" X="1447" Y="456" WIDTH="68" HEIGHT="246" CONF="0.368" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="個、一本押木作" />
+    <LINE TYPE="本文" X="1439" Y="457" WIDTH="36" HEIGHT="144" CONF="0.372" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="椙、下同" />
+    <LINE TYPE="本文" X="1327" Y="459" WIDTH="37" HEIGHT="175" CONF="0.740" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="ノ、一本元" />
+    <LINE TYPE="本文" X="1257" Y="458" WIDTH="38" HEIGHT="210" CONF="0.763" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="掻、據一本補" />
+    <SHAPE><POLYGON POINTS="1265,454,1265,703,1515,703,1515,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="2158" Y="776" WIDTH="56" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="切ツレバ。鬼被切テ逆樣ニ倒レメ。其ノ時ニ男人郷ノ近キ方樣へ走リ迯ル事无限" />
+    <LINE TYPE="本文" X="2089" Y="784" WIDTH="53" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="シ。遙ニ遠ク走リ迯テ人郷ノ有ケルニ走リ入ス。人ノ家ノ有ケルニ和ラ寄テ。門脇" />
+    <LINE TYPE="本文" X="2017" Y="789" WIDTH="54" HEIGHT="1693" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ曲マリ居テ夜ノ明ルヲ待ツ程心モト旡シ。夜明テ後ニ男其ノ郷ノ人共ニ會テ。然" />
+    <LINE TYPE="本文" X="1948" Y="784" WIDTH="51" HEIGHT="1696" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ミノ事ノ有ツレバ此ク迯テ來レル由ヲ語レバ。郷ノ人共此レヲ聞テ奇異ト思テ。去" />
+    <LINE TYPE="本文" X="1878" Y="779" WIDTH="52" HEIGHT="1692" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="來行テ見ムト云フ。若キ男共ノ勇タル數男ヲ具メ行テ見クレバ。夜前葬送セシ所ニ" />
+    <LINE TYPE="本文" X="1808" Y="778" WIDTH="53" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="慕モ卒堵婆モ无シ。火ナドモ不散ズ只大キナル野猪ヲ切殺シテ置タリ。實ニ奇異" />
+    <LINE TYPE="本文" X="1740" Y="784" WIDTH="52" HEIGHT="1695" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="キ事无限シ。此レヲ思フニ野猪ノ此ノ男ノ菴ニ入ケルヲ見テ。恐サムト思テ謀タ" />
+    <LINE TYPE="本文" X="1667" Y="781" WIDTH="54" HEIGHT="1694" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="リケル事ニコソ有メレ。益無キ態シテ死ヌル奴カナヽドトゾ皆人云嗅ケル。然レバ" />
+    <LINE TYPE="本文" X="1598" Y="778" WIDTH="51" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="人離レタラム野中ナムドニハ。人少ニテハ不」宿マツキ事也ケリ。然テ男ノ京ニ上" />
+    <LINE TYPE="本文" X="1529" Y="782" WIDTH="49" HEIGHT="893" CONF="0.909" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="テ語ケルヲ聞繼テ。此ク語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1459" Y="825" WIDTH="49" HEIGHT="685" CONF="0.890" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="狐變大榲木被射歌語第卅七。" />
+    <LINE TYPE="本文" X="1383" Y="776" WIDTH="54" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔。□ノ比春日ノ宮司ニテ中臣ノ□ト云フ者有タリ。其レガ甥ニ中大夫□" />
+    <LINE TYPE="本文" X="1316" Y="782" WIDTH="51" HEIGHT="1696" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ト云フ者有ケリ。其レガ馬ノ食失タリケレバ其レ求ムトテ。其ノ中大夫從者一人ヲ" />
+    <LINE TYPE="本文" X="1246" Y="778" WIDTH="53" HEIGHT="1704" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="具シテ。我ハ胡録騷負テ出ニクリ。其ノ住ム所ノ名ヲバ奈良ノ京ノ南ニ三檣ト云" />
+    <LINE TYPE="本文" X="1175" Y="785" WIDTH="53" HEIGHT="1691" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="フ所也ケリ。中大夫其ノ三橋ヨリ出テ東ノ山樣ニ求メ入テ。二三十町許行ケレバ日" />
+    <LINE TYPE="本文" X="1102" Y="785" WIDTH="53" HEIGHT="1696" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="モ暮畢テ夜ニ成ニケリ。オデロ月夜ニテゾ有ケル。馬ヤ食立ルト見行ケル程ニ。本" />
+  <SHAPE><POLYGON POINTS="1103,763,1103,2484,2214,2484,2214,763" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="1010" Y="913" WIDTH="38" HEIGHT="1403" CONF="0.640" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷廿七狐變大橿木被射敏語第卅七千二百七十三" />
+    <SHAPE><POLYGON POINTS="1010,914,1010,2311,1048,2311,1048,914" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1439" Y="457" WIDTH="36" HEIGHT="144" CONF="0.314" />
+</PAGE>
+
+</OCRDATASET>

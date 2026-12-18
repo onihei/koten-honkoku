@@ -1,0 +1,130 @@
+[
+ {
+  "page": "s260R",
+  "j1": 105,
+  "j2": 106,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s260R",
+  "j1": 266,
+  "j2": 271,
+  "ndl": "",
+  "opus": "義尙公の、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s261R",
+  "j1": 140,
+  "j2": 146,
+  "ndl": "",
+  "opus": "能を媢みて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s266R",
+  "j1": 156,
+  "j2": 157,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s268R",
+  "j1": 390,
+  "j2": 397,
+  "ndl": "",
+  "opus": "开はこゝに候。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s268R",
+  "j1": 460,
+  "j2": 501,
+  "ndl": "",
+  "opus": "らん、〓は桐葉に一の字を彫たり。是則今我佩たる短刀の〓に似たり。這短刀の事はしも、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s268L",
+  "j1": 57,
+  "j2": 64,
+  "ndl": "",
+  "opus": "、と沈吟じつゝ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s272R",
+  "j1": 147,
+  "j2": 148,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s272R",
+  "j1": 304,
+  "j2": 308,
+  "ndl": "",
+  "opus": "售らばや",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s272R",
+  "j1": 318,
+  "j2": 334,
+  "ndl": "",
+  "opus": "戍孝うち聞て、思合するよしあるを",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s273L",
+  "j1": 356,
+  "j2": 357,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s274R",
+  "j1": 314,
+  "j2": 327,
+  "ndl": "",
+  "opus": "朗にして妙なれば、拙き歌も",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s274L",
+  "j1": 29,
+  "j2": 33,
+  "ndl": "",
+  "opus": "犬飼信道",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s275L",
+  "j1": 230,
+  "j2": 238,
+  "ndl": "",
+  "opus": "戍孝も諸犬士も、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s277R",
+  "j1": 474,
+  "j2": 485,
+  "ndl": "",
+  "opus": "うち棄難て這一囘あり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s279L",
+  "j1": 377,
+  "j2": 396,
+  "ndl": "",
+  "opus": "八犬士のいまだ當家に仕へざる以前より、",
+  "rule": "opus:ndl-drop"
+ }
+]

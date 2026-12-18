@@ -1,0 +1,72 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s559.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="本文" X="3297" Y="432" WIDTH="41" HEIGHT="204" CONF="0.287" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、據一本補" />
+    <SHAPE><POLYGON POINTS="3297,432,3297,637,3338,637,3338,432" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="3825" Y="877" WIDTH="47" HEIGHT="1332" CONF="0.664" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿四安倍晴明隨忠行習道語第十六千四十八" />
+    <SHAPE><POLYGON POINTS="3825,877,3825,2209,3872,2209,3872,877" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.911">
+    <LINE TYPE="本文" X="3717" Y="738" WIDTH="61" HEIGHT="1704" CONF="0.799" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="樣。我レコソ此道ニ取テ世ニ勝タル者ナレ。然レドモ幼童ノ時ニハ此ク鬼神ヲ見ル" />
+    <LINE TYPE="本文" X="3646" Y="737" WIDTH="64" HEIGHT="1709" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="事ハ旡カリキ。物習テコソ漸ク目ニハ見シカ。其レニ此レハ此ク幼キ目ニ此鬼神ヲ" />
+    <LINE TYPE="本文" X="3572" Y="743" WIDTH="64" HEIGHT="1704" CONF="0.786" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="見ルハ極テ止事无キ者ニ可成キ者ニコソ有ヌレ。世モ神ノ御代ノ者ニモ不劣ト" />
+    <LINE TYPE="本文" X="3503" Y="744" WIDTH="64" HEIGHT="1712" CONF="0.811" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="思テ返ケルマヽニ。我ガ道ニ知ト知タリケル事ノ限ヲバ露殘ス事无心ヲ至シテ教" />
+    <LINE TYPE="本文" X="3433" Y="755" WIDTH="64" HEIGHT="1702" CONF="0.770" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ヘケリ。然レバ祖ノ思ケルニ不違ハ。保憲ハ止事无キ者ニテ。公私ニ仕ヘテ聊モ弊" />
+  <LINE TYPE="本文" X="3361" Y="752" WIDTH="64" HEIGHT="1693" CONF="0.830" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="キ事无クラゾ有クル。然レバ其子孫子」今榮ヱテ陰陽ノ道ニ並无シ。亦曆ヲ作ル事モ" />
+    <LINE TYPE="本文" X="3290" Y="754" WIDTH="65" HEIGHT="1640" CONF="0.826" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="此流ヲ離テハ敢テ知ル人无シ。然レバ今「此事旡シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3223" Y="797" WIDTH="56" HEIGHT="705" CONF="0.777" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="安倍晴明隨忠行習道語第十六。" />
+    <LINE TYPE="本文" X="3149" Y="749" WIDTH="67" HEIGHT="1699" CONF="0.806" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="今昔。天文博士安倍晴明ト云陰陽師有クリ。古ニモ不耻デ止事无リケル者也。幼ノ" />
+    <LINE TYPE="本文" X="3079" Y="751" WIDTH="66" HEIGHT="1699" CONF="0.839" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="時賀茂忠行ト云ケル陰陽師ニ隨テ晝夜ニ此道ヲ習ケルニ。聊モ心モト无キ事无カ" />
+    <LINE TYPE="本文" X="3008" Y="756" WIDTH="64" HEIGHT="1700" CONF="0.812" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="リクル。而ルニ暗明若カリクル時。師ノ忠行ガ下渡ニ夜行ニ行ケル共ニ。步ニシテ" />
+    <LINE TYPE="本文" X="2939" Y="752" WIDTH="67" HEIGHT="1710" CONF="0.816" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="車ノ後ニ行ケル。忠行車ノ内ニシテ吉ク寢入ニケルニ。晴明見ケルニ艶ス怖キ鬼共" />
+    <LINE TYPE="本文" X="2870" Y="750" WIDTH="63" HEIGHT="1711" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="車ノ前ニ向テ來タリ。晴明此ヲ見テ驚テ車ノ後ニ走リ寄テ。忠行ヲ起シテ告ケレ" />
+    <LINE TYPE="本文" X="2801" Y="758" WIDTH="62" HEIGHT="1702" CONF="0.822" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="バ。其時ニゾ忠行驚テ覺テ鬼ノ來ルヲ見テ。術法ヲ以テ忽ニ我ガ身ヲモ恐レ无ク。" />
+    <LINE TYPE="本文" X="2729" Y="755" WIDTH="66" HEIGHT="1712" CONF="0.831" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="共ノ者共ヲモ隱シ平カニ過ニケル。其後忠行晴明ヲ難去ク思テ。此道ヲ敎フル事" />
+    <LINE TYPE="本文" X="2662" Y="753" WIDTH="63" HEIGHT="1711" CONF="0.784" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="瓶ノ水ヲ寫スガ如シ。然レバ終ニ晴明此道ニ付テ公私ニ被仕テ糸止事无カリケリ。" />
+    <SHAPE><POLYGON POINTS="2658,742,2658,2465,3788,2465,3788,742" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.782">
+    <LINE TYPE="本文" X="2096" Y="445" WIDTH="40" HEIGHT="202" CONF="0.453" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ニ、據一本補" />
+    <SHAPE><POLYGON POINTS="2096,445,2096,647,2136,647,2136,445" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.656">
+    <LINE TYPE="本文" X="1715" Y="430" WIDTH="73" HEIGHT="236" CONF="0.347" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ノ、原作ニ、據一" />
+    <SHAPE><POLYGON POINTS="1713,429,1713,667,1788,667,1788,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.809">
+    <LINE TYPE="本文" X="1385" Y="433" WIDTH="41" HEIGHT="201" CONF="0.365" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ヌ、一本作メ" />
+    <SHAPE><POLYGON POINTS="1385,433,1385,634,1426,634,1426,433" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.723">
+    <LINE TYPE="本文" X="1101" Y="429" WIDTH="46" HEIGHT="212" CONF="0.435" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="シ、據一本補" />
+    <SHAPE><POLYGON POINTS="1101,429,1101,642,1147,642,1147,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.924">
+    <LINE TYPE="本文" X="2129" Y="760" WIDTH="72" HEIGHT="1708" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="而ル間忠行失テ後。此晴明ガ家ハ土御門ヨリハ北西ノ洞院ヨリハ東也。其家ニ晴明" />
+    <LINE TYPE="本文" X="2060" Y="767" WIDTH="73" HEIGHT="1701" CONF="0.796" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ガ居タリケル時。老タル僧來ヌ。共ニ十餘歳許ナル童二人ヲ具シタリ。晴明此ヲ見" />
+    <LINE TYPE="本文" X="1992" Y="763" WIDTH="71" HEIGHT="1695" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ何ゾノ僧ノ何ヨリ來レルゾト問ヘバ。僧己ハ播磨國ノ人ニ侍リ。其ニ陰陽ノ方ヲ" />
+    <LINE TYPE="本文" X="1921" Y="766" WIDTH="69" HEIGHT="1699" CONF="0.810" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ナム習ハム志侍ル。而ルニ只今此道ニ取テ止事无御座ス由ヲ承ハリテ。小々ノ事習" />
+    <LINE TYPE="本文" X="1850" Y="766" WIDTH="68" HEIGHT="1697" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ヒ奉ラムト思給ヘテ參リ候ツル也ト云ヘバ。晴明ガ思ハク。此法師ハ此道ニ賢キ奴" />
+    <LINE TYPE="本文" X="1780" Y="766" WIDTH="69" HEIGHT="1692" CONF="0.810" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニコソ有ヌレ。其レガ我ヲ試ムト來タル也。此奴ニ聲ク被 試テハ口惜カリナムカ" />
+    <LINE TYPE="本文" X="1710" Y="762" WIDTH="70" HEIGHT="1693" CONF="0.813" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="シ。試ニ此法師少シ引キ按セムト思テ。此法師ノ共ナル二人ノ童ハ識神ノ仕テ來タ" />
+    <LINE TYPE="本文" X="1644" Y="759" WIDTH="65" HEIGHT="1694" CONF="0.788" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ルナリ。若シ識神ナラバ忽ニ召シ隱セト心ノ内ニ念ジテ。袖ノ内ニ二ノ手ヲ引入テ" />
+    <LINE TYPE="本文" X="1571" Y="752" WIDTH="68" HEIGHT="1700" CONF="0.813" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="印ヲ結密ニ咒ヲ讀ム。其後暗明法師ニ答ヘテ云ク。然カ承ハリヌ。但シ今日ハ自ラ" />
+    <LINE TYPE="本文" X="1499" Y="753" WIDTH="69" HEIGHT="1701" CONF="0.807" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="暇无キ事有リ。速ニ返リ給テ後ニ吉日ヲ以テ坐セ。習ハムト有ラム事共ハ教ヘ進ラ" />
+    <LINE TYPE="本文" X="1431" Y="757" WIDTH="67" HEIGHT="1699" CONF="0.783" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ムト。法師穴貴ト云テ。手ヲ押摺テ額ニ宛テ立走テ去ヌ。今ハ一二町ハ行スラムト" />
+    <LINE TYPE="本文" X="1360" Y="752" WIDTH="67" HEIGHT="1710" CONF="0.755" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="思フ程ニ。此法師亦來タリ。晴明見レバ可然キ所ニ車宿ナドテコソ臨行スレ。臨行" />
+    <LINE TYPE="本文" X="1290" Y="755" WIDTH="67" HEIGHT="1705" CONF="0.739" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="テ後ニ前ニ寄來テ云ク。此共ニ侍ツル童部二人乍ラ忽ニ失セテ候フ。其レ給ハリ候" />
+  <LINE TYPE="本文" X="1224" Y="759" WIDTH="63" HEIGHT="1688" CONF="0.769" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ハムト。晴明ガ云ク。御房ハ希有事云フ者カナ。晴明ハ何ノ故ニカ人ノ御共ナラム" />
+    <LINE TYPE="本文" X="1153" Y="748" WIDTH="68" HEIGHT="1704" CONF="0.773" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="童部ヲバ取ラムズルゾト。法師ノ云ク。我ガ君大ナル理ニ候フ。尙免シ給ハラムト" />
+    <LINE TYPE="本文" X="1081" Y="744" WIDTH="68" HEIGHT="1713" CONF="0.813" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="侘ケレバ。其時ニ晴明ガ云ク。吉シ々。御房ノ人試トテ。識神ヲ仕テ來タルガ不安" />
+    <SHAPE><POLYGON POINTS="1078,746,1078,2476,2204,2476,2204,746" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.739">
+    <LINE TYPE="本文" X="992" Y="880" WIDTH="52" HEIGHT="1343" CONF="0.572" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷廿四安倍晴明隨忠行習道語第十六千四十九" />
+    <SHAPE><POLYGON POINTS="992,881,992,2223,1043,2223,1043,881" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="992" Y="880" WIDTH="52" HEIGHT="1343" CONF="0.314" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s794.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.888">
+    <LINE TYPE="本文" X="3174" Y="441" WIDTH="49" HEIGHT="216" CONF="0.551" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="川、一本作水" />
+    <SHAPE><POLYGON POINTS="3174,441,3174,657,3224,657,3224,441" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.899">
+    <LINE TYPE="タイトル本文" X="3888" Y="906" WIDTH="45" HEIGHT="1407" CONF="0.669" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷卅一讃岐國滿農連頑國司語第廿二千五百一十八" />
+  <SHAPE><POLYGON POINTS="3888,906,3888,2313,3933,2313,3933,906" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3779" Y="779" WIDTH="56" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ニ責テ多ク取ラムトシケル程ニ。後ニハ一ツヲダニ否不取デ止ニクリ。于今モ國ノ" />
+    <LINE TYPE="本文" X="3711" Y="771" WIDTH="57" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="司其ノ他不取ザナレバ。極テ盆无キ事也トゾ。國ノ者共モ彼ノ通宗ノ朝臣ヲ謗ケ" />
+    <LINE TYPE="本文" X="3655" Y="777" WIDTH="44" HEIGHT="577" CONF="0.876" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="ルトナム語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3581" Y="812" WIDTH="51" HEIGHT="637" CONF="0.899" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="讃岐國滿農池頽國司語第廿二。" />
+    <LINE TYPE="本文" X="3504" Y="773" WIDTH="58" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。讃岐ノ國□□ノ郡ニ滿農ノ池トテ大キナル池アリ。高野ノ大師ノ其ノ國ノ人" />
+    <LINE TYPE="本文" X="3433" Y="776" WIDTH="60" HEIGHT="1695" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヲ哀マムガ爲ニ人ヲ催テ築給ヘル池也。池ノ廻リ遙ニ遠クテ埋高カリケレバ。更ニ" />
+    <LINE TYPE="本文" X="3362" Y="767" WIDTH="62" HEIGHT="1712" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="池トハ不思エデ海ナドヽゾ見ヱタル。廣サハ彼方幽ナル程ナレバ思ヒ可遣シ。其" />
+    <LINE TYPE="本文" X="3292" Y="776" WIDTH="62" HEIGHT="1690" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ノ池築テ後不ノ頽レズシテ久ク有ケレバ。其ノ國ノ人田ヲ作ルニ。旱魃スル時ナレ" />
+    <LINE TYPE="本文" X="3223" Y="766" WIDTH="58" HEIGHT="1699" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ドモ多ノ田此ノ池ニ被助テ有クレバ。國ノ人皆喜ビ合ヘル事无限シ。上ヨリ數ノ" />
+    <LINE TYPE="本文" X="3153" Y="763" WIDTH="61" HEIGHT="1710" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="川共懸リタレバ。池ノ内ニ水湛テ絕ル事无カリケリ。然レバ池ノ内ニ大キナル小サ" />
+    <LINE TYPE="本文" X="3082" Y="770" WIDTH="64" HEIGHT="1707" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="キ多ノ魚有ケリ。此テ國ノ内ノ人自然ラ掃テ取ル事有レドモ。魚シ多ク有クレバ池" />
+    <LINE TYPE="本文" X="3010" Y="772" WIDTH="62" HEIGHT="1701" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニ魚滿テ期モ无カリケリ。而ル間□ノ□ト云フ人其ノ國ノ司トシテ國ニ有ク" />
+    <LINE TYPE="本文" X="2941" Y="769" WIDTH="62" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ルニ。其ノ國ノ者共モ舘ノ人モ集テ物語ナドシケル次デニ。哀レ滿農ノ池ニハ旡限" />
+    <LINE TYPE="本文" X="2871" Y="769" WIDTH="60" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ク多カル魚カナ。三尺ノ鰾ナドモ有ラムナド語ケルヲ。守傳ヘ聞テ欲ト思クレバ。稱" />
+    <LINE TYPE="本文" X="2799" Y="767" WIDTH="64" HEIGHT="1698" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ此ノ池ノ魚ヲ取ラバヤト思フニ。池遙ニ深ケレハ人下テ網ヲ置ク事モ不能ズ。" />
+    <LINE TYPE="本文" X="2731" Y="758" WIDTH="63" HEIGHT="1712" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="然レバ爲ケル樣。池ノ堤ニ大ナル穴ヲ通シテ。其ヨリ水ヲ出シテ水ノ落ロル所ニ魚" />
+    <SHAPE><POLYGON POINTS="2731,762,2731,2484,3836,2484,3836,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.885">
+    <LINE TYPE="タイトル本文" X="1726" Y="438" WIDTH="41" HEIGHT="210" CONF="0.557" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="心、一本作水" />
+  <SHAPE><POLYGON POINTS="1726,438,1726,648,1767,648,1767,438" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2198" Y="769" WIDTH="54" HEIGHT="1694" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ノ可入キ物ヲ構ヘ置テ水ヲ出シクレバ。水走リ出ルニ隨テ其ノ穴ヨリ多ノ魚共出" />
+    <LINE TYPE="本文" X="2130" Y="765" WIDTH="54" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ケレバ。期モ无ク取テケリ。然テ其ノ後其ノ穴ヲ塞クレドモ。水ノ出ル勢強クテ更" />
+    <LINE TYPE="本文" X="2060" Y="767" WIDTH="56" HEIGHT="1694" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ニ否塞キ不得ザリケリ。池ニハ械ト云フ者ヲ立テ。打樋ヲ搆テ水ヲバ出セバコソ。" />
+    <LINE TYPE="本文" X="1991" Y="757" WIDTH="53" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="池ハ持ツ事ニテ有ルニ。此レハ堤ヲ堀通シテケレバ暫ク其ノ穴頽レテ廣ク成ケル" />
+    <LINE TYPE="本文" X="1918" Y="755" WIDTH="56" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="程ニ。大キナル雨降テ池ノ上ヨリ流レ來ル河其ノ水増リテ。水池ニ多ク滿ケル程" />
+    <LINE TYPE="本文" X="1847" Y="766" WIDTH="54" HEIGHT="1695" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ニ。其ノ穴本トシテ堤被突頽ニタリ。然レバ池ノ水告出テ其ノ其ノ國ノ人ノ家共田畠" />
+    <LINE TYPE="本文" X="1777" Y="761" WIDTH="53" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ナド皆損シニクリ。多ノ魚共ハ流レ出テ此彼ニテ皆人ニ被取ニクリ。其ノ後ハ池" />
+    <LINE TYPE="本文" X="1705" Y="759" WIDTH="55" HEIGHT="1692" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="クノ心モ少クテ有クル程ニ。漸ク其ノ殘タル池モ皆失セテ。今ハ其ノ池跡形モ无テ" />
+  <LINE TYPE="本文" X="1639" Y="760" WIDTH="55" HEIGHT="1684" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ゾ有ナル。此レヲ思フニ此ノ守ノ欲心ニ依テ失セタル池也タリ。然レバ此ノ守此ニ" />
+    <LINE TYPE="本文" X="1568" Y="755" WIDTH="56" HEIGHT="1691" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="依テ何罪是无カラムカシ。然ル止事无キ權者ノ人ヲ哀パムトテ、築給ヘル池ヲ失ヒ" />
+    <LINE TYPE="本文" X="1497" Y="757" WIDTH="54" HEIGHT="1695" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="タラムニ量无キ罪也。其レニ此ノ池ノ類ルニ依テ多ノ人ノ家共ヲ損ジ。多ノ田畠ヲ" />
+    <LINE TYPE="本文" X="1427" Y="755" WIDTH="54" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="失ヒタル罪モ。只此ノ守コソハ負フラメ。何况ヤ他ノ内ニ有ル若干ノ魚共ノ被取" />
+    <LINE TYPE="本文" X="1359" Y="761" WIDTH="53" HEIGHT="1686" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="タル罪モ。誰人カハ負ハムト爲ル。極テ盆无キ態シタル守也カシ。然レバ人ノ強ク" />
+    <LINE TYPE="本文" X="1289" Y="753" WIDTH="55" HEIGHT="1697" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="欲心ハ可ハ止キ也カシ。亦國ノ人共モ于」今至マデ其ノ守ヲ徳ミ誇ルナル。其ノ池ノ" />
+    <LINE TYPE="本文" X="1222" Y="754" WIDTH="50" HEIGHT="1250" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="堤ナドノ形ハ未ダ不失セデ有ナリトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1153" Y="802" WIDTH="50" HEIGHT="685" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="多武峰成比叡山末寺語第廿三。" />
+    <SHAPE><POLYGON POINTS="1151,753,1151,2466,2252,2466,2252,753" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.897">
+    <LINE TYPE="本文" X="1056" Y="891" WIDTH="43" HEIGHT="1404" CONF="0.632" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語 卷卅一 多武峰成比叡山末寺語第廿三 千五百二十九" />
+    <SHAPE><POLYGON POINTS="1056,891,1056,2294,1099,2294,1099,891" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

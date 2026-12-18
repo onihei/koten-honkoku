@@ -1,0 +1,89 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s465.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.828">
+    <LINE TYPE="割注" X="3084" Y="345" WIDTH="34" HEIGHT="140" CONF="0.831" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="射母成鹿目" />
+    <LINE TYPE="割注" X="3054" Y="345" WIDTH="38" HEIGHT="141" CONF="0.400" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="次及一本射" />
+    <LINE TYPE="割注" X="3005" Y="347" WIDTH="52" HEIGHT="141" CONF="0.453" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="成鹿母ニ作" />
+    <SHAPE><POLYGON POINTS="3002,344,3002,491,3118,491,3118,344" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="割注" X="2204" Y="353" WIDTH="33" HEIGHT="140" CONF="0.827" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="大マケ一本" />
+    <LINE TYPE="割注" X="2173" Y="352" WIDTH="32" HEIGHT="134" CONF="0.701" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="大モチ又一" />
+    <LINE TYPE="割注" X="2120" Y="352" WIDTH="55" HEIGHT="133" CONF="0.515" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="体状マチニ" />
+  <SHAPE><POLYGON POINTS="2118,351,2118,494,2237,494,2237,351" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.385">
+    <LINE TYPE="本文" X="3175" Y="668" WIDTH="46" HEIGHT="683" CONF="0.288" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="(三國傳記卷十一丹波國俗人道心事參閱)" />
+    <SHAPE><POLYGON POINTS="3175,668,3175,1351,3220,1351,3220,668" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.914">
+    <LINE TYPE="タイトル本文" X="3057" Y="709" WIDTH="61" HEIGHT="1162" CONF="0.913" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="丹後守保昌朝臣朝臣郞等射 母成鹿出家語 第七" />
+  <SHAPE><POLYGON POINTS="3057,709,3057,1871,3118,1871,3118,709" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2946" Y="552" WIDTH="57" HEIGHT="1742" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔藤原ノ保昌ト云フ人有ケリ兵ノ家ニテ非ズト云 心猛 シ弓箭ノ道ニ達レリ此ノ人丹後ノ守トシ有ケル間其ノ" />
+    <LINE TYPE="本文" X="2868" Y="555" WIDTH="63" HEIGHT="1740" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="國ニシ朝暮ニ郞等眷屬ト共ニ鹿ヲ狩ルヲ以テ役トス而ルニ一人ノ郞等有リ名ヲ□ト云フ弓箭ヲ以テ身ノ莊トシ主ニ" />
+  <LINE TYPE="本文" X="2801" Y="556" WIDTH="56" HEIGHT="1743" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="隨テ年來ヲ經ルニ聊心モト无キ事无シ就中ニ此ノ鹿ヲ射ル事衆人ニ勝レタ而ル間山野ニ出テ狩セム爲ルニ此ノ男其" />
+    <LINE TYPE="本文" X="2730" Y="562" WIDTH="59" HEIGHT="1732" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ノ狩明後日ト云フニ夜ル寢タル夢ニ死タル我ガ母來テ告テ云ク我レ惡業ノ故ニ依テ鹿ノ身ヲ受テ此ノ山ニ住セリ而ル" />
+    <LINE TYPE="本文" X="2652" Y="559" WIDTH="63" HEIGHT="1739" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="明後日ノ狩ニ我レ既ニ命終 多ノ射手ノ中ヲ迯ゲ遁レム爲ルニ汝ヂ弓箭ノ道ニ極タル依テ汝ガ手ヲ難遁カリ然ル" />
+    <LINE TYPE="本文" X="2572" Y="559" WIDTH="62" HEIGHT="1738" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="汝ヂ大サラ女鹿ノ出來 ム見テ此レ我ガ母也ト知テ射ル事无カレ我レ進テ汝ノ所ニ懸 ト見テ夢覺メ其ノ" />
+    <LINE TYPE="本文" X="2500" Y="560" WIDTH="55" HEIGHT="1738" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="後心騷テ悲シク哀ナル事无限シ夜明テ後病ノ由ヲ申シテ明日ノ狩ニ不 可 供奉ザル由ヲ守ニ云フ守此レヲ不許ズ" />
+    <LINE TYPE="本文" X="2426" Y="561" WIDTH="56" HEIGHT="1744" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="度々辭スト云守不承引ズシ畢ニハ守嗔ヲ云ク此ノ狩只汝ガ鹿ヲ懸テ射ルヲ可 見キ故也而ルニ何ゾ汝デ强ニ此" />
+    <LINE TYPE="本文" X="2353" Y="566" WIDTH="56" HEIGHT="1739" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="レヲ辭スル若シ明日ノ狩ニ不參ズバ速ニ汝ガ頭ヲ可召也ト男此レヲ大キニ恐テ譬ヒ參レリ云フト夢ノ告ヲ不錯ズ其" />
+    <LINE TYPE="本文" X="2279" Y="565" WIDTH="55" HEIGHT="1740" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ノ鹿ヲ不 可射ズト思得テ出立ヲ既ニ其ノ日ニ成テ此ノ男心地惡 急ニ出立ヌ二月ノ中ノ十日ノ程ノ 事也守打" />
+    <LINE TYPE="本文" X="2201" Y="562" WIDTH="58" HEIGHT="1743" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="立シヲ見テ令狩ル此ノ男七八許具タル大マケニ値其ノ中ニ大ナル女鹿有リ弓手ニ合テ弓引テ鐙ヲ踏返テ押宛馬" />
+    <LINE TYPE="本文" X="2123" Y="565" WIDTH="62" HEIGHT="1735" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ヲ掻□ル程ニ此ノ男夢ノ告皆忘 ニ箭ヲ放ツニ鹿ノ右ノ腹ヨリ彼方ニ袴ヲ射通シツ鹿被 射シテ見返タル貌ヲ見ル" />
+    <LINE TYPE="本文" X="2052" Y="566" WIDTH="54" HEIGHT="1733" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="現ニ我ガ母ノ貌ニテ有テ痛ヤト云フ其ノ時ニ男夢ノ告ヲ思出シテ悔ヒ悲フト云甲斐无クシ忽ニ馬ヨリ踊リ落テ泣" />
+    <SHAPE><POLYGON POINTS="2052,554,2052,2306,3007,2306,3007,554" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="割注" X="1875" Y="362" WIDTH="33" HEIGHT="138" CONF="0.815" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="許シテレ本" />
+    <LINE TYPE="割注" X="1848" Y="362" WIDTH="33" HEIGHT="128" CONF="0.682" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="一許シテマ" />
+  <LINE TYPE="割注" X="1825" Y="363" WIDTH="29" HEIGHT="105" CONF="0.732" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="シニ作ル" />
+    <SHAPE><POLYGON POINTS="1825,361,1825,502,1909,502,1909,361" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.897">
+    <LINE TYPE="本文" X="1931" Y="567" WIDTH="39" HEIGHT="1734" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="泣ク弓箭ヲ投奔テ其ノ庭ニ髻ヲ切テ法師ト成ヌ守此レヲ見驚キ怪ビテ其ノ故ヲ問フニ男夢ノ事ヨリ始テ鹿ヲ射ツル間" />
+    <LINE TYPE="本文" X="1856" Y="571" WIDTH="49" HEIGHT="1736" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ノ事ヲ語ル守ノ云ク汝デ極テ愚也何ゾ其ノ由ヲ前ニ不レ云ザル我レ其ノ由ヲ聞シ汝ガ今日ノ狩ノ役ヲ速ニ許シテ然" />
+    <LINE TYPE="本文" X="1780" Y="568" WIDTH="54" HEIGHT="1739" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="リト云男甲斐无〃シ家ニ返ヌ明ル日ノ曉ニ其ノ國ニ貴キ山寺ノ有サル行ニヶ道心深ク發ニケ其ノ後退スル事无ヲ" />
+  <LINE TYPE="本文" X="1706" Y="568" WIDTH="50" HEIGHT="1537" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ極テ貴キ聖人ニ成テ貴ク行テソ有ケル逆罪ヲ犯スト云モ出家ノ緣ト成ル事如此シト語リ傳タトヤ" />
+    <SHAPE><POLYGON POINTS="1705,562,1705,2309,1969,2309,1969,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="タイトル本文" X="1635" Y="607" WIDTH="41" HEIGHT="413" CONF="0.807" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="◎太平廣記卷百一釋證篇" />
+  <SHAPE><POLYGON POINTS="1635,607,1635,1020,1676,1020,1676,607" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.910">
+    <LINE TYPE="本文" X="1555" Y="604" WIDTH="46" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="沙門惠原。本姓春氏。義陽人也。少以弓弩爲業。至武陵山射一孕鹿。將死能言曰。吾先身只殺汝。汝今遂併" />
+    <LINE TYPE="本文" X="1479" Y="604" WIDTH="48" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="害我母子。卽是緣對。應爲汝死。復向言曰。吾尋當成佛也。汝可行善。生々代々勿復結寃患。原卽悟前緣。遂" />
+    <LINE TYPE="本文" X="1403" Y="604" WIDTH="48" HEIGHT="1514" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="落髮於鹿死之處。而置迦藍名耆闍窟山寺。王融別傳言。惠死後十年。有人於武當山下見之。明" />
+  <SHAPE><POLYGON POINTS="1403,600,1403,2310,1601,2310,1601,600" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.939">
+    <LINE TYPE="タイトル本文" X="1293" Y="718" WIDTH="50" HEIGHT="770" CONF="0.936" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="西京鷹仕者見夢出家語第八" />
+  <SHAPE><POLYGON POINTS="1293,718,1293,1487,1343,1487,1343,718" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.934">
+    <LINE TYPE="本文" X="1183" Y="563" WIDTH="47" HEIGHT="1746" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="今昔西京ニ鷹ヲ仕フヲ以テ役 者有ケリ名ヲバ□ト云ケリ男子數有ケリ其等ニモ此ノ鷹仕フ事ヲ業ト傳ヘ敎" />
+    <LINE TYPE="本文" X="1107" Y="566" WIDTH="51" HEIGHT="1737" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ハケ心ニ懸テ夜ル晝ル好ケル事ナシ寐テモ寤テモ此ノ鷹ノ事ヨリ外ノ事ヲ不思ザリ常ニ夜ハ鷹ヲ手ニ居ヘテ居明シ晝ハ" />
+    <LINE TYPE="本文" X="1029" Y="565" WIDTH="47" HEIGHT="1740" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="野ニ出テ雉ヲ狩テ日暮ラス家ニハ鷹七八ヲ木居ヘ並タリ狗十廿ヲ繫テ飼ケリ鷹ノ夏飼ノ程ハ多ノ生者ヲ熟ス事其ノ" />
+    <LINE TYPE="本文" X="951" Y="563" WIDTH="47" HEIGHT="1745" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="員ヲ不知ズ冬ニ成 シ日ヲ經テ野ニ出テ雉ヲ捕ル春ハ鳴鳥ヲ合スト云テ曉ニ野ニ出テ雉ノ鳴ク音ヲ聞テ此レヲ捕ル如" />
+    <LINE TYPE="本文" X="873" Y="566" WIDTH="50" HEIGHT="1744" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="此ク爲ル間此ノ人年漸ク老ニ臨メ而ル間風發テ心地惡クテ夜ル不被寢ケ曉方ニ成ル程ニ寢入タリ夢ニ嵯峨" />
+    <LINE TYPE="本文" X="800" Y="565" WIDTH="46" HEIGHT="1738" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="野ニ大ナル墓屋有リ其ノ墓屋ニ我レ年來住テ妻子共引列テ有リト思フニ冬極テ寒クシ過ル程ニ春ノ節ニ成テ日ウラ" />
+  <SHAPE><POLYGON POINTS="792,561,792,2309,1230,2309,1230,561" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="739" Y="648" WIDTH="30" HEIGHT="259" CONF="0.872" />
+  <BLOCK TYPE="柱" X="3176" Y="643" WIDTH="108" HEIGHT="708" CONF="0.466" />
+  <BLOCK TYPE="ノンブル" X="3261" Y="1912" WIDTH="30" HEIGHT="84" CONF="0.849" />
+  <BLOCK TYPE="ノンブル" X="737" Y="1925" WIDTH="31" HEIGHT="85" CONF="0.847" />
+  <BLOCK TYPE="ルビ" X="2176" Y="1595" WIDTH="20" HEIGHT="77" CONF="0.599" />
+  <BLOCK TYPE="ルビ" X="2924" Y="2121" WIDTH="20" HEIGHT="54" CONF="0.589" />
+  <BLOCK TYPE="ルビ" X="1225" Y="1588" WIDTH="17" HEIGHT="55" CONF="0.581" />
+  <BLOCK TYPE="ルビ" X="1396" Y="2060" WIDTH="23" HEIGHT="57" CONF="0.563" />
+  <BLOCK TYPE="ルビ" X="1428" Y="2058" WIDTH="25" HEIGHT="60" CONF="0.562" />
+  <BLOCK TYPE="ルビ" X="2631" Y="1823" WIDTH="18" HEIGHT="77" CONF="0.556" />
+  <BLOCK TYPE="ルビ" X="1828" Y="1923" WIDTH="19" HEIGHT="46" CONF="0.380" />
+  <BLOCK TYPE="ルビ" X="914" Y="1697" WIDTH="14" HEIGHT="47" CONF="0.254" />
+</PAGE>
+
+</OCRDATASET>

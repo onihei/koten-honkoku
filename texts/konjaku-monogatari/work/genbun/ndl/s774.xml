@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s774.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="本文" X="3193" Y="436" WIDTH="48" HEIGHT="252" CONF="0.435" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="儀、當作議□シ" />
+    <LINE TYPE="本文" X="3167" Y="442" WIDTH="36" HEIGHT="244" CONF="0.347" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="テ、一本无欠格、" />
+    <LINE TYPE="本文" X="3137" Y="444" WIDTH="40" HEIGHT="215" CONF="0.431" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="イ本シテ作ヒ" />
+    <SHAPE><POLYGON POINTS="3136,439,3136,688,3242,688,3242,439" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.624">
+    <LINE TYPE="本文" X="3852" Y="909" WIDTH="42" HEIGHT="1398" CONF="0.490" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷卅一尼奉遷八幡新宮語第一千四百八十八" />
+    <SHAPE><POLYGON POINTS="3852,907,3852,2299,3894,2299,3894,907" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3740" Y="782" WIDTH="58" HEIGHT="1685" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ハ每年ノ事トシテ八月ノ十五日ノ法會ヲ行テ放生會ト云フ。此レ大菩薩ノ御誓ニ" />
+    <LINE TYPE="本文" X="3672" Y="769" WIDTH="58" HEIGHT="1711" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="依ル事也。然バ我レ此ノ宮ニモ同日ニ此ノ放生會ヲ行ハムト思浴テ。本宮ノ如ク年" />
+    <LINE TYPE="本文" X="3600" Y="777" WIDTH="58" HEIGHT="1703" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ內ニ所ミニシテ放生會ノ行ヲ修シテ。八月ノ十五日ヲ以テ放生會ヲ行テクリ。其" />
+    <LINE TYPE="本文" X="3528" Y="770" WIDTH="61" HEIGHT="1710" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="儀式本宮ノ放生會ニ異ナル事无シ。但シ諸ノ止事无キ多ノ僧ヲ請ジ。微妙キ音樂" />
+    <LINE TYPE="本文" X="3458" Y="777" WIDTH="57" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ奏シ歌舞ヲ調ヘテ此ク法會ヲ行ケルニ。尼本ヨリ財ニ豐ニテ乏キ事无カリケレ" />
+    <LINE TYPE="本文" X="3389" Y="776" WIDTH="59" HEIGHT="1693" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="バ。請僧ノ布施モ幾人ノ祿ナドモ器量カリケリ。然レバ本宮ノ放生會ニ不 劣ザリケ" />
+    <LINE TYPE="本文" X="3321" Y="772" WIDTH="58" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="リ。如此クシテ毎年ニ行テ既ニ數ノ年ヲ經ル間。本宮ノ放生會新宮ニ漸ク劣テ祿" />
+    <LINE TYPE="本文" X="3245" Y="776" WIDTH="62" HEIGHT="1699" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ナド珍シカリケレバ。舞人樂人ナドモ此ノ粟田口ノ放生會ニ皆競テ參クレバ。本宮" />
+    <LINE TYPE="本文" X="3178" Y="776" WIDTH="59" HEIGHT="1697" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ノ會少シ廢ス。此ノ事ヲ本宮ノ僧俗ノ神官等皆欺テ。相儀□シテ使ヲ以テ彼ノ聽" />
+    <LINE TYPE="本文" X="3105" Y="766" WIDTH="60" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="田口ノ尼ノ許ニ遺シテ云ク。八月ノ十五日ハ此レ大菩薩ノ御誓ニ依テ。昔コリ于」" />
+    <LINE TYPE="本文" X="3038" Y="760" WIDTH="58" HEIGHT="1711" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今至マデ行フ所ノ放生大會也。人搆へ出タル事ニハ非ズ。而ルニ其ノ日亦別ニ其ノ" />
+    <LINE TYPE="本文" X="2967" Y="762" WIDTH="59" HEIGHT="1707" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="所ニシテ放生會ヲ行フ。故ニ本宮ノ恒例ノ放生會既ニ廢ルニ似タリ。然レバ其ノ" />
+    <LINE TYPE="本文" X="2897" Y="761" WIDTH="58" HEIGHT="1713" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="被行ル所ノ今マノ放生會ヲ八月ノ十五日ニハ不行シテ。延テ他ノ日ヲ以テ可行" />
+    <LINE TYPE="本文" X="2826" Y="752" WIDTH="60" HEIGHT="1719" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="キ也ト。尼答テ云。放生會大菩薩ノ御書ニ依テ八月ノ十五日ニ行フ事也。然レバ尼" />
+    <LINE TYPE="本文" X="2756" Y="766" WIDTH="60" HEIGHT="1699" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ガ行フ放生會モ同ク大菩薩ヲ崇メ奉ル故ナレバ。尚八月十五日ヲ以テ可行キ也。" />
+  <LINE TYPE="本文" X="2686" Y="759" WIDTH="61" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="更ニ他ノ目ヲ以テ行フ事不可有ト。使返テ尼ノ(言ヲ語ルニ。本宮ノ僧俗ノ神官等" />
+    <SHAPE><POLYGON POINTS="2685,757,2685,2480,3802,2480,3802,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.859">
+    <LINE TYPE="本文" X="2062" Y="458" WIDTH="42" HEIGHT="212" CONF="0.590" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="猥、一本作狼" />
+    <SHAPE><POLYGON POINTS="2062,458,2062,670,2104,670,2104,458" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2178" Y="778" WIDTH="58" HEIGHT="1711" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="皆此ヲ聞テ大キニ噂。相ヒ議シテ我等速ニ彼ノ新宮ニ行テ寳殿ヲ壞テ。御聖躰ヲ取" />
+    <LINE TYPE="本文" X="2106" Y="784" WIDTH="59" HEIGHT="1703" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="テ本宮ニ安置シ可奉キ也ト云テ。若干ノ神人等雲ノ如クニ集リ發テ。彼ノ粟田口" />
+    <LINE TYPE="本文" X="2036" Y="788" WIDTH="58" HEIGHT="1691" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ宮ニ行キ向テ。猥ニ尼ノ夜ル盡ル崇メ奉ル新宮ノ寶殿ヲ皆壞チ弃テ。御正躰ヲバ" />
+    <LINE TYPE="本文" X="1965" Y="777" WIDTH="59" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="取テ本宮ニ將奉テ 護國寺ニ安置シ奉リツ。然レバ其ノ御聖躰于今證國寺ニ御マシ" />
+    <LINE TYPE="本文" X="1894" Y="781" WIDTH="60" HEIGHT="1707" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ鐵驗新タ也。栗田口ノ放生會ハ其ノ後絕ニクリ。其ノ尼本ヨリ公ニ申シテ行フ事" />
+    <LINE TYPE="本文" X="1827" Y="790" WIDTH="56" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニテモ无カリクレバ。訴ヘ申ス事モ旡カリクリ。只世ニゾ尼ヲ誘クル。本宮ヨリ延" />
+    <LINE TYPE="本文" X="1758" Y="784" WIDTH="56" HEIGHT="1694" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ他ノ日行ヘト云ケルニ隨テ。他ノ日行マシカバ于今ニモ並ベテ行ナマシ。強ニ" />
+    <LINE TYPE="本文" X="1686" Y="778" WIDTH="58" HEIGHT="1703" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="密ク云テ不延ザリケルガ惡キ也。其レモ可然キ□事ニヤ。大菩薩ヲ崇メ奉ル" />
+    <LINE TYPE="本文" X="1620" Y="785" WIDTH="56" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ト云乍ラ。往古止事无キ會ヲ競フ樣ニ爲ルヲ。大菩薩ノ惡シト思シ食クルニヤ。其" />
+    <LINE TYPE="本文" X="1549" Y="787" WIDTH="54" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ後チ本宮ノ放生會彌ヨ嚴重ニシテ。于今至マデ不。此ナム語リ傳ヘタル" />
+    <LINE TYPE="本文" X="1498" Y="784" WIDTH="34" HEIGHT="106" CONF="0.674" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="トヤ。" />
+  <LINE TYPE="本文" X="1413" Y="824" WIDTH="50" HEIGHT="732" CONF="0.902" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="38" STRING="鳥羽郷聖人等造大橋供養語第二。" />
+    <LINE TYPE="本文" X="1339" Y="776" WIDTH="55" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔。鳥羽ノ村ニ大キナル橋有ケリ。此レハ昔ヨリ桂川ニ渡セル也。其ノ橋壞シテ" />
+    <LINE TYPE="本文" X="1268" Y="778" WIDTH="57" HEIGHT="1703" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="人渡ル事无カリケリ。□ノ比一人ノ聖人有テ。此ノ橋壞レテ人皆可コリ渡ル事ヲ" />
+    <LINE TYPE="本文" X="1201" Y="775" WIDTH="54" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="歎テ。往還ノ人ヲ助ケムガ爲ニ普ク諸ノ人ヲ催テ。知識ト云事ヲ以テ其ノ橋ヲ渡シ" />
+    <LINE TYPE="本文" X="1128" Y="784" WIDTH="54" HEIGHT="1699" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="テケリ。其後其ノ知識ノ物多ク殘タリケレバ。聖人其ヲ以テ本トシテ亦人ヲ催シ。" />
+    <SHAPE><POLYGON POINTS="1117,771,1117,2488,2235,2488,2235,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.841">
+    <LINE TYPE="タイトル本文" X="1034" Y="913" WIDTH="45" HEIGHT="1407" CONF="0.533" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷卅一鳶羽郷聖人大橋供養語第二千四百八十九" />
+  <SHAPE><POLYGON POINTS="1034,913,1034,2320,1078,2320,1078,913" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3161" Y="1925" WIDTH="22" HEIGHT="199" CONF="0.524" />
+  <BLOCK TYPE="ルビ" X="1316" Y="2135" WIDTH="21" HEIGHT="71" CONF="0.444" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s607.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.598">
+    <LINE TYPE="本文" X="3743" Y="385" WIDTH="26" HEIGHT="115" CONF="0.480" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="10,00" />
+    <SHAPE><POLYGON POINTS="3743,385,3743,500,3769,500,3769,385" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.892">
+    <LINE TYPE="タイトル本文" X="3710" Y="889" WIDTH="44" HEIGHT="1364" CONF="0.786" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿五源頼義朝臣罸安隆貞任等語第十三千百四十四" />
+  <SHAPE><POLYGON POINTS="3710,889,3710,2253,3754,2253,3754,889" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.350">
+    <LINE TYPE="本文" X="2470" Y="389" WIDTH="21" HEIGHT="175" CONF="0.361" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="- - - - - - - - - - -" />
+  <SHAPE><POLYGON POINTS="2471,389,2471,564,2491,564,2491,389" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3606" Y="757" WIDTH="53" HEIGHT="1702" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ニ死テ戰フニ。敵漸ク引テ退ヌ。其ノ時ニ守ノ郎等散位佐伯ノ經範ハ相摸國ノ人" />
+    <LINE TYPE="本文" X="3536" Y="747" WIDTH="53" HEIGHT="1712" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="也。守專ニ此ヲ憑メリ。軍破レケル時ニ。經範圍ミ漏サレテ纔ニ出テ。守ノ行クル方" />
+    <LINE TYPE="本文" X="3466" Y="757" WIDTH="56" HEIGHT="1690" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ不知散タル者ニ問ニ。答テ云ク。守ハ敵ノ爲ニ圍マレテ從兵不幾。此レヲ思フ" />
+    <LINE TYPE="本文" X="3395" Y="759" WIDTH="56" HEIGHT="1688" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ニ定メテ脫レム事難シト。經範ガ云ク。我レ守ニ仕ヘテ卅年。既老ニ至ル。守亦若キ" />
+    <LINE TYPE="本文" X="3326" Y="748" WIDTH="55" HEIGHT="1698" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="程ニ不在ラ。今限ノ剋ニ及テ何ゾ同ク不死ラムト。其隨兵兩三騎亦云ク。君既ニ" />
+    <LINE TYPE="本文" X="3255" Y="750" WIDTH="55" HEIGHT="1703" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="守ト共ニ死ナムトテ敵ノ陣ニ入ヌ。我等豈ニ獨リ生カムト云テ。共ニ敵ノ陣ニ入テ" />
+    <LINE TYPE="本文" X="3184" Y="752" WIDTH="56" HEIGHT="1707" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="戰フニ。十餘人ヲ射致シテ其等モ敵ノ前ニシテ被』致ス。亦藤原景季ハ景道ガ子也。" />
+    <LINE TYPE="本文" X="3113" Y="753" WIDTH="57" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="年廿餘ニシテ敵ノ陣ニ馳入テ。敵等ヲ射致シテ返ル事七八度也。遂ニ敵ノ陣ニシテ" />
+    <LINE TYPE="本文" X="3045" Y="754" WIDTH="56" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="馬倒レヌ。敵等景李ガ武勇ヲ見テ惜ムト云ヘドモ。守ノ親兵タルニ依テ致シツ。此" />
+    <LINE TYPE="本文" X="2974" Y="754" WIDTH="57" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="樣ニ爲ル間。守ノ親キ郎等共背力ヲ發シテ戰フト云ヘドモ。敵ノ爲ニ被殺者其ノ" />
+    <LINE TYPE="本文" X="2901" Y="754" WIDTH="58" HEIGHT="1711" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="員有リ。亦藤原茂頼ハ守ノ親キ者也。軍破レテ後數日守ノ行所ヲ不知。既ニ敵ノ爲" />
+    <LINE TYPE="本文" X="2833" Y="763" WIDTH="57" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニ彼討ニケリト思テ。泣〻我レ彼ノ骸骨ヲ求メテ葬セム。但シ軍ノ中ニハ僧ニ非" />
+    <LINE TYPE="本文" X="2759" Y="761" WIDTH="58" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ズバ難人ト云テ。忽ニ髪ヲ剃テ僧ト成テ戰ノ庭ヲ指テ行ク。道ニ守ニ値ヌレバ。且" />
+  <LINE TYPE="本文" X="2692" Y="770" WIDTH="58" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ハ喜ビ且ハ悲ムデ守ト共ニ返ス。而ル間貞任等彌ヨ威ヲ振テ。緖ノ郡ニ行民ヲ仕" />
+    <LINE TYPE="本文" X="2621" Y="766" WIDTH="56" HEIGHT="1701" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="フ。經清ハ多ノ兵ヲ具シテ衣河ノ關ニ出テ。使ヲ郡ニ放テ官物ヲ徴リ納メテ云ク。" />
+    <LINE TYPE="本文" X="2552" Y="758" WIDTH="55" HEIGHT="1716" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="自符ヲ可用。赤符フバ不可用ト。白符ト云ハ經淸ガ私ノ微符也。卽テ不押バ白" />
+    <SHAPE><POLYGON POINTS="2551,750,2551,2472,3662,2472,3662,750" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.803">
+    <LINE TYPE="本文" X="1011" Y="447" WIDTH="43" HEIGHT="219" CONF="0.550" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="キ、一本作テ" />
+    <SHAPE><POLYGON POINTS="1011,447,1011,666,1054,666,1054,447" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2061" Y="768" WIDTH="55" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="符ト云フ。赤符ト云ハ國司ノ符也。國印有ルガ故ニ赤符ト云也。守此レヲ制止スル" />
+    <LINE TYPE="本文" X="1990" Y="778" WIDTH="56" HEIGHT="1694" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ニ不能。然テ守常ニ出羽國ノ山北ノ夷ノ主淸原ノ光賴。并ニ弟武則等ニ可」與力キ" />
+    <LINE TYPE="本文" X="1921" Y="770" WIDTH="56" HEIGHT="1710" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="由ヲ勸ム。光頼等此レテ思繚ヲ間。守常ニ珍ク微妙キ物共ヲ送テ懃ニ語フ。時ニ光" />
+    <LINE TYPE="本文" X="1848" Y="770" WIDTH="56" HEIGHT="1707" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="順武則等其ノ心漸ク蕩テ力ヲ可加キ由テ請。其後守頻ニ光頼武則等ニ兵ヲ乞フ。" />
+    <LINE TYPE="本文" X="1777" Y="771" WIDTH="58" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="然レバ武則子弟并ニ万餘人ノ兵ヲ發シテ。陸奧國ニ越來テ守ニ來ル由ヲ告ク。守大" />
+    <LINE TYPE="本文" X="1706" Y="775" WIDTH="58" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="キニ喜デ三千餘人兵ヲ具メ行キ向フ。栗原ノ郡ノ營岡ニシテ守武則ニ會フ。互ニ思" />
+    <LINE TYPE="本文" X="1634" Y="777" WIDTH="57" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="フ所ヲ陳ブ。次ニ諸陣ノ押領使ヲ定ム。各武則ガ子幷ニ類也。武則遙ニ王城ヲ拜シ" />
+    <LINE TYPE="本文" X="1565" Y="773" WIDTH="56" HEIGHT="1702" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ誓ヲ立テ云ク。我レ既ニ子弟類伴ヲ發シテ將軍ノ命ニ隨フ。死ナム事ヲ不願リ。" />
+    <LINE TYPE="本文" X="1492" Y="768" WIDTH="59" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="願クハ八幡三所我ガ丹減ヲ照シ給ヘ。我レ更ニ命ヲ不』惜ト。若干ノ軍此ノ言ヲ聞" />
+    <LINE TYPE="本文" X="1423" Y="756" WIDTH="58" HEIGHT="1723" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ。皆一時ニ勵心ヲ發ス。其ノ時ニ鳩軍ノ上ニ翔ル。守以下悉ク此ヲ禮ス。即ヂ松山" />
+    <LINE TYPE="本文" X="1354" Y="778" WIDTH="57" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ノ道ニ趣テ。盤井ノ郡中山ノ大風澤ニ宿ル。次ノ日其ノ郡ノ萩ノ馬塲ニ至ル。宗任" />
+    <LINE TYPE="本文" X="1284" Y="772" WIDTH="57" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ガ叔父僧衰照。小松ノ楯ヲ去ル事五町餘也。日次不宜并日晩タルニ依テ責ル事元" />
+    <LINE TYPE="本文" X="1213" Y="773" WIDTH="58" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="シ。武則ガ子共。彼ノ方ノ軍ノ勢ヲ見ムガ爲ニ近ク至ル間。歩兵等楯ノ外ノ宿屋ヲ燒" />
+    <LINE TYPE="本文" X="1143" Y="774" WIDTH="58" HEIGHT="1701" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ク。其時ニ城ノ内騷キ呼デ石ヲ以テ此レヲ打ツ。爰ニ守武則ニ云ク。合戰明日ト思" />
+    <LINE TYPE="本文" X="1074" Y="775" WIDTH="55" HEIGHT="1694" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="フト云ヘドモ。自然ヲ事亂ニタリ。日ヲ不可撰ト。武則亦然也ト云フ。而ニ深江ノ" />
+    <LINE TYPE="本文" X="1000" Y="766" WIDTH="59" HEIGHT="1695" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="是則。大伴ノ員秀ト云者。猛キ者廿餘人ヲ具シテ。劔ヲ以テ岸ヲ堀リ。鉾ヲ突テ巖ニ" />
+  <SHAPE><POLYGON POINTS="997,765,997,2481,2116,2481,2116,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="タイトル本文" X="904" Y="907" WIDTH="47" HEIGHT="1363" CONF="0.648" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷廿五源頼義爵安陪責任等語第十三千百四十五" />
+  <SHAPE><POLYGON POINTS="905,906,905,2271,951,2271,951,906" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3743" Y="385" WIDTH="26" HEIGHT="115" CONF="0.260" />
+</PAGE>
+
+</OCRDATASET>

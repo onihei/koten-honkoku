@@ -1,0 +1,106 @@
+[
+ {
+  "page": "s059R",
+  "j1": 302,
+  "j2": 303,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s059L",
+  "j1": 317,
+  "j2": 330,
+  "ndl": "",
+  "opus": "恁まで天祐神助を得たる、俊",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s059L",
+  "j1": 532,
+  "j2": 540,
+  "ndl": "",
+  "opus": "遮莫且這方より、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s070R",
+  "j1": 149,
+  "j2": 153,
+  "ndl": "",
+  "opus": "第百九回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s070L",
+  "j1": 327,
+  "j2": 334,
+  "ndl": "",
+  "opus": "且遠く唐山の、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s071L",
+  "j1": 572,
+  "j2": 583,
+  "ndl": "",
+  "opus": "をなん舒給ふ。是より席",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s072L",
+  "j1": 562,
+  "j2": 569,
+  "ndl": "",
+  "opus": "と聞えしかば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s074R",
+  "j1": 492,
+  "j2": 502,
+  "ndl": "",
+  "opus": "我から速に定難たる、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s074L",
+  "j1": 114,
+  "j2": 121,
+  "ndl": "",
+  "opus": "。天の賜慚愧し",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s077L",
+  "j1": 201,
+  "j2": 212,
+  "ndl": "",
+  "opus": "睾丸の、なしとて不足に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s077L",
+  "j1": 553,
+  "j2": 554,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s079L",
+  "j1": 313,
+  "j2": 322,
+  "ndl": "",
+  "opus": "使者として、冥助を",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s080L",
+  "j1": 286,
+  "j2": 287,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

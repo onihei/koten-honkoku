@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s093.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.760">
+    <LINE TYPE="タイトル本文" X="2939" Y="466" WIDTH="66" HEIGHT="241" CONF="0.340" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="題、原本傍書作" />
+  <SHAPE><POLYGON POINTS="2924,460,2924,706,3010,706,3010,460" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.706">
+    <LINE TYPE="本文" X="3762" Y="918" WIDTH="42" HEIGHT="671" CONF="0.597" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷二茶晩佛御身語" />
+    <SHAPE><POLYGON POINTS="3762,918,3762,1589,3804,1589,3804,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.573">
+    <LINE TYPE="本文" X="3771" Y="2110" WIDTH="36" HEIGHT="105" CONF="0.451" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="百二十" />
+    <SHAPE><POLYGON POINTS="3771,2110,3771,2215,3807,2215,3807,2110" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3658" Y="780" WIDTH="53" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="通廻。音ヲ擧テ大キニ叫ブ。其音世界ヲ響カス。其時ニ大悲ノ力ヲ以テ心胸ノ中ニ" />
+    <LINE TYPE="本文" X="3587" Y="778" WIDTH="53" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="火ヲ出シ給テ。棺ノ外ニ涌キ出タリ。諸ノ人此ヲ見テ希有ノ思ヲ成ス。漸ク燒ケ給" />
+    <LINE TYPE="本文" X="3520" Y="789" WIDTH="52" HEIGHT="1692" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="フ。七日ノ間ニ香樓燒キ盡キヌ。其時ニ城ノ内ノ男女大衆七日ノ間泣キ悲ム事絶ズ" />
+    <LINE TYPE="本文" X="3449" Y="788" WIDTH="53" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="シテ各供養シ奉ル。其ノ時ニ四天王各思給ハク。我等香水ヲ以テ此火ニ溯テ令滅" />
+    <LINE TYPE="本文" X="3379" Y="785" WIDTH="52" HEIGHT="1700" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="テ。舍利ヲ取テ供養セムト思給テ。即七寳ノ瓶ニ香水ヲ盛リ滿テ。亦須彌山ヨリ四" />
+    <LINE TYPE="本文" X="3309" Y="788" WIDTH="54" HEIGHT="1693" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ノ樹ヲ下セリ。其樹各千圍也。高キ事百由旬。四天王ニ隨テ同時ニ下テ荼毘ノ所ニ" />
+    <LINE TYPE="本文" X="3240" Y="781" WIDTH="55" HEIGHT="1706" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="至レリ。樹ヨリ甘乳ヲ出ス。四天王香瓶ニ此ノ甘乳ヲ移シテ。一時ニ火ニ灑ギ給フ。" />
+    <LINE TYPE="本文" X="3171" Y="779" WIDTH="54" HEIGHT="1712" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="火ノ勢ヒ彌コ高ク成テ更ニ滅スル事無シ。其時ニ亦大海ノ沙嶋羅龍王及ビ江ノ神" />
+    <LINE TYPE="本文" X="3100" Y="780" WIDTH="55" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="河ノ神有テ。此不滅セ事ヲ見テ各思ハク。我等香水ヲ持行テ灑テ火ヲ滅シテ。舍利" />
+    <LINE TYPE="本文" X="3032" Y="788" WIDTH="54" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヲ取テ供養セムト思テ。各七寳ノ瓶ニ無量ノ香水ヲ入レ滿テ。荼毘ノ所ニ至テ一時" />
+    <LINE TYPE="本文" X="2963" Y="790" WIDTH="52" HEIGHT="1690" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ火ニ瀧グニ。火ノ勢本ノ如クニメ滅スル事無シ。其時ニ樓逐四天王及ビ龍神等ニ" />
+    <LINE TYPE="本文" X="2894" Y="782" WIDTH="52" HEIGHT="1703" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="語テ云ク。汝等香水ヲ灑テ火滅セント思ヘリ。此レ舍利ヲ取テ本所ニ持行テ供養セ" />
+    <LINE TYPE="本文" X="2822" Y="789" WIDTH="53" HEIGHT="1701" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ムト思ガ故何ニト。四天王龍神各答テ云ク。我等然カ思也。樓逗四天王及ビ龍ニ語" />
+  <LINE TYPE="本文" X="2752" Y="785" WIDTH="52" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="テ云ク。汝等大ニ貪ル心有リ。汝等ハ天上ニ有リ。舍利汝等ニ隨テ天上ニ在サバ。下" />
+    <LINE TYPE="本文" X="2681" Y="783" WIDTH="53" HEIGHT="1710" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="地ノ人何ヲカ行テ供養スル事ヲ得ムヤト。其時ニ皆各此事ヲ聞テ。四天王ハ各懺悔" />
+    <LINE TYPE="本文" X="2611" Y="791" WIDTH="52" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ヲ至シテ天上ニ還リ給ヒヌ。大海江河神等モ皆各懺悔ヲ至シテ所居ニ還ス。其後" />
+    <SHAPE><POLYGON POINTS="2609,778,2609,2494,3714,2494,3714,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2105" Y="784" WIDTH="76" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="天帝釋七寶ノ瓶ヲ持チ。及ビ供養ノ具ヲ持テ荼喰所ニ至リ給フニ。其ノ火一時ニ自" />
+    <LINE TYPE="本文" X="2036" Y="777" WIDTH="78" HEIGHT="1713" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="然ニ滅シス。其時ニ天帝釋寳棺ヲ開テ。一ノ牙舍利ヲ暗テ。天上ニ還テ塔ヲ起テ供" />
+    <LINE TYPE="本文" X="1986" Y="775" WIDTH="55" HEIGHT="809" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="養シ給ケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1917" Y="827" WIDTH="52" HEIGHT="489" CONF="0.863" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="八國王分佛舍利語第。" />
+  <LINE TYPE="本文" X="1827" Y="771" WIDTH="80" HEIGHT="1715" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="今昔。佛ノ滅度シ給ヒスト聞フ。波々ノ國ノ未羅民衆ト云フ輩有。皆相ヒ議シテ云" />
+    <LINE TYPE="本文" X="1759" Y="782" WIDTH="76" HEIGHT="1698" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ク。我等猶尸那城ニ行テ佛舍利ヲ乞テ。塔ヲ起テ供養セムト云テ。四種ノ兵ヲ率シ" />
+    <LINE TYPE="本文" X="1689" Y="779" WIDTH="79" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ狗尸那城ニ至テ。使ヲ遣シテ云ク。佛此土ニシテ滅度シ給ヘリ。佛我等ガ師ニ在" />
+    <LINE TYPE="本文" X="1621" Y="783" WIDTH="75" HEIGHT="1689" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="マツキ。然レバ專ニ敬フ心深シ。舍利ヲ得テ本國ニ歸テ。塔ヲ起テ供養セムト思フ" />
+    <LINE TYPE="本文" X="1548" Y="779" WIDTH="79" HEIGHT="1703" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ト。猶戸那國ノ王答テ云ク。如此云フ事可然シ。但佛此土ニノ滅度シ給ヘリ。然" />
+    <LINE TYPE="本文" X="1472" Y="780" WIDTH="83" HEIGHT="1702" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="レバ國ノ内ノ人昔自ラ供養セムト思ヘリ。隣國ヨリ來ラム人舍利ヲ不可得ト。其" />
+    <LINE TYPE="本文" X="1404" Y="771" WIDTH="82" HEIGHT="1708" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="時ニ亦艦羅波國ノ深利民来。羅摩國ノ測利民衆。毗留提國ノ婆羅門衆。迦航羅衞國" />
+    <LINE TYPE="本文" X="1337" Y="779" WIDTH="80" HEIGHT="1693" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ報衆。耽合利国ノ際多民衆、及ビ摩嶋提國ノ阿闍世王等。佛ノ狗戸那城沙羅雙樹ノ" />
+    <LINE TYPE="本文" X="1265" Y="769" WIDTH="80" HEIGHT="1709" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="圓ニ在マシテ滅度シ給ヒスト聞テ。皆各云ハク。我等行テ佛舍利ヲ得ムト云テ。各四" />
+    <LINE TYPE="本文" X="1197" Y="769" WIDTH="81" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="種ノ兵ヲ率シテ恒伽河ヲ渡リテ來ル。即狗尸那城ノ邊ニ至テ。香姓婆羅門ト云人ニ" />
+    <LINE TYPE="本文" X="1127" Y="768" WIDTH="78" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="會テ勅シテ云ク。汝ヂ我等ガ名ヲ聞キ持テ狗尸那城ニ入チ諸ノ未羅民衆ニ問テ可" />
+    <LINE TYPE="本文" X="1060" Y="771" WIDTH="76" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="云フ。我等隣國ト和順シテ諍フ心不有キ。佛此ノ國ニシテ滅度シ給フト開ク。佛ハ" />
+    <SHAPE><POLYGON POINTS="1054,766,1054,2492,2182,2492,2182,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.760">
+    <LINE TYPE="タイトル本文" X="977" Y="898" WIDTH="52" HEIGHT="789" CONF="0.427" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷二八國王分佛舍利語" />
+  <SHAPE><POLYGON POINTS="977,898,977,1688,1029,1688,1029,898" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.608">
+    <LINE TYPE="タイトル本文" X="967" Y="2095" WIDTH="36" HEIGHT="133" CONF="0.299" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="45" STRING="百二十一" />
+  <SHAPE><POLYGON POINTS="967,2095,967,2229,1003,2229,1003,2095" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="977" Y="898" WIDTH="52" HEIGHT="789" CONF="0.264" />
+  <BLOCK TYPE="ルビ" X="2948" Y="2021" WIDTH="19" HEIGHT="60" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

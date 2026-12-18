@@ -1,0 +1,114 @@
+[
+ {
+  "page": "s193R",
+  "j1": 8,
+  "j2": 15,
+  "ndl": "",
+  "opus": "上第百七十八囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s194R",
+  "j1": 151,
+  "j2": 161,
+  "ndl": "",
+  "opus": "勿論那義は、生拘の、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s194R",
+  "j1": 466,
+  "j2": 467,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s194L",
+  "j1": 513,
+  "j2": 519,
+  "ndl": "",
+  "opus": "這隊に在り。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s195R",
+  "j1": 30,
+  "j2": 37,
+  "ndl": "",
+  "opus": "せず左右をも擊",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s195L",
+  "j1": 325,
+  "j2": 334,
+  "ndl": "",
+  "opus": "とか喚做す兵每は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s195L",
+  "j1": 397,
+  "j2": 402,
+  "ndl": "",
+  "opus": "反橋雜記、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s196R",
+  "j1": 150,
+  "j2": 156,
+  "ndl": "",
+  "opus": "根角谷中二が",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s198L",
+  "j1": 102,
+  "j2": 103,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s200L",
+  "j1": 153,
+  "j2": 161,
+  "ndl": "",
+  "opus": "他は根角谷中二、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s204R",
+  "j1": 295,
+  "j2": 296,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s204R",
+  "j1": 503,
+  "j2": 504,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s204L",
+  "j1": 174,
+  "j2": 175,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s205R",
+  "j1": 369,
+  "j2": 370,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

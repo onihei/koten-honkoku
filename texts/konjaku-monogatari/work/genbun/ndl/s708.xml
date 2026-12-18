@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s708.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="本文" X="3219" Y="483" WIDTH="39" HEIGHT="203" CONF="0.514" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="テ、一本作ラ" />
+    <SHAPE><POLYGON POINTS="3218,483,3218,687,3258,687,3258,483" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.776">
+    <LINE TYPE="本文" X="2863" Y="479" WIDTH="38" HEIGHT="228" CONF="0.318" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="相、一本作稻、" />
+    <SHAPE><POLYGON POINTS="2823,476,2823,708,2902,708,2902,476" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.792">
+    <LINE TYPE="本文" X="3872" Y="938" WIDTH="47" HEIGHT="1396" CONF="0.595" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷廿八 藤原清服備語第卅一 千三百四十六" />
+    <SHAPE><POLYGON POINTS="3872,938,3872,2335,3919,2335,3919,938" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="3767" Y="801" WIDTH="64" HEIGHT="1701" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="足音シテ來テ。遣戸外ニテ將參テ候フト云ヘバ。守其ノ遣戸ヲ開テ此チ入レヨト云" />
+    <LINE TYPE="本文" X="3694" Y="803" WIDTH="66" HEIGHT="1698" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヘバ。遺戸ヲ開ルヲ清廉見遣レバ。灰毛班ナル猫ノ長一尺餘許ナルガ。眼ハ赤クテ" />
+    <LINE TYPE="本文" X="3623" Y="798" WIDTH="67" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="虎珀ヲ磨キ入タル樣ニテ。大音ヲ放テ鳴ク。只同樣ナル猫五ツ次キテ入ル。其ノ時" />
+    <LINE TYPE="本文" X="3552" Y="809" WIDTH="65" HEIGHT="1697" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ淸廉目ヨリ大ナル淚ヲ落シテ。守ニ向テ手ヲ摺テ迷フ。而ル間五ツノ猫姦屋ノ內" />
+    <LINE TYPE="本文" X="3481" Y="809" WIDTH="65" HEIGHT="1688" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ニ離レ入テ。淸廉ガ袖ヲ聞キ此ノ角彼ノ角ヲ走リ行クニ。清廉氣色只替リニ替テ" />
+    <LINE TYPE="本文" X="3411" Y="797" WIDTH="67" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="堪氣ニ思タル事无限シ。守此レテ見ルニ糸惜ケレバ。侍ヲ呼ビ入レテ皆引出サ" />
+    <LINE TYPE="本文" X="3343" Y="801" WIDTH="64" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="セテ。遣戶ノ許ニ繩ヲ短クテ墜セツ。其ノ時ニ五ツノ猫ノ鳴合タル音耳ヲ響カス。" />
+    <LINE TYPE="本文" X="3272" Y="795" WIDTH="63" HEIGHT="1702" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="淸廉汗水ニ成テ目ヲ打叩テ生タルニモ非ヌ氣色ニテ有レバ。守然ハ官物不出サジ" />
+    <LINE TYPE="本文" X="3202" Y="803" WIDTH="64" HEIGHT="1701" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="トヤ。何カニ今日其ノ切テムト云ヘバ。清廉旡下ニ音替リテ篩〻フ云ク。只仰セ事" />
+    <LINE TYPE="本文" X="3132" Y="807" WIDTH="64" HEIGHT="1696" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ニ随ハム。何ニモ命ノ候ハムゾ後ニモ弁メモ候ベキト。其時ニ守侍ヲ呼テ。然バ視" />
+    <LINE TYPE="本文" X="3062" Y="804" WIDTH="64" HEIGHT="1693" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ト紙ト取テ持來ト云ヘバ。待取テ持來タリ。守其レヲ清廉ニ指取セテ。可レ成キ物ノ" />
+    <LINE TYPE="本文" X="2991" Y="790" WIDTH="63" HEIGHT="1714" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="員ハ既ニ五百七十余石也。其レテ七十余石ハ家ニ返テ筆ヲ置テ。吉ク計ヘテ可成" />
+    <LINE TYPE="本文" X="2925" Y="794" WIDTH="63" HEIGHT="1710" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="也。五百石ニ至テ慥ニ下文ヲ成セ。其ノ下文ヲバ伊賀ノ國ノ納所ニ可成キニ非。此" />
+    <LINE TYPE="本文" X="2853" Y="801" WIDTH="64" HEIGHT="1699" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ク許ノ心ニテハ虚下文モゾ爲ル。然レバ大和國ノ宇陀ノ郡ノ家ニ有ル稻米ヲ可下" />
+  <LINE TYPE="本文" X="2784" Y="803" WIDTH="63" HEIGHT="1699" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="キ也。其ノ下文ヲ不書ズハ。亦有ツル樣ニ猫ヲ放チ入レテ輔公ハ出ナム。然テ臺屋" />
+    <LINE TYPE="本文" X="2715" Y="807" WIDTH="61" HEIGHT="1696" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ノ遣戸ヲ外ヨリ封結ニ籠テ出ナムト云ヘバ。清廉只我ガ君我ガ君然テハ清廉ハ暫" />
+    <SHAPE><POLYGON POINTS="2715,793,2715,2506,3832,2506,3832,793" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2106" Y="783" WIDTH="74" HEIGHT="1691" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="クモ生テハ候ヒサムヤト云テ。手ヲ摺テ宇陀ノ郡ノ家ニ有ル柏米籾三種ノ物ヲ。五" />
+    <LINE TYPE="本文" X="2035" Y="770" WIDTH="76" HEIGHT="1705" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="百ガ方ニ下文ヲ書テ守ニ取ラセツ。其ノ時ニ守下文ヲ取ツレバ清廉ヲバ出シツ。下" />
+    <LINE TYPE="本文" X="1964" Y="766" WIDTH="79" HEIGHT="1713" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="文ヲバ郎等ニ持セテ濟廉ヲ具シテ。宇陀ノ郡ノ家ニ遣テ。下文ノマヽニ悉ク下セテ。" />
+    <LINE TYPE="本文" X="1893" Y="765" WIDTH="76" HEIGHT="1711" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="慥ニナム取テクル。然レバ淸廉ガ猫ニ恐ルヲ嗚呼ノ事ト見ツレドモ。大和ノ守輔公" />
+    <LINE TYPE="本文" X="1822" Y="777" WIDTH="75" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ朝臣ノ爲ニハ。極メタル要事ニテナム有ケルトゾ。其ノ時人云綴テ。世擧テ咲合" />
+    <LINE TYPE="本文" X="1776" Y="777" WIDTH="54" HEIGHT="650" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="ヘリトナム。語リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="1702" Y="808" WIDTH="58" HEIGHT="662" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="山城介三善春家恐虬語第卅二。" />
+    <LINE TYPE="本文" X="1615" Y="757" WIDTH="77" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="今昔。山城ノ介ニテ三番ノ春家ト云フ者有キ。前ノ世ノ靈聽ニテヤ有クム。蛇サム極" />
+    <LINE TYPE="本文" X="1543" Y="768" WIDTH="82" HEIGHT="1700" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ク恐ケル。世ニ有ル人ノ許ニ誰モ皆軸ヲ見テ不メ恐ヌ人無クレドモ。此ノ容家ハ雖" />
+    <LINE TYPE="本文" X="1473" Y="766" WIDTH="77" HEIGHT="1698" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ見テハ物狂ハシクナム見エタル。近クハ其比染殿ノ辰巳ノ角ノ山ノ本隱レニ。殿" />
+    <LINE TYPE="本文" X="1403" Y="759" WIDTH="81" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="上人君逆二三人許行テ。冷ミテ物語ナドシケル所ニ。此ノ春家モ有クリ。其レハ人ノ" />
+    <LINE TYPE="本文" X="1333" Y="756" WIDTH="75" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="當リモニソ有シ。此ノ春家ガ居タリケル傍ヨリシモ。三尺許ナル烏軸ノ這出タリケ" />
+    <LINE TYPE="本文" X="1262" Y="763" WIDTH="77" HEIGHT="1689" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="レバ。春家ハ否不見ザリクルニ。君達ノ其レ見ヨ春家ト云クレバ。春家打見遣タル" />
+    <LINE TYPE="本文" X="1193" Y="766" WIDTH="77" HEIGHT="1694" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ニ。袖ノ傍ヨリ去タル事一尺許ニ。三尺許ノ鳥軸ノ道行クヲ見付テ。春家顔ノ色ハ朽" />
+    <LINE TYPE="本文" X="1124" Y="760" WIDTH="74" HEIGHT="1688" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="シ藍ノ樣ニ成テ。奇異ク難堪氣ナル音ヲ出シテ。一音則テ否立モ不敢ズ。立ムト" />
+    <LINE TYPE="本文" X="1054" Y="755" WIDTH="75" HEIGHT="1692" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="爲ル程ニ二度倒レヌ。辛クシテ起テ沓ヲモ不履ズ□ニテ走リ去テ。染殿ノ東ノ" />
+  <SHAPE><POLYGON POINTS="1050,757,1050,2483,2183,2483,2183,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.402">
+    <LINE TYPE="本文" X="960" Y="892" WIDTH="61" HEIGHT="1433" CONF="0.414" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷廿八三答春家恐彙語第卅二千三百四十七" />
+    <SHAPE><POLYGON POINTS="960,892,960,2326,1021,2326,1021,892" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="967" Y="891" WIDTH="54" HEIGHT="952" CONF="0.303" />
+  <BLOCK TYPE="ルビ" X="2835" Y="2259" WIDTH="25" HEIGHT="46" CONF="0.297" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s178.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.712">
+    <LINE TYPE="タイトル本文" X="2998" Y="491" WIDTH="37" HEIGHT="111" CONF="0.416" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニ、當衍" />
+  <SHAPE><POLYGON POINTS="2998,491,2998,602,3034,602,3034,491" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="タイトル本文" X="2705" Y="481" WIDTH="38" HEIGHT="214" CONF="0.552" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="孫子、或有誤" />
+  <SHAPE><POLYGON POINTS="2705,481,2705,695,2743,695,2743,481" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.824">
+    <LINE TYPE="本文" X="3711" Y="935" WIDTH="42" HEIGHT="1339" CONF="0.587" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷六 靈旦後漢明帝時佛法渡沿二二百九十" />
+    <SHAPE><POLYGON POINTS="3711,934,3711,2276,3753,2276,3753,934" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="3603" Y="810" WIDTH="51" HEIGHT="1683" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ニハ過マジ。方今可來支ヲ占テ知。人ノ形ノ有樣ヲ見テ。行前ニ可有キ身ノ上ノ" />
+    <LINE TYPE="本文" X="3532" Y="798" WIDTH="52" HEIGHT="1703" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="善惡ヲ相シ。新ナル神ノ如クナル道也。然レバ古ヨリ今ニ至マデ。天皇ヨリ始奉リ" />
+    <LINE TYPE="本文" X="3464" Y="800" WIDTH="55" HEIGHT="1692" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="國ノ上中下。此道ヲ以テ止支無キ克ト被崇ニ。今既ニ被棄ヌベク見ユレバ。此禿ニ" />
+    <LINE TYPE="本文" X="3392" Y="796" WIDTH="54" HEIGHT="1703" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="値テ力競ヲシテ。勝方ヲ貴ビ負ム方ヲ可被弃也ト申ス。天皇此支ヲ聞給ニ胸塞テ" />
+    <LINE TYPE="本文" X="3324" Y="797" WIDTH="53" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="歎キ思ス。此道士ノ立ル道ハ天ノ支ヲモ地ノ支フモ普勘ヘ出シテ知道也。異國ヨリ" />
+    <LINE TYPE="本文" X="3254" Y="799" WIDTH="54" HEIGHT="1711" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="來ル僧ハ未ダ善惡ヲ不知バ極テ不審シ。術ヲ競ベムニ若シ天竺ノ僧負ナバ極テ悲" />
+    <LINE TYPE="本文" X="3187" Y="807" WIDTH="51" HEIGHT="1698" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="シカルベシ。然レバ速ニ可競トモ不宣シテ。先ヅ摩騰法師ヲ召シテ仰セ給フ樣。" />
+    <LINE TYPE="本文" X="3114" Y="801" WIDTH="54" HEIGHT="1699" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="此國ニ本ヨリ被崇五竺ノ道士ト云者共ラ。嫉妬ノ心ヲ發シテ如此申ス。何ナルベ" />
+    <LINE TYPE="本文" X="3045" Y="805" WIDTH="53" HEIGHT="1701" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="キ夏ゾト。摩騰法師答テ云ク。我ガ持ツ所ノ法ハ古ヨリ術競ヲシテ人ニ被崇支也。" />
+    <LINE TYPE="本文" X="2974" Y="800" WIDTH="53" HEIGHT="1704" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="然レバ速ニ此度合セテ。勝負ヲ可シ御覽」ト申シテ喜ブ支無限。天皇「ニ」此ヲ聞テ" />
+    <LINE TYPE="本文" X="2904" Y="803" WIDTH="54" HEIGHT="1710" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="亦喜ビ思ス。日ヲ定テ速ク摩騰法師ト道士ト殿ノ前ノ庭ニシテ術競可有由ヲ宣旨" />
+    <LINE TYPE="本文" X="2833" Y="810" WIDTH="54" HEIGHT="1703" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="テ下シ。其日ニ成テ國擧テ上中下ノ人見ル支無限。東ノ方ニハ錦ノ幄ヲ長ク起テ。" />
+    <LINE TYPE="本文" X="2761" Y="803" WIDTH="54" HEIGHT="1712" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="其ノ内ニ止支無キ道十二千人計並居タリ。髮長ク年老タル者共モ有リ。或ハ若ク盛" />
+  <LINE TYPE="本文" X="2693" Y="811" WIDTH="54" HEIGHT="1702" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ナル者モ有。各ノ才ヲ營ミタテヽ古ニ不耻。亦大臣公卿孫子百官皆道士ノ方ニ寄" />
+    <LINE TYPE="本文" X="2622" Y="813" WIDTH="55" HEIGHT="1688" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="レリ。文書ニ付テ勘ヘ出シテ爲ル支共ノ。實ニ顯ニ三世ノ支共ヲ知ル樣ニ持成セバ" />
+    <LINE TYPE="本文" X="2554" Y="802" WIDTH="54" HEIGHT="1715" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="也。摩騰法師ノ方ニ但大臣一人ヨレリ。其ノ外ニ更ニ寄ル人無シ。但シ天皇御心寄" />
+    <SHAPE><POLYGON POINTS="2553,797,2553,2516,3659,2516,3659,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.802">
+    <LINE TYPE="タイトル本文" X="1951" Y="479" WIDTH="42" HEIGHT="117" CONF="0.542" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="ニ、當行" />
+  <SHAPE><POLYGON POINTS="1951,479,1951,596,1993,596,1993,479" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.696">
+    <LINE TYPE="タイトル本文" X="1179" Y="463" WIDTH="47" HEIGHT="245" CONF="0.367" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="磨、原作摩、據下" />
+    <LINE TYPE="本文" X="1148" Y="463" WIDTH="38" HEIGHT="159" CONF="0.374" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="文改、下同" />
+    <SHAPE><POLYGON POINTS="1149,461,1149,710,1227,710,1227,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.888">
+    <LINE TYPE="本文" X="2132" Y="806" WIDTH="70" HEIGHT="1687" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="セニ思ヒ給ヒケリ。道士ノ方ニハ玉ノ箱共ニ立ル所ノ文共ヲ入テ。莊レル臺ニ居ヘ" />
+    <LINE TYPE="本文" X="2060" Y="795" WIDTH="77" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="並ビタリ。亦西ノ方ニ錦ノ幄ヲ打テ。其內ニ摩騰法師大臣一人居タリ。其ニモ珈琲" />
+    <LINE TYPE="本文" X="1990" Y="804" WIDTH="73" HEIGHT="1690" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ壺ニ佛金利ヲ入レ奉レリ。亦在レル箱共ニ渡シ奉レル所ノ聖教ヲ入奉レリ。僅ニ" />
+    <LINE TYPE="本文" X="1923" Y="798" WIDTH="73" HEIGHT="1709" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="二三百卷計也。如此クシテ各術ヲ待ツ程ニ。道士方「ニ」申シテ云ク。摩騰法師ノ方" />
+    <LINE TYPE="本文" X="1851" Y="803" WIDTH="74" HEIGHT="1703" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ヨリ道士ノ方ノ法文共ニ火ヲ可付シト。然バ云ニ隨テ廉騰法師ノ方ヨリ弟子一人" />
+    <LINE TYPE="本文" X="1779" Y="793" WIDTH="74" HEIGHT="1713" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="出來テ火ヲ打テ。道士ノ方ノ法文火付ツ。亦道士ノ方ヨリ一人ノ道士來テ摩膽法師" />
+    <LINE TYPE="本文" X="1708" Y="796" WIDTH="74" HEIGHT="1706" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ノ方ノ法文ニ火ヲ付ツ。然レバ共ニ燃へ合メ。焔盛ニシテ黒煙空ニ昇ル。而ル間摩" />
+    <LINE TYPE="本文" X="1640" Y="789" WIDTH="74" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="膿法師ノ方ノ佛舍利光ヲ放チ空ニ昇リ給。聖敎モ同ク佛舍利ニ具シテ。空ニ昇給テ" />
+    <LINE TYPE="本文" X="1567" Y="788" WIDTH="78" HEIGHT="1711" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="虚空ニ在マス。摩騰法師ハ香爐ヲ取テ目暫クモ不捨シテ居タリ。道士ノ方ノ法文" />
+    <LINE TYPE="本文" X="1500" Y="797" WIDTH="74" HEIGHT="1700" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ハ一時ニ皆燒畢テ灰ト成ス。其ノ時ニ諸ノ道士或ハ舌ヲ食切テ居ル有リ。或ハ眼ヨ" />
+    <LINE TYPE="本文" X="1432" Y="792" WIDTH="72" HEIGHT="1706" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="リ血ノ涙ヲ出シ。或ハ鼻ヨリ血ヲ出シ。或ハ息絶テ死ス。或ハ座ヲ立テ走リ。或ハ摩" />
+    <LINE TYPE="本文" X="1361" Y="786" WIDTH="78" HEIGHT="1716" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="服法師ノ方ニ泣テ弟子ト成。或ハ悶絕隱地シテ肝ヲ失フ。如是不思樣ノ支共ヲ現" />
+    <LINE TYPE="本文" X="1290" Y="788" WIDTH="80" HEIGHT="1709" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="ズ。其時ニ天皇此ヲ見給ヒテ。涙ヲ流シテ座ヲ立テ廉膽法師ヲ禮拜シ給フ。其後法" />
+    <LINE TYPE="本文" X="1226" Y="786" WIDTH="72" HEIGHT="1335" CONF="0.830" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="47" STRING="文正敎漢土ニ弘マリテ。于今盛リ也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1165" Y="459" WIDTH="61" HEIGHT="949" CONF="0.260" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="49" STRING="應、原作率、據下 震旦梁武帝時達磨渡時第三" />
+    <LINE TYPE="本文" X="1084" Y="783" WIDTH="75" HEIGHT="1713" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="50" STRING="今昔。南天竺ニ達磨和尚ト云聖人在マシケリ。其ノ弟子ニ佛陀耶舍ト云比丘有。達" />
+    <SHAPE><POLYGON POINTS="1100,781,1100,2509,2202,2509,2202,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.361">
+    <LINE TYPE="タイトル本文" X="996" Y="920" WIDTH="53" HEIGHT="996" CONF="0.320" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="53" STRING="今昔物語卷六震且梁武帝時達磨波語第三" />
+    <LINE TYPE="本文" X="993" Y="2122" WIDTH="41" HEIGHT="162" CONF="0.546" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="55" STRING="二百九十一" />
+    <SHAPE><POLYGON POINTS="998,779,998,2496,1158,2496,1158,779" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="996" Y="920" WIDTH="53" HEIGHT="996" CONF="0.323" />
+</PAGE>
+
+</OCRDATASET>

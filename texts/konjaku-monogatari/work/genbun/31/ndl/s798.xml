@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s798.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.853">
+    <LINE TYPE="タイトル本文" X="3903" Y="930" WIDTH="41" HEIGHT="1402" CONF="0.643" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷卅一 兄弟二人殖萱草葉苑語第廿七 千五百三十六" />
+  <SHAPE><POLYGON POINTS="3903,930,3903,2332,3944,2332,3944,930" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3799" Y="792" WIDTH="54" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="給テ。常ニ召ツヽ御冠ヲ奉リ紐ヲセ是捨テ。御膝ノ上ニ枕ヲセサセ給テ問ハセ給ヒ" />
+    <LINE TYPE="本文" X="3727" Y="793" WIDTH="57" HEIGHT="1705" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ケルニニ。思シ食ケル事ニ叶ケルニコソ常ニ召シテ問セ給ケル也。然ドモ此ヲ不申" />
+    <LINE TYPE="本文" X="3658" Y="790" WIDTH="57" HEIGHT="1703" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="受サヌ人モ有クリ。万ノ事露不違ズ申シ叶フトハ云乍ラモ。然許ノ御膝ニ枕アセ" />
+    <LINE TYPE="本文" X="3586" Y="795" WIDTH="57" HEIGHT="1696" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="サセテ。巫ニ物ヲ問セ給ケル事ノ頗ル落居サセ不給ヌ樣ナレバ。此レヲ不受申" />
+    <LINE TYPE="本文" X="3522" Y="800" WIDTH="49" HEIGHT="774" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ヌ人モ理也トナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3452" Y="839" WIDTH="52" HEIGHT="731" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="兄弟二人殖萱草紫梵語第二十七。" />
+  <LINE TYPE="本文" X="3382" Y="788" WIDTH="55" HEIGHT="1715" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="今昔。□ノ國□ノ郡ニ住ム人有ケリ。男子二人有ケルガ其ノ父失ニクレバ。其" />
+    <LINE TYPE="本文" X="3310" Y="798" WIDTH="58" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ二人ノ子共戀ヒ悲ブ事年ヲ經レ忘ル事无カリクリ。昔ハ失スル人ヲバ慕ニ納" />
+    <LINE TYPE="本文" X="3239" Y="797" WIDTH="56" HEIGHT="1699" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="メクレバ。此ヲモ納メテ子共祖ノ戀シキ時ニハ打具シテ。彼ノ墓ニ行テ淚ヲ流シ" />
+    <LINE TYPE="本文" X="3167" Y="795" WIDTH="56" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ。我カ身ニ有ル憂ヘヲモ歎ヲモ生タル祖ナヤニ向テ云ハム樣ニ云ツヽゾ返ケル。" />
+    <LINE TYPE="本文" X="3096" Y="790" WIDTH="57" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="而ル間漸ク年月積テ此ノ子共公グニ仕ヘ。私ヲ願ルニ難堪キ事共有クレバ。見ガ" />
+    <LINE TYPE="本文" X="3025" Y="789" WIDTH="57" HEIGHT="1707" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="思クル樣。我レ只ニテハ思ヒ可□キ樣无シ。萓草ト云フ草コソ其レテ見ル人思ラバ" />
+    <LINE TYPE="本文" X="2956" Y="791" WIDTH="58" HEIGHT="1710" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="忘ルナレ。然レバ彼ノ萱草ヲ墓ノ邊ニ殖テ見ムト思テ殖テケリ。其ノ後弟常ニ行" />
+    <LINE TYPE="本文" X="2889" Y="792" WIDTH="57" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ。例ノ御墓ヘヤ參リ給ト兄ニ問ケレバ。見障ガチニノミ成テ不具ズノミ成ニケ" />
+    <LINE TYPE="本文" X="2817" Y="795" WIDTH="57" HEIGHT="1706" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="リ。然レバ弟兄ヲ糸心疎シト思テ。我等二人シテ祖ヲ戀ツルニ。懸リテコソ日ヲ暗" />
+    <LINE TYPE="本文" X="2746" Y="797" WIDTH="57" HEIGHT="1698" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="シ夜ヲ曙シツレ。兄ハ既ニ思ヒ忘レヌレ。我ハ更ニ祖ヲ戀ル心不＿レ思テ。" />
+    <SHAPE><POLYGON POINTS="2746,786,2746,2502,3858,2502,3858,786" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.800">
+    <LINE TYPE="本文" X="1749" Y="456" WIDTH="39" HEIGHT="201" CONF="0.586" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ノ、一本作ニ" />
+    <SHAPE><POLYGON POINTS="1749,456,1749,657,1788,657,1788,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2206" Y="779" WIDTH="66" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="紫聲ト云フ草コソ其ヲ見ル人心ニ思ユル事ハ不忘ザナレトテ。紫菜ヲ墓ノ差ニ植" />
+    <LINE TYPE="本文" X="2137" Y="783" WIDTH="66" HEIGHT="1701" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ常ニ行ツヽ見クレバ。彌コ忘ルヽ事无カリケリ。此樣ニ年月ヲ經テ行クル程ニ。" />
+    <LINE TYPE="本文" X="2066" Y="776" WIDTH="67" HEIGHT="1713" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="墓ノ内ニ音有テ云ク。我レハ汝ガ祖ノ骸ヲ守ル鬼也。汝デ怖ルヽ事无カレ。我レ亦" />
+    <LINE TYPE="本文" X="1996" Y="775" WIDTH="67" HEIGHT="1704" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="汝ヲ守ラムト思フト。弟此ノ音ヲ聞クニ極テ怖シト思ヒ乍ラ。答ヘモ不爲デ聞居タ" />
+    <LINE TYPE="本文" X="1928" Y="780" WIDTH="65" HEIGHT="1696" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ルニ。鬼亦云ク。汝デ祖ヲ懲ル事年月ヲ送ルト云ヘドモ替ル事无シ。兄ハ同ク戀ヒ" />
+    <LINE TYPE="本文" X="1853" Y="775" WIDTH="70" HEIGHT="1712" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="悲デ見ヱシカドモ。思ヒ忘ル草ヲ殖テ其レヲ見テ既ニ其ノ驗ヲ得タリ。汝ハ亦紫莞" />
+    <LINE TYPE="本文" X="1786" Y="783" WIDTH="66" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ殖テ亦其レヲ見テ其驗ヲ得タリ。然レバ我レ祖ヲ嫌フル志ノ勤ナル事ヲ哀ブ。我" />
+    <LINE TYPE="本文" X="1716" Y="780" WIDTH="65" HEIGHT="1694" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レ鬼ノ身ヲ得タリト云ヘドモ。慈悲有ルニ依テ物ヲ哀ブ心深シ。亦日ノ内ノ善惡ノ" />
+    <LINE TYPE="本文" X="1646" Y="770" WIDTH="66" HEIGHT="1707" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="事ヲ知レル事明カ也。然レバ我レ汝ガ爲ニ見エム所有ラム。夢ヲ以テ必ズ示サムト" />
+    <LINE TYPE="本文" X="1575" Y="773" WIDTH="67" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="云テ其ノ言止ス。弟泣ミク喜ブ事无」限シ。其ノ後ハ日ノ中ニ可有キ事ヲ夢ニ見ル" />
+    <LINE TYPE="本文" X="1506" Y="770" WIDTH="66" HEIGHT="1704" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="事違フ事无カリケリ。身ノ上ノ諸ノ善惡ノ事ヲ知ル事暗キ事无シ。此レ祖ヲ戀フル" />
+    <LINE TYPE="本文" X="1435" Y="773" WIDTH="68" HEIGHT="1708" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="心ノ深故也。然レバ甚キ事有ラム人ハ紫莵ヲ殖テ常ニ可見シ。憂ヘ有ラム人ハ萱" />
+    <LINE TYPE="本文" X="1375" Y="770" WIDTH="57" HEIGHT="1014" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="草ヲ殖テ常ニ可見シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1303" Y="815" WIDTH="58" HEIGHT="699" CONF="0.849" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="藤原惟規於越中國死語第廿八。" />
+  <LINE TYPE="本文" X="1222" Y="768" WIDTH="69" HEIGHT="1712" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔。越中ノ守藤原ノ爲善ト云ケル博士ノ子ニ惟規ト云フ者有リ。爲善ガ越中ノ守" />
+    <LINE TYPE="本文" X="1151" Y="779" WIDTH="67" HEIGHT="1700" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ成テ下クル時ニ。惟規ハ當體ノ藏人ニテ有ケレバ。否具シテモ不」下ズシテ叙償" />
+    <SHAPE><POLYGON POINTS="1147,765,1147,2490,2273,2490,2273,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.853">
+    <LINE TYPE="本文" X="1061" Y="878" WIDTH="53" HEIGHT="1434" CONF="0.656" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷卅一藤原惟規於越中國死語第廿八千五百三十七" />
+    <SHAPE><POLYGON POINTS="1062,878,1062,2311,1113,2311,1113,878" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="946" Y="2462" WIDTH="43" HEIGHT="55" CONF="0.521" />
+</PAGE>
+
+</OCRDATASET>

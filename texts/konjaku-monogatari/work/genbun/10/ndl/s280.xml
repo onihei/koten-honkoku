@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s280.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.299">
+    <LINE TYPE="タイトル本文" X="3493" Y="389" WIDTH="50" HEIGHT="215" CONF="0.506" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="先、或當作元" />
+    <LINE TYPE="本文" X="3120" Y="418" WIDTH="67" HEIGHT="248" CONF="0.495" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="シ、此下恐脫テ" />
+    <SHAPE><POLYGON POINTS="3114,390,3114,668,3544,668,3544,390" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.800">
+    <LINE TYPE="タイトル本文" X="2788" Y="413" WIDTH="41" HEIGHT="251" CONF="0.564" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="□、恐當作天字" />
+  <SHAPE><POLYGON POINTS="2788,413,2788,664,2829,664,2829,413" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="タイトル本文" X="3804" Y="888" WIDTH="43" HEIGHT="1369" CONF="0.676" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔物語卷十盆大將軍値死妻被打死語第十八四百九十四" />
+  <SHAPE><POLYGON POINTS="3804,888,3804,2257,3847,2257,3847,888" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="本文" X="3698" Y="756" WIDTH="54" HEIGHT="1702" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ビクリ。然レバ實ノ心ヲ至サム時ハ。諸ノ夏如此キモ有ヌベキ也クリトゾ。世ノ人" />
+  <LINE TYPE="本文" X="3635" Y="747" WIDTH="52" HEIGHT="683" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="云ケルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3559" Y="794" WIDTH="52" HEIGHT="779" CONF="0.895" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="程大將軍値死妻被打死語第十八。" />
+    <LINE TYPE="本文" X="3482" Y="746" WIDTH="58" HEIGHT="1710" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。震旦ノ漢ノ先帝ノ時ニ雀大將軍ト云フ人有ケリ。心猛クノ悟リ有リ。此ノ人" />
+    <LINE TYPE="本文" X="3412" Y="744" WIDTH="60" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="國王ノ御娘ヲ妻トノ有リ。而ル間其委死ス。將軍無限ク戀ヒ悲ムト云ヘ共。亦相ヒ" />
+    <LINE TYPE="本文" X="3342" Y="745" WIDTH="62" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="見ル事無シ。而ルニ將軍忽ニ栢ノ木ヲ伐テ一ノ殿ヲ造フ。此ノ死セル妻ヲ其ノ殿ノ" />
+    <LINE TYPE="本文" X="3272" Y="742" WIDTH="59" HEIGHT="1706" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="内ニテ葬シツ。其後將軍猶悲ミノ心ニ不堪メ。朝暮ニ彼ノ殿ニ行テ食物ヲ備ヘテ" />
+    <LINE TYPE="本文" X="3202" Y="744" WIDTH="59" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="禮シテ還ル。如此クソ既ニ一年ヲ經ル。將軍日暮レ方ニ彼殿ニ行テ。例ノ如ク食物" />
+    <LINE TYPE="本文" X="3135" Y="747" WIDTH="55" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ヲ備フル時ニ。昔ノ妻本ノ姿ニシ・出來レリ。將軍是ヲ見テ戀ヒ心深シテ有ト云ド" />
+    <LINE TYPE="本文" X="3063" Y="751" WIDTH="59" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="モ。恐ヂ怖ルヽ事無限シ。妻將軍ニ語テ云ク。汝ヂ我ヲ戀テ如此ク爲ル事。實ニ哀" />
+    <LINE TYPE="本文" X="2993" Y="749" WIDTH="59" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="レニ貴シ。喜ブ所也ト。將軍此ノ音ヲ聞クニ彌ヨ恐ヂ怖ル。夜深クノ人無シ。將軍對" />
+    <LINE TYPE="本文" X="2923" Y="731" WIDTH="58" HEIGHT="1720" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="グ去ナント思フ間ニ。妻將軍ヲ捕ヘテ忽ニ懷抱セントス。將軍怖ヲ迷テ迯ゲナント" />
+    <LINE TYPE="本文" X="2851" Y="738" WIDTH="60" HEIGHT="1716" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="爲ルヲ。妻手ヲ以テ將軍ノ腰ヲ打ツ。將軍打レテ迯テ去ス。家ニ歸テ後即チ腰ヲ痛" />
+    <LINE TYPE="本文" X="2781" Y="746" WIDTH="58" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ムデ夜半ニ死ス。其ノ後□皇此ノ事ヲ開給テ。此ノ女靈ヲ貴テ封五百戸ヲ加ヘ給" />
+    <LINE TYPE="本文" X="2710" Y="745" WIDTH="60" HEIGHT="1708" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="フ。其ノ後ハ國ニ突起ラムト爲ル時ニハ。彼ノ殿ノ內鳴ル疫苦ノ言ノ如ク也。加之" />
+    <LINE TYPE="本文" X="2641" Y="740" WIDTH="58" HEIGHT="1707" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="新タナル支多シ。其ノ殿ノ鳴ル時ハ世ノ人例ノ栢靈殿ノ音鳴ルトゾ云ヒクル。然レ" />
+    <SHAPE><POLYGON POINTS="2643,739,2643,2461,3747,2461,3747,739" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.740">
+    <LINE TYPE="本文" X="1180" Y="419" WIDTH="46" HEIGHT="244" CONF="0.560" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="紀、當作季、下同" />
+    <LINE TYPE="本文" X="1133" Y="417" WIDTH="55" HEIGHT="246" CONF="0.497" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="○猪、當作徐、下" />
+    <SHAPE><POLYGON POINTS="1124,417,1124,666,1226,666,1226,417" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.942">
+    <LINE TYPE="本文" X="2146" Y="751" WIDTH="51" HEIGHT="1694" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="バ人ノ戀ヒ悲ム心深クトモ如然キノ事ヲバ不可爲。靈ト成ヌレバ木ノ人ノ時ノ" />
+    <LINE TYPE="本文" X="2080" Y="748" WIDTH="51" HEIGHT="1179" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="心ハ失セテ。極テ怖シノ変也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2008" Y="793" WIDTH="53" HEIGHT="725" CONF="0.894" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="不信蘇規破鏡與妻遠行語第十九。" />
+    <LINE TYPE="本文" X="1935" Y="744" WIDTH="54" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。雲貝ノ□代ニ蘇規ト云フ人有ケリ。此ノ人國王ノ使トシテ遙ニ遠キ" />
+    <LINE TYPE="本文" X="1862" Y="746" WIDTH="56" HEIGHT="1712" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="州ヘ行ケルニ。蘇規妄ニ語テ云ク。我レ國王ノ使トシテ遣キ州ヘ行ク。汝ト不相" />
+    <LINE TYPE="本文" X="1793" Y="746" WIDTH="53" HEIGHT="1711" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="見シテ久シクアルベシ。然レバ我レ他ノ女ニ不可可要。汝亦他ノ男ニ不可近付。" />
+    <LINE TYPE="本文" X="1723" Y="746" WIDTH="54" HEIGHT="1712" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="此ニ依テ一ノ鏡ヲ二ニ破テ。半ハ汝ニ預ケム。半ハ我レ持テ行ム。若シ我レ他ノ女" />
+    <LINE TYPE="本文" X="1652" Y="756" WIDTH="55" HEIGHT="1702" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ニ要バ。我ガ半ノ鏡必ズ飛ビ來テ汝ガ鏡ニ可合シ。亦若シ汝ヂ他ノ男ニ娶バ。亦汝" />
+    <LINE TYPE="本文" X="1582" Y="749" WIDTH="54" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ガ持タル半鏡飛ビ來テ我ガ半鏡ニ可 合トチキルニ。妻喜テ半鏡ヲ持テ箱ノ內ニ納" />
+    <LINE TYPE="本文" X="1512" Y="751" WIDTH="53" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="メテ置キツ。亦蘇規モ此ノ半鏡ヲ取テ。身ヲ放賣無クシテ家ヲ出テ彼ノ州ヘ行ヌ。" />
+    <LINE TYPE="本文" X="1443" Y="745" WIDTH="54" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="其ノ後程ヲ經テ妻家ニ有テ他ノ男ニ娶ニケリ。蘇規其ノ事ヲ不知シテ外州ニ有ル" />
+    <LINE TYPE="本文" X="1374" Y="745" WIDTH="55" HEIGHT="1698" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="間。妻ノ半鏡忽ニ飛來テ。蘇規ガ半鏡ニ合フ夏沙ノゴトシ。然レバ蘇規我ガ妻忽ニ" />
+    <LINE TYPE="本文" X="1306" Y="745" WIDTH="53" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="約ヲ誤テ。他ノ男ニ憂ニケリト云フ事ヲ知テ。契ヲ遠タル事ヲ恨ケリ。然レバ實ノ" />
+    <LINE TYPE="本文" X="1234" Y="746" WIDTH="56" HEIGHT="1581" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="心ヲ至ス時ニハ。心無キ物ソラ如此クゾ有ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1169" Y="783" WIDTH="51" HEIGHT="692" CONF="0.809" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="45" STRING="直心紀札劔懸猪君墓語第二十。" />
+    <LINE TYPE="本文" X="1094" Y="745" WIDTH="57" HEIGHT="1700" CONF="0.829" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="今昔。雲旦ノ□代ニ紀札ト云フ人有ケリ。武藝ノ道ニ勝レテ心直。其ノ人國王ノ" />
+    <SHAPE><POLYGON POINTS="1102,742,1102,2456,2200,2456,2200,742" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.849">
+    <LINE TYPE="タイトル本文" X="1001" Y="884" WIDTH="44" HEIGHT="1363" CONF="0.710" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="49" STRING="今昔物語卷十不信華規破鏡與妻遠行語第十九四百九十五" />
+  <SHAPE><POLYGON POINTS="1001,884,1001,2247,1045,2247,1045,884" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

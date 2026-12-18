@@ -1,0 +1,66 @@
+[
+ {
+  "page": "s082R",
+  "j1": 6,
+  "j2": 10,
+  "ndl": "",
+  "opus": "第百十囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s089R",
+  "j1": 283,
+  "j2": 284,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s091L",
+  "j1": 11,
+  "j2": 22,
+  "ndl": "",
+  "opus": "に、瀧田を投て走らする",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s093R",
+  "j1": 335,
+  "j2": 336,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s095L",
+  "j1": 93,
+  "j2": 98,
+  "ndl": "",
+  "opus": "第百十一囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s097R",
+  "j1": 153,
+  "j2": 162,
+  "ndl": "",
+  "opus": "はや漕出す大洋に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s097R",
+  "j1": 366,
+  "j2": 367,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s103L",
+  "j1": 327,
+  "j2": 333,
+  "ndl": "",
+  "opus": "と聞しより、",
+  "rule": "opus:ndl-drop"
+ }
+]

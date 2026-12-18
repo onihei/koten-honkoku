@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s665.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.878">
+    <LINE TYPE="本文" X="3154" Y="442" WIDTH="37" HEIGHT="202" CONF="0.294" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ツ、一本作タ" />
+    <SHAPE><POLYGON POINTS="3154,442,3154,644,3191,644,3191,442" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.818">
+    <LINE TYPE="本文" X="3817" Y="896" WIDTH="41" HEIGHT="1359" CONF="0.758" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿七稚通家在同形乳母語第廿九千二百六十" />
+    <SHAPE><POLYGON POINTS="3817,896,3817,2255,3857,2255,3857,896" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="3711" Y="758" WIDTH="49" HEIGHT="1700" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="氣高ク神サビタル音ヲ以テ。コポレテニホフ花ザクラカナト長メクレバ。其ノ音ヲ" />
+    <LINE TYPE="本文" X="3641" Y="756" WIDTH="51" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="院聞カセ給ヒテ。此ハ何ナル人ノ有ルゾト思シ食テ。御障子ノ被上タリケレバ。御" />
+    <LINE TYPE="本文" X="3572" Y="756" WIDTH="52" HEIGHT="1704" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="簾ノ内ヨリ御覽ジケルニ。何ニモ人ノ氣色モ旡カリクレバ。此ハ何カニ誰カ云ツル" />
+    <LINE TYPE="本文" X="3501" Y="754" WIDTH="52" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="事ゾトテ。數ノ人ヲ召テ見セサセ給ケルニ。近クモ遠クモ人不 候ズト申クレバ。其" />
+    <LINE TYPE="本文" X="3429" Y="767" WIDTH="54" HEIGHT="1696" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ時ニ驚カセ給テ。此ハ何カニ鬼神ナドノ云ケル事カト恐ヂ怖レサセ給テ。關白殿" />
+    <LINE TYPE="本文" X="3361" Y="768" WIDTH="52" HEIGHT="1696" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ハ□殿ニ御マシクルニ。兼テ事コソ候ニツレト申サセ給ヒタリケレバ。殿ノ御" />
+    <LINE TYPE="本文" X="3289" Y="759" WIDTH="55" HEIGHT="1696" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="返事ニ。其レハ其ノ□ニテ常ニ然樣ニ長メ候フ也トゾ御返事有ケル。然レバ院彌ヨ" />
+    <LINE TYPE="本文" X="3220" Y="758" WIDTH="53" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="恐デサセ給テ。此レハ人ノ花ヲ見テ興ジテ然樣ニ長メタリクルヲ。此ク蜜ク尋子サ" />
+    <LINE TYPE="本文" X="3150" Y="767" WIDTH="52" HEIGHT="1701" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="スレバ怖レヲ迯ゲ去ヌルニコソ有メレトヨソ思ヒツルニ。此ノ□ニテ有クレバ極" />
+    <LINE TYPE="本文" X="3082" Y="764" WIDTH="53" HEIGHT="1704" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ク怖シキ事也トナム被仰ケル。然レバ其ノ後ハ彌ヨ恐ヂサセ給ヒテ。近クモ不 御" />
+    <LINE TYPE="本文" X="3012" Y="759" WIDTH="53" HEIGHT="1703" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ザリタリ。此レヲ思フニ此レハ狐ナドノ云タル事ニハ非ジ。物ノ靈ナドノ此ノ歌ヲ" />
+    <LINE TYPE="本文" X="2944" Y="758" WIDTH="54" HEIGHT="1711" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="微妙キ歌カナト思ヒ初テクルガ。花ヲ見ル毎ニ常ニ此ク長メクルナメリトゾ人疑" />
+    <LINE TYPE="本文" X="2875" Y="766" WIDTH="53" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ヒタル。然樣ノ物ノ靈ナドハ夜ルナドヨソ現ズル事ニテ有レ。眞目中ニ音ヲ擧テ長" />
+    <LINE TYPE="本文" X="2805" Y="769" WIDTH="51" HEIGHT="1702" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="メクム實ニ可怖キ事也カシ。何ナル靈ト云フ事遂ニ不明ニデ止ニケリトナム語" />
+    <LINE TYPE="本文" X="2737" Y="768" WIDTH="47" HEIGHT="352" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2663" Y="808" WIDTH="51" HEIGHT="827" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="雅通中將家在同形乳母二人語第廿九。" />
+    <SHAPE><POLYGON POINTS="2665,753,2665,2473,3762,2473,3762,753" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.838">
+    <LINE TYPE="本文" X="2063" Y="446" WIDTH="37" HEIGHT="235" CONF="0.338" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="遊バセケル、一" />
+    <LINE TYPE="本文" X="2026" Y="447" WIDTH="35" HEIGHT="209" CONF="0.427" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="本作遊バスル" />
+    <SHAPE><POLYGON POINTS="2026,445,2026,680,2101,680,2101,445" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="本文" X="1281" Y="449" WIDTH="37" HEIGHT="199" CONF="0.520" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="ツ、一本作タ" />
+    <SHAPE><POLYGON POINTS="1281,449,1281,648,1318,648,1318,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2164" Y="768" WIDTH="58" HEIGHT="1699" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。源ノ雅通ノ中將ト云フ人有キ。丹波中將トナム云ヒシ。其ノ家ハ四條ヨリハ" />
+    <LINE TYPE="本文" X="2094" Y="767" WIDTH="61" HEIGHT="1711" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="南。室町ヨリハ西也。彼ノ中將其ノ家ニ住ケル時ニ。二歳許ノ兒ヲ乳母抱テ南面也" />
+    <LINE TYPE="本文" X="2026" Y="769" WIDTH="59" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="クル所ニ。只獨リ離レ居テ兒ヲ遊バセケル程ニ。俄ニ兒ノ愕タヾシク泣クルニ。乳" />
+    <LINE TYPE="本文" X="1956" Y="765" WIDTH="61" HEIGHT="1706" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="母モ喋ル音ノシクレバ。中將ハ北面ニ居タリクルガ。此レヲ聞テ何事トモ不知ラ" />
+    <LINE TYPE="本文" X="1888" Y="767" WIDTH="60" HEIGHT="1710" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="デ。大刀ヲ提テ走リ行テ見レバ。同形ナル乳母二人ガ中ニ此ノ兒ヲ置テ。左右ノ手" />
+    <LINE TYPE="本文" X="1816" Y="767" WIDTH="59" HEIGHT="1703" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="足ヲ取テ引シロフ。中將奇異ク思テ吉ク守レバ。共ニ同乳母ノ形ニテ有リ。何レカ" />
+    <LINE TYPE="本文" X="1746" Y="766" WIDTH="61" HEIGHT="1705" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="實ノ乳母ナラムト云フ事ヲ不知ズ。然レバ一人ハ定メテ狐ナドニコソハ有ラメト" />
+    <LINE TYPE="本文" X="1676" Y="767" WIDTH="62" HEIGHT="1703" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="思テ。大刀ヲヒラメカシテ走リ懸ケル時ニ。一人ノ乳母掻消ツ樣ニ失ニケリ。其ノ" />
+    <LINE TYPE="本文" X="1604" Y="765" WIDTH="60" HEIGHT="1704" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="時ニ兒モ乳母モ死タル樣ニテ臥タリケレバ。中將人共ヲ呼テ驗有ル僧ナド呼バセ" />
+    <LINE TYPE="本文" X="1532" Y="771" WIDTH="59" HEIGHT="1700" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="テ加持セサセナドシクレバ。暫許有テ乳母例心地ニ成テ起上タリクルニ。中將何ナ" />
+  <LINE TYPE="本文" X="1461" Y="769" WIDTH="62" HEIGHT="1701" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="リツル事ゾト問ヒケレバ。乳母ノ云ク。若君ヲ遊バカシ奉ツル程ニ。奧ノ方ヨリ不" />
+    <LINE TYPE="本文" X="1392" Y="755" WIDTH="61" HEIGHT="1720" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="知ヌ女房ノ俄ニ出來テ。此レハ我ガ子也ト云テ奪取ツレバ。不被奪ジト引シロヒ" />
+    <LINE TYPE="本文" X="1322" Y="742" WIDTH="62" HEIGHT="1738" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="キツルニ。殿ノ御マシテ大刀ヲヒラメカシテ走リ懸ラセ給ヒツル時ニナム。若君モ打" />
+    <LINE TYPE="本文" X="1254" Y="764" WIDTH="62" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="弃テ其ノ女房奧樣へ罷ツルト云ケレバ。中將極ク恐クリ。然レバ人離レタラム所ニ" />
+    <LINE TYPE="本文" X="1183" Y="774" WIDTH="62" HEIGHT="1699" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ハ幼キ兒共ヲバ不遊マジキ事也トナム人云ケル。狐ノ□タリケルニヤ。亦物ノ靈" />
+    <LINE TYPE="本文" X="1119" Y="775" WIDTH="54" HEIGHT="1267" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ニヤ有ケム。知ル事无クテ止ニケリトナム語リ傳ヘタルトヤ。" />
+    <SHAPE><POLYGON POINTS="1121,753,1121,2483,2224,2483,2224,753" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.795">
+    <LINE TYPE="本文" X="1018" Y="901" WIDTH="49" HEIGHT="1389" CONF="0.668" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷廿七雅通家在同形乳母語第廿九千二百六十一" />
+    <SHAPE><POLYGON POINTS="1018,902,1018,2290,1066,2290,1066,902" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,69 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s612.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="本文" X="3699" Y="449" WIDTH="38" HEIGHT="175" CONF="0.413" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="皆、一本元" />
+    <SHAPE><POLYGON POINTS="3698,449,3698,624,3737,624,3737,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="本文" X="3549" Y="452" WIDTH="39" HEIGHT="211" CONF="0.452" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="出、一本作去" />
+    <SHAPE><POLYGON POINTS="3549,452,3549,663,3588,663,3588,452" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.821">
+    <LINE TYPE="本文" X="3796" Y="911" WIDTH="40" HEIGHT="955" CONF="0.772" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語第廿六因幡河出水流人語第三" />
+  <SHAPE><POLYGON POINTS="3796,911,3796,1861,3836,1861,3836,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.669">
+    <LINE TYPE="本文" X="3810" Y="2101" WIDTH="25" HEIGHT="180" CONF="0.635" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="千百五十八" />
+  <SHAPE><POLYGON POINTS="3810,2102,3810,2281,3835,2281,3835,2102" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3688" Y="771" WIDTH="58" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="旡皆流レテ多ノ人皆死ニケル。中ニ此ノ女童部ノ登タル家ノ天井ハ。此家共ノ中ニ" />
+  <LINE TYPE="本文" X="3623" Y="771" WIDTH="54" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="強ク搆タリケレバ。柱ハ不浮デ屋ノ棟ト天井トノ限リ壞レ不亂メ。水ニ浮テ船" />
+    <LINE TYPE="本文" X="3553" Y="780" WIDTH="56" HEIGHT="1700" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ樣ニ流レテ行クレバ。迯出テ高キ峯ニ登テ見ル者共ハ。彼ノ流レテ行者共ハ助カ" />
+    <LINE TYPE="本文" X="3484" Y="779" WIDTH="53" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="リヤセムズラム。何ガ有ツズラムト云ヒ沙汰シケル程ニ。其、天井ニ食物ナドシケル。" />
+    <LINE TYPE="本文" X="3414" Y="776" WIDTH="54" HEIGHT="1701" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="火ソ□ニシテ風ノ強ク吹テ。屋ノ上ノ板ニ吹付ニタレバ。水ニ流レテヤ死ナムズラ" />
+    <LINE TYPE="本文" X="3344" Y="781" WIDTH="52" HEIGHT="1695" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ムト思フ程ニ。只燃ニ燃クレバ。音ヲ畢テ叫ビ合タリクレ。助ケニ行ク人旡クテ" />
+    <LINE TYPE="本文" X="3274" Y="776" WIDTH="55" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="見ル程ニ燃畢ニケレバ。人ハ皆燒死ニケリ。水ニ流レテ行ク間ニ火ニ燒テ死スル。" />
+    <LINE TYPE="本文" X="3203" Y="774" WIDTH="56" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="奇異ク難有キ事也ト見續クル程ニ。其ノ中ニ十四五歳許ナル童ノ。火ヲ離テ水ニ踊" />
+    <LINE TYPE="本文" X="3136" Y="778" WIDTH="53" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="入テ流レテ行クレバ。見ル者彼ノ童ノ火難ラバ離ヌレドモ。遂ニ可」生キ樣无シ。彼" />
+    <LINE TYPE="本文" X="3062" Y="786" WIDTH="55" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ノ童人遂ニ水ニ溺テ可死キ報コンハ有ラメナド云ケル程ニ。鞏流テ行クルニ。水" />
+    <LINE TYPE="本文" X="2994" Y="790" WIDTH="51" HEIGHT="1683" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ面ニ草ヨリハ短クテ青キ木ノ葉ノ有ルヲ。手ニ障ケルマヽニ引タリケレバ。其ニ" />
+    <LINE TYPE="本文" X="2922" Y="775" WIDTH="54" HEIGHT="1697" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="被引テ不 流リクルニ。此ノ引ヘタル木ノ葉ノ强ク思クレバ。其ニ力ヲ得テ搜ケレ" />
+    <LINE TYPE="本文" X="2853" Y="784" WIDTH="52" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="バ。木ノ枝也ケリト思エクレバ。其ノ枝ヲ強ク引ヘテ有ル程ニ。其ノ河ハ出ルカトス" />
+    <LINE TYPE="本文" X="2783" Y="789" WIDTH="53" HEIGHT="1692" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="レバ。疾ク水落ル河ニテ漸ク水ノ干ナルマヽニ「此ノ引ヘタル木ノ只出來ニ出來ケ" />
+    <LINE TYPE="本文" X="2712" Y="790" WIDTH="53" HEIGHT="1691" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="レバ。稜ノ胯ノ出來タリケレバ。其ノ膽ニ直ク居テ。水落畢ナバ此レニ助カルベキナ" />
+    <LINE TYPE="本文" X="2641" Y="789" WIDTH="51" HEIGHT="1686" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ント思クル程。日暮テ夜ニ成ニケレバッツヽ暗ニシテ物モ不見エリクレバ。其ノ" />
+    <SHAPE><POLYGON POINTS="2640,770,2640,2486,3748,2486,3748,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.892">
+    <LINE TYPE="本文" X="2078" Y="466" WIDTH="39" HEIGHT="141" CONF="0.459" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="リ、或行" />
+    <SHAPE><POLYGON POINTS="2078,466,2078,607,2117,607,2117,466" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2134" Y="785" WIDTH="55" HEIGHT="1716" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="夜ハ明シテ。水落ソコソハ木ヨリモ下リメト思テ。夜ノ遲ク明ルヲイツシカト侍程" />
+    <LINE TYPE="本文" X="2062" Y="794" WIDTH="56" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ。夜明テ漸ク日出ツム程ニ見下リシクレバ。目モ不 及雲居ニ爲タル心地ノシケ" />
+    <LINE TYPE="本文" X="1992" Y="791" WIDTH="55" HEIGHT="1697" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="レバ。何ナル事ゾト思ニ吉ク見下セバ。遙ナル峯ノ上ヨリ深キ谷ニ傾テ生タル木ノ" />
+    <LINE TYPE="本文" X="1922" Y="783" WIDTH="55" HEIGHT="1715" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="枝无クテ。十丈許ハ上タラムト見ユル木ノ。細キ小枝ノ有ルヲ引ヘテ居タル也ケリ。" />
+    <LINE TYPE="本文" X="1850" Y="790" WIDTH="56" HEIGHT="1709" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="少シモ動カバユラ〳〵トシテ。枝折ナバ落テ身モ碎ナムトスト思フニ。可」爲キ方光" />
+    <LINE TYPE="本文" X="1779" Y="793" WIDTH="57" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="カリクレバ。幼キ心地ニ觀音ヲ念ヲ奉テ。我ヲ助ク給ヘト音ヲ擧テ叫クレドモ。速" />
+    <LINE TYPE="本文" X="1710" Y="795" WIDTH="56" HEIGHT="1692" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ聞付ル人モ无シ。水ノ難ヲ免ムト爲ル程ニ火ノ難ニ合フ。火ノ難ヲ免レムト爲ル" />
+    <LINE TYPE="本文" X="1641" Y="787" WIDTH="56" HEIGHT="1699" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="程ニ。此ク遙ナル本ヨリ落テ身ヲ碎テ死ナムト爲ル。悲キ態カナト思フ程ニ。此ノ" />
+    <LINE TYPE="本文" X="1571" Y="786" WIDTH="57" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="叫ブ音ヲ人髴ニ聞付テ。此ハ何ナル音ゾト尋タル程ニ。木ノ枝ナル童ヲ見付テ。彼" />
+    <LINE TYPE="本文" X="1500" Y="793" WIDTH="55" HEIGHT="1704" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ居タル童ハ昨日水ノ上ニテ燒シガ中ニ。屋ヨリ漏テ水ニ入シ竟ニコソ有ヌレ。彼" />
+    <LINE TYPE="本文" X="1430" Y="797" WIDTH="55" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="レヲバ何ニシテ助ケムト爲ルト云ケレドモ。力可及キ樣先シ。木ノ本ヲ見レバ。枝" />
+    <LINE TYPE="本文" X="1359" Y="792" WIDTH="55" HEIGHT="1702" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="モ无ク引ベキ所ニ无テ。十丈許登タル木ナレバ。麻柱ナシ結テ下スベキ方モ无キ峯" />
+    <LINE TYPE="本文" X="1289" Y="792" WIDTH="56" HEIGHT="1694" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ナレバ思ヒ繚フ程ニ。此レヲ聞縱ツヽ人多ク集テ可爲キ樣ヲ云合ドモ。云得タル" />
+    <LINE TYPE="本文" X="1218" Y="786" WIDTH="55" HEIGHT="1703" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="事モ无キ程ニ。童ノ叫ブ樣。今暫有ラバ心ニモ非ズシテ落ナムトス。同死ニヲ網ヲ" />
+    <LINE TYPE="本文" X="1149" Y="787" WIDTH="55" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="多ク集メテ其レヲ張テ受ケヨ。若ヤ助カルト其レガ上ニ落懸ラムト云レバ。皆人然" />
+  <LINE TYPE="本文" X="1080" Y="796" WIDTH="52" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="モ有ル事也ト云テ。其邊ニ有クル網ヲ數取リ持來テ。重子テ强キ繩ヲ以テ高ク張" />
+    <SHAPE><POLYGON POINTS="1077,784,1077,2501,2191,2501,2191,784" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.788">
+    <LINE TYPE="本文" X="986" Y="923" WIDTH="44" HEIGHT="1364" CONF="0.662" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷廿六 美濃國因幡河出水流人語第三千百五十五" />
+    <SHAPE><POLYGON POINTS="986,924,986,2285,1029,2285,1029,924" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="986" Y="923" WIDTH="44" HEIGHT="1364" CONF="0.266" />
+  <BLOCK TYPE="ノンブル" X="3810" Y="2101" WIDTH="25" HEIGHT="180" CONF="0.411" />
+</PAGE>
+
+</OCRDATASET>

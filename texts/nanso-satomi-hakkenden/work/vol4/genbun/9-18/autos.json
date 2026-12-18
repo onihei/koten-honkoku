@@ -1,0 +1,130 @@
+[
+ {
+  "page": "s265R",
+  "j1": 172,
+  "j2": 177,
+  "ndl": "",
+  "opus": "、井直秀は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s265R",
+  "j1": 530,
+  "j2": 537,
+  "ndl": "",
+  "opus": "季基朝臣、法號",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s266R",
+  "j1": 311,
+  "j2": 317,
+  "ndl": "",
+  "opus": "、法名は星額",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s266L",
+  "j1": 22,
+  "j2": 23,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s266L",
+  "j1": 73,
+  "j2": 83,
+  "ndl": "",
+  "opus": "开は狙公と命けたる、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s269R",
+  "j1": 218,
+  "j2": 219,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s269L",
+  "j1": 441,
+  "j2": 464,
+  "ndl": "",
+  "opus": "朝臣に從ひまつりて、軈て御舘へ參りしかば、季基",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s269L",
+  "j1": 555,
+  "j2": 556,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s271R",
+  "j1": 278,
+  "j2": 285,
+  "ndl": "",
+  "opus": "方便にて候也。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s271R",
+  "j1": 307,
+  "j2": 317,
+  "ndl": "",
+  "opus": "茜染の頭巾を拿出て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s272R",
+  "j1": 322,
+  "j2": 332,
+  "ndl": "",
+  "opus": "、开も飽ときは共倶に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s272L",
+  "j1": 361,
+  "j2": 362,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s276R",
+  "j1": 18,
+  "j2": 29,
+  "ndl": "",
+  "opus": "退職院未得名詮諫て不得",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s277L",
+  "j1": 216,
+  "j2": 217,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s281R",
+  "j1": 159,
+  "j2": 160,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s281R",
+  "j1": 538,
+  "j2": 544,
+  "ndl": "",
+  "opus": "綴り遺すも、",
+  "rule": "opus:ndl-drop"
+ }
+]

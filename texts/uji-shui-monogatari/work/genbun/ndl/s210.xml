@@ -1,0 +1,29 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s210.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.991">
+    <LINE TYPE="本文" X="1239" Y="560" WIDTH="36" HEIGHT="1606" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="なりけりとて足を引きければ、蛇引きさして上りけり。その時足に纏ひたる尾を引きほ" />
+  <LINE TYPE="本文" X="1161" Y="559" WIDTH="41" HEIGHT="1612" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="どきて、蛇の跡失せざりけれども、蛇の跡失せざりければ、酒にてぞ洗ふと人の言ひけれ" />
+    <LINE TYPE="本文" X="1084" Y="557" WIDTH="40" HEIGHT="1613" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="ば、酒とりに遣りて洗ひなどして、後に從者ども呼びて、尾の方を引きあげさせたりけ" />
+    <LINE TYPE="本文" X="1003" Y="560" WIDTH="40" HEIGHT="1610" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="れば、大きなりなどもおろかなり。切口の大さ徑一尺ばかりあるらんとぞ見えける。頭" />
+    <LINE TYPE="本文" X="925" Y="561" WIDTH="41" HEIGHT="1609" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="の方のきれを見せに遣りたりければ、彼方の岸に大なる木の根のありけるに、頭の方を" />
+    <LINE TYPE="本文" X="847" Y="557" WIDTH="40" HEIGHT="1611" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="數多かへり纒ひて、尾をさし起して足を纒ひて引くなりけり。力の劣りて中より切れに" />
+    <LINE TYPE="本文" X="766" Y="557" WIDTH="41" HEIGHT="1614" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="けるなめり、我身の切る〻をも知らず引きけん、あさましき事なりかし。その後蛇の力" />
+    <LINE TYPE="本文" X="687" Y="562" WIDTH="42" HEIGHT="1598" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="のほど、幾人ばかりの力にありしと試みんとて、大なる繩を蛇の卷きたる所につけて、" />
+    <LINE TYPE="本文" X="609" Y="561" WIDTH="42" HEIGHT="1611" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="人十人ばかりして引かせてけれども、猶足らず〳〵といひて、六十人ばかりかゝりて引" />
+    <LINE TYPE="本文" X="530" Y="557" WIDTH="41" HEIGHT="1613" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="きける時にぞ、かばかりぞおほえしと言ひける。それをおもふに、經頼が力は、さは百" />
+    <LINE TYPE="本文" X="454" Y="558" WIDTH="40" HEIGHT="764" CONF="0.953" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="人ばかりが力を持たるにやと覺ゆるなり。" />
+    <SHAPE><POLYGON POINTS="455,556,455,2173,1274,2173,1274,556" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="1331" Y="541" WIDTH="957" HEIGHT="1483" CONF="0.946" />
+  <BLOCK TYPE="柱" X="286" Y="575" WIDTH="36" HEIGHT="216" CONF="0.879" />
+  <BLOCK TYPE="柱" X="2311" Y="561" WIDTH="43" HEIGHT="1294" CONF="0.410" />
+  <BLOCK TYPE="ノンブル" X="283" Y="1765" WIDTH="33" HEIGHT="92" CONF="0.863" />
+  <BLOCK TYPE="ノンブル" X="2311" Y="1751" WIDTH="34" HEIGHT="107" CONF="0.587" />
+  <BLOCK TYPE="ルビ" X="965" Y="1260" WIDTH="18" HEIGHT="60" CONF="0.787" />
+  <BLOCK TYPE="ルビ" X="1044" Y="1429" WIDTH="17" HEIGHT="60" CONF="0.760" />
+  <BLOCK TYPE="ルビ" X="730" Y="724" WIDTH="17" HEIGHT="79" CONF="0.759" />
+  <BLOCK TYPE="ルビ" X="1273" Y="1388" WIDTH="16" HEIGHT="36" CONF="0.691" />
+  <BLOCK TYPE="ルビ" X="493" Y="852" WIDTH="15" HEIGHT="15" CONF="0.608" />
+</PAGE>
+
+</OCRDATASET>

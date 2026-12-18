@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s767.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="3149" Y="455" WIDTH="37" HEIGHT="194" CONF="0.508" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、恐當作マ" />
+    <SHAPE><POLYGON POINTS="3149,454,3149,649,3186,649,3186,454" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.898">
+    <LINE TYPE="タイトル本文" X="3876" Y="902" WIDTH="46" HEIGHT="1403" CONF="0.775" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷三十右近少將□行館四語第七千四百七十四" />
+  <SHAPE><POLYGON POINTS="3876,903,3876,2305,3922,2305,3922,903" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3768" Y="758" WIDTH="60" HEIGHT="1718" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="可有キ事ニ有子バ曉ニ成タルヲ。女モ夜明ナムトテ侘ケレバ。少將无限云契テ出" />
+    <LINE TYPE="本文" X="3700" Y="762" WIDTH="57" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニケリ。其ノ後ハ輙ク會事モ无カリケレバ。少將此レヲ歎ツヽ有ケル程。此ノ女ハ□" />
+    <LINE TYPE="本文" X="3630" Y="760" WIDTH="57" HEIGHT="1714" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="□ノ□ト云ケル人ノ娘也ケリ。其レガ母堂失ニケレバ。父妻ヲ儲テ此ノ娘ヲ不" />
+  <LINE TYPE="本文" X="3559" Y="763" WIDTH="62" HEIGHT="1712" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="知ザリケレバ。母堂ノ失タル家ニ獨リ殘リ留テ居タル也ケリ。而ル間父太宰ノ大貳" />
+    <LINE TYPE="本文" X="3488" Y="776" WIDTH="60" HEIGHT="1687" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ成ニケレバ鎭西ニ下クルニ。此ノ娘ヲ年來ハ不知ザリケレ。京ニ此テハ何ニ" />
+    <LINE TYPE="本文" X="3421" Y="772" WIDTH="57" HEIGHT="1690" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シテカハ有ラムト爲ルト云テ。具シテ下ラムト爲ルヲ。少將此レヲ聞テ京ニ有ツレ" />
+    <LINE TYPE="本文" X="3351" Y="771" WIDTH="58" HEIGHT="1691" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="バコソ會フ事難歎ヲシツヽモ過ツレ。鎭西ニ祖ニ具シテ下ナムニハ。何ニシテカハ" />
+    <LINE TYPE="本文" X="3284" Y="767" WIDTH="58" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="可見キト哀ニ心細ク思ケレドモ。可止キ樣无クレバ極ク泣キ歎クレ。甲斐无ク" />
+    <LINE TYPE="本文" X="3212" Y="769" WIDTH="61" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ女下ニクリ。其ノ後ハ少將惣テ世ニ可有クモ更ニ不思ザリクレバ。後ニハ病成" />
+    <LINE TYPE="本文" X="3141" Y="769" WIDTH="59" HEIGHT="1710" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ年月ヲ經ルニ。尙侘テ難 堪ク可」死キニテ思クレバ。然バ今一度相ヒ不見デハ何" />
+    <LINE TYPE="本文" X="3073" Y="774" WIDTH="58" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="デカ有ラムト思テ。公ニ暇ヲ申シ。父ノ大納言□ト云クル人ニモ白地ニ物ニ詣デ" />
+    <LINE TYPE="本文" X="3002" Y="775" WIDTH="59" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ムト云。忍デ竊ニ出立デ鎭西ヘ下タルニ。随身一人小舍人童一人馬舍人許ニテ只行" />
+    <LINE TYPE="本文" X="2932" Y="768" WIDTH="62" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="着ク所ヲ泊ニテ。此ノ者共ニ被養テ行ケル程ニ。日來ヲ經テ既ニ太宰府ニ下着テ。" />
+    <LINE TYPE="本文" X="2863" Y="767" WIDTH="62" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="可尋キ方无カリケレバ搆テ京ニテ前ニ居タリシ童ヲ尋テ呼出シタリケレバ。童穴" />
+    <LINE TYPE="本文" X="2794" Y="770" WIDTH="58" HEIGHT="1700" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="極ヲヤ此ハ何ニシテ御シツルゾト云テ。主ノ女ニ告タリケレバ。主會テ哀レト思タ" />
+    <LINE TYPE="本文" X="2723" Y="777" WIDTH="58" HEIGHT="1692" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ル氣色也。少將尚世ノ中ニモ難ニ有ク思エテ可」死ク成ニタレバ。今一度對面セムト" />
+    <SHAPE><POLYGON POINTS="2722,760,2722,2482,3828,2482,3828,760" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2230" Y="777" WIDTH="65" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テナムト云クレバ。女哀レニ此クマデ思給ケル事ト云テ會タリクレバ。少將ヤガテ" />
+    <LINE TYPE="本文" X="2161" Y="771" WIDTH="66" HEIGHT="1703" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="此モ彼モ不」云デ曉ニ馬ニ打乘テ京ヘ返リ上ラムトシクレバ。女何ニメカ可行キト" />
+    <LINE TYPE="本文" X="2090" Y="773" WIDTH="66" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="云クレドモ。可遁クモ旡カリケレバ何ニカハセムト思テ行クルニ。十二月許ノ程" />
+    <LINE TYPE="本文" X="2019" Y="775" WIDTH="67" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ド也ケレバ。雪極ク降テ風ノ氣色堆カリクレ。只疾ク行着ナムト思テ急デ行" />
+    <LINE TYPE="本文" X="1954" Y="777" WIDTH="64" HEIGHT="1702" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="クルニ。日ノ暮ルマヽニ雪ノ降積ルモ不 知ズ行ミヲ暗ク成ニクレバ。行キ宿ル所" />
+    <LINE TYPE="本文" X="1884" Y="779" WIDTH="66" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="モ旡クテ只墓无ク木ノ本ニ下居ヲ。此ハ何クトカ云フト問クレバ。人有テ此クハ罪" />
+    <LINE TYPE="本文" X="1810" Y="776" WIDTH="66" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="トナム申スト云クレバ。流ミ行ク水ヲ結ビ上テ食物ナムド搆テ。女ニモ食ハセ我等" />
+    <LINE TYPE="本文" X="1739" Y="776" WIDTH="66" HEIGHT="1696" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ナドモ食テケリ。此樣ニ道ノ過タルモ。此ノ共ナル者共ノ莫无キ輕物ナドヲ持タリ" />
+    <LINE TYPE="本文" X="1672" Y="773" WIDTH="65" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="クレバ。此彼シテ聳クルニ。此ハ旡下ニ人氣モ遠クテ。故エ无ク心細ク思ヒ次ケラ" />
+    <LINE TYPE="本文" X="1603" Y="775" WIDTH="64" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レテ遙〻ト見エ渡クルニ。過カシ方行末ナドノ哀レナル事共ヲ互ニ語リツヽ泣ク" />
+    <LINE TYPE="本文" X="1533" Y="770" WIDTH="65" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="リ。而ル間少將隱レナル方ニ白地サマニトテ行ニケルガ。良久ク不」見ザリケレバ。" />
+  <LINE TYPE="本文" X="1459" Y="767" WIDTH="68" HEIGHT="1699" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="女何カニ此ク久クハ不見ヱヌニカト思テ。共ナル者共ニ告レバ。其等行テ見ケレ" />
+    <LINE TYPE="本文" X="1391" Y="754" WIDTH="69" HEIGHT="1721" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="バ少將モ无シ。女驚テ小田深ク行テ見クレバ。垣ノ有傍ニ少將ノ狩衣ノ袖ノ限リ懸" />
+    <LINE TYPE="本文" X="1320" Y="769" WIDTH="69" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="リタリ。女此レヲ見テ穴極トダニ更ニ不云レズ被被」達テ。尚奧ヲ見ケレバ其ノ後ノ" />
+    <LINE TYPE="本文" X="1250" Y="761" WIDTH="66" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="方ニ少將ノ履タリツル□ノ片足ノミ有リ。取上テ見レバ只足ノ平ノミゾ有ケル。" />
+    <LINE TYPE="本文" X="1179" Y="753" WIDTH="67" HEIGHT="1716" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="悲ク極キ事云ヘバ愚ニテ。女ノ前ニ此レヲ持行テ臥シ丸ビ泣迷フ。此レヲ見ル女何" />
+    <SHAPE><POLYGON POINTS="1187,758,1187,2483,2296,2483,2296,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.874">
+    <LINE TYPE="タイトル本文" X="1085" Y="908" WIDTH="55" HEIGHT="1387" CONF="0.675" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷三十右近少將□行鎭四語第七千四百七十五" />
+  <SHAPE><POLYGON POINTS="1085,908,1085,2295,1140,2295,1140,908" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

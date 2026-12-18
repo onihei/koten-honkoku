@@ -1,0 +1,71 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s326.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.835">
+    <LINE TYPE="本文" X="3225" Y="516" WIDTH="38" HEIGHT="193" CONF="0.355" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="出、一本作去" />
+    <SHAPE><POLYGON POINTS="3224,516,3224,709,3263,709,3263,516" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.751">
+    <LINE TYPE="本文" X="3081" Y="517" WIDTH="42" HEIGHT="244" CONF="0.256" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ゲ、一本押本作" />
+    <LINE TYPE="本文" X="3010" Y="520" WIDTH="45" HEIGHT="241" CONF="0.281" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ル也、一本作ケ" />
+    <SHAPE><POLYGON POINTS="2994,516,2994,762,3126,762,3126,516" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="タイトル本文" X="3796" Y="982" WIDTH="50" HEIGHT="1365" CONF="0.801" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷十一傳教大師始建比叡山語第廿六五百八十六" />
+  <SHAPE><POLYGON POINTS="3797,982,3797,2347,3846,2347,3846,982" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3691" Y="844" WIDTH="60" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ彌勒寳號ヲ唱フ。其後久ク有テ。此ノ入定ノ銅ヲ開テ御髪剃リ。御衣ヲ着セ替奉" />
+    <LINE TYPE="本文" X="3623" Y="845" WIDTH="58" HEIGHT="1700" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ケルヲ。其事絶テ久ク无カリケルヲ。般若寺ノ觀賢僧正ト云フ人權ノ長者ニテ有ケ" />
+    <LINE TYPE="本文" X="3555" Y="846" WIDTH="59" HEIGHT="1700" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ル時。大師ニハ曾孫弟子ニゾ常タル。彼ノ山ニ詣テ入定ノ嗣ヲ開タリケレバ。露立" />
+    <LINE TYPE="本文" X="3484" Y="844" WIDTH="59" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ暗夜ノ如クニテ露不見リケレバ。暫ク有テ霧ノ閑マルヲ見レバ。早ク御衣ノ朽" />
+    <LINE TYPE="本文" X="3412" Y="841" WIDTH="58" HEIGHT="1696" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="タルガ風ノ入テ吹クバ。塵ニ成テ被吹立」ヲ見ユル也クリ。塵閑マリクレバ大師ハ" />
+    <LINE TYPE="本文" X="3343" Y="840" WIDTH="59" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="見エ給ケル。御髪ハ一尺計生テ在マシクレバ。僧正自ラ水ヲ浴ビ淨キ衣ヲ着テ入テ" />
+    <LINE TYPE="本文" X="3273" Y="842" WIDTH="59" HEIGHT="1706" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ゾ。新キ剃刀ヲ以テ御髪ヲ剃奉クル。水精ノ御念珠ノ緒ノ朽ニケレバ。御前ニ落散" />
+    <LINE TYPE="本文" X="3201" Y="843" WIDTH="60" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="タルヲ拾ヒ集メテ。緒ヲ直ク扨テ御手ニ懸奉テクリ。御衣清淨ニ調ヘ儲テ着奉テ出" />
+    <LINE TYPE="本文" X="3135" Y="842" WIDTH="56" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヌ。僧正自ラ室ヲ出ヅトテ。今始テ別レ奉ラム樣ニ。不覺泣キ悲ンデ其後ハ恐レ奉" />
+    <LINE TYPE="本文" X="3065" Y="840" WIDTH="55" HEIGHT="1691" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ室ヲ開ク人无シ。但シ人ノ詣ヅル時ハ上ゲル堂ノ戸自然ラ少開キ。山ニ鳴ル音ア" />
+    <LINE TYPE="本文" X="2992" Y="841" WIDTH="58" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="リ。或ル時ニハ金打ツ音アリ。樣々ニ奇キ事有ル也。鳥ノ音ソラ希ナル由中也ト云" />
+    <LINE TYPE="本文" X="2923" Y="848" WIDTH="58" HEIGHT="1696" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ヘドモ。露恐シキ思ヒ旡シ。坂ノ下ニ丹生高野ノ二ノ明神ハ。鳥居ヲ並ベテ在ス。誓" />
+    <LINE TYPE="本文" X="2852" Y="840" WIDTH="57" HEIGHT="1702" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ如ク此ノ由ヲ守ル。奇異ナル所也トテ。于今人參ル事不絶ズ。女永ク不登ラ。" />
+    <LINE TYPE="本文" X="2790" Y="831" WIDTH="51" HEIGHT="1139" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="高野ノ弘法大師ト申ス是也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2719" Y="877" WIDTH="51" HEIGHT="689" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="傳敎大師始建比叡山 語第廿六。" />
+    <LINE TYPE="本文" X="2646" Y="825" WIDTH="56" HEIGHT="1716" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="今昔。傳教大師比叡山ヲ建立シテ。根本中堂ニ自ラ藥師ノ像ヲ造リ安置シ奉レリ。" />
+  <SHAPE><POLYGON POINTS="2649,831,2649,2550,3752,2550,3752,831" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.855">
+    <LINE TYPE="本文" X="2110" Y="508" WIDTH="36" HEIGHT="189" CONF="0.283" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="三、一本作二" />
+    <SHAPE><POLYGON POINTS="2110,508,2110,697,2146,697,2146,508" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.890">
+    <LINE TYPE="割注" X="1477" Y="509" WIDTH="37" HEIGHT="154" CONF="0.852" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="ノ、一本无" />
+  <SHAPE><POLYGON POINTS="1477,509,1477,663,1514,663,1514,509" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2092" Y="831" WIDTH="55" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="天台宗ヲ立テ智者大師ノ跡ヲ弘ル事思フ如ク也。其後弘仁三年ト云フ年ノ七月ニ。" />
+    <LINE TYPE="本文" X="2020" Y="827" WIDTH="57" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="法華三昧堂ヲ造テ。一乘ヲ令讀ル事晝夜ニ不絶シテ。法螺ヲ令 吹テ十二時ヲ繼" />
+    <LINE TYPE="本文" X="1951" Y="833" WIDTH="56" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="グ。燈明ヲ佛前ニ挑テ于今不消。亦弘仁十三年ト云フ年。天皇ニ奏シテ官符ヲ給" />
+    <LINE TYPE="本文" X="1883" Y="831" WIDTH="54" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="リテ。初メテ大乘戒壇ヲ起ツ。昔シ此ノ朝ニ聲聞戒ヲ傳ヘテ東大寺ニ起タリ。而大" />
+    <LINE TYPE="本文" X="1812" Y="827" WIDTH="56" HEIGHT="1703" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="師唐ニ渡テ菩薩戒ヲ受傳ヘテ返來レリ。我ガ宗ノ僧ハ此戒ヲ可受シ。南岳天台ノ" />
+    <LINE TYPE="本文" X="1744" Y="826" WIDTH="53" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="二人ノ大師此ノ菩薩戒ヲ受タリ。然レバ此ノ由ニ別ニ戒壇院ヲ起ムト申スニ。被」" />
+    <LINE TYPE="本文" X="1671" Y="825" WIDTH="57" HEIGHT="1710" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="免事无シ。其時ニ大師筆ヲ振ヒ文ヲ飛シテ。顯戒論三卷ヲ造天皇ニ奉レリ。證文多" />
+  <LINE TYPE="本文" X="1602" Y="835" WIDTH="53" HEIGHT="1698" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ク明ニシテ是ヲ許シテ被立タル也。其後毎年ノ春秋ニ受戒ヲ行フ。梵綱經ニ云ク。" />
+    <LINE TYPE="本文" X="1530" Y="823" WIDTH="55" HEIGHT="1696" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="菩薩戒ヲ不受ル者ハ是畜生ニ不異ラ。名ヅクテ外道ト可爲シト。若シ僧有テ一" />
+    <LINE TYPE="本文" X="1460" Y="838" WIDTH="53" HEIGHT="1692" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ人ヲ教テ。菩薩戒ヲ令受タル功徳ハ。八萬四千ノ塔ヲ起タルニハ増レリト。然レ" />
+    <LINE TYPE="本文" X="1388" Y="835" WIDTH="57" HEIGHT="1704" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="バ大師。一人ニ非ズ二人ニ非ズ若干ノ人ヲ。一年ニ非ズ二年ニ非ズ若干ノ年ヲ經テ。" />
+    <LINE TYPE="本文" X="1320" Y="821" WIDTH="54" HEIGHT="1694" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="令度給ハム功徳幾許ヤ。心有ラム人ハ尤モ此ノ戒ヲ可受キ也。亦大師毎年ノ十一" />
+    <LINE TYPE="本文" X="1249" Y="824" WIDTH="55" HEIGHT="1710" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="月ノ廿一日ニ。講堂ニシテ冬ノ僧ヲ講ジテ。法華經ヲ講ジテ法會ヲ行フ事五箇日。" />
+    <LINE TYPE="本文" X="1178" Y="826" WIDTH="56" HEIGHT="1709" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="此レ唐ノ天台大師ノ忌日也。一山ノ營ミトシテ于今不絶。比叡山ヲ建立シテ天台" />
+    <LINE TYPE="本文" X="1109" Y="825" WIDTH="55" HEIGHT="1709" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="宗ヲ立ツ。偏ニ彼大師ノ迹ヲ追ヘル也。然レバ其恩ヲ報ゼムガ爲ニ始メ行ヘル也。" />
+    <LINE TYPE="本文" X="1038" Y="825" WIDTH="55" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="而ル間弘仁十三年ト云フ年六月ノ四日大師入滅。年五十六。傳教大師ト云フ是也。" />
+    <SHAPE><POLYGON POINTS="1036,822,1036,2539,2147,2539,2147,822" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="タイトル本文" X="944" Y="964" WIDTH="44" HEIGHT="1371" CONF="0.631" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷十一 傳教大師始建比叡山語第廿六 五百八十七" />
+  <SHAPE><POLYGON POINTS="944,964,944,2336,988,2336,988,964" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="944" Y="964" WIDTH="44" HEIGHT="1371" CONF="0.254" />
+  <BLOCK TYPE="ルビ" X="2979" Y="1801" WIDTH="17" HEIGHT="86" CONF="0.380" />
+  <BLOCK TYPE="ルビ" X="2074" Y="2020" WIDTH="20" HEIGHT="74" CONF="0.356" />
+</PAGE>
+
+</OCRDATASET>

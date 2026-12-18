@@ -1,0 +1,18 @@
+[
+ {
+  "page": "s077R",
+  "j1": 259,
+  "j2": 264,
+  "ndl": "",
+  "opus": "媚、時好に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s077L",
+  "j1": 92,
+  "j2": 97,
+  "ndl": "",
+  "opus": "恣にして、",
+  "rule": "opus:ndl-drop"
+ }
+]

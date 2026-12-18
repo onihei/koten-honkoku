@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s511.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="2649" Y="463" WIDTH="60" HEIGHT="241" CONF="0.415" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="□、一本作" />
+    <LINE TYPE="本文" X="2630" Y="466" WIDTH="40" HEIGHT="233" CONF="0.376" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ア、押本作ノ心" />
+    <SHAPE><POLYGON POINTS="2602,462,2602,703,2710,703,2710,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.766">
+    <LINE TYPE="本文" X="3732" Y="924" WIDTH="40" HEIGHT="1364" CONF="0.752" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷十六 依觀音助借寺錢自然償語第廿七 九百五十四" />
+    <SHAPE><POLYGON POINTS="3733,924,3733,2289,3772,2289,3772,924" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.962">
+    <LINE TYPE="本文" X="3627" Y="781" WIDTH="54" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。播磨ノ國赤穗ノ郡ニ一黨ノ盜人有ケリ。往反ノ人ノ物ヲ奪ヒ取リ。國ヲ廻テ" />
+    <LINE TYPE="本文" X="3559" Y="782" WIDTH="52" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="人ノ家ニ入テ財ヲ盜ミ人ヲ殺ス。然レバ國ノ人皆此ヲ歎テ。一國擧テ心ヲ合セ力ヲ" />
+    <LINE TYPE="本文" X="3488" Y="778" WIDTH="53" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="加ヘテ此ノ盜人共ヲ皆捕ツ。或ハ不日ニ頸切手足ヲ折リ。或ハ生ク乍ラ獄ニ禁ズ。" />
+    <LINE TYPE="本文" X="3416" Y="776" WIDTH="53" HEIGHT="1707" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="其ノ中ニ一人ノ盜人有リ。童ニシテ年僅ニ廿餘也。此レ此ノ中ニ勝タル者也ケレバ。" />
+    <LINE TYPE="本文" X="3344" Y="778" WIDTH="52" HEIGHT="1707" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="罪重クシテ繩ヲ以テ四ノ支フ機物ニ張リ付テ。弓ヲ以テ令射ルニ可□□クモ非" />
+    <LINE TYPE="本文" X="3273" Y="790" WIDTH="52" HEIGHT="1691" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="メニ□レヌ。射ル者此レ不慮ノ事ト思テ亦射ルニ□レヌ。如此ク三度□スレバ" />
+    <LINE TYPE="本文" X="3201" Y="779" WIDTH="52" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="人〻此ヲ見テ。恐レ怖テ盜人ニ問テ云ク。汝ヂ何ナル故ニ此ク有ゾ。身ニ何ナル勤" />
+    <LINE TYPE="本文" X="3132" Y="784" WIDTH="53" HEIGHT="1701" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="カ有ト。盜人ノ輩答テ云ク。我レ更ニ指ル勤无シ。只幼少ノ時ヨリ法花經ノ第八卷" />
+    <LINE TYPE="本文" X="3064" Y="788" WIDTH="53" HEIGHT="1695" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ノ普門品ヲ讀奉レリ。毎月ノ十八日ニ精進ニシテ觀音ヲ念ジ奉ルニ。昨日ノ夜ノ夢" />
+    <LINE TYPE="本文" X="2994" Y="790" WIDTH="53" HEIGHT="1695" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ僧來テ告テ宣ハク。汝ヂ吉ク愼テ觀音ヲ念ジ奉レ。汝ヂ忽ニ、実ニ値ハムトス。然" />
+    <LINE TYPE="本文" X="2921" Y="785" WIDTH="55" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ルニ我レ汝ニ代テ弓箭ヲ可受シト。夢覺テ後迯ゲ遁ル方无シテ此ノ難ニ値ヌ。定" />
+    <LINE TYPE="本文" X="2852" Y="781" WIDTH="52" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="テ知ス夢ノ告ゲノ如クニ觀音ノ我ヲ助ケ給フナメリト云テ。大キニ音ヲ明テ泣ク" />
+    <LINE TYPE="本文" X="2780" Y="775" WIDTH="53" HEIGHT="1705" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="事无限シ。其 見聞ク人皆涙ヲ流シテ觀音ノ靈驗ヲ貴ムデ。此ノ盜人ノ" />
+    <LINE TYPE="本文" X="2710" Y="774" WIDTH="56" HEIGHT="1713" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="□ヲ□其ノ□此ノ童國ノ追捕使ニ仕ヘテ名ヲタヽス丸ト云ケリ。盜人" />
+    <LINE TYPE="本文" X="2641" Y="784" WIDTH="51" HEIGHT="1577" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ナレドモ誠□レバ觀音モ此クゾ利益シ給ケルトナム。傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2572" Y="824" WIDTH="50" HEIGHT="784" CONF="0.846" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="依觀音助借寺錢自然償語第廿七。" />
+  <SHAPE><POLYGON POINTS="2576,772,2576,2488,3680,2488,3680,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2054" Y="785" WIDTH="55" HEIGHT="1701" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="今昔。奈良ノ京ノ大安寺ニ弁宗ト云フ僧住ケリ。天性弁ヘ有テ自ラ人ニ被知タル" />
+    <LINE TYPE="本文" X="1985" Y="789" WIDTH="52" HEIGHT="1698" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ヲ以テ事トシテ。多ノ檀越有テ普ク衆望ヲ得タリクリ。而ルニ阿倍ノ天皇ノ御代ニ。" />
+    <LINE TYPE="本文" X="1913" Y="785" WIDTH="55" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="此ノ弁宗其ノ寺ノ大修陀羅供ノ錢卅貫ヲ借仕テ久ク返シ納ル事无シ。然レバ維那" />
+    <LINE TYPE="本文" X="1844" Y="790" WIDTH="54" HEIGHT="1698" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ僧常ニ此ヲ責ムト云ヘドモ。弁宗身貧クシテ返シ納ルニ力无シ。維那ノ僧ハ日ヲ" />
+    <LINE TYPE="本文" X="1773" Y="783" WIDTH="55" HEIGHT="1709" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="經テ彌ヨ責ル事難堪シ。此レニ依テ弁宗長谷ニ參テ十一面觀音ニ向ヒ奉テ。觀音" />
+    <LINE TYPE="本文" X="1702" Y="790" WIDTH="54" HEIGHT="1700" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ御手ニ繩ヲ繋テ此ヲ引テ白シテ言ク。我レ大安寺ノ大修多羅供ノ錢卅貫ヲ借仕" />
+    <LINE TYPE="本文" X="1632" Y="787" WIDTH="54" HEIGHT="1704" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ。維那此レヲ徴リ責ルニ。身貧クシテ返シ納ルニ便无シ。願クハ觀音我ニ錢ノ財" />
+    <LINE TYPE="本文" X="1565" Y="792" WIDTH="53" HEIGHT="1697" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ施シ給ヘト云テ。御名ヲ念ジ奉テ後〻維那賣ルニ弁宗答ヲ云ク。汝ヂ暫ク待テ。我" />
+    <LINE TYPE="本文" X="1493" Y="792" WIDTH="56" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="レ共ニ申シテ可返納シ。敢テ不可久ズト。其ノ時ニ船ノ親王ト云フ人。彼ノ山" />
+    <LINE TYPE="本文" X="1422" Y="791" WIDTH="55" HEIGHT="1694" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ參テ法事ヲ調ヘテ行フ間。此ノ弁宗觀音ノ御手ニ繼ヲ繋テ引テ。速ニ我レニ錢ヲ" />
+    <LINE TYPE="本文" X="1350" Y="780" WIDTH="55" HEIGHT="1711" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="施シ給ヘト責メ申スヲ。親王閑テ此ハ何ナル事ゾト問フニ。弁宗其ノ故ヲ答フ。親" />
+    <LINE TYPE="本文" X="1279" Y="782" WIDTH="54" HEIGHT="1695" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="王此レヲ開テ忽ニ哀ビノ心ヲ發シテ弁宗ニ錢ヲ給フ。弁宗此レヲ得テ。此レ觀音ノ" />
+    <LINE TYPE="本文" X="1209" Y="778" WIDTH="53" HEIGHT="1694" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="給フ也ト思テ禮拜シテ返リ去ス。即チ彼ノ修多羅供ノ錢ヲ償テ返シ納ツ。此レ偏ニ" />
+    <LINE TYPE="本文" X="1138" Y="778" WIDTH="56" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="弁宗ガ實ノ心ヲ至セルニ依テ。觀音ノ助ク給フ也ト知テ彌コ信ヲ發シケリ。此レヲ" />
+    <LINE TYPE="本文" X="1074" Y="777" WIDTH="50" HEIGHT="1182" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="聞ク人觀音ノ靈驗ヲ貴ビクリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1001" Y="823" WIDTH="52" HEIGHT="804" CONF="0.864" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="參長谷男依觀音助得富語第廿八。" />
+    <SHAPE><POLYGON POINTS="1009,776,1009,2494,2110,2494,2110,776" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="タイトル本文" X="902" Y="922" WIDTH="44" HEIGHT="1359" CONF="0.702" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷十六參長谷男依觀音助得言語第廿八九百五十五" />
+  <SHAPE><POLYGON POINTS="902,922,902,2282,946,2282,946,922" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

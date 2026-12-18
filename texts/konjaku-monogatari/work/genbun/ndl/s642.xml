@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s642.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="本文" X="3812" Y="907" WIDTH="55" HEIGHT="1368" CONF="0.725" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷廿六東小女典狗咋合互死語第二十千二百十四" />
+    <SHAPE><POLYGON POINTS="3812,907,3812,2275,3867,2275,3867,907" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3708" Y="779" WIDTH="67" HEIGHT="1699" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="ノ示シ侍ケルニコソト云ヘバ。女彌ニ泣悲クリ。然テ宿人京ニ上テ語リ傳ヘタル也" />
+    <LINE TYPE="本文" X="3639" Y="773" WIDTH="68" HEIGHT="1703" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ケリ。然レバ人ノ命ハ皆前世ノ業ニ依テ。產ルヽ時ニ定置ツル事ニテ有ケルヲ。人" />
+    <LINE TYPE="本文" X="3567" Y="778" WIDTH="69" HEIGHT="1690" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ノ愚ニ不知ソ。今始タル事ノ樣ニ思歎ク也ケリ。然レバ皆前世ノ報ト可」知也ト" />
+    <LINE TYPE="本文" X="3520" Y="773" WIDTH="48" HEIGHT="489" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="ナン語リ傳ヘタル。トヤ。" />
+    <LINE TYPE="本文" X="3445" Y="810" WIDTH="57" HEIGHT="669" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="東小女與 狗昨合互死語第二十。" />
+  <LINE TYPE="本文" X="3354" Y="762" WIDTH="77" HEIGHT="1710" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔□□□ノ郡ニ住ケル人有ケリ。其家ニ年十二三歳許有。女ノ置ヲ仕ヒケ" />
+    <LINE TYPE="本文" X="3283" Y="769" WIDTH="77" HEIGHT="1706" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="リ。亦其隣ニ住ケル人ノ許ニ白キ狗ヲ飼ケルガ。何ナルコトニカ有ケン。此女ノ童" />
+    <LINE TYPE="本文" X="3213" Y="773" WIDTH="72" HEIGHT="1700" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="タニ見ユレバ此痢呼懸リテ敵ニシケリ。然レバ亦女ノ童モ此病ダニ見ユレバ打ン" />
+    <LINE TYPE="本文" X="3142" Y="772" WIDTH="73" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="トノミシケレバ。此ヲ見人モ、極シク怪レ思クル程ニ。女ノ童身ニ病ヲ受テクリ。世" />
+    <LINE TYPE="本文" X="3070" Y="774" WIDTH="76" HEIGHT="1701" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ中心地ニテ有クルニヤ。日來テ經ルマヽニ病重カリクレバ。主此女ノ童ヲ外ニ出" />
+    <LINE TYPE="本文" X="2996" Y="769" WIDTH="79" HEIGHT="1700" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="サント爲ニ。女ノ童ノ云ク。己ヲ人離タル所ニ被」出ナバ。必ズ此狗ノ爲ニ被呼殺」" />
+    <LINE TYPE="本文" X="2931" Y="768" WIDTH="75" HEIGHT="1697" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ナントスル。病无クン人ノ見時メテ己ダニ見ユレバ只咋懸ル。何况ヤ人モ无キ所ニ" />
+    <LINE TYPE="本文" X="2859" Y="766" WIDTH="79" HEIGHT="1707" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="己貧病ヲ受テ臥タラバ必ズ彼咋殺ナン。然レバ此物ノ知マシカラン所ニ出シ給" />
+    <LINE TYPE="本文" X="2788" Y="775" WIDTH="82" HEIGHT="1682" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヘト云ケレバ。主現ニ然ル事也ト思テ。遠キ所ニ物ナド皆拈テ密ニ出シツ。毎日ニ一" />
+    <LINE TYPE="本文" X="2717" Y="767" WIDTH="78" HEIGHT="1693" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="二度ハ必ズ人ヲ造テ見セント云誘ヘテ出シツ。而ルニ其亦ノ日ハ此術有リ。然レバ" />
+    <LINE TYPE="本文" X="2646" Y="760" WIDTH="82" HEIGHT="1700" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="此別知ラスナメリト心安ク思テ有ニ。次ノ日此猶失ヌ。此ヲ悔ヒ思テ此女童出シタ" />
+    <SHAPE><POLYGON POINTS="2648,761,2648,2480,3774,2480,3774,761" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.900">
+    <LINE TYPE="本文" X="2052" Y="447" WIDTH="41" HEIGHT="212" CONF="0.486" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="其、恐當作共" />
+    <SHAPE><POLYGON POINTS="2052,447,2052,659,2094,659,2094,447" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2170" Y="781" WIDTH="56" HEIGHT="1693" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ル所ヲ見セニ人ヲ遣タリクレバ。人行テ見ニ狗女ノ童ノ所ニ行テ。女ノ童ニ咋付ニ" />
+    <LINE TYPE="本文" X="2100" Y="777" WIDTH="60" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ケリ。然レバ女ノ童狗ト互ニ齒ヲ咋違ナム死デ有ケル。使返テ此由ヲ云ケレバ。女" />
+    <LINE TYPE="本文" X="2032" Y="781" WIDTH="57" HEIGHT="1693" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ童ノ主モ狗ノ主モ其ニ女ノ所ニ行テ。此ヲ見テ驚キ恠ヒ哀ガリケリ。此ヲ思フニ" />
+    <LINE TYPE="本文" X="1961" Y="770" WIDTH="58" HEIGHT="1569" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="此世ノミノ敵ニハ非ケルニカトゾ。人皆恠ビケルトナム語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1895" Y="814" WIDTH="52" HEIGHT="783" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="修行者行人家秡女主死語第廿一。" />
+    <LINE TYPE="本文" X="1819" Y="770" WIDTH="59" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔□國□郡ニ住者有クリ。家ノ數ノ狗ヲ飼置テ。山ニ入テ鹿猪ヲ咋殺サセテ" />
+    <LINE TYPE="本文" X="1750" Y="770" WIDTH="61" HEIGHT="1715" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="取事ヲ業トシタリ。世ノ人此ヲ痴由ト云也ケリ。而ルニ常ノ事ナレバ數ノ狗ヲ引具" />
+    <LINE TYPE="本文" X="1680" Y="777" WIDTH="59" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ソ山ニ入ヌ。食物ナドヲモ持テ久ク山ニ有時モ有ケレバ。二三日不返ケルニ家ニ" />
+    <LINE TYPE="本文" X="1610" Y="770" WIDTH="59" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="若キ妻獨リ居タリ。其間ニ一人ノ修行ノ僧來テ貴ク經ヲ讀デ食物ヲ乞フ。僧ノ形チ" />
+    <LINE TYPE="本文" X="1542" Y="772" WIDTH="59" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="糸清氣也タレバ。旡下ノ乞食ニハ非ヌナメリト思テ。女主經ヲ貴ムデ上ニ呼上テ物" />
+    <LINE TYPE="本文" X="1472" Y="780" WIDTH="60" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ヲ供養スルニ。僧ノ云ク。己ハ乞食ニハ不侍。佛ノ道ヲ修行ノ所々ニ流浪スルガ。" />
+    <LINE TYPE="本文" X="1403" Y="770" WIDTH="61" HEIGHT="1716" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="賴ノ絕タレバ來テ此ク申ス也ト。女主此ヲ聞テ彌ヨ貴ブニ。僧ノ云ク。己ハ亦陰陽" />
+    <LINE TYPE="本文" X="1334" Y="778" WIDTH="59" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ノ方モ吉ク知リ。靈驗新タナル祭ナドモ爲ルト云ヘバ。女其祭ノハ何ナル事ノ有ゾ" />
+    <LINE TYPE="本文" X="1265" Y="777" WIDTH="58" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ト云バ。僧精進不愚メ其祭ヲシツレバ。身ニ病无ク自然ラ財出來リ。神ノ崇リ无ク" />
+    <LINE TYPE="本文" X="1195" Y="770" WIDTH="57" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="夫妻ノ間吉クメ。万ヅ思フ樣ニ吉也ト云ヘバ。女然テ其祭ニハ何ノ入ゾト問ヘバ。" />
+    <LINE TYPE="本文" X="1125" Y="772" WIDTH="59" HEIGHT="1709" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="僧更ニ別ノ物不入。幣ノ折ニ紙少シ白米少シ時ノ菓子油ナドゾ入ト云ヘバ。女然" />
+    <SHAPE><POLYGON POINTS="1116,770,1116,2485,2227,2485,2227,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="1029" Y="910" WIDTH="48" HEIGHT="1366" CONF="0.644" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿六修行者行人家被女主死語第廿一千二百十五" />
+    <SHAPE><POLYGON POINTS="1029,910,1029,2277,1077,2277,1077,910" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

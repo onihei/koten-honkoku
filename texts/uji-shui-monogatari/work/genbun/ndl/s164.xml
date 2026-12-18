@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s164.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.851">
+    <LINE TYPE="割注" X="484" Y="318" WIDTH="27" HEIGHT="190" CONF="0.851" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="文夾-文を夾む" />
+    <LINE TYPE="本文" X="455" Y="318" WIDTH="25" HEIGHT="162" CONF="0.258" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="杖の如きもの" />
+    <SHAPE><POLYGON POINTS="455,317,455,509,511,509,511,317" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2190" Y="586" WIDTH="67" HEIGHT="1605" CONF="0.940" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="り。されば渡るべきやうもなし。この濱のま〻に廻るべきにこそあ" />
+    <LINE TYPE="本文" X="2111" Y="587" WIDTH="71" HEIGHT="1603" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="れと、兵ども思ひたるに、上野守のいふやう、この海のまゝに廻りて寄せば日比經なん、" />
+    <LINE TYPE="本文" X="2033" Y="584" WIDTH="67" HEIGHT="1606" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="その間ににげもし又寄せられぬ構へもせられなん、今日のうちに寄せて攻めんこそ、あ" />
+    <LINE TYPE="本文" X="1952" Y="583" WIDTH="70" HEIGHT="1601" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="のやつはぞんじの外にしてあわて惑はんずれ、しかるに船どもは皆取り隱したる、いか" />
+    <LINE TYPE="本文" X="1871" Y="578" WIDTH="75" HEIGHT="1613" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="がはすべきと軍どもに問はれけるに、軍ども更に渡し給ふべきやうなし、廻りてこそ寄" />
+    <LINE TYPE="本文" X="1793" Y="581" WIDTH="73" HEIGHT="1604" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="せさせ給ふべく候へと申しければ、この軍どもの中に、さりともこの道知りたる者はあ" />
+    <LINE TYPE="本文" X="1714" Y="580" WIDTH="73" HEIGHT="1602" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="るらん、頼信は坂東方はこの度こそ始めて見れ、されども我家の傳へにて聞き置きた" />
+    <LINE TYPE="本文" X="1635" Y="576" WIDTH="75" HEIGHT="1604" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="る事あり、この海の中には、直に渡りたる道あるな" />
+    <LINE TYPE="本文" X="1558" Y="572" WIDTH="74" HEIGHT="1606" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="り、深さは馬の太腹に立つと聞く、この程にこそその道はあたりたるらめ、さりともこ" />
+    <LINE TYPE="本文" X="1477" Y="573" WIDTH="75" HEIGHT="1605" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="の多くの軍どもの中に、知りたるもあるらん、さらば先に立ちてわたせ、頼信續きて波" />
+    <LINE TYPE="本文" X="1400" Y="571" WIDTH="74" HEIGHT="1604" CONF="0.940" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="さんとて、馬をかきはやめて寄りければ、知りたるものにやありけん、四五騎ばかり、馬" />
+    <LINE TYPE="本文" X="1334" Y="572" WIDTH="66" HEIGHT="1599" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="を海にうちおろして、唯渡りに渡りければ、五六百騎ばかりの軍ども渡" />
+  <SHAPE><POLYGON POINTS="1341,569,1341,2193,2257,2193,2257,569" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="1255" Y="566" WIDTH="42" HEIGHT="1595" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="しけり。誠に馬の太腹に立ちてわたる。多くの兵どもの中に、唯三人ばかりぞこの道は" />
+  <LINE TYPE="本文" X="1181" Y="562" WIDTH="50" HEIGHT="1601" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="知りたりける。殘りはつゆも知らざりけり、聞く事だにもなかりけり。しかるにこの守殿、" />
+    <LINE TYPE="本文" X="1103" Y="564" WIDTH="48" HEIGHT="1601" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="この國をばこれこそ始めにておはするに、我にはこれの重代の者どもにてあるに、聞き" />
+    <LINE TYPE="本文" X="1024" Y="560" WIDTH="50" HEIGHT="1605" CONF="0.941" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="だにもせず知らぬに、かく知り給へるは、實に人に勝れたる兵の道かなと、皆さ〻やき" />
+    <LINE TYPE="本文" X="945" Y="563" WIDTH="51" HEIGHT="1604" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="おぢて、渡り給ふ程に、忠恒は海を廻りてぞ寄せ給はんずらん、船は皆取り隱したれば、淺" />
+    <LINE TYPE="本文" X="867" Y="559" WIDTH="52" HEIGHT="1606" CONF="0.945" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="路をば我ばかりこそ知りたれ、直にはえ渡り給はじ、濱を廻り給はん間には、とかくも" />
+    <LINE TYPE="本文" X="787" Y="559" WIDTH="54" HEIGHT="1605" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="し逃げもしてん、左右なくはえ攻め給はじと思ひて、家の" />
+    <LINE TYPE="本文" X="711" Y="559" WIDTH="48" HEIGHT="1607" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="めぐりなる郎等、あわて走り來ていはく、上野殿は、この海の中に淺き路の候ひけるよ" />
+    <LINE TYPE="本文" X="631" Y="558" WIDTH="50" HEIGHT="1606" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="り、多くの軍を引き具して、既にこ〻へ來給ひぬ、いかゞせさせ給はんと、慄聲にあわ" />
+    <LINE TYPE="本文" X="553" Y="559" WIDTH="48" HEIGHT="1606" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="てていひければ、我旣に攻められなんず、かやうにしたて" />
+    <LINE TYPE="本文" X="474" Y="556" WIDTH="50" HEIGHT="1607" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="奉らんといひて、忽に名簿を書きて、文夾にはさみてさし上げて、小舟に郎等一人載せ" />
+    <LINE TYPE="本文" X="395" Y="559" WIDTH="50" HEIGHT="1603" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="て持たせて、向へて參らせたりければ、守殿見て、かの名簿を受け取らせていはく、か" />
+    <SHAPE><POLYGON POINTS="394,554,394,2169,1297,2169,1297,554" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="2316" Y="601" WIDTH="38" HEIGHT="219" CONF="0.898" />
+  <BLOCK TYPE="柱" X="319" Y="571" WIDTH="34" HEIGHT="205" CONF="0.887" />
+  <BLOCK TYPE="ノンブル" X="309" Y="1759" WIDTH="34" HEIGHT="104" CONF="0.825" />
+  <BLOCK TYPE="ノンブル" X="2295" Y="1792" WIDTH="33" HEIGHT="102" CONF="0.762" />
+  <BLOCK TYPE="ルビ" X="672" Y="1941" WIDTH="16" HEIGHT="123" CONF="0.795" />
+  <BLOCK TYPE="ルビ" X="2152" Y="1974" WIDTH="18" HEIGHT="101" CONF="0.782" />
+  <BLOCK TYPE="ルビ" X="521" Y="969" WIDTH="18" HEIGHT="390" CONF="0.769" />
+  <BLOCK TYPE="ルビ" X="911" Y="558" WIDTH="24" HEIGHT="1112" CONF="0.759" />
+  <BLOCK TYPE="ルビ" X="987" Y="1178" WIDTH="19" HEIGHT="989" CONF="0.741" />
+  <BLOCK TYPE="ルビ" X="1068" Y="1305" WIDTH="19" HEIGHT="428" CONF="0.717" />
+  <BLOCK TYPE="ルビ" X="442" Y="804" WIDTH="21" HEIGHT="576" CONF="0.716" />
+  <BLOCK TYPE="ルビ" X="1681" Y="1769" WIDTH="17" HEIGHT="43" CONF="0.689" />
+  <BLOCK TYPE="ルビ" X="600" Y="1134" WIDTH="15" HEIGHT="81" CONF="0.660" />
+  <BLOCK TYPE="ルビ" X="1626" Y="862" WIDTH="19" HEIGHT="80" CONF="0.583" />
+  <BLOCK TYPE="ルビ" X="1690" Y="945" WIDTH="29" HEIGHT="864" CONF="0.566" />
+  <BLOCK TYPE="ルビ" X="836" Y="889" WIDTH="15" HEIGHT="60" CONF="0.488" />
+  <BLOCK TYPE="ルビ" X="2241" Y="1206" WIDTH="24" HEIGHT="663" CONF="0.485" />
+  <BLOCK TYPE="ルビ" X="2233" Y="1865" WIDTH="16" HEIGHT="40" CONF="0.483" />
+  <BLOCK TYPE="ルビ" X="1672" Y="715" WIDTH="39" HEIGHT="1091" CONF="0.335" />
+  <BLOCK TYPE="ルビ" X="1615" Y="865" WIDTH="27" HEIGHT="622" CONF="0.258" />
+</PAGE>
+
+</OCRDATASET>

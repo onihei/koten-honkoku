@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s754.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.648">
+    <LINE TYPE="本文" X="3012" Y="490" WIDTH="41" HEIGHT="239" CONF="0.510" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ケ、原作リカヽ、" />
+    <LINE TYPE="本文" X="2976" Y="483" WIDTH="40" HEIGHT="145" CONF="0.435" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="據一本改" />
+    <SHAPE><POLYGON POINTS="2981,484,2981,729,3055,729,3055,484" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.750">
+    <LINE TYPE="本文" X="3761" Y="967" WIDTH="76" HEIGHT="1393" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿九母牛突殺狼則第卅八千四百四十八" />
+    <SHAPE><POLYGON POINTS="3761,967,3761,2360,3837,2360,3837,967" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.956">
+    <LINE TYPE="本文" X="3656" Y="824" WIDTH="92" HEIGHT="1699" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="蓮ノ葉ノ下ニ蓮ノ葉ノ裏ニモ不付デ。□ニ付テ不被蟄マシキ程ニ。水際ニ下" />
+    <LINE TYPE="本文" X="3589" Y="825" WIDTH="91" HEIGHT="1694" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="テコソ有ケレ。蓮ノ葉裏返テ埀敷キ異草共ナド池ニ滋タレバ。蜘蛛其ノ中ニ隱レテ" />
+    <LINE TYPE="本文" X="3513" Y="817" WIDTH="100" HEIGHT="1705" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="蜂ハ否不見付デリケルニコソ。此ハ預ノ法師此ト見テ返テ語リ傳ヘタル也ケリ。" />
+    <LINE TYPE="本文" X="3449" Y="819" WIDTH="92" HEIGHT="1698" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="此レヲ思フニ智リ有ラム人スラ然ハ否思ヒ不審シカ。蜂ノ多ノ蜂ヲ倡集メテ怨ヲ" />
+    <LINE TYPE="本文" X="3372" Y="815" WIDTH="98" HEIGHT="1700" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="報セムト爲ルニ然モ有ナム。獸ハ皆互ニ敵ヲ罸ツ常ノコト也。其レニ蜘蛛ノ蜂我レ" />
+    <LINE TYPE="本文" X="3304" Y="823" WIDTH="96" HEIGHT="1700" CONF="0.833" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ罸ニ來ラムズラムト心得テ。然テ許ヨソ命ハ助ラメト思得テ。破无クシテ此ヲ隱" />
+    <LINE TYPE="本文" X="3238" Y="820" WIDTH="89" HEIGHT="1702" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="レテ命ヲ存ズル事ハ難有シ。然レバ蜂ニハ蜘蛛遙ニ増タリ。預ノ法師ノ正シテ語" />
+    <LINE TYPE="本文" X="3209" Y="817" WIDTH="49" HEIGHT="345" CONF="0.740" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3135" Y="860" WIDTH="57" HEIGHT="470" CONF="0.744" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="母牛突 致狼語第卅八" />
+    <LINE TYPE="本文" X="3029" Y="806" WIDTH="94" HEIGHT="1712" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。奈良ノ西ノ京差ニ住ケル下衆ノ農業ノ爲ニ室ニ特牛ヲ嗣クルガ。子ヲ一ツ持" />
+    <LINE TYPE="本文" X="2961" Y="814" WIDTH="91" HEIGHT="1704" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="タリケルヲ。秋比出居ニ放タリケルニ。定マリテ夕サリハ小童部行テ追入レクル事" />
+    <LINE TYPE="本文" X="2888" Y="812" WIDTH="100" HEIGHT="1697" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="テ。家主モ小企部モ皆忘レテ不ニ廻入ザリケレバ。其ノ牛子ヲ具シテ田居ニ食行ク" />
+    <LINE TYPE="本文" X="2821" Y="815" WIDTH="92" HEIGHT="1688" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ル程ニ。夕幕方ニ大キナル狼一ツ出來テ。此ノ牛ノ子ヲ呼ハムトヲ付テ廻リ行クル" />
+    <LINE TYPE="本文" X="2748" Y="817" WIDTH="95" HEIGHT="1686" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ニ。母牛子ヲ悲ムガ故ニ狼ノ廻ルニ付テ。子ヲ不非セシト思フ。狼ニ向テ防キ如ク" />
+    <LINE TYPE="本文" X="2683" Y="809" WIDTH="92" HEIGHT="1693" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ル程ニ。痕片岸ノ釜垣ノ襟ナルガ有クル所ヲ後ニシテ避ケル間ニ。母牛躯ニ向樣ニ" />
+    <LINE TYPE="本文" X="2609" Y="805" WIDTH="93" HEIGHT="1704" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="テ俄ニハタト寄テ突クレバ。狼其ノ岸ニ仰樣ニ腹テ被交付ニクレバ。否不動デ有" />
+    <SHAPE><POLYGON POINTS="2606,802,2606,2529,3750,2529,3750,802" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.637">
+    <LINE TYPE="本文" X="1833" Y="469" WIDTH="50" HEIGHT="243" CONF="0.370" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="デ、原作キ、今" />
+    <LINE TYPE="本文" X="1811" Y="469" WIDTH="36" HEIGHT="70" CONF="0.296" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="意改" />
+    <SHAPE><POLYGON POINTS="1813,467,1813,713,1884,713,1884,467" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.915">
+    <LINE TYPE="本文" X="2129" Y="794" WIDTH="84" HEIGHT="1697" CONF="0.849" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ケルニ。母牛ハ放ツル物ナラバ我ハ被非致ナムズト思ケルニ。力ヲ發シテ後足ヲ" />
+    <LINE TYPE="本文" X="2058" Y="792" WIDTH="87" HEIGHT="1695" CONF="0.821" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="强ク踏張ヲ强ク突カヘタリタル程ニ。狐ハ否不」堪ズシテ死ニクリ。牛其レヲモ不" />
+    <LINE TYPE="本文" X="1987" Y="791" WIDTH="90" HEIGHT="1700" CONF="0.834" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="知ズシテ狼ハ未ダ生タルトヤ思ヒタム。突ヘ乍ラ終夜秋ノ夜ノ永キニナム精張ヲ" />
+    <LINE TYPE="本文" X="1917" Y="790" WIDTH="95" HEIGHT="1705" CONF="0.783" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="立ヲリクレバ。子ハ傍ニ立マテム泣ケル。此ヲ牛主ノ隣也タル小童部。其レモ亦牛" />
+    <LINE TYPE="本文" X="1848" Y="788" WIDTH="88" HEIGHT="1699" CONF="0.798" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="追入レムトテ固ニ行タリケルガ。狼ノ牛ヲ廻行クルマデハ見ケレドモ。幼キ報ニテ" />
+    <LINE TYPE="本文" X="1777" Y="789" WIDTH="84" HEIGHT="1703" CONF="0.703" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="日ノ葬ニケレバ牛ヲ追テ家ニ返來タリケレ。此モ彼モ不ニ云デ有ケルニ「彼ノ牛" />
+    <LINE TYPE="本文" X="1707" Y="784" WIDTH="86" HEIGHT="1700" CONF="0.769" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="主ノ夜繼テ夜牛ヲ不足入ザリケル其ノ牛ハ食ヤ失スラムト云ケル時ニゾ。隣ノ" />
+    <LINE TYPE="本文" X="1638" Y="787" WIDTH="89" HEIGHT="1698" CONF="0.681" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="小童部御牛ハ夜前然〻ノ處ニテヨソ狼ノ廻リ行シカト云クレバ。牛主聞驚テ迷ヒ" />
+    <LINE TYPE="本文" X="1562" Y="784" WIDTH="92" HEIGHT="1706" CONF="0.766" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="騷デ行テ見ケレバ。牛大キナル狼ヲ片岸ニ突付テ不動デ立テリ。子ハ傍ニ泣テ臥" />
+    <LINE TYPE="本文" X="1496" Y="789" WIDTH="88" HEIGHT="1699" CONF="0.674" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="セリ。牛主ノ來レルヲ見テ。其ノ時ニナム狼ヲ放タリケレバ。狼ハ死テ皆" />
+    <LINE TYPE="本文" X="1422" Y="790" WIDTH="87" HEIGHT="1697" CONF="0.776" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ム有ケル。主此ヲ見テ奇別ト思クルニ。夜前狼ノ來ヲハ咋ムトシクルヲ。此ク案付" />
+    <LINE TYPE="本文" X="1358" Y="781" WIDTH="80" HEIGHT="1700" CONF="0.760" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="タリケルニ。放テバ被致ナムト思テ終夜不放ザリケル也ケリト心得テ。牛ヲナム" />
+    <LINE TYPE="本文" X="1283" Y="778" WIDTH="92" HEIGHT="1708" CONF="0.660" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="極ク賢カリタル奴カナト讃メラ。具シテ家ニ返ニクリ。然レバ酸ナレドモ藥有リ。" />
+    <LINE TYPE="本文" X="1221" Y="777" WIDTH="83" HEIGHT="1701" CONF="0.669" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="賢キ奴ツハ此ゾ有ケル。此レハ正シク其ノ邊ナル者ノ聞繼デ此ク語リ傳ヘタル" />
+    <LINE TYPE="本文" X="1196" Y="784" WIDTH="37" HEIGHT="110" CONF="0.310" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="43" STRING="トヤ。" />
+    <LINE TYPE="本文" X="1093" Y="822" WIDTH="68" HEIGHT="852" CONF="0.646" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="恤見女陰發欲出穴當乃死語第卅九。" />
+    <SHAPE><POLYGON POINTS="1094,773,1094,2500,2211,2500,2211,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.271">
+    <LINE TYPE="本文" X="984" Y="914" WIDTH="68" HEIGHT="1400" CONF="0.592" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷廿九 地見女陰出火當乃死語第千四百四十九" />
+    <SHAPE><POLYGON POINTS="983,818,983,2320,1164,2320,1164,818" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

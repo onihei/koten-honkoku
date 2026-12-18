@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s218.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="本文" X="3329" Y="462" WIDTH="33" HEIGHT="199" CONF="0.323" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="判、恐當作判" />
+    <SHAPE><POLYGON POINTS="3331,461,3331,711,3405,711,3405,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.671">
+    <LINE TYPE="本文" X="2758" Y="461" WIDTH="71" HEIGHT="43" CONF="0.366" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="字史" />
+    <LINE TYPE="本文" X="2785" Y="465" WIDTH="47" HEIGHT="246" CONF="0.416" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="史、此上恐脱刺" />
+    <SHAPE><POLYGON POINTS="2755,462,2755,711,2832,711,2832,462" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.813">
+    <LINE TYPE="本文" X="3713" Y="927" WIDTH="42" HEIGHT="1331" CONF="0.604" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔物語卷七崔産武知前生持法華語第廿六三百七十" />
+    <SHAPE><POLYGON POINTS="3713,928,3713,2259,3756,2259,3756,928" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="本文" X="3603" Y="780" WIDTH="61" HEIGHT="1716" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="僧徹ニ隨テ有リ。然レバ僧徹此人ヲ以テ世ニ病有人ノ許ニ遣テ祈療セサスルニ。必" />
+    <LINE TYPE="本文" X="3533" Y="786" WIDTH="63" HEIGHT="1707" CONF="0.836" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ズ其驗有リ。然レバ此人昔ハ身ノ病ヲ患ヘキ。今ハ人ノ病ヲ愈ス。亦此僧徹ガ寺ノ" />
+    <LINE TYPE="本文" X="3466" Y="780" WIDTH="61" HEIGHT="1706" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="迫ニ水無シテ常ニ遠ク由ノ下ニ下テ汲ム。然レバ纔ニ一度ノ食物ヲ備フ汁也而ル" />
+    <LINE TYPE="本文" X="3396" Y="783" WIDTH="62" HEIGHT="1709" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="程ニ忽ニ地ニ陥タル所有テ泉涌出タリ。其後ハ此所ニ水乏キ支無。其時ニ房ノ仁裕" />
+    <LINE TYPE="本文" X="3326" Y="787" WIDTH="62" HEIGHT="1708" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ト云人有リ。奉州ノ判史ト有。此泉ノ出タル故ヲ以テ此僧徹ガ寺ヲ改テ陷泉寺ト付" />
+    <LINE TYPE="本文" X="3255" Y="786" WIDTH="61" HEIGHT="1707" CONF="0.830" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="タリ。亦僧徹專ニ善支ヲ勸ヲ以テ常ノ務トス。遠ク近ク人ヲ崇メ敬フ 夏父母ノ如" />
+  <LINE TYPE="本文" X="3183" Y="787" WIDTH="62" HEIGHT="1707" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="シ。而ル間永徽二年ト云フ年ノ正月ニ。僧徹弟子等ニ告テ云ク。自既ニ死ナムト云" />
+    <LINE TYPE="本文" X="3114" Y="784" WIDTH="62" HEIGHT="1711" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ。衣服ヲ直シテ繩床ニ端坐シテ。目ヲ閉テ不動。其時ニ天晴タリト云ヘドモ。花" />
+    <LINE TYPE="本文" X="3042" Y="781" WIDTH="62" HEIGHT="1706" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="降夏雪ノ雨ガ如シ。香シキ匂ヒ室ノ内ニ薰ジテ不消。亦其邊二里計ニ樹葉ノ上ニ" />
+    <LINE TYPE="本文" X="2971" Y="782" WIDTH="63" HEIGHT="1711" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="皆白キ色出來タリ。輕キ夏粉ノ如シ。三日ニ常ノ色ニ尚リス。亦僧徹ガ身冷テ三年。" />
+    <LINE TYPE="本文" X="2902" Y="781" WIDTH="62" HEIGHT="1714" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="猶端シク坐セル事生タリシ時ノ如シ。亦鼻香無。身壞ルヽ克無。只目ノ中ヨリ涙出" />
+    <LINE TYPE="本文" X="2837" Y="785" WIDTH="59" HEIGHT="1375" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="タル計也。此支僧徹ガ弟子等及州人語ルヲ聞テ語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2769" Y="807" WIDTH="60" HEIGHT="1045" CONF="0.831" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="雲旦魏州・史崔產武知前生持法華語第二十六。" />
+    <LINE TYPE="本文" X="2693" Y="765" WIDTH="65" HEIGHT="1732" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。震旦ノ隋ノ開皇ノ代ニ。魏州刺史傳陵崔ノ産武ト云人有ケリ。其州ヲ廻テ見" />
+    <LINE TYPE="本文" X="2619" Y="790" WIDTH="66" HEIGHT="1706" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ルニ一ノ里ニ至テ産武俄ニ驚キ喜テ。共ナル人ノ官人ヲ呼テ語テ云ク。我昔前ノ世" />
+    <LINE TYPE="本文" X="2547" Y="791" WIDTH="66" HEIGHT="1704" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ニ此里ノ中ニ有テ女ノ身ヲ受テ人ノ妻ニ有キ。我今其家ノ所ヲ思ヒ出タリト云テ。" />
+    <SHAPE><POLYGON POINTS="2547,768,2547,2500,3663,2500,3663,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2121" Y="778" WIDTH="55" HEIGHT="1708" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="馬ニ乘レル人一人ヲ里ニ入テ。一ノ家ニ至テ門ヲ叩シム。家ノ主人有リ。年老タル" />
+    <LINE TYPE="本文" X="2049" Y="777" WIDTH="57" HEIGHT="1719" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="者也。産武來レル由ヲ云入タレバ。家主産武ヲ家ニ呼入。産武其家ニ入テ。上登テ先" />
+    <LINE TYPE="本文" X="1982" Y="780" WIDTH="54" HEIGHT="1714" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="壁ノ上ヲ見レバ。地ヲ去支六七尺計ニ壁ノ上ニ高キ所有。產武此ヲ見テ家主ニ語テ" />
+    <LINE TYPE="本文" X="1910" Y="780" WIDTH="56" HEIGHT="1713" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="云ク。我昔讀誦シ奉リシ所ノ法華經。及我身ノ具タリシ金ノ劔五隻。此壁ノ中ノ高" />
+    <LINE TYPE="本文" X="1842" Y="778" WIDTH="55" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="所ニ隱シ置タリシ。其經ノ第七卷ノ終リ 一枚火ニ燒テ文字失給ヘリ。我常ニ此經ヲ" />
+    <LINE TYPE="本文" X="1770" Y="777" WIDTH="57" HEIGHT="1718" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="讀誦シ奉ニシモ。其第七卷ノ終リノ燒給ヘル所ヲ書寫シ奉ラント思ヒ乍。常ニ家業" />
+    <LINE TYPE="本文" X="1701" Y="788" WIDTH="54" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ營シ間。忘テ書吏無リキト云テ。忽ニ人ヲ以テ壁ヲ穿テ經箱ヲ取出タリ。實ニ第" />
+    <LINE TYPE="本文" X="1629" Y="778" WIDTH="56" HEIGHT="1713" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="七卷ノ終一枚燒給ヘリ。亦金ノ釼ヲ見ルニ皆産武ノ言ニ違フ支無シ。家主此ヲ聞テ" />
+    <LINE TYPE="本文" X="1559" Y="783" WIDTH="56" HEIGHT="1706" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="本縁ヲ不知ガ故ニ。怪テ産武ニ其故ヲ問。産武答テ云ク。汝不知我ハ此汝ガ妻ト" />
+    <LINE TYPE="本文" X="1487" Y="788" WIDTH="57" HEIGHT="1700" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="此家ニ有キ。我產ニ依テ死セリシ也。家主此事ヲ聞テ淚ヲ流ヲ流メ泣悲テ云ク。實ニ" />
+    <LINE TYPE="本文" X="1417" Y="781" WIDTH="54" HEIGHT="1714" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="失ニシ我妻常ニ此經ヲ讀誦シ奉キ。亦釵其人ノ物也。君昔我妻ニ在シケリ。但シ其" />
+    <LINE TYPE="本文" X="1346" Y="781" WIDTH="57" HEIGHT="1714" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="人ノ死シ時自ノ髪ヲ切テキ。而ルニ其世所ヲ隱シテ我ニ不云々。君即其髮置給ケ" />
+    <LINE TYPE="本文" X="1276" Y="790" WIDTH="56" HEIGHT="1705" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ン所ヲ教ヘ給ヘト。産武寄テ庭ニ有槐ヲ指テ去ク。我産セント爲ル時。自ノ髮ヲ切" />
+    <LINE TYPE="本文" X="1205" Y="787" WIDTH="59" HEIGHT="1710" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="テ此木ノ上ニ穴ノ中ニ置ヌ。今有ヤト。試ニ人ヲ令昇テ令搜ヨト。即言ニ隨テ人" />
+    <LINE TYPE="本文" X="1134" Y="792" WIDTH="56" HEIGHT="1703" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ヲ令昇テ穴ヲ令搜ニ。其髮ヲ取出タリ。家主此ヲ見テ泣悲ム支無限。産武昔ノ支" />
+  <LINE TYPE="本文" X="1066" Y="793" WIDTH="57" HEIGHT="1699" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ヲ家主ニ令知テ後。深キ契リヲ成シテ相語フ吏昔ノ夫妻ノ時ノ如シ。亦産武種々" />
+    <SHAPE><POLYGON POINTS="1061,776,1061,2497,2182,2497,2182,776" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.689">
+    <LINE TYPE="本文" X="971" Y="925" WIDTH="47" HEIGHT="1380" CONF="0.671" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷七崔産武知前生持法華語第廿六三百七十一" />
+    <SHAPE><POLYGON POINTS="971,926,971,2304,1017,2304,1017,926" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

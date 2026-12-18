@@ -1,0 +1,74 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s262.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.723">
+    <LINE TYPE="本文" X="3255" Y="692" WIDTH="53" HEIGHT="1342" CONF="0.625" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="今合物語事卷十九四八八" />
+    <LINE TYPE="本文" X="3176" Y="603" WIDTH="72" HEIGHT="1723" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ハハ無シテ天ノ惱ミ給テ外ヘモ不行スシヤガテ其ノ家ニ行テ現ニ此ク被然ル哀ナル事也トゾ聞ク人云ケルト語リ傳" />
+    <LINE TYPE="本文" X="3132" Y="605" WIDTH="45" HEIGHT="119" CONF="0.640" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ヘタトヤ" />
+    <SHAPE><POLYGON POINTS="3126,604,3126,2326,3300,2326,3300,604" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.943">
+    <LINE TYPE="タイトル本文" X="2997" Y="748" WIDTH="61" HEIGHT="842" CONF="0.939" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="伯耆國府藏入盜人被 語 第十" />
+  <SHAPE><POLYGON POINTS="2997,748,2997,1590,3058,1590,3058,748" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.779">
+    <LINE TYPE="本文" X="2623" Y="389" WIDTH="37" HEIGHT="142" CONF="0.289" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="四十諸本卅" />
+    <SHAPE><POLYGON POINTS="2600,389,2600,531,2660,531,2660,389" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2879" Y="596" WIDTH="67" HEIGHT="1722" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="今昔伯耆ノ守橘ノ經國ト云フ人有ケリ其ノ人ノ伯耆ノ守ニテ有ケル時世ノ中極ク辛クテ食物无キ年有ケリ其レニ國" />
+    <LINE TYPE="本文" X="2802" Y="594" WIDTH="70" HEIGHT="1722" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="府ノ傍ニ院ト云フ藏共有リ藏ノ物共ハ皆下シ畢テ物モ无ケタ時ニ人ノ藏ノ邊ヲ過ケル藏ノ內ニ叩ク者有リ何ノ叩クゾ" />
+    <LINE TYPE="本文" X="2730" Y="593" WIDTH="70" HEIGHT="1718" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="聞ケレ藏ノ内 云ク盜人ニ侍リ此ノ由疾ク申シ上給ヘ此ノ藏ニ餉ノ有シヲ見テ少シ取テ命ヲ助ケム思テ藏ノ上ニ" />
+    <LINE TYPE="本文" X="2654" Y="591" WIDTH="71" HEIGHT="1725" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="登テ屋ノ上ヲ穿チ餉ニ落掛 ト手ヲ放テ落入タル餉モ无クヲ空サレ此ノ四五日返リ可レ上キ方モ无クテ既ニ餓死侍" />
+    <LINE TYPE="本文" X="2576" Y="591" WIDTH="78" HEIGHT="1718" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ出テ出出カ死侍ラ ニ此レヲ聞テ奇異ト思ヲ守ニ此ノ由ヲ申サシ忽ニ在廳ノ官人ヲ召テ藏ヲ開サセ見レバ年四十許ヲ" />
+    <LINE TYPE="本文" X="2500" Y="590" WIDTH="78" HEIGHT="1721" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="男ノ糸鋼ヲカナ水旱裝束直クタ色モ无キヲ引出タリ人々有テ此レヲ見テ甲斐无シ速ニ被追放ヨト云ケレ何" />
+  <LINE TYPE="本文" X="2426" Y="589" WIDTH="74" HEIGHT="1717" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="デカ後ノ聞ニモ有リト云テ藏ノ傍ニ蠕物結ヲ張懸テケ然ルハ痛ヲ云タル奴サシ可シ免放」キニ口惜キ態シタリ人云ヒ請ケ" />
+    <LINE TYPE="本文" X="2373" Y="585" WIDTH="55" HEIGHT="853" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="此の男の顏見知たる人更に无 ナル語リ傳ヘタトヤ" />
+    <SHAPE><POLYGON POINTS="2374,588,2374,2317,2946,2317,2946,588" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="タイトル本文" X="2257" Y="733" WIDTH="61" HEIGHT="767" CONF="0.944" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="幼兒盜瓜蒙父不孝語 第十一" />
+  <SHAPE><POLYGON POINTS="2257,733,2257,1500,2318,1500,2318,733" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="2135" Y="578" WIDTH="67" HEIGHT="1726" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="今昔□ノ□ト云フ者有ケリ夏比吉キ瓜ヲ得タリサ此レハ難有キ物ヲレタサリ方返來テ人ノ許ヘ遣ツム云テ十菓" />
+  <LINE TYPE="本文" X="2061" Y="578" WIDTH="69" HEIGHT="1724" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="許ヲ厨子ニ入レテ納メ置テ出ヅ 云ク努々此ノ瓜不可取ズト云ヒ置ヲ出ヌル後ニ七八歲許有ケル男子ノ厨子ヲ開" />
+    <SHAPE><POLYGON POINTS="2062,578,2062,2304,2202,2304,2202,578" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="1781" Y="583" WIDTH="51" HEIGHT="1716" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="テ瓜一菓ヲ取テ食 夕サリ方祖返テ厨子ヲ開テ瓜ヲ見ルニ一菓失 然レバ又此ノ瓜一菓先ニケ此レハ誰カ取タル" />
+    <LINE TYPE="本文" X="1705" Y="581" WIDTH="46" HEIGHT="1722" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="云ヘバ家ノ者共我レモ不取ズ我レモ不取ズト諍合タレ正シク此レハ此ノ家ノ人ノ爲態也外ヨリ人來テ可取キニ非" />
+    <LINE TYPE="本文" X="1629" Y="578" WIDTH="49" HEIGHT="1721" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ズト云テ半无ク責問フ時ニ上ニ仕 女ノ云ク晝見候シ阿字丸コソ御厨子ヲ開テ瓜一ツヲ取リ出テ食ツレ祖此レヲ" />
+    <LINE TYPE="本文" X="1560" Y="578" WIDTH="49" HEIGHT="1723" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="聞テ此モ彼モ不云デ其ノ町ニ住ケル長シキ人々ヲ數呼集 家ノ内ノ上下ノ男女此レヲ見テ此ハ何ノ故ニ此ハ呼" />
+    <LINE TYPE="本文" X="1486" Y="578" WIDTH="47" HEIGHT="1719" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="給フニ有ヲ思ヒ合タル程ニ郷ノ人共被呼テ皆來タ其ノ時ニ父其ノ瓜取タル兒ヲ永ク不孝シテ此ノ人々ノ判ヲ取ル" />
+    <LINE TYPE="本文" X="1413" Y="577" WIDTH="44" HEIGHT="1725" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="也ケリ然レバ判スル人共此ハ何ナル事ゾト問ヘバ只然思フ樣ノ侍ル也ト 云テ皆判ヲ取ツ家ノ内ノ者共ハ此レヲ見テ此" />
+    <LINE TYPE="本文" X="1337" Y="576" WIDTH="47" HEIGHT="1726" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="許ノ瓜一菓ニ依テ子ヲ不孝シ可給キニ非ズ糸物狂 事力ヲ云 外ノ人ハ何ガハ可爲キ母ハタラ可云非" />
+    <LINE TYPE="本文" X="1261" Y="579" WIDTH="48" HEIGHT="1720" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="メ極ク恨ミ云ケシ父由无キ事ナ不云ソト云テ耳ニモ不聞入レズシ止ケ其ノ後年月ヲ經ル程ニ此ノ被不孝" />
+    <LINE TYPE="本文" X="1186" Y="576" WIDTH="50" HEIGHT="1724" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="兒漸ク勢長シテ元服ヲ 世ノ中ニ有サシテ後敢テ相見ル事元 而リ而ル間其ノ冠者可然者可然者可 ル程" />
+    <LINE TYPE="本文" X="1111" Y="582" WIDTH="48" HEIGHT="1718" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ニ然レバ被捕テ被問ケル然々ノ者ノ子也ト云 檢非違使ノ別當ニ其ノ由ヲ申スニ別當慥ニ祖有ル者也" />
+    <LINE TYPE="本文" X="1036" Y="574" WIDTH="46" HEIGHT="1725" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="祖ニ付テ沙汰ヲ可致キ也ト有 シ廳ノ下部共此ノ冠者ヲ前ニ立テ祖ノ家ニ行テ此ノ由ヲ云テ追捕セム爲ルニ祖ノ云" />
+    <LINE TYPE="本文" X="962" Y="577" WIDTH="50" HEIGHT="1721" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ク此レ更ニ己ガ子ニ非ズ其ノ故ハ此レヲ不孝シテ敢テ不相見ズシ既ニ數十年ニ成ヌト云ド廳ノ下部共不用ズシ" />
+  <LINE TYPE="本文" X="889" Y="575" WIDTH="47" HEIGHT="1724" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="恐喝鳴嗟クル祖若シ其達此ノ事ヲ虛言ト思バ速ニ此レヲ可見シト云テ彼ノ在地判取タル文ヲ取出テ下部共ニ見ス亦" />
+    <LINE TYPE="本文" X="814" Y="573" WIDTH="47" HEIGHT="1725" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="彼ノ判人共ヲ呼テ此ノ旨ヲ云ヘバ判シク先年ニ然ル事有キト云ヘバ下部一人返テ檢非違使ヲ以テ此" />
+    <LINE TYPE="本文" X="737" Y="576" WIDTH="48" HEIGHT="1716" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ノ由ヲ申セバ別當尤モ祖不知マ 下部共可云キ方无クテ其ノ冠者ヲ具シテ返ヌ犯シ隱レ无カリケ獄ニ" />
+    <LINE TYPE="本文" X="664" Y="573" WIDTH="46" HEIGHT="1720" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="被禁ニケ但シ祖ハ更ニ事无クテ止ケ然レバ其ノ時ニナ然マデ不有マジト思ケル者共モ極ク賢カナ祖ヲ讃メ" />
+    <SHAPE><POLYGON POINTS="652,571,652,2306,1835,2306,1835,571" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="604" Y="661" WIDTH="34" HEIGHT="255" CONF="0.861" />
+  <BLOCK TYPE="ノンブル" X="603" Y="1922" WIDTH="32" HEIGHT="86" CONF="0.778" />
+  <BLOCK TYPE="ルビ" X="937" Y="574" WIDTH="20" HEIGHT="338" CONF="0.639" />
+  <BLOCK TYPE="ルビ" X="2493" Y="1103" WIDTH="18" HEIGHT="51" CONF="0.540" />
+  <BLOCK TYPE="ルビ" X="1676" Y="705" WIDTH="17" HEIGHT="47" CONF="0.509" />
+  <BLOCK TYPE="ルビ" X="1608" Y="646" WIDTH="21" HEIGHT="1582" CONF="0.489" />
+  <BLOCK TYPE="ルビ" X="1826" Y="1038" WIDTH="17" HEIGHT="41" CONF="0.481" />
+  <BLOCK TYPE="ルビ" X="1607" Y="641" WIDTH="18" HEIGHT="101" CONF="0.459" />
+  <BLOCK TYPE="ルビ" X="731" Y="1099" WIDTH="17" HEIGHT="141" CONF="0.403" />
+  <BLOCK TYPE="ルビ" X="2649" Y="1073" WIDTH="17" HEIGHT="48" CONF="0.392" />
+  <BLOCK TYPE="ルビ" X="3124" Y="604" WIDTH="26" HEIGHT="19" CONF="0.344" />
+  <BLOCK TYPE="ルビ" X="1605" Y="2201" WIDTH="18" HEIGHT="28" CONF="0.332" />
+  <BLOCK TYPE="ルビ" X="2781" Y="1563" WIDTH="18" HEIGHT="64" CONF="0.305" />
+  <BLOCK TYPE="ルビ" X="1758" Y="1766" WIDTH="21" HEIGHT="20" CONF="0.292" />
+  <BLOCK TYPE="ルビ" X="2552" Y="691" WIDTH="50" HEIGHT="1612" CONF="0.281" />
+  <BLOCK TYPE="ルビ" X="1151" Y="651" WIDTH="15" HEIGHT="57" CONF="0.252" />
+</PAGE>
+
+</OCRDATASET>

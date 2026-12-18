@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s264.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.800">
+    <LINE TYPE="本文" X="3111" Y="457" WIDTH="68" HEIGHT="239" CONF="0.644" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヌル、イ本作タ" />
+    <SHAPE><POLYGON POINTS="3111,457,3111,696,3179,696,3179,457" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.851">
+    <LINE TYPE="本文" X="3777" Y="920" WIDTH="42" HEIGHT="1352" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十秦始皇在成陽宮政世語第一四百六十二" />
+    <SHAPE><POLYGON POINTS="3777,920,3777,2272,3819,2272,3819,920" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.759">
+    <LINE TYPE="タイトル本文" X="3667" Y="780" WIDTH="66" HEIGHT="490" CONF="0.661" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語集卷第十" />
+  <SHAPE><POLYGON POINTS="3667,780,3667,1270,3732,1270,3732,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.952">
+    <LINE TYPE="本文" X="3599" Y="823" WIDTH="54" HEIGHT="660" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="秦始皇在咸陽宮政世語第一。" />
+    <LINE TYPE="本文" X="3527" Y="777" WIDTH="57" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。震旦ノ秦ノ代ヘ始皇ト云フ國王在ケリ。智リ賢ク心武クシテ世ヲ政ケレバ。" />
+    <LINE TYPE="本文" X="3457" Y="777" WIDTH="56" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="國ノ内ニ不隨ス者無シ。少シモ我ガ心ニ違フ者ヲバ其類ヲ取リ足手ヲ切ル。然レ" />
+    <LINE TYPE="本文" X="3388" Y="781" WIDTH="58" HEIGHT="1693" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="バ皆人風ニ靡ク草ノ如キ也。始メテ咸陽宮ト云フ宮ヲ造テ都城トス。其ノ宮ノ東ニ" />
+    <LINE TYPE="本文" X="3319" Y="775" WIDTH="58" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="關有リ。咸谷關ト云フ。積ノ追ノ如クナルニ依テ成谷關ト云フ也。亦王城ノ北ニハ" />
+    <LINE TYPE="本文" X="3249" Y="774" WIDTH="59" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="高キ山ヲ築タリ。此レ胡國ト震且トノ間ニ築キ隔タル由也。胡國ノ人ノ可」來キ路" />
+    <LINE TYPE="本文" X="3180" Y="782" WIDTH="57" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ防ベキ故也、震且方ハ常ノ山ノ如ク也。人登テ遊ブ。遙ニ山ノ頂ニ登テ胡國ノ方" />
+    <LINE TYPE="本文" X="3108" Y="783" WIDTH="58" HEIGHT="1699" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ見ルニ隱ルヽ所無シ。胡國ノ方ハ高ク直クシテ壁スルガ如シ。人登ルコト不能。" />
+    <LINE TYPE="本文" X="3039" Y="775" WIDTH="56" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="山ノ東西ノ間千里也。高キ文雲ト等シ。然レバ鴈ノ渡ル時此山ノ高キニ依テ不飛" />
+    <LINE TYPE="本文" X="2967" Y="774" WIDTH="58" HEIGHT="1705" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="越シテ。山ノ中ニ鴈ノ通ル計穴ヲ開タルヨリ飛テ通也。鴈其ノ習ヲ以テ虛空ナレ" />
+    <LINE TYPE="本文" X="2896" Y="780" WIDTH="57" HEIGHT="1701" CONF="0.816" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ドモ一節ニシテ飛ブ也。此□胡國ヲ 政テ云ク。我子孫相ヒ繼テ此國ヲ" />
+    <LINE TYPE="本文" X="2825" Y="773" WIDTH="60" HEIGHT="1712" CONF="0.666" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="治 不可知ト。亦前ノ代々ニ有ル豆ヲ皆止メ棄テ我レ始メテ政テ政テ政テ敢テ政テ敢テ政ヲ政" />
+  <LINE TYPE="本文" X="2756" Y="782" WIDTH="59" HEIGHT="1696" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ム。亦前ノ代々ノ書籍ヲ皆取リ集メテ燒キ失ヒテ。我レ始メテ書籍ヲ作テ世ニ留メ" />
+    <LINE TYPE="本文" X="2685" Y="775" WIDTH="60" HEIGHT="1704" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="置ムトス。然レバ孔子ノ弟子等有テ。其ノ中ニ止夏無キ書籍ヲバ竊ニ取リ隱シテ。" />
+    <LINE TYPE="本文" X="2614" Y="771" WIDTH="57" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="壁ノ中ニ塗リ隨ダテ留メ置キクル。而ル間始皇ノ晝夜ニ寵愛スル一ノ馬有リ。名ヲ" />
+    <SHAPE><POLYGON POINTS="2612,768,2612,2487,3661,2487,3661,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2142" Y="772" WIDTH="65" HEIGHT="1710" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="左驂馬ト云フ。此ノ馬ノ躰龍ニ不異。此ヲ朝暮ニ愛シ飼フ間ニ。始皇夢ニ此ノ左勝" />
+    <LINE TYPE="本文" X="2077" Y="770" WIDTH="61" HEIGHT="1712" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="馬ヲ海ニ將行テ洗フ間ニ。高大魚ト云フ大ナル魚俄ニ大海ヨリ出來テ。左驂馬ヲ食" />
+    <LINE TYPE="本文" X="2005" Y="776" WIDTH="63" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ海ニ曳入レツト見テ夢覺ス。始泉心ノ內ニ極テ怪ビ思フ支無限リ。何ゾ我ガ財" />
+    <LINE TYPE="本文" X="1935" Y="777" WIDTH="62" HEIGHT="1705" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="トソ愛シ飼フ馬ヲ 高大魚ノ可レ食キゾト。嗔ノ心ヲ發メ國ノ內ニ宣旨ヲ下シテ。大" />
+    <LINE TYPE="本文" X="1862" Y="769" WIDTH="66" HEIGHT="1712" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="海ニ高大魚ト云フ大魚有リ。其ノ魚ヲ射殺シタラム人ニハ。申サン所ノ賞ヲ可給" />
+    <LINE TYPE="本文" X="1793" Y="775" WIDTH="63" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="シト。其ノ時ニ國ノ人此ノ宣旨ヲ聞テ。各大海ニ行テ船ニ乘テ遙ニ澳ニ漕ギ出ス。" />
+    <LINE TYPE="本文" X="1721" Y="769" WIDTH="64" HEIGHT="1701" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="高大魚ヲ伺ヒ見ルニ。髴ニ高大魚ヲ見ルト云ヘ射ル事ヲ不得。然レバ返テ王ニ" />
+    <LINE TYPE="本文" X="1651" Y="769" WIDTH="64" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="申シテ云ク。大海ニ臨テ高大魚ヲ見ルト云ヘニ射ル文ヲ不得。此レ龍王ノ爲ニ徵" />
+    <LINE TYPE="本文" X="1582" Y="771" WIDTH="65" HEIGHT="1700" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="妨ルガ故也ト。始急此事ヲ聞テ後。先ヅ我ガ身ノ恐レヲ除カンガ爲ニ。方士ト云フ" />
+    <LINE TYPE="本文" X="1512" Y="768" WIDTH="65" HEIGHT="1697" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="人ニ仰セテ云ク。汝ヂ速ニ蓬萊ノ山ニ行テ。不死藥ト云フ藥ヲ取テ可來シ。蓬萊ハ" />
+  <LINE TYPE="本文" X="1443" Y="773" WIDTH="66" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="未ダ不見ル所也ト云ヘ。昔ヨリ今ニ至ルマデ世ニ云ヒ傳ル文有リ。早ク可行" />
+    <LINE TYPE="本文" X="1374" Y="774" WIDTH="65" HEIGHT="1696" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="シ。方士此ノ旨ヲ蒙テ忽ニ蓬萊ニ行ス。其後子還リ來ルヲ相待ツ間ニ。數月ヲ經テ" />
+    <LINE TYPE="本文" X="1304" Y="768" WIDTH="67" HEIGHT="1698" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="還リ來テ王ニ申テ云ク。蓬萊ニ行ム事ハ易カリヌベシ。然レ大海ニ高大魚ト云フ" />
+    <LINE TYPE="本文" X="1232" Y="769" WIDTH="68" HEIGHT="1694" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="大ナル魚有リ。此レニ恐ルヽニ依テ蓬莱ニ不可著ト。姑皇此夏ヲ聞テ云ク。彼ノ" />
+    <LINE TYPE="本文" X="1166" Y="770" WIDTH="64" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="高大魚我ガ爲ニ旁ニ付テ惡ヲ致セル也。然レバ猶彼ノ魚ヲ可ニ射殺シト宣フ下ス" />
+    <LINE TYPE="本文" X="1094" Y="772" WIDTH="66" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ト云ヘ。人行テ射ル事更ニ無シ。其時ニ始皇ノ云ク。我レ速ニ大海ニ行テ自ラ高" />
+    <SHAPE><POLYGON POINTS="1096,764,1096,2484,2208,2484,2208,764" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.710">
+    <LINE TYPE="本文" X="1006" Y="910" WIDTH="49" HEIGHT="981" CONF="0.683" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十 秦始皇在咸陽宮政世語第一" />
+    <SHAPE><POLYGON POINTS="1006,912,1006,1895,1054,1895,1054,912" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.718">
+    <LINE TYPE="本文" X="1003" Y="2090" WIDTH="41" HEIGHT="180" CONF="0.558" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="41" STRING="四百六十三" />
+    <SHAPE><POLYGON POINTS="1003,2091,1003,2270,1044,2270,1044,2091" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1006" Y="910" WIDTH="49" HEIGHT="981" CONF="0.297" />
+  <BLOCK TYPE="柱" X="1003" Y="2090" WIDTH="41" HEIGHT="180" CONF="0.256" />
+</PAGE>
+
+</OCRDATASET>

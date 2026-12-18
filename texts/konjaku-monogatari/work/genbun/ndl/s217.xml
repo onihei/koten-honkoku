@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s217.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.670">
+    <LINE TYPE="本文" X="2929" Y="483" WIDTH="39" HEIGHT="188" CONF="0.547" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヲ、恐當作ゾ" />
+    <SHAPE><POLYGON POINTS="2928,483,2928,671,2968,671,2968,483" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.685">
+    <LINE TYPE="本文" X="3716" Y="943" WIDTH="48" HEIGHT="1369" CONF="0.772" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷七惠明講法華經語第廿四三百六十八" />
+  <SHAPE><POLYGON POINTS="3716,942,3716,2311,3764,2311,3764,942" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="本文" X="3616" Y="834" WIDTH="54" HEIGHT="893" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="惠明七卷分八座講法華經語第二十四。" />
+  <LINE TYPE="本文" X="3535" Y="804" WIDTH="67" HEIGHT="1710" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="今昔。雲旦ニ惠明ト云フ僧有ケリ。何ノ所ノ人ト云ヿヲ不知。亦俗姓ヲ不知。此人" />
+    <LINE TYPE="本文" X="3469" Y="805" WIDTH="64" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="智惠明了ナル吏人ニ勝レタリ。頻ニ佛乘ヲ悟テ常ニ法華經ヲ講ズ。或時ニ深キ山ニ" />
+    <LINE TYPE="本文" X="3398" Y="808" WIDTH="63" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="入テ。石ノ室ニ居テ法華經ヲ講ズルニ。多ノ瀰微其所ニ來テ法ヲ聞。其後三月ヲ經" />
+    <LINE TYPE="本文" X="3330" Y="808" WIDTH="64" HEIGHT="1697" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。夜石ノ窟ノ上ニ光明有リ。漸前ニ近ヅク。光ノ中ニ音有テ惠明ニ齬テ云。此師ノ" />
+    <LINE TYPE="本文" X="3260" Y="805" WIDTH="64" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="法華經ヲ講ゼシヲ開シ猶彼中ニ。老テ盲タリシ驢猴也。師ノ法華經ヲ講ゼシヲ聞シ" />
+    <LINE TYPE="本文" X="3190" Y="804" WIDTH="64" HEIGHT="1693" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="功徳ニ依テ。命終シテ朝利天ニ生ゼリ。本ノ身ハ此室ノ東南ニ七十餘歩ヲ去テ外ニ" />
+    <LINE TYPE="本文" X="3120" Y="803" WIDTH="66" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="有リ。師ノ恩ヲ報セント思フガ故ニ此所ニ來レル也。願クハ亦法華經ヲ講ヲ給ハン" />
+    <LINE TYPE="本文" X="3049" Y="806" WIDTH="67" HEIGHT="1694" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ聞ムト思フト。惠明云ク。何ガ可講ト。天ノ云ク。我ハ疾天ニ返ラムト思フ。然レ" />
+    <LINE TYPE="本文" X="2982" Y="808" WIDTH="63" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="バ師一部ヲ以テ入ニ分テ可レ講ト。惠明云ク。此經ハ持所七卷也。然レバ七座ニ可」" />
+    <LINE TYPE="本文" X="2907" Y="800" WIDTH="68" HEIGHT="1701" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="分。何ヲ八座ニ講ゼムヤト。天ノ云ク。法華經ハ本此八箇年ノ所説也。若八年講セバ" />
+    <LINE TYPE="本文" X="2841" Y="801" WIDTH="64" HEIGHT="1702" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="實ニ久シ。願クハ只八坐ヲ開テ八年ノ説トセム。然レバ即チ七卷ヲ八軸ニ分テ天ノ" />
+    <LINE TYPE="本文" X="2770" Y="801" WIDTH="65" HEIGHT="1712" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="爲ニ講ズ。其時ニ天八枚ノ眞珠ヲ以テ。惠明ニ施メ偈ヲ説テ云ク。釋迦如來避世遠" />
+    <LINE TYPE="本文" X="2698" Y="801" WIDTH="66" HEIGHT="1711" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="流傳妙法値遇難値解義亦爲難雖解講宦軍爲點云云。此偈ヲ説キ畢テ亦云ク。若此法" />
+    <LINE TYPE="本文" X="2626" Y="808" WIDTH="65" HEIGHT="1701" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ一句モ須臾ノ間聞吏有ム者ハ。三世ノ罪ヲ皆滅メ自然ニ佛道ヲ成ゼム支疑ヒ無" />
+    <LINE TYPE="本文" X="2556" Y="810" WIDTH="67" HEIGHT="1695" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ト。我今經ヲ講ズルヲ聞テ。畜生ノ身ヲ弃テヽ切利天ニ生ジテ。威光舊天ニハ勝タ" />
+    <SHAPE><POLYGON POINTS="2557,800,2557,2518,3672,2518,3672,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.711">
+    <LINE TYPE="タイトル本文" X="1980" Y="471" WIDTH="41" HEIGHT="242" CONF="0.540" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="徴、本文多作徹、" />
+  <LINE TYPE="タイトル本文" X="1924" Y="473" WIDTH="41" HEIGHT="74" CONF="0.577" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="似是" />
+    <SHAPE><POLYGON POINTS="1924,469,1924,713,2021,713,2021,469" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="2117" Y="801" WIDTH="55" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="リ。此夏不可語盡ト云テ。仍利天ニ返リ昇リニケリ。惠明具ニ此吏ヲ記シテ石ヲ" />
+    <LINE TYPE="本文" X="2048" Y="796" WIDTH="51" HEIGHT="1095" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="彫テ納テクル。其子今有トナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1976" Y="837" WIDTH="55" HEIGHT="1072" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="雲旦絳州僧微誦法華經臨終現瑞相語第二十五。" />
+    <LINE TYPE="本文" X="1905" Y="796" WIDTH="55" HEIGHT="1707" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。靈旦ノ絳州ニ。唐ノ高宗ノ代ニ一人ノ僧有ケリ。名ヲバ僧徵ト云フ。幼少ニシ" />
+    <LINE TYPE="本文" X="1835" Y="801" WIDTH="55" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ出家シテ。心ニ慈悲深クシテ。專ニ佛法ヲ修行ス。亦人ヲ哀ム支無ノ限。而ニ孫山" />
+    <LINE TYPE="本文" X="1764" Y="805" WIDTH="56" HEIGHT="1701" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ノ西ノ阿ニ堂ヲ造ル。其所樹木多ク茂テ盛也。僧微ガ栖トスルニ皆堪タリ。而ル間" />
+    <LINE TYPE="本文" X="1692" Y="794" WIDTH="57" HEIGHT="1713" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="僧微栖ヨリ出テ遊行スルニ。其山ノ間ニ一ノ土ノ穴ヲ見ル。其内ニ一人ノ癩病ノ者" />
+    <LINE TYPE="本文" X="1621" Y="794" WIDTH="57" HEIGHT="1706" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="有。瘡身ニ滿テ臭キ事無限。更ニ不可近付。而ルニ此病人僧徹ガ過ルヲ見テ呼テ" />
+    <LINE TYPE="本文" X="1552" Y="792" WIDTH="54" HEIGHT="1715" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="食ヲ乞。僧徹此ヲ哀ムデ穴ヨリ呼出テ。食ヲ與テ病人ニ語テ云ク。汝ヲ我栖ニ將行" />
+    <LINE TYPE="本文" X="1479" Y="798" WIDTH="57" HEIGHT="1709" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ養ハムト思何ト。病人此ヲ聞テ喜ブ克無限。然レバ僧徹此病人ヲ本ノ寺ニ將行" />
+    <LINE TYPE="本文" X="1411" Y="800" WIDTH="55" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="テ。忽ニ土ノ穴ヲ造テ病人ヲ居ヘテ衣食ヲ與テ養フ。亦法華經ヲ教ヘテ令ヲ讀誦。病" />
+    <LINE TYPE="本文" X="1340" Y="796" WIDTH="56" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="人文字ヲ識事無。心鈍クシテ難レ習シト云ヘドモ。僧徹心ヲ至シテ文々句々ニ教ル" />
+    <LINE TYPE="本文" X="1270" Y="794" WIDTH="56" HEIGHT="1713" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="夏ヲ費ス。更ニ不怠。然レバ病人既ニ法華經ヲ習ヒ得ル支半部ニ成ス。其時病人夢" />
+    <LINE TYPE="本文" X="1199" Y="805" WIDTH="56" HEIGHT="1703" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ニ。人來テ我ニ此經ヲ教フ。我自ラ悟テ五六ノ卷ヲ讀誦スト思フ程ニ夢悟ス。我身" />
+    <LINE TYPE="本文" X="1128" Y="801" WIDTH="57" HEIGHT="1705" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ヲ見レバ瘡皆愈タリ。此偏ニ法華經ノ威力也ト信シテ。實奇異ニ貴ク思フ。其後皆" />
+    <LINE TYPE="本文" X="1057" Y="809" WIDTH="56" HEIGHT="1692" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="一部ヲ讀畢ヌルニ髮肩皆本ノ如ク生ヌ。其後ハ病人自ラ人ノ病ヲ療スル人ト成テ。" />
+    <SHAPE><POLYGON POINTS="1052,790,1052,2511,2173,2511,2173,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.404">
+    <LINE TYPE="本文" X="964" Y="939" WIDTH="44" HEIGHT="1238" CONF="0.397" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷七僧徴臨終現瑞相語第廿五七" />
+    <LINE TYPE="本文" X="965" Y="2132" WIDTH="40" HEIGHT="173" CONF="0.519" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="43" STRING="ニ百六十九" />
+    <SHAPE><POLYGON POINTS="964,940,964,2265,1008,2265,1008,940" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,11 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s807.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.311">
+    <LINE TYPE="キャプション" X="2338" Y="2831" WIDTH="1547" HEIGHT="70" CONF="0.298" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="the the the the the the the the the the the the the the and the the and the the and the andthe the the the the the the the the the the the the the and the the and the the and the and the the" />
+  <SHAPE><POLYGON POINTS="2336,2825,2336,2902,3890,2902,3890,2825" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="114" Y="132" WIDTH="2192" HEIGHT="2789" CONF="0.818" />
+  <BLOCK TYPE="図版" X="3925" Y="182" WIDTH="765" HEIGHT="2720" CONF="0.264" />
+</PAGE>
+
+</OCRDATASET>

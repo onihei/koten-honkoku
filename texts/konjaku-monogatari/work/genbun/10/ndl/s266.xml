@@ -1,0 +1,54 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s266.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.787">
+    <LINE TYPE="本文" X="3773" Y="907" WIDTH="49" HEIGHT="1368" CONF="0.660" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十 漢高祖未帝王時語第二 四百六十六" />
+    <SHAPE><POLYGON POINTS="3774,906,3774,2277,3822,2277,3822,906" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.940">
+    <LINE TYPE="本文" X="3664" Y="774" WIDTH="60" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ト不有シ。臣トメ君ニ仕ヘント。然レ超高此レヲ不許シテ猶强ク責ム。其ノ時" />
+    <LINE TYPE="本文" X="3595" Y="777" WIDTH="60" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ニ國王亦云ク。然ラバ我レテ小國ノ王ト成シテ遠キ國ヘ追遣シ。猶命ヲバ生クヨ" />
+    <LINE TYPE="本文" X="3523" Y="771" WIDTH="60" HEIGHT="1703" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ト。超高猶不許メ責ム。國王亦云ク。然ラバ我レテ只何物ニモ非ズ。凡人ニ成シテ" />
+    <LINE TYPE="本文" X="3450" Y="766" WIDTH="62" HEIGHT="1713" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="棄テヨ。更ニ我レ世ニ有ル人ト不有。猶命ヲバ生ケヨト。如此キ重々ニ可免キ由" />
+    <LINE TYPE="本文" X="3381" Y="767" WIDTH="60" HEIGHT="1702" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ請フト云ヘ。大臣強ニ此レヲ責テ既ニ二生ヲ討ツ。然レバ超高軍ヲ引テ王城ニ" />
+    <LINE TYPE="本文" X="3311" Y="763" WIDTH="62" HEIGHT="1709" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="還ヌ。其後始皇ノマゴニ子輿ト云フ人ヲ位ニ即チ。子嬰心ニ思ハク。我レ位ニ即テ" />
+    <LINE TYPE="本文" X="3241" Y="761" WIDTH="62" HEIGHT="1716" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="國ヲ治メン受喜也ト云ヘドモ。我ガ伯父ノ二生國王ニ有リキト云ヘドモ。超高ノ爲" />
+    <LINE TYPE="本文" X="3173" Y="772" WIDTH="60" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ被殺テ國ヲ持ツ豆不久。我亦然ノ如ナラム。少クモ心ニ違フ事有ラバ。臣ノ爲" />
+    <LINE TYPE="本文" X="3103" Y="772" WIDTH="62" HEIGHT="1700" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ニ被殺ム事疑ヒ不有ト思ヒ得テ。竊ニ謀ヲ成シテ起高ヲ殺シツ。其ノ後恐レナク" />
+    <LINE TYPE="本文" X="3035" Y="761" WIDTH="59" HEIGHT="1711" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="シテ國ヲ可致シト云ヘドモ。子學單己ニシテ方人少キヲ見テ。項羽ト云フ人來テ" />
+    <LINE TYPE="本文" X="2963" Y="758" WIDTH="61" HEIGHT="1715" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="子嬰ヲ殺シツ。即チ成陽ヲ破リ始皇ノ□□秦ノ宮室ヲ燒ク。其火三月不ニ" />
+    <LINE TYPE="本文" X="2895" Y="756" WIDTH="59" HEIGHT="1716" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="消ヘ。子嬰位ニ有ル事四十六日也。此ノ時泰ノ代亡ニタリトナム。語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="2838" Y="765" WIDTH="44" HEIGHT="524" CONF="0.298" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="ヤ。〃 〃" />
+  <LINE TYPE="本文" X="2758" Y="806" WIDTH="52" HEIGHT="617" CONF="0.823" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="漢高祖未在帝王時語第二。" />
+    <LINE TYPE="本文" X="2684" Y="754" WIDTH="62" HEIGHT="1720" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。震旦ニ漢ノ高祖ト云フ人有ケリ。此ノ人ノ母本下姓ノ人也。父ハ龍王也。高祖" />
+    <LINE TYPE="本文" X="2614" Y="759" WIDTH="61" HEIGHT="1700" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ母昔シ道ヲ行ケルニ。池ノ堤ヲ過ル間ニ。俄ニ雷震有ヲ暗キ夜闇ノ如シ。母此ニ" />
+    <SHAPE><POLYGON POINTS="2611,753,2611,2481,3732,2481,3732,753" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2154" Y="759" WIDTH="55" HEIGHT="1701" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="恐レテ堤ニ倒レ臥ス。雷忽ニ女ノ上ニ落テ係リテ女ヲ犯シツ。其後女懷妊ノ男子ヲ" />
+    <LINE TYPE="本文" X="2086" Y="758" WIDTH="55" HEIGHT="1698" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="産セリ。其ノ後亦女子ヲ産セリ。其ノ男子年來ヲ經テ勢長スルニ。其ノ母自ラ田ニ" />
+    <LINE TYPE="本文" X="2013" Y="759" WIDTH="58" HEIGHT="1696" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="下リテ殖フル時ニ。一人ノ老人其ノ逸ヲ過グ。老人田殖ル女ヲ見テ云ク。汝ヂ殊ニ" />
+    <LINE TYPE="本文" X="1943" Y="760" WIDTH="59" HEIGHT="1700" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="勝タル相有リ。必ズ國母ト可」成キ也ト。女答テ云ク。我レ更ニ其ノ相不可有ラン" />
+    <LINE TYPE="本文" X="1871" Y="765" WIDTH="60" HEIGHT="1698" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ヤト。其ノ時ニ女ニ男女ノ二人ノ子出來ス。老人亦云。此ノ二人ノ子ノ故ニ。國母ノ" />
+    <LINE TYPE="本文" X="1801" Y="755" WIDTH="58" HEIGHT="1711" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="相ヲ備ヘタル也ケリ。兄ノ男子ト云ハ漢ノ高祖ト云フ此レ也。弟ノ女子ト云ハ" />
+    <LINE TYPE="本文" X="1729" Y="754" WIDTH="60" HEIGHT="1714" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="□ト云ツ后此也。而ル間高祖此ノ支ヲ聞テ。老人ノ相ヲ憑テ。心ノ内ニ國王ト可" />
+    <LINE TYPE="本文" X="1660" Y="757" WIDTH="58" HEIGHT="1702" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="成キ思ヲ係タリ。世ノ人ニ被知ル事無シテ芭嶋山ト云山ニ隱居タリ。而ルニ秦ノ" />
+    <LINE TYPE="本文" X="1590" Y="753" WIDTH="60" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="始皇ノ代ニ。五色ノ雲常ニ彼ノ芭陽山ニ立懸ル。始果此レヲ見テ怪テ思ハク。我レ" />
+    <LINE TYPE="本文" X="1520" Y="758" WIDTH="61" HEIGHT="1706" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="コソ天下ノ一人トシテ世ヲ隨ヘタルニ。亦何ナル者ノ彼ノ山ニ住ムニ依テ。常ニ五" />
+  <LINE TYPE="本文" X="1451" Y="756" WIDTH="60" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="色ノ雲ハ立懸ルゾト疑テ。人ヲ遣テ宣下シテ云ク。彼ノ芭賜由常ニ五色ノ雲有リ。" />
+    <LINE TYPE="本文" X="1376" Y="752" WIDTH="63" HEIGHT="1710" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="慥ニ行テ此ヲ見テ。人有ラバ可殺シト。勅ニ依テ入テ此ヲ尋ネ求ムル事數度也。然" />
+    <LINE TYPE="本文" X="1309" Y="761" WIDTH="59" HEIGHT="1695" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レドモ 高祖迯グ去ツヽ被」討ル支無シ。芭陽山ニ高祖ノ隱レ居タリケル木ノ上ニ" />
+    <LINE TYPE="本文" X="1245" Y="765" WIDTH="55" HEIGHT="1232" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ハ常ニ五綵ノ龍王ナン現ジケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1177" Y="797" WIDTH="54" HEIGHT="785" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="高祖討項羽始漢代爲帝王語第三。" />
+    <LINE TYPE="本文" X="1102" Y="749" WIDTH="62" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。震旦ニ漢ノ高祖ト云フ人有ケリ。秦ノ代亡ビケル時。咸陽宮ヲ討隨ヘテ居タ" />
+    <SHAPE><POLYGON POINTS="1104,753,1104,2472,2210,2472,2210,753" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.804">
+    <LINE TYPE="タイトル本文" X="1006" Y="890" WIDTH="49" HEIGHT="1370" CONF="0.576" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷十 高祖封項羽始漢代爲帝王語第三四百六十七" />
+  <SHAPE><POLYGON POINTS="1006,890,1006,2261,1054,2261,1054,890" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1006" Y="890" WIDTH="49" HEIGHT="1370" CONF="0.331" />
+  <BLOCK TYPE="ノンブル" X="3772" Y="2097" WIDTH="42" HEIGHT="178" CONF="0.253" />
+  <BLOCK TYPE="ルビ" X="3087" Y="1824" WIDTH="17" HEIGHT="39" CONF="0.295" />
+</PAGE>
+
+</OCRDATASET>

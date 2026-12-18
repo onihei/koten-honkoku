@@ -1,0 +1,40 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s403.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.488">
+    <LINE TYPE="本文" X="3291" Y="1943" WIDTH="32" HEIGHT="83" ORDER="0" STRING="七九八" />
+  <SHAPE><POLYGON POINTS="3291,1943,3291,2026,3323,2026,3323,1943" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="タイトル本文" X="1852" Y="585" WIDTH="76" HEIGHT="676" CONF="0.854" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="註今昔物語集卷第十七" />
+  <SHAPE><POLYGON POINTS="1852,584,1852,1262,1928,1262,1928,584" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.938">
+    <LINE TYPE="タイトル本文" X="1667" Y="736" WIDTH="55" HEIGHT="836" CONF="0.934" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="願値遇地藏菩薩變化僧語第一" />
+  <SHAPE><POLYGON POINTS="1667,736,1667,1572,1722,1572,1722,736" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="1543" Y="582" WIDTH="51" HEIGHT="1735" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="今昔西ノ京ノ邊ニ住ム僧有ケリ道心有シ懃ニ佛ノ道ヲ行ヒケ其ノ中ニモ年來ニ地藏菩薩ニ仕テ願ヒ思ヒ 樣我レ" />
+    <LINE TYPE="本文" X="1468" Y="584" WIDTH="48" HEIGHT="1736" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="此ノ身乍ラ生身ノ地藏ニ値遇シ奉テ必ズ引接ヲ蒙ラム此レニ依テ國々ニ行テ地藏ノ靈驗有ル所ヲ尋ネテ願フ心ヲ語" />
+    <LINE TYPE="本文" X="1392" Y="587" WIDTH="50" HEIGHT="1733" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ルニ此レヲ聞ク人咲ヒ嘲ヲ云ク汝ガ願ヒ思フ所甚ダ愚也何デカ現身ノ地藏ニハ値遇シ奉ラム然レト僧尙ホ 不" />
+    <LINE TYPE="本文" X="1311" Y="586" WIDTH="54" HEIGHT="1735" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="失スシ諸國ニ行ク間常陸ノ國ニ行キ至ヌ何ク 行ク程ニ日暮ヌレ賤ノ下人ノ家ニ宿リヌ其ノ家ニ年老タル嫗一人" />
+    <LINE TYPE="本文" X="1238" Y="582" WIDTH="47" HEIGHT="1739" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="居タリ亦牛飼ノ童ノ年十五六歲許ナル有リ見レバ人來テ此ノ童ヲ呼ビ出デテ去ヌ其ノ後聞ケバ此ノ童ノ泣キ叫ブ音" />
+    <LINE TYPE="本文" X="1161" Y="581" WIDTH="47" HEIGHT="1741" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="有リ泣々ク卽チ家ニ返來タリ僧嫗ニ問テ云ク此ノ童何ノ故ニ泣ゾト嫗ノ云ク此ノ童ノ主ノ牛ヲ飼フニ依テ常ニ被打" />
+    <LINE TYPE="本文" X="1083" Y="582" WIDTH="49" HEIGHT="1738" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="責」テ此ク泣ク也父ニハ疾ク後レテ更ニ憑ル方无シ但シ月ノ廿四日ニ生ル依テ名ヲ地藏丸トヲ云フ僧此ノ童ノ故ヲ" />
+    <LINE TYPE="本文" X="1010" Y="582" WIDTH="45" HEIGHT="1739" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="聞クニ心ノ内ニ怪シク思ニテ此ノ童ハ若シ我ガ年來ノ願ヒニ依テ地藏菩薩ノ化身ニヤ有ラム菩薩ノ誓ヒ不可思議也" />
+  <LINE TYPE="本文" X="938" Y="583" WIDTH="47" HEIGHT="1740" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="凡夫誰カ此レヲ知ムト思ハ忽ニ此レヲ難悟サシ彌ヨ地藏ヲ念ヲ奉テ夜終不寢ズシ有ル間丑ノ時許ニモ成ラシト思" />
+    <LINE TYPE="本文" X="863" Y="582" WIDTH="48" HEIGHT="1739" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="フ程ニ聞ケバ此ノ童起居テ云ク我レ今三年此ノ主ノ爲ニ被仕テ可被打責カリ今此ノ宿レル僧ニ値ヒ奉リ只今" />
+    <LINE TYPE="本文" X="787" Y="580" WIDTH="49" HEIGHT="1736" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="外ヘ行ヌト云テ外ニ出ヅト不聞デ搔消ツ樣ニ失ヌ僧驚キ怪ムデ嫗ニ此レハ何ニ此ノ童ハ云ツル事ゾト問フニ亦嫗外ニ" />
+    <SHAPE><POLYGON POINTS="779,580,779,2323,1593,2323,1593,580" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3298" Y="674" WIDTH="34" HEIGHT="253" CONF="0.884" />
+  <BLOCK TYPE="柱" X="720" Y="666" WIDTH="33" HEIGHT="256" CONF="0.846" />
+  <BLOCK TYPE="ノンブル" X="721" Y="1946" WIDTH="31" HEIGHT="85" CONF="0.848" />
+  <BLOCK TYPE="ノンブル" X="3291" Y="1943" WIDTH="32" HEIGHT="83" CONF="0.768" />
+  <BLOCK TYPE="ルビ" X="1056" Y="1390" WIDTH="18" HEIGHT="469" CONF="0.444" />
+  <BLOCK TYPE="ルビ" X="828" Y="914" WIDTH="22" HEIGHT="810" CONF="0.383" />
+  <BLOCK TYPE="ルビ" X="834" Y="1688" WIDTH="18" HEIGHT="36" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="1443" Y="658" WIDTH="16" HEIGHT="15" CONF="0.295" />
+  <BLOCK TYPE="ルビ" X="981" Y="989" WIDTH="18" HEIGHT="730" CONF="0.258" />
+</PAGE>
+
+</OCRDATASET>

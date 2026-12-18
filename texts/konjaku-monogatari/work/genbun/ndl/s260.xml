@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s260.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.707">
+    <LINE TYPE="本文" X="3563" Y="445" WIDTH="45" HEIGHT="241" CONF="0.371" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="罪ヲ、此下恐有" />
+    <LINE TYPE="本文" X="3529" Y="443" WIDTH="37" HEIGHT="73" CONF="0.427" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="脫字" />
+    <SHAPE><POLYGON POINTS="3528,440,3528,686,3609,686,3609,440" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.732">
+    <LINE TYPE="本文" X="3333" Y="448" WIDTH="61" HEIGHT="235" CONF="0.481" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="シテ、恐當作レ" />
+    <SHAPE><POLYGON POINTS="3329,448,3329,684,3396,684,3396,448" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.877">
+    <LINE TYPE="タイトル本文" X="3777" Y="912" WIDTH="54" HEIGHT="1362" CONF="0.591" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔物語卷九下土瑜父不牘功成牛語第卅九四百五十四" />
+  <SHAPE><POLYGON POINTS="3778,913,3778,2273,3831,2273,3831,913" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3672" Y="768" WIDTH="67" HEIGHT="1702" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="徒其命ニ不從ハ。其時ニ謙之司徒ニ語テ曰ク。君今ヨリ重キ戮ヲ受テ門戸ヲ滅シ" />
+    <LINE TYPE="本文" X="3599" Y="767" WIDTH="68" HEIGHT="1709" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ナムトスト云フ。其後四年ヲ經ルニ。可徒敢テ其罪ヲ感ズル哀ナシ。而ル間司徒不" />
+    <LINE TYPE="本文" X="3535" Y="764" WIDTH="65" HEIGHT="1710" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="虚ニ族爲ニ罪テヽ司徒ヲ車ニ乘セテ。官使十人車前ニ有テ更ニ其口ヲ扉ス。遙遠ク" />
+    <LINE TYPE="本文" X="3465" Y="765" WIDTH="68" HEIGHT="1709" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="將行クニ。司徒困苦ニ不堪フ。號叫テ我ヲ助ク哀メト請フト云へ。終ニ助クル人" />
+    <LINE TYPE="本文" X="3391" Y="761" WIDTH="68" HEIGHT="1705" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="無シテ五刑ヲ備ス。昔ヨリ以來ニ未如此ノ罪罸此ヨリ前ニ無シ。其後帝亦太子ニ" />
+    <LINE TYPE="本文" X="3322" Y="768" WIDTH="68" HEIGHT="1706" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="枉誅シテ。亦闇ノ人宗受ガ爲ニ彼殺ス。然レバ其時ノ人。帝並ニ司徒佛法ヲ不信" />
+    <LINE TYPE="本文" X="3249" Y="771" WIDTH="67" HEIGHT="1705" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="シテ。僧ヲ殺シ經藏ヲ燒ケル罪新タ也トナム云ヒケル。此ヲ思フニ國王大臣專ニ重" />
+  <LINE TYPE="本文" X="3183" Y="762" WIDTH="66" HEIGHT="1661" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="罪ヲ不犯シテ。尤モ佛法ヲ可崇。現報ヲ感スル支如此也ト語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3120" Y="806" WIDTH="60" HEIGHT="852" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="震旦下土瑜父不贖功成牛語第三十九。" />
+    <LINE TYPE="本文" X="3040" Y="759" WIDTH="70" HEIGHT="1710" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。震貝ノ揚州ニ下土瑜トイフ人有ケリ。其父階ノ代ニ有テ陳ヲ平グル功ヲ以テ" />
+    <LINE TYPE="本文" X="2966" Y="761" WIDTH="73" HEIGHT="1715" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="儀同ヲ授タリ。其人本ヨリ性傑怪也。而ルニ昔人ヲ雇テ家ヲ造ラセテ其功ヲ不價" />
+    <LINE TYPE="本文" X="2898" Y="767" WIDTH="70" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ケルニ。彼ノ作リタル人來テ錢ヲ乞ケルヲ。土瑜ガ父此ヲ打ツ。作ル人子ヲモ親ヲ" />
+    <LINE TYPE="本文" X="2829" Y="769" WIDTH="71" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="モ大ニ怨テ云ク。汝實我ガ物負ニ不贖。此ニ汝當ニ死シテ我ガ家ノ牛ト可ニ成シ" />
+    <LINE TYPE="本文" X="2756" Y="764" WIDTH="73" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ト。其後土瑜ガ父死ス。而ル間彼ノ作レル人ノ家ナル母牛。孕テ一ノ黃ナル犢ヲ生" />
+    <LINE TYPE="本文" X="2687" Y="763" WIDTH="71" HEIGHT="1707" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ゼリ。其ノ犢ノ腰ニ黒キ文有リ。横ザマニ經テ廻レル交。人ノ腰ニ帶ヲシタルガ如" />
+    <LINE TYPE="本文" X="2618" Y="766" WIDTH="68" HEIGHT="1697" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="シ。亦左ノ跨ニ白キ文有リ。針貫大小正シク形勢ノ如シ。牛ノ主此ヲ見テ牛ヲ喚テ" />
+    <SHAPE><POLYGON POINTS="2619,758,2619,2482,3738,2482,3738,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2135" Y="758" WIDTH="58" HEIGHT="1705" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="云ク。十公何ゾ我ガ物ヲ負テ不贖シテ既ニ牛ト成レリト。其時ニ牛ノ子即前ノ二" />
+    <LINE TYPE="本文" X="2065" Y="767" WIDTH="58" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ膝ヲ届テ。頭ヲ以テ地ヲ叩ク。牛ノ主此レヲ見テ。定テ此土瑜ガ父ノ成レルト知" />
+    <LINE TYPE="本文" X="1995" Y="766" WIDTH="60" HEIGHT="1695" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ス。土瑜此ヲ聞テ即錢十萬ヲ以テ此ヲ贖ニ。牛ノ主不許。牛即死ス。此ヲ以テ思フ" />
+    <LINE TYPE="本文" X="1931" Y="769" WIDTH="55" HEIGHT="1216" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ。人ヲ仕テ必ズ其功ヲ可贖也トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1861" Y="801" WIDTH="52" HEIGHT="755" CONF="0.890" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="震旦梁元帝誤呑珠一目眇語第四十。" />
+    <LINE TYPE="本文" X="1787" Y="753" WIDTH="56" HEIGHT="1713" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="今昔。震旦ノ梁ノ代ニ元帝ト云フ國王在ケリ。年六歳也ケル時ニ。母ノ寐リ匝ノ中" />
+    <LINE TYPE="本文" X="1719" Y="761" WIDTH="55" HEIGHT="1698" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ見ルニ大ナル珠アリ。元帝其一ノ珠ヲ取テ既ニ口ニ含ム程ニ。誤テ珠ヲ呑入レ" />
+    <LINE TYPE="本文" X="1650" Y="766" WIDTH="54" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ツ。其後其珠ヲ母求ムルニナシ。元帝ノ呑メルト云吏ヲ不知シテ。此ヲ傍ノ人ノ盜" />
+    <LINE TYPE="本文" X="1578" Y="761" WIDTH="56" HEIGHT="1710" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="メルゾト疑フ。魚服問シテ生タル魚ノ目ヲ燒テ。其ノ□此ヲ□其ノ明ル日。元" />
+    <LINE TYPE="本文" X="1509" Y="756" WIDTH="52" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="帝大便ヲスル間。其レニ付テ珠出ヌ。其時ニシテ母此珠ヲ元帝ノ呑メルト云フ支ヲ" />
+    <LINE TYPE="本文" X="1437" Y="755" WIDTH="54" HEIGHT="1703" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="知レリタル。其後元帝ノ一ノ目眇メリ。此彼ノ阻ヒノ祟リ也ト皆人云ヒケルトナ" />
+    <LINE TYPE="本文" X="1373" Y="765" WIDTH="48" HEIGHT="460" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="ム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1299" Y="799" WIDTH="52" HEIGHT="1001" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="隋大業代獄吏依惡行子身有疵死語第四十一。" />
+    <LINE TYPE="本文" X="1225" Y="754" WIDTH="56" HEIGHT="1724" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔。震旦ニ隋ノ大業ノ代ニ京兆郡ノ獄吏有ケリ。其姓名ヲ不ニ知ラ。此ノ人獄ノ囚。" />
+    <LINE TYPE="本文" X="1156" Y="757" WIDTH="55" HEIGHT="1703" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ヲ酷暴ス。然レバ囚ノ者困ミ苦ム支無限リ。而ルニ此ノ獄吏此支ヲ戯レ樂ノ文ト" />
+    <LINE TYPE="本文" X="1085" Y="758" WIDTH="54" HEIGHT="1708" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="ス。其後獄吏一ノ子ヲ令生タリ。其子ヲ見ルニ頭ノ下肩ニ肉有リ。柳ノ如シ。亦頭" />
+    <SHAPE><POLYGON POINTS="1085,754,1085,2477,2194,2477,2194,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.791">
+    <LINE TYPE="タイトル本文" X="992" Y="894" WIDTH="44" HEIGHT="1364" CONF="0.552" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷九梁元帝誤香珠一目眇語第四十四百五十五" />
+  <SHAPE><POLYGON POINTS="992,895,992,2260,1036,2260,1036,895" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3318" Y="870" WIDTH="19" HEIGHT="63" CONF="0.453" />
+  <BLOCK TYPE="ルビ" X="1834" Y="2229" WIDTH="28" HEIGHT="141" CONF="0.368" />
+  <BLOCK TYPE="ルビ" X="1143" Y="1705" WIDTH="20" HEIGHT="87" CONF="0.316" />
+  <BLOCK TYPE="ルビ" X="3595" Y="898" WIDTH="20" HEIGHT="29" CONF="0.286" />
+</PAGE>
+
+</OCRDATASET>

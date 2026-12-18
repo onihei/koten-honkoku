@@ -1,0 +1,66 @@
+[
+ {
+  "page": "s007R",
+  "j1": 579,
+  "j2": 584,
+  "ndl": "",
+  "opus": "那時遲し、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s009L",
+  "j1": 232,
+  "j2": 237,
+  "ndl": "",
+  "opus": "と急せば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s009L",
+  "j1": 263,
+  "j2": 270,
+  "ndl": "",
+  "opus": "各足に信せよ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s010R",
+  "j1": 152,
+  "j2": 165,
+  "ndl": "",
+  "opus": "といふに憲重再議に及ばず、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s013L",
+  "j1": 322,
+  "j2": 328,
+  "ndl": "",
+  "opus": "徒五六名と共",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s013L",
+  "j1": 384,
+  "j2": 388,
+  "ndl": "",
+  "opus": "恁々也。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s022R",
+  "j1": 42,
+  "j2": 84,
+  "ndl": "",
+  "opus": "原に行て見るに、こゝに架たる舫橋を守る、扇谷の雜兵は、自家の敗軍を傳聞けん、遁て一人",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s025R",
+  "j1": 578,
+  "j2": 579,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

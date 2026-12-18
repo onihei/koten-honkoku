@@ -1,0 +1,1018 @@
+[
+ {
+  "page": "s173R",
+  "j1": 166,
+  "j2": 166,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s173R",
+  "j1": 169,
+  "j2": 170,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s173R",
+  "j1": 183,
+  "j2": 184,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s173R",
+  "j1": 191,
+  "j2": 191,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s173R",
+  "j1": 211,
+  "j2": 211,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s173R",
+  "j1": 219,
+  "j2": 219,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 12,
+  "j2": 12,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 19,
+  "j2": 20,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 98,
+  "j2": 98,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 174,
+  "j2": 174,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 208,
+  "j2": 208,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 270,
+  "j2": 271,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s174L",
+  "j1": 314,
+  "j2": 315,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s175R",
+  "j1": 12,
+  "j2": 12,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 29,
+  "j2": 30,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 224,
+  "j2": 225,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 273,
+  "j2": 274,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 305,
+  "j2": 305,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 320,
+  "j2": 321,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175R",
+  "j1": 346,
+  "j2": 346,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 20,
+  "j2": 20,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 42,
+  "j2": 42,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 79,
+  "j2": 79,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 98,
+  "j2": 98,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 150,
+  "j2": 151,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 152,
+  "j2": 153,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 163,
+  "j2": 163,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 194,
+  "j2": 195,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 223,
+  "j2": 224,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s175L",
+  "j1": 263,
+  "j2": 264,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176R",
+  "j1": 41,
+  "j2": 42,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176R",
+  "j1": 49,
+  "j2": 49,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176R",
+  "j1": 100,
+  "j2": 101,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176L",
+  "j1": 46,
+  "j2": 47,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176L",
+  "j1": 58,
+  "j2": 58,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176L",
+  "j1": 113,
+  "j2": 114,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s176L",
+  "j1": 309,
+  "j2": 314,
+  "ndl": "",
+  "opus": "コレ見や、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s176L",
+  "j1": 364,
+  "j2": 364,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s176L",
+  "j1": 411,
+  "j2": 412,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 121,
+  "j2": 122,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 177,
+  "j2": 178,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 251,
+  "j2": 252,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 266,
+  "j2": 267,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 283,
+  "j2": 284,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177R",
+  "j1": 289,
+  "j2": 290,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177L",
+  "j1": 64,
+  "j2": 64,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177L",
+  "j1": 133,
+  "j2": 133,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177L",
+  "j1": 220,
+  "j2": 225,
+  "ndl": "",
+  "opus": "コレ見や、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s177L",
+  "j1": 233,
+  "j2": 234,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177L",
+  "j1": 273,
+  "j2": 273,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s177L",
+  "j1": 308,
+  "j2": 318,
+  "ndl": "",
+  "opus": "」彌「ハテ現金な男だ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s177L",
+  "j1": 319,
+  "j2": 329,
+  "ndl": "",
+  "opus": "マアそつちにおきやれ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s179R",
+  "j1": 204,
+  "j2": 204,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179R",
+  "j1": 206,
+  "j2": 207,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179R",
+  "j1": 225,
+  "j2": 225,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179R",
+  "j1": 260,
+  "j2": 260,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 25,
+  "j2": 25,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 40,
+  "j2": 40,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 185,
+  "j2": 185,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 188,
+  "j2": 189,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 201,
+  "j2": 202,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 327,
+  "j2": 328,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s179L",
+  "j1": 331,
+  "j2": 332,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 151,
+  "j2": 151,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 159,
+  "j2": 159,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 204,
+  "j2": 205,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 221,
+  "j2": 221,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 237,
+  "j2": 237,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180R",
+  "j1": 261,
+  "j2": 261,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 82,
+  "j2": 83,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 103,
+  "j2": 104,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 132,
+  "j2": 132,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 195,
+  "j2": 195,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 231,
+  "j2": 231,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 251,
+  "j2": 251,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s180L",
+  "j1": 356,
+  "j2": 356,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 13,
+  "j2": 13,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 31,
+  "j2": 31,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 64,
+  "j2": 64,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 86,
+  "j2": 86,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 191,
+  "j2": 192,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s182R",
+  "j1": 250,
+  "j2": 251,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182R",
+  "j1": 346,
+  "j2": 351,
+  "ndl": "",
+  "opus": "このうち、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s182L",
+  "j1": 103,
+  "j2": 110,
+  "ndl": "",
+  "opus": "コリヤ大變だ」",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s182L",
+  "j1": 124,
+  "j2": 125,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182L",
+  "j1": 143,
+  "j2": 144,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182L",
+  "j1": 147,
+  "j2": 148,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s182L",
+  "j1": 164,
+  "j2": 165,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182L",
+  "j1": 188,
+  "j2": 188,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182L",
+  "j1": 211,
+  "j2": 226,
+  "ndl": "",
+  "opus": "来るか〱と思つて、あんまりなが",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s182L",
+  "j1": 232,
+  "j2": 232,
+  "ndl": "、",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s182L",
+  "j1": 275,
+  "j2": 275,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183R",
+  "j1": 49,
+  "j2": 49,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183R",
+  "j1": 74,
+  "j2": 75,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183R",
+  "j1": 101,
+  "j2": 107,
+  "ndl": "",
+  "opus": "、待つた程に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s183R",
+  "j1": 205,
+  "j2": 206,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183L",
+  "j1": 17,
+  "j2": 18,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183L",
+  "j1": 272,
+  "j2": 273,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183L",
+  "j1": 326,
+  "j2": 326,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s183L",
+  "j1": 368,
+  "j2": 368,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s184R",
+  "j1": 227,
+  "j2": 228,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s184R",
+  "j1": 277,
+  "j2": 277,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s184R",
+  "j1": 312,
+  "j2": 316,
+  "ndl": "",
+  "opus": "ト此中、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s184L",
+  "j1": 106,
+  "j2": 106,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s184L",
+  "j1": 120,
+  "j2": 120,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s185R",
+  "j1": 159,
+  "j2": 160,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s185R",
+  "j1": 176,
+  "j2": 177,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s185R",
+  "j1": 189,
+  "j2": 190,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s185R",
+  "j1": 228,
+  "j2": 229,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s185R",
+  "j1": 326,
+  "j2": 327,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s186R",
+  "j1": 283,
+  "j2": 284,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s186R",
+  "j1": 310,
+  "j2": 311,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s186R",
+  "j1": 357,
+  "j2": 358,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s186R",
+  "j1": 370,
+  "j2": 371,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s186L",
+  "j1": 123,
+  "j2": 129,
+  "ndl": "",
+  "opus": "、この物音に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s186L",
+  "j1": 345,
+  "j2": 350,
+  "ndl": "",
+  "opus": "、ヤア〱〱",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s187R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "〔頭注・省略〕",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s187R",
+  "j1": 315,
+  "j2": 322,
+  "ndl": "",
+  "opus": "、おそなはりし",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s187R",
+  "j1": 324,
+  "j2": 339,
+  "ndl": "",
+  "opus": "今宵はこゝに泊りしと見えたり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s187R",
+  "j1": 412,
+  "j2": 413,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187R",
+  "j1": 453,
+  "j2": 454,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 43,
+  "j2": 44,
+  "ndl": "。",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 61,
+  "j2": 62,
+  "ndl": "、",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 250,
+  "j2": 250,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 309,
+  "j2": 309,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 332,
+  "j2": 332,
+  "ndl": "。",
+  "opus": "",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s187L",
+  "j1": 352,
+  "j2": 369,
+  "ndl": "",
+  "opus": "さん〱」トよび立てる。先刻より彌次",
+  "rule": "opus:ndl-drop"
+ }
+]

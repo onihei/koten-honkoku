@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s040.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.854">
+    <LINE TYPE="割注" X="3618" Y="482" WIDTH="33" HEIGHT="72" CONF="0.578" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="意改" />
+    <SHAPE><POLYGON POINTS="3618,479,3618,731,3692,731,3692,479" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.755">
+    <LINE TYPE="本文" X="3775" Y="947" WIDTH="56" HEIGHT="1255" CONF="0.618" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷一悉迷太子於山苦行語第五十四" />
+    <SHAPE><POLYGON POINTS="3778,947,3778,2239,3831,2239,3831,947" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3662" Y="816" WIDTH="75" HEIGHT="1701" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ル衣ハ寂靜ノ衣也。往昔諸佛ノ袈裟也。何ゾ此ヲ乍」誉ク」罪造ルト。鴉師ノ云ク。我" />
+    <LINE TYPE="本文" X="3593" Y="811" WIDTH="78" HEIGHT="1703" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="レ袈裟ヲ着テ諸ノ產ヲ誘フ。鹿袈裟ヲ見テ來テ皆我ニ近付ク。我レ其ヲ質也ト。太" />
+    <LINE TYPE="本文" X="3523" Y="802" WIDTH="76" HEIGHT="1693" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="子ノ宣ク。汝ガ袈裟ヲ着バ鹿ヲ兼ガ爲。解脫ヲ求テ着タルニハ非ズ。我レ此ノ七寳ノ" />
+    <LINE TYPE="本文" X="3454" Y="802" WIDTH="76" HEIGHT="1711" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="衣ヲ汝ヲ與テ。汝ガ蒼タル袈裟ヲ我レ着テ一切衆生ヲ救ハムト。漢師善哉ト云テ。" />
+    <LINE TYPE="本文" X="3382" Y="799" WIDTH="80" HEIGHT="1714" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="太子ノ衣ニ袈裟ヲ替ツ。太子藥師ノ袈裟ヲ取テ着給ツ。其時ニ淨居天本ノ形ニ成" />
+    <LINE TYPE="本文" X="3312" Y="804" WIDTH="78" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ。虚空ニ昇ヌレバ。空中ニ光明アリ。車匿此ヲ見テ。太子返給マツト知テ。臥テ彌" />
+    <LINE TYPE="本文" X="3240" Y="807" WIDTH="78" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヨ悲ヲ增ス。太子車既ニ宣ク。汝速ニ宮ニ返テ具ニ我ガ事ヲ可申ト。然レバ車匿ハ" />
+    <LINE TYPE="本文" X="3173" Y="796" WIDTH="81" HEIGHT="1714" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="號シ滞ビ。金蹄ハ悲ミ塗テ。道ノマヽニ歸リヌ。宮ニ返テ具ニ事ノ有樣ヲ申スニ。大" />
+    <LINE TYPE="本文" X="3101" Y="800" WIDTH="78" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="王ヲ始奉リテ。若干ノ人哭悲ミ騷ギ合ル事無限リ。此ノ金蹄ハ太子ノ御男也。車匿" />
+    <LINE TYPE="本文" X="3051" Y="807" WIDTH="58" HEIGHT="841" CONF="0.872" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="ハ舍人也ケリトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2981" Y="843" WIDTH="56" HEIGHT="568" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="悉達太子於山苦行語第五。" />
+    <LINE TYPE="本文" X="2887" Y="793" WIDTH="79" HEIGHT="1714" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。悉達太子既伽仙ノ苦行林ノ中ニシテ出家シ給フ。彼ノ仙人ノ栖ニ至リ給フ。仙" />
+    <LINE TYPE="本文" X="2820" Y="792" WIDTH="80" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="人本子ヲ迎ヘ奉テ。深ク敬申サク。諸仙人ハ威光無シ。然バ太子ヲバ迎テ居シ奉ル" />
+    <LINE TYPE="本文" X="2750" Y="792" WIDTH="82" HEIGHT="1713" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="也。太子被ノ仙人ノ行ヲ見給ニ。或ハ草ヲ以テ衣トセル者アリ。或ハ水火ノ側ニ住" />
+    <LINE TYPE="本文" X="2680" Y="802" WIDTH="77" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ム者有リ。此ノ樣ノ苦行ヲ見給テ雖伽仙人ニ問テ宣ハク。此レ何文ヲ求ルゾ。仙人答" />
+    <LINE TYPE="本文" X="2612" Y="794" WIDTH="77" HEIGHT="1703" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="テ云ク。此ノ苦行ヲ修シテ天上ニ生レムト願フト。太子此ノ事ヲ思スニ。苦行ヲ修ト" />
+    <SHAPE><POLYGON POINTS="2610,790,2610,2521,3736,2521,3736,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.898">
+    <LINE TYPE="タイトル本文" X="1544" Y="472" WIDTH="42" HEIGHT="200" CONF="0.415" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="ヲ、或當作ニ" />
+  <SHAPE><POLYGON POINTS="1544,472,1544,673,1586,673,1586,472" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2157" Y="794" WIDTH="54" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="云ヘドモ皆佛ノ道ヲ願ニ非ズ。我レ爰ニ不可住ト思シテ。此ノ所ヲ去ナムト宣" />
+    <LINE TYPE="本文" X="2088" Y="798" WIDTH="55" HEIGHT="1697" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="フ。諸ノ仙人太子ニ申サク。若シ去ナムト思サバ。此ヨリ北ニ向テ行給ベシ。彼コニ" />
+    <LINE TYPE="本文" X="2015" Y="791" WIDTH="57" HEIGHT="1714" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="大仙アリ。名ラバ阿羅遠迦蘭ト云フ。公其ノ所ニ可ニ行給ト救フ。サテ車匿ハ金蹄" />
+    <LINE TYPE="本文" X="1947" Y="794" WIDTH="56" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ曳テ宮ニ返ス。宮ノ諸ノ人摩訶波開及ビ耶輸陀羅ニ申テ云ク。車匿金蹄爰ニ還" />
+    <LINE TYPE="本文" X="1877" Y="788" WIDTH="57" HEIGHT="1716" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="來レリト。波提此ヲ聞テ泣々王ニ申ス。又王此ヲ聞テ悶絶跡地シテ。暫ク在テ醒悟" />
+    <LINE TYPE="本文" X="1807" Y="793" WIDTH="56" HEIGHT="1701" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="テ諸ノ臣ニ勅シテ。四方ニ太子ヲ尋子求メ奉テ。大王東千ニ多ノ資粮ヲ積テ太子ノ" />
+    <LINE TYPE="本文" X="1739" Y="789" WIDTH="57" HEIGHT="1716" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="御許ニ送テ。時ニ隨テ供養シテ奉テ乏キ支有セ不 奉ト。車歴太子ノ御許ニ詣テ。此" />
+    <LINE TYPE="本文" X="1666" Y="791" WIDTH="59" HEIGHT="1704" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="資粮ヲ奉ルニ。太子敢テ不受給。然レバ車匿一人留テ。千ノ車ヲバ王ノ御許ヘ返シ" />
+  <LINE TYPE="本文" X="1596" Y="788" WIDTH="58" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="運ツ。車匿ハ太子ニ付奉テ朝暮ニ不」離。太子ハ阿羅還仙人ノ所ニ至リ給ヌ。又諸天" />
+    <LINE TYPE="本文" X="1526" Y="790" WIDTH="58" HEIGHT="1713" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="仙人ニ語テ云ク。薩波悉達國ヲ捨父ヲ別レテ。無上正直ノ道ヲ求メ。一切衆生ノ苦" />
+    <LINE TYPE="本文" X="1458" Y="792" WIDTH="56" HEIGHT="1711" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ救ハムト思スガ故ニ來給ヘリト。仙人天ノ告ヲ聞テ。出テ太子ヲ見奉ルニ。形端" />
+    <LINE TYPE="本文" X="1386" Y="791" WIDTH="57" HEIGHT="1705" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="正ナル事無限。即チ迎ヘ奉テ請ク居奉ツ。仙人ノ申サク。昔ノ諸ノ王ハ盛ノ時恣ニ" />
+    <LINE TYPE="本文" X="1318" Y="788" WIDTH="56" HEIGHT="1712" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="五欲ヲ受クト云ヘドモ。國ヲ捨テ出家シテ道ヲ求ル吏ハ無シ。今太子ハ盛ニシテ五" />
+    <LINE TYPE="本文" X="1245" Y="786" WIDTH="58" HEIGHT="1714" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="欲ヲ捨テ受來給ヘリ。實ニ希有也。太子ノ宣ハク。汝ガ云妻ヲ聞クニ我レ喜ブ。汝我" />
+    <LINE TYPE="本文" X="1175" Y="785" WIDTH="58" HEIGHT="1716" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="爲ニ生老病死ヲ斷ズル法フ可ノ說ト。仙人ノ云ク。衆生ノ始ハ寛ヨリ我慢ヲ發ス。我" />
+    <LINE TYPE="本文" X="1102" Y="786" WIDTH="63" HEIGHT="1709" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="慢ヨリ癡心ヲ生ズ。癡心ヨリ染愛ヲ生ズ。染愛ヨリ五微塵氣ヲ生。五微塵氣ヨリ五" />
+    <SHAPE><POLYGON POINTS="1102,781,1102,2509,2213,2509,2213,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.526">
+    <LINE TYPE="本文" X="1012" Y="935" WIDTH="41" HEIGHT="938" CONF="0.522" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷一悉達太子於山苦行語第五" />
+  <SHAPE><POLYGON POINTS="1012,935,1012,1872,1053,1872,1053,935" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1012" Y="935" WIDTH="41" HEIGHT="938" CONF="0.652" />
+  <BLOCK TYPE="柱" X="3775" Y="947" WIDTH="56" HEIGHT="1255" CONF="0.361" />
+  <BLOCK TYPE="ノンブル" X="1011" Y="2122" WIDTH="35" HEIGHT="74" CONF="0.767" />
+  <BLOCK TYPE="ノンブル" X="3775" Y="2137" WIDTH="38" HEIGHT="73" CONF="0.456" />
+  <BLOCK TYPE="ルビ" X="3569" Y="2296" WIDTH="25" HEIGHT="35" CONF="0.256" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s487.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="本文" X="3473" Y="474" WIDTH="38" HEIGHT="231" CONF="0.405" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヌ、一本作ニニ" />
+    <SHAPE><POLYGON POINTS="3473,474,3473,705,3511,705,3511,474" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.839">
+    <LINE TYPE="本文" X="3785" Y="918" WIDTH="42" HEIGHT="1305" CONF="0.535" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十六鷹取男依觀音助存命語第六九百六" />
+    <SHAPE><POLYGON POINTS="3785,918,3785,2223,3827,2223,3827,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.764">
+    <LINE TYPE="本文" X="2623" Y="473" WIDTH="40" HEIGHT="239" CONF="0.410" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ニ、一木押本元" />
+    <SHAPE><POLYGON POINTS="2623,473,2623,713,2663,713,2663,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="3684" Y="787" WIDTH="55" HEIGHT="1704" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="取ヲ弃テヽ家ニ返ス。鷹取ガ家ニ行テ妻子ニ語テ云ク。汝ガ夫ハ籠ニ乘セテ然ミカ" />
+    <LINE TYPE="本文" X="3613" Y="778" WIDTH="54" HEIGHT="1709" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="下シツル程ニ。繩切レテ海ノ中ニ落テ死ヌト。妻子此レヲ聞テ泣キ悲ム事无限シ。" />
+    <LINE TYPE="本文" X="3544" Y="783" WIDTH="53" HEIGHT="1729" CONF="0.830" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="鷹取ハ櫟ノ傍ニ居テ籠ヲ待テ昇ラムトシテ。今ヤ下ス下スト待ニ。籠ヲ不下シテ" />
+    <LINE TYPE="本文" X="3473" Y="787" WIDTH="55" HEIGHT="1708" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="日來ヲ經ス。狹シテ少シ窪メル巖ニ居テ。塵許モ身ヲ動サバ遙ニ海ニ落入ナムトス。" />
+    <LINE TYPE="本文" X="3402" Y="782" WIDTH="56" HEIGHT="1713" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="然レバ只死ナム事ヲ待テ有ルニ。年來此ク罪ヲ造ルト云ヘドモ。毎月十八日ニ精進" />
+    <LINE TYPE="本文" X="3333" Y="791" WIDTH="53" HEIGHT="1704" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニシテ觀音品ヲ讀奉ケリ。爰ニ思ハク。我レ年來飛ビ翔ケル鷹ノ子ヲ取テ。足ニ緖" />
+    <LINE TYPE="本文" X="3261" Y="792" WIDTH="54" HEIGHT="1696" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ付テ繋ギ居エテ不放ズシテ烏ヲ令捕ム。此ノ罪ニ依テ現報ヲ得テ忽ニ死ナム" />
+    <LINE TYPE="本文" X="3192" Y="793" WIDTH="54" HEIGHT="1702" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="トス。願クハ大悲觀音年來恃奉ルニ依テ。此ノ世ハ今ハ此クテ止ミス。後生ニ三途" />
+    <LINE TYPE="本文" X="3121" Y="793" WIDTH="55" HEIGHT="1696" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ不墮ズシテ必ズ淨土ニ迎ヘ給ヘト念ズル程ニ。大ナル毒蠅目ハ錠ノ如クニシテ" />
+    <LINE TYPE="本文" X="3051" Y="784" WIDTH="54" HEIGHT="1696" CONF="0.836" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="舌嘗ヲシテ。大海ヨリ出デヽ巖ノ杳ヨリ昇リ來テ鷹取ヲ呑マムトス。應取ノ思ハ" />
+    <LINE TYPE="本文" X="2983" Y="789" WIDTH="54" HEIGHT="1697" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ク。我レ軸ノ爲ニ被呑レムヨリハ海ニ落入テ死ナムト思テ。刀ヲ拔テ軸ノ我レニ" />
+    <LINE TYPE="本文" X="2909" Y="783" WIDTH="57" HEIGHT="1711" CONF="0.840" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="懸ル頭ニ突キ立ツ。恤驚テ昇ルニ鷹取恤ニ乘自然ラ岸ノ上ニ昇ス。其ノ後蠅搔キ消" />
+    <LINE TYPE="本文" X="2842" Y="790" WIDTH="56" HEIGHT="1704" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ツ樣ニ失ス。爰ニ知メ觀音ノ雖ト變ジテ我レヲ助ク給フ也クリト知チ。泣〻ク禮拜" />
+    <LINE TYPE="本文" X="2773" Y="792" WIDTH="55" HEIGHT="1702" CONF="0.786" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="シテ家ニ返ル。日來物不食ハズシテ鰻エ羸レテ。漸ク歩テ家ニ返テ門ヲ見レバ。今" />
+    <LINE TYPE="本文" X="2703" Y="790" WIDTH="54" HEIGHT="1705" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="日七日ニ當テ物忌ノ札ヲ立テ門閇タリ。門ヲ叩キ開テ入タレバ。妻子涙ヲ流シテ先" />
+    <LINE TYPE="本文" X="2629" Y="784" WIDTH="59" HEIGHT="1699" CONF="0.772" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ヅ返來レル事ヲ喜ブ。其後具サニ事ノ有樣ヲ語ル。而ル間十八日ニ成テ沐浴精進ニ" />
+  <SHAPE><POLYGON POINTS="2623,778,2623,2500,3742,2500,3742,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2156" Y="792" WIDTH="54" HEIGHT="1696" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="シテ觀音品ヲ讀奉ラムガ爲ニ。經筥ヲ開テ見ルニ經ノ軸ニ刀立テリ。我ガ彼ノ樣ニ" />
+    <LINE TYPE="本文" X="2088" Y="788" WIDTH="54" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="シテ軸ノ頭ニ打立シ刀也。觀音品ノ軸ト成テ助ケ給ヒケルト思フニ。貴テ悲キ事" />
+    <LINE TYPE="本文" X="2015" Y="786" WIDTH="58" HEIGHT="1711" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="无眼シ。忽ニ道心ヲ發シテ髻ヲ切テ法師ト成ニクリ。其ノ後彌コ勤メ行テ永ク惡" />
+    <LINE TYPE="本文" X="1945" Y="784" WIDTH="57" HEIGHT="1707" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="心ヲ斷ツ。遠ク近キ人皆此ノ事ヲ聞テ不」貴ズト云フ事无シ。但シ隣ノ男何ニ恥ガ" />
+    <LINE TYPE="本文" X="1875" Y="785" WIDTH="58" HEIGHT="1711" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="リケム。其レヲ恨ミ惱ム事无カリケリ。觀音ノ靈驗ノ不思議此ナム御マシケル。世" />
+    <LINE TYPE="本文" X="1806" Y="790" WIDTH="56" HEIGHT="1484" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ人此レヲ聞テ專ニ心ヲ至シテ念ジ可奉シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1740" Y="825" WIDTH="51" HEIGHT="734" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="越前國敦賀女蒙觀音利盆語第七。" />
+    <LINE TYPE="本文" X="1663" Y="779" WIDTH="57" HEIGHT="1715" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。越前ノ國敦賀ト云フ所ニ住ム人有ケリ。身ニ財ヲ不貯ズト云ヘドモ搆テ世" />
+    <LINE TYPE="本文" X="1595" Y="788" WIDTH="55" HEIGHT="1705" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ヲ渡ケリ。娘一人ヨリ外ニ亦子无シ。然レバ娘ヲ亦旡キ者ニ哀ビ悲ムデ憑モシク見" />
+    <LINE TYPE="本文" X="1525" Y="780" WIDTH="55" HEIGHT="1701" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="置ムト思テ。夫ヲ合ケルニ其ノ夫去テ不來ズ。如此ク爲ル。事既ニ度〻ニ成ス。遂ニ" />
+  <LINE TYPE="本文" X="1453" Y="779" WIDTH="56" HEIGHT="1713" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="雲ニテ有ルヲ。父母思ヒ歎テ後ニハ夫ヲ不合ザリケリ。此テ居タル家ノ後ニ堂ヲ起" />
+    <LINE TYPE="本文" X="1381" Y="784" WIDTH="57" HEIGHT="1708" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テヽ。此ノ娘助ク給ハムガ爲ニ觀音ヲ安置シ奉ル。供養ノ後ヱ幾ク不」經シテ父死" />
+    <LINE TYPE="本文" X="1315" Y="791" WIDTH="54" HEIGHT="1697" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニケリ。娘此レヲ思ヒ歎クル間ニ。徑光亦母モ死ニクリ。然レバ彌ヨ娘泣キ悲ムトデ" />
+    <LINE TYPE="本文" X="1245" Y="791" WIDTH="56" HEIGHT="1697" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ヘドモ甲斐旡シ。聊ニ知ル所モ无クシテ世ヲ渡ケルニ。案ナル娘一人殘リ居テ何云" />
+    <LINE TYPE="本文" X="1173" Y="784" WIDTH="56" HEIGHT="1700" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="カ吉キ事有ラム。祖ノ物ノ少シモ有ケル限ハ被仕ルヽ從者モ少〻有ケレ。其ノ" />
+    <LINE TYPE="本文" X="1103" Y="781" WIDTH="55" HEIGHT="1702" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="物共畢テ後ハ被仕ルヽ者一人モ不留ズ成ニケリ。然レバ衣食極テ難ク成テ。若シ" />
+    <SHAPE><POLYGON POINTS="1103,777,1103,2501,2212,2501,2212,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.463">
+    <LINE TYPE="本文" X="1011" Y="921" WIDTH="43" HEIGHT="1057" CONF="0.516" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十六 越前國女蒙觀音利益語第七" />
+  <SHAPE><POLYGON POINTS="1011,922,1011,1978,1053,1978,1053,922" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1011" Y="921" WIDTH="43" HEIGHT="1057" CONF="0.547" />
+  <BLOCK TYPE="柱" X="3785" Y="918" WIDTH="42" HEIGHT="1305" CONF="0.280" />
+  <BLOCK TYPE="ノンブル" X="1013" Y="2110" WIDTH="36" HEIGHT="106" CONF="0.641" />
+  <BLOCK TYPE="ノンブル" X="3785" Y="2117" WIDTH="39" HEIGHT="107" CONF="0.390" />
+  <BLOCK TYPE="ルビ" X="1927" Y="2053" WIDTH="25" HEIGHT="36" CONF="0.309" />
+  <BLOCK TYPE="ルビ" X="3455" Y="968" WIDTH="21" HEIGHT="51" CONF="0.278" />
+</PAGE>
+
+</OCRDATASET>

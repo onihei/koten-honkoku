@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s395.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.317">
+    <LINE TYPE="本文" X="3956" Y="295" WIDTH="42" HEIGHT="2154" ORDER="0" STRING="and the the the the the the the the the the the the the the the the the the the the the the the the " />
+  <SHAPE><POLYGON POINTS="3956,295,3956,2449,3998,2449,3998,295" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.890">
+    <LINE TYPE="本文" X="3313" Y="459" WIDTH="39" HEIGHT="209" CONF="0.550" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="病、一本作痛" />
+    <SHAPE><POLYGON POINTS="3312,459,3312,668,3352,668,3352,459" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="タイトル本文" X="2755" Y="459" WIDTH="40" HEIGHT="242" CONF="0.302" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="風カ、原闕、據押" />
+  <LINE TYPE="本文" X="2720" Y="456" WIDTH="38" HEIGHT="68" CONF="0.268" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="本補" />
+    <SHAPE><POLYGON POINTS="2720,454,2720,702,2796,702,2796,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.653">
+    <LINE TYPE="本文" X="3822" Y="898" WIDTH="41" HEIGHT="1378" CONF="0.291" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔物語卷十三明秀骸誦法花經語第廿九七百二十四" />
+  <SHAPE><POLYGON POINTS="3823,911,3823,1905,3862,1905,3862,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.670">
+    <LINE TYPE="本文" X="3825" Y="2099" WIDTH="36" HEIGHT="177" ORDER="10" STRING="七百二十四" />
+  <SHAPE><POLYGON POINTS="3825,2099,3825,2276,3861,2276,3861,2099" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="3722" Y="818" WIDTH="48" HEIGHT="778" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="比叡山僧明秀骸誦法花經語第廿九。" />
+    <LINE TYPE="本文" X="3651" Y="772" WIDTH="51" HEIGHT="1711" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔。比叡ノ山ノ西塔ニ明秀ト云フ僧有ケリ。天台座主ノ暹賀僧都ト云ケル人ノ弟" />
+    <LINE TYPE="本文" X="3580" Y="771" WIDTH="54" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="子也。幼ニシテ山ニ登テ出家シテ。師ニ随テ法花經ヲ受ク習テ日夜ニ讀誦ス。亦眞" />
+    <LINE TYPE="本文" X="3511" Y="772" WIDTH="53" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="言ノ密法ヲ受ク每日ノ行法不 怠ズ。或ハ身ニ病有ル時モ。或ハ身ニ障リ有ル時モ。" />
+    <LINE TYPE="本文" X="3442" Y="771" WIDTH="53" HEIGHT="1704" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="每日ニ法花經一部ヲバ不 闊ザリケリ。而ル間年四十ニ成ル時ニ道心發テ。西塔ノ" />
+    <LINE TYPE="本文" X="3372" Y="774" WIDTH="53" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="北谷ノ下ニ黑谷ト云フ別所有リ。其ノ所ニ籠居テ靜ニ法花經ヲ讀誦シ。三時ノ行法" />
+    <LINE TYPE="本文" X="3300" Y="775" WIDTH="54" HEIGHT="1703" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="不斷ズシテ勤メ行フ間身ニ病付ス。藥ヲ以テ療治スト云ヘドモ病愈ユル支无ク" />
+    <LINE TYPE="本文" X="3233" Y="782" WIDTH="53" HEIGHT="1700" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="シテ。彌ヨ增テ既ニ死ナムトス。家後ニ明秀ノ手ニ法花經ヲ取テ誓ヲ發シテ云ク。" />
+    <LINE TYPE="本文" X="3163" Y="777" WIDTH="53" HEIGHT="1700" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="无始ノ罪隱我ガ身ニ薫入シテ。今生ニ全ク定惠ノ行業闕タ。何ノ因縁ヲ以テカ我レ" />
+    <LINE TYPE="本文" X="3095" Y="773" WIDTH="51" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="極樂ニ生レム。僅ニ法花經ヲ誦スレバ心亂テ法ノ如トクニ非ズ。然ト云ヘドモ此ノ" />
+    <LINE TYPE="本文" X="3022" Y="772" WIDTH="55" HEIGHT="1715" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="善根ヲ以テ善知識トシテ。死テ後屍體魂魄也ト云フトモ 尙法花ヲ誦シ。中有生有" />
+    <LINE TYPE="本文" X="2953" Y="772" WIDTH="52" HEIGHT="1702" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="也ト云フトモ專ニ法花ヲ誦シ。若ハ惡趣ニ喧タリトモ。若ハ苦所ニ生タリトモ常ニ" />
+    <LINE TYPE="本文" X="2882" Y="773" WIDTH="54" HEIGHT="1714" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="此ノ經ヲ誦シ。乃至佛果ニ至マデモ只此ノ經ヲ誦セムト誓キ。即チ死ヌ。葬シテ後" />
+    <LINE TYPE="本文" X="2814" Y="772" WIDTH="53" HEIGHT="1714" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="夜ルニ成レバ。墓所ニ常ニ法花經ヲ誦スル音有リト人告グ。得意ト有リシ輩此ノ宣" />
+    <LINE TYPE="本文" X="2743" Y="779" WIDTH="54" HEIGHT="1709" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ聞テ。夜ル密ニ墓所ニ行テ聞クニ。慥ニハ非ズト云ヘドモ藪ノ中ニ風カニ法花" />
+    <LINE TYPE="本文" X="2672" Y="773" WIDTH="52" HEIGHT="1708" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="經ヲ誦スル音有リ。吉ク聞ケバ。明秀ガ生タリシ時ニ誦セシ音ニ似タリ。此ヲ聞テ" />
+  <SHAPE><POLYGON POINTS="2671,768,2671,2488,3771,2488,3771,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2104" Y="784" WIDTH="54" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="哀ビ悲テ返テ人ニ語ル。一院ノ内ノ人皆此レヲ聞キ繼テ。行テ聞クニ其音有リ。最" />
+    <LINE TYPE="本文" X="2034" Y="781" WIDTH="53" HEIGHT="1491" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="後ノ誓ヒニ不達子バ極テ貴シトゾ人云ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1963" Y="832" WIDTH="51" HEIGHT="778" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="比叡山僧廣清髑髏誦法花語第三十。" />
+  <LINE TYPE="本文" X="1893" Y="784" WIDTH="52" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。比叡ノ山ノ東塔ニ千手院ト云フ所有リ。廣清ト云フ僧住ス。幼ニシテ山ニ登" />
+    <LINE TYPE="本文" X="1821" Y="790" WIDTH="56" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="リテ師ニ隨テ。出家シテ法花經ヲ受ケ習テ。其ノ義理ヲ悟テ常ニ讀誦ス。亦道心有" />
+    <LINE TYPE="本文" X="1749" Y="791" WIDTH="54" HEIGHT="1695" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ常ニ後世ヲ恐ルヽ心有リ。事ノ縁ニ被引レテ世路ニ廻ルト云ヘドモ。只隱居ヲ" />
+    <LINE TYPE="本文" X="1681" Y="788" WIDTH="54" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="好ム心ノミ有リ。日夜ニ法花經ヲ誦シテ。願クハ此ノ善根ヲ以テ菩提ニ廻向ス。而" />
+    <LINE TYPE="本文" X="1609" Y="788" WIDTH="55" HEIGHT="1697" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ル間中堂ニ參テ。終夜法花經ヲ誦シテ。後世ノ事ヲ祈請スル間ニ寢入ヌ。夢ニ八ノ" />
+    <LINE TYPE="本文" X="1540" Y="783" WIDTH="55" HEIGHT="1714" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="井ヲ見ル。皆黃金ノ姿也。瓔珞莊嚴ヲ見ルニ心ノ及ブ所ニ非ズ。廣淸此レヲ見テ恐" />
+    <LINE TYPE="本文" X="1470" Y="795" WIDTH="55" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="レ貴ムデ禮拜セムト爲ルニ。一ノ井在マシテ微妙ノ音ヲ以テ廣淸ニ告テ宣ハク。汝" />
+    <LINE TYPE="本文" X="1402" Y="791" WIDTH="56" HEIGHT="1702" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="法花經ヲ持テ。此ノ善根ヲ以テ生死ヲ離レテ井ニ至ラムト願フ。疑ヒヲ成ス事无ク" />
+    <LINE TYPE="本文" X="1329" Y="792" WIDTH="56" HEIGHT="1700" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="シテ。彌ヨ不退ズシテ法花經ヲ可持シ。然ラバ我等八人來テ汝ヲ極樂世界ニ可シ" />
+    <LINE TYPE="本文" X="1261" Y="788" WIDTH="55" HEIGHT="1708" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="送シト宣テ後。忽ニ不見給ズト見テ夢覺ス。其ノ後泣〻ク喜ビ貴ムデ禮拜ス。彌" />
+    <LINE TYPE="本文" X="1192" Y="801" WIDTH="54" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="コ心ヲ至シテ法花經ヲ讀誦スル事更ニ懈怠光シ。而ル間常ニ此ノ夢ノ告ヲ心ニ懸" />
+    <LINE TYPE="本文" X="1123" Y="797" WIDTH="53" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="テ忘ルヽ事无ク後世ヲ憑ム。其ノ後事ノ縁ニ依テ京ニ下テ。一條ノ北ノ邊ニ有ル堂" />
+    <LINE TYPE="本文" X="1054" Y="802" WIDTH="52" HEIGHT="1693" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ニ宿シヌ。日來ヲ經ル間ニ。其ノ所ニ身ニ病ヲ受テ惱ミ煩フ開。彌ヨ心ヲ至シテ" />
+    <SHAPE><POLYGON POINTS="1049,779,1049,2500,2159,2500,2159,779" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.701">
+    <LINE TYPE="本文" X="957" Y="935" WIDTH="41" HEIGHT="1358" CONF="0.630" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷十三 房鶺體誦法花語第卅七百二十五" />
+    <SHAPE><POLYGON POINTS="957,935,957,2291,998,2291,998,935" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3825" Y="2098" WIDTH="36" HEIGHT="179" CONF="0.474" />
+  <BLOCK TYPE="ルビ" X="2792" Y="2233" WIDTH="22" HEIGHT="92" CONF="0.327" />
+</PAGE>
+
+</OCRDATASET>

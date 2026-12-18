@@ -1,0 +1,69 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s162.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.789">
+    <LINE TYPE="本文" X="3513" Y="485" WIDTH="36" HEIGHT="186" CONF="0.369" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ラ、上文作テ" />
+    <SHAPE><POLYGON POINTS="3513,484,3513,672,3549,672,3549,484" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.786">
+    <LINE TYPE="本文" X="3658" Y="941" WIDTH="62" HEIGHT="1355" CONF="0.690" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷五天竺國王依皇議勝合戰語第十七二百五十八" />
+    <SHAPE><POLYGON POINTS="3659,941,3659,2295,3719,2295,3719,941" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.820">
+    <LINE TYPE="タイトル本文" X="2745" Y="470" WIDTH="41" HEIGHT="193" CONF="0.497" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="亞、或當作財" />
+  <SHAPE><POLYGON POINTS="2745,470,2745,663,2786,663,2786,470" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.905">
+    <LINE TYPE="本文" X="3548" Y="811" WIDTH="80" HEIGHT="1699" CONF="0.760" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ニ一人ノ翁有リ。百二十余也。此ヲ召テ仰テ云ク。汝ヂ既ニ年老タリ。若シ古佛法ト" />
+    <LINE TYPE="本文" X="3482" Y="801" WIDTH="82" HEIGHT="1711" CONF="0.775" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="云フ者ヤ聞シト。翁ノ申サク。未ダ曾テ佛法ト云ラン者ヲ不見不聞。但シ翁ガ祖" />
+    <LINE TYPE="本文" X="3410" Y="801" WIDTH="83" HEIGHT="1716" CONF="0.725" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="父傳テ云ク。我ガ幼稚ノ時ニ世ニ佛法ト云者有リキト聞キトナム申シヽ。亦翁ガ家" />
+    <LINE TYPE="本文" X="3341" Y="812" WIDTH="81" HEIGHT="1701" CONF="0.740" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ニコソ奇異ノ事ハ侍レ。光ヲ放ツ柱一本立タリ。此レハ何ゾト問ヘバ。此ハ昔佛法" />
+    <LINE TYPE="本文" X="3270" Y="804" WIDTH="80" HEIGHT="1700" CONF="0.742" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ有シ時ニ立タリシ柱也ト云ヒ傳ヘテ侍ルゾト申ス。其ノ時ニ大王悅テ。忽ニ其ノ" />
+    <LINE TYPE="本文" X="3199" Y="795" WIDTH="90" HEIGHT="1712" CONF="0.695" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="柱ヲ取リ寄セテ破テ見給フニ二行ノ文有リ。八齋戒ノ文也ト云ヘリ。此レテ佛法ト" />
+    <LINE TYPE="本文" X="3131" Y="796" WIDTH="81" HEIGHT="1714" CONF="0.678" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="云ナラント信ヲ仰ギケレバ。彌ヨ十方ニ光ヲ放チ衆生ヲ利益シ給ヒケリ。龍王モ悅" />
+    <LINE TYPE="本文" X="3064" Y="800" WIDTH="80" HEIGHT="1699" CONF="0.701" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="テ。其ノ時ヨリナム其ノ國ニ佛法始リテ。後ニハ繁昌也ケル。國モ平カニ民モ穩ニ" />
+    <LINE TYPE="本文" X="3012" Y="798" WIDTH="61" HEIGHT="850" CONF="0.635" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="世豐カ也クルトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2939" Y="837" WIDTH="63" HEIGHT="787" CONF="0.712" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="天竺國王依鼠護勝合戰語第十七。" />
+    <LINE TYPE="本文" X="2848" Y="790" WIDTH="84" HEIGHT="1717" CONF="0.765" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。天竺ニ一ツノ小國有。崛鹿那國ト云フ。國ハ小國ナレドモ大ニ富テ諸ノ財多" />
+    <LINE TYPE="本文" X="2781" Y="793" WIDTH="86" HEIGHT="1715" CONF="0.704" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="カリ。天竺ハ本ヨリ大ニ廣ケレドモ。食物ノ乏カリテ木ノ根草ノ根ヲ以テ食トシ。" />
+    <LINE TYPE="本文" X="2704" Y="793" WIDTH="88" HEIGHT="1712" CONF="0.758" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="麥大豆等ヲ以テ美食トシ。米ノ乏シキ處也。而ルニ此ノ國ハ食物多ク服物豊也。其" />
+    <LINE TYPE="本文" X="2638" Y="798" WIDTH="82" HEIGHT="1705" CONF="0.695" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ニ此ノ國ノ國王本毘沙門天ノ御額割テ。其中ヨリ端正美麗ナル男子出デケルヲ取" />
+    <LINE TYPE="本文" X="2564" Y="793" WIDTH="87" HEIGHT="1701" CONF="0.746" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="テ。乳母ヲ以テ養ヒケレドモ更ニ乳ヲ不飮。亦他ノ物ヲ食スレドモ敢テ食物無シ。" />
+    <LINE TYPE="本文" X="2496" Y="788" WIDTH="86" HEIGHT="1709" CONF="0.723" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="然レバ此ノ兒更ニ可生長キ樣ナシ。乳ヲ不飮物ヲ不食ハ。何ヲ以テ命ヲ繼ント" />
+    <SHAPE><POLYGON POINTS="2496,791,2496,2522,3632,2522,3632,791" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.791">
+    <LINE TYPE="タイトル本文" X="1532" Y="443" WIDTH="44" HEIGHT="197" CONF="0.454" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="賞、或當作軍" />
+  <SHAPE><POLYGON POINTS="1532,443,1532,641,1576,641,1576,443" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.625">
+    <LINE TYPE="本文" X="1096" Y="438" WIDTH="59" HEIGHT="242" CONF="0.405" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="テ、急當作レ、或" />
+    <SHAPE><POLYGON POINTS="1093,438,1093,680,1155,680,1155,438" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.927">
+    <LINE TYPE="本文" X="2121" Y="773" WIDTH="84" HEIGHT="1720" CONF="0.745" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="歎キ合テ。本ノ毘沙門天ニ此事ヲ申スニ。其ノ時ニ此天王ノ御乳ノ側俄ニ穹高ク成" />
+    <LINE TYPE="本文" X="2045" Y="776" WIDTH="94" HEIGHT="1710" CONF="0.758" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="テ。其躰人ノ乳ノ樣ニテ大キニ高シ。此御乳ノ俄ニカク成タルヲ見テ。人怪ンデ" />
+    <LINE TYPE="本文" X="1975" Y="773" WIDTH="89" HEIGHT="1711" CONF="0.753" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="何ナル事ゾヤナド云程ニ。此兒漸ク寄テ手ヲ以テ此ノ御乳ノ高キ所ヲ搔開キタレ" />
+    <LINE TYPE="本文" X="1905" Y="780" WIDTH="91" HEIGHT="1708" CONF="0.751" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="バ。其ヨリ人ノ乳ノ樣ナル物只涌キニ涌キ出ル。其ノ時ニ兒寄テ其ヲ飮ム。此ヲ飮" />
+    <LINE TYPE="本文" X="1833" Y="778" WIDTH="91" HEIGHT="1710" CONF="0.777" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="テヨリ後只大キニ成テ。端正美麗ナル克彌ヨ增レリ。其ノ後勢長シテカク國王ト成" />
+    <LINE TYPE="本文" X="1759" Y="779" WIDTH="88" HEIGHT="1709" CONF="0.758" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="テ國ヲ治ム。此ノ國王兵ノ道賢ク心武クシテ。傍ノ國ヲ討チ取テ。國ヲ弘ダ人ヲ隨" />
+    <LINE TYPE="本文" X="1689" Y="783" WIDTH="92" HEIGHT="1702" CONF="0.761" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ヘテ其勢ヒ並ビ無シ。而ル程ニ隣國ニ惡ク武キ者共心ヲ合テ百万人計ノ兵衆ヲ集" />
+    <LINE TYPE="本文" X="1621" Y="776" WIDTH="91" HEIGHT="1705" CONF="0.709" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="メテ。俄ニ此ノ国ノ内ニ押入テ。遙ニ廣キ野ニ彌リ居タリ。此國ノ天皇驚キ騷ギテ" />
+    <LINE TYPE="本文" X="1556" Y="770" WIDTH="87" HEIGHT="1715" CONF="0.785" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="軍ヲ集ムト云ヘドモ。軍ノ數遙ニ劣レリ。然リトテ可有キ克ナラ子バ。四十万人計" />
+    <LINE TYPE="本文" X="1481" Y="771" WIDTH="90" HEIGHT="1707" CONF="0.694" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ノ軍ヲ引將テ出向ヒタルニ。日暮テ今日ハ不戰。其夜ハ大キナル墓ヲ隔テ賞シヌ。" />
+    <LINE TYPE="本文" X="1412" Y="763" WIDTH="94" HEIGHT="1709" CONF="0.743" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="彼ノ方ノ軍勢器量シテ可合樣無シ。此ノ國ノ王ハ兵ノ方賢ケレドモ俄ニ壓レタ" />
+    <LINE TYPE="本文" X="1348" Y="769" WIDTH="97" HEIGHT="1703" CONF="0.662" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="レバ軍モ訓ヘ不敢。彼ハ百万人惣テ可レ合ニ非ズ。何カ可爲ト歎キ思フ程ニ。大ナ" />
+    <LINE TYPE="本文" X="1269" Y="768" WIDTH="97" HEIGHT="1712" CONF="0.743" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ル鼠ノ金ノ色ナルガ三尺計ナル出來テ物喰テ走リ行ク。國王此ノ鼠ヲ見テ怪ビ思" />
+    <LINE TYPE="本文" X="1204" Y="769" WIDTH="107" HEIGHT="1708" CONF="0.644" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="テ。此ハ何ナル鼠ゾト問ヘバ。鼠答テ云ク。己レハ此ノ墓ニ住ム風也。此墓ヲバ鼠墓" />
+  <LINE TYPE="本文" X="1134" Y="769" WIDTH="91" HEIGHT="1708" CONF="0.754" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="ト申也。己ハ鼠ノ王也ト。其ノ時ニ國王此ノ墓ニ行キ向テ云ク。鼠ノ躰ヲ見ルニ只" />
+    <LINE TYPE="本文" X="1062" Y="764" WIDTH="94" HEIGHT="1700" CONF="0.783" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="ノ鼠ニ非ズ。獸ト云ドモ此ノ神也。吉々聞給へ。我レハ此ノ國ノ王也。鼠王モ亦此ノ" />
+    <SHAPE><POLYGON POINTS="1055,762,1055,2493,2202,2493,2202,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.741">
+    <LINE TYPE="本文" X="971" Y="895" WIDTH="74" HEIGHT="1366" CONF="0.632" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷五 二百五十九" />
+    <SHAPE><POLYGON POINTS="972,895,972,2261,1045,2261,1045,895" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1096" Y="438" WIDTH="59" HEIGHT="242" CONF="0.283" />
+  <BLOCK TYPE="ノンブル" X="1084" Y="437" WIDTH="56" HEIGHT="44" CONF="0.431" />
+</PAGE>
+
+</OCRDATASET>

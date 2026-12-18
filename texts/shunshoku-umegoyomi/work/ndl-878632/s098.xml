@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s098.jpg" WIDTH="3832" HEIGHT="2852">
+  <TEXTBLOCK CONF="0.325">
+    <LINE TYPE="本文" X="1986" Y="155" WIDTH="90" HEIGHT="32" ORDER="0" STRING="4,2" />
+  <SHAPE><POLYGON POINTS="1986,155,1986,187,2076,187,2076,155" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.324">
+    <LINE TYPE="本文" X="3140" Y="652" WIDTH="61" HEIGHT="1851" CONF="0.755" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="した金を藤さんが又其晩に盜みに來たと推量故紙入を謂古に表向にすると云所へ丁度行合" />
+    <LINE TYPE="本文" X="3043" Y="650" WIDTH="63" HEIGHT="1855" CONF="0.827" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="して聞ばまんざら藤さんとも知り合た私のと聞捨にもならねへと昨日柄藤さんをお尋ね申" />
+    <LINE TYPE="本文" X="2950" Y="654" WIDTH="63" HEIGHT="1857" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="た譯雖モウ内〻には難為と聞て見りやア無詮方がどふぞお阿に金をマア半金でも渡し" />
+    <LINE TYPE="本文" X="2862" Y="651" WIDTH="61" HEIGHT="1854" CONF="0.786" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="て取留て內濟に思成爲ト言折抦に表の方岡八は聲を掛 「五四郞さんろんならお氣の" />
+    <LINE TYPE="本文" X="2770" Y="648" WIDTH="67" HEIGHT="1863" CONF="0.832" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="毒だがお代官様へお阿さんを遣やすぜ予只「チイ〳〵岡八手めへどふか今日一日延す様" />
+    <LINE TYPE="本文" X="2674" Y="653" WIDTH="67" HEIGHT="1861" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="に咄ちやア呉られめへかアヽ是此樣とヽは藤さんは知んなさるめへも困ものだ 「モンど" />
+    <LINE TYPE="本文" X="2588" Y="650" WIDTH="66" HEIGHT="1860" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="うぞ内〻にする仕樣は在まいか子ト流石に利發なお由でも身に懸たる藤兵衛が噂に心も" />
+    <LINE TYPE="本文" X="2494" Y="652" WIDTH="65" HEIGHT="1853" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="暗てやお蝶は元來年少途方無爲女同士自「ノウお蝶よもや藤さんが其樣なとは無有ねへ" />
+    <LINE TYPE="本文" X="2407" Y="657" WIDTH="67" HEIGHT="1863" CONF="0.836" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="蝶「アイどうして其樣怖とが他の物を取なんぞと云とは玉口「サアモシねへは知れてゐる紙" />
+    <LINE TYPE="本文" X="2313" Y="657" WIDTH="65" HEIGHT="1866" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="入と云證據が有てお同老楽の心の底にも藤さんが思て行たろうと少しは思ひも仕樣" />
+    <LINE TYPE="本文" X="2220" Y="657" WIDTH="62" HEIGHT="1868" CONF="0.810" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="けれど己が粗相で取れた金取付順がねへ故に邪も非も不搆藤さんを相手取氣になたのは持" />
+    <LINE TYPE="本文" X="2131" Y="659" WIDTH="60" HEIGHT="1863" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="まへの強欲ものどうも仕かたがご在んト聞てお由は五四郎に相談し貯の金少〻と衣類其外" />
+    <LINE TYPE="本文" X="2040" Y="661" WIDTH="60" HEIGHT="1864" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="取集め十五六兩程の品〻を風呂敷添て淺略にも渡せば五四郞請取て 「ヤレ〳〵早私は" />
+    <LINE TYPE="本文" X="1794" Y="660" WIDTH="81" HEIGHT="1868" CONF="0.483" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="藤さんを尋申斗に来たがどふも仕無詮方乘掛つた船だ之を其なら七ツやへ遣マア大方" />
+  <LINE TYPE="本文" X="1703" Y="661" WIDTH="64" HEIGHT="1864" CONF="0.838" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="半金だ是でお阿を懸やせうとは云ものヽ藤さんは一向知らねへ譯で外抦盜人が出た日に" />
+    <LINE TYPE="本文" X="1611" Y="657" WIDTH="71" HEIGHT="1866" CONF="0.775" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="は忽退此代物能マア數を書附にでも可成か 「否何大界覺て居舛ヨ夫ゟは早く濟樣に" />
+    <LINE TYPE="本文" X="1521" Y="654" WIDTH="74" HEIGHT="1863" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="其内藤さんがお出なつお前へのお咄しを歌致前のお宅は何處在か五丙「ヱヘイ私ア" />
+    <LINE TYPE="本文" X="1426" Y="665" WIDTH="69" HEIGHT="1861" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ノお阿老婆の直に裏長屋に居舛何れ又明朝迄に此方へ参り舛ト風呂敷脊負ひ出懸門口お蝶" />
+    <LINE TYPE="本文" X="1330" Y="657" WIDTH="76" HEIGHT="1866" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="が方を尋つヽ爰へ来懸丹次郎五四郎と突當り「イヤ久しいな松兵衛能所で逢たマア下に" />
+    <LINE TYPE="本文" X="1242" Y="654" WIDTH="70" HEIGHT="1873" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="居や五「ハイ今少し急用がト逃出すを引戾し「此盗人めエふてへ奴た己がお陰で丹次郞" />
+    <LINE TYPE="本文" X="1145" Y="658" WIDTH="80" HEIGHT="1868" CONF="0.795" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="が日影を避る今の難義畠山権へ引連て行てお拂に出た資の行衛知れては雖在金子の行道主" />
+    <LINE TYPE="本文" X="1082" Y="656" WIDTH="67" HEIGHT="1870" CONF="0.526" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="人の月を撰び地震やア一所に連立店を、多く、また、三回「片生だしたしましたします いつ いつという" />
+    <LINE TYPE="本文" X="1058" Y="658" WIDTH="63" HEIGHT="1867" CONF="0.681" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="人の判を僞た取罪サア一所に連立居と立拂ればふり拂ひ 五日「古主と言ても五日か三日下" />
+    <LINE TYPE="本文" X="965" Y="663" WIDTH="69" HEIGHT="1863" CONF="0.830" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="から出りやア付あがり覺もしねへ寳の金のと畠山は偖置て鎌倉御所から呼に來ても行度" />
+    <LINE TYPE="本文" X="873" Y="658" WIDTH="73" HEIGHT="1851" CONF="0.831" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="なけりやア行ねへト駆出す五四郎組付丹次宰ふ所に岡八が丹次郎を引倒し同「此褒鳶めエ" />
+    <LINE TYPE="本文" X="780" Y="656" WIDTH="67" HEIGHT="1869" CONF="0.821" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="何を爲のだ顏に似合ぬ荒稼サア五四郞さん急ぎなせへト丹次郞が顏を拳にて二ツ三ツ打惱" />
+    <LINE TYPE="本文" X="685" Y="660" WIDTH="70" HEIGHT="1865" CONF="0.768" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="して欠出す二人夫と見るよりお蝶は走出 「お兄にさん丹さんお怪我はなさいませんかど" />
+    <SHAPE><POLYGON POINTS="597,602,597,2576,3280,2576,3280,602" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="568" Y="2199" WIDTH="47" HEIGHT="138" CONF="0.736" />
+  <BLOCK TYPE="ノンブル" X="3278" Y="2184" WIDTH="42" HEIGHT="137" CONF="0.598" />
+  <BLOCK TYPE="ルビ" X="2263" Y="794" WIDTH="37" HEIGHT="1429" CONF="0.652" />
+  <BLOCK TYPE="ルビ" X="3092" Y="745" WIDTH="29" HEIGHT="1683" CONF="0.619" />
+  <BLOCK TYPE="ルビ" X="2541" Y="656" WIDTH="33" HEIGHT="1770" CONF="0.598" />
+  <BLOCK TYPE="ルビ" X="1751" Y="659" WIDTH="33" HEIGHT="1807" CONF="0.583" />
+  <BLOCK TYPE="ルビ" X="1382" Y="708" WIDTH="41" HEIGHT="1764" CONF="0.580" />
+  <BLOCK TYPE="ルビ" X="2088" Y="668" WIDTH="32" HEIGHT="1844" CONF="0.567" />
+  <BLOCK TYPE="ルビ" X="2361" Y="709" WIDTH="38" HEIGHT="1813" CONF="0.534" />
+  <BLOCK TYPE="ルビ" X="1291" Y="659" WIDTH="41" HEIGHT="1851" CONF="0.534" />
+  <BLOCK TYPE="ルビ" X="744" Y="755" WIDTH="29" HEIGHT="1128" CONF="0.531" />
+  <BLOCK TYPE="ルビ" X="1481" Y="753" WIDTH="32" HEIGHT="1741" CONF="0.528" />
+  <BLOCK TYPE="ルビ" X="826" Y="658" WIDTH="41" HEIGHT="1865" CONF="0.519" />
+  <BLOCK TYPE="ルビ" X="3183" Y="742" WIDTH="41" HEIGHT="1751" CONF="0.496" />
+  <BLOCK TYPE="ルビ" X="2726" Y="695" WIDTH="28" HEIGHT="1476" CONF="0.493" />
+  <BLOCK TYPE="ルビ" X="1017" Y="937" WIDTH="29" HEIGHT="1577" CONF="0.489" />
+  <BLOCK TYPE="ルビ" X="925" Y="892" WIDTH="34" HEIGHT="1563" CONF="0.475" />
+  <BLOCK TYPE="ルビ" X="2193" Y="791" WIDTH="29" HEIGHT="1734" CONF="0.460" />
+  <BLOCK TYPE="ルビ" X="2903" Y="699" WIDTH="41" HEIGHT="1748" CONF="0.451" />
+  <BLOCK TYPE="ルビ" X="1661" Y="696" WIDTH="31" HEIGHT="1625" CONF="0.447" />
+  <BLOCK TYPE="ルビ" X="2451" Y="656" WIDTH="34" HEIGHT="1609" CONF="0.425" />
+  <BLOCK TYPE="ルビ" X="1197" Y="691" WIDTH="37" HEIGHT="1833" CONF="0.388" />
+  <BLOCK TYPE="ルビ" X="2820" Y="661" WIDTH="35" HEIGHT="1849" CONF="0.367" />
+  <BLOCK TYPE="ルビ" X="1843" Y="664" WIDTH="34" HEIGHT="1847" CONF="0.340" />
+  <BLOCK TYPE="ルビ" X="1574" Y="658" WIDTH="34" HEIGHT="1828" CONF="0.314" />
+  <BLOCK TYPE="ルビ" X="1857" Y="852" WIDTH="25" HEIGHT="284" CONF="0.288" />
+  <BLOCK TYPE="ルビ" X="3000" Y="694" WIDTH="31" HEIGHT="1767" CONF="0.284" />
+</PAGE>
+
+</OCRDATASET>

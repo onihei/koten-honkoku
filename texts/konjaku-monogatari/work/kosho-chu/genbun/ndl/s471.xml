@@ -1,0 +1,72 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s471.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3190" Y="574" WIDTH="49" HEIGHT="1727" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="ル此ク禮ミ合ヒ給コソ怪シト思 云テトカク行クヲ萬ノ人後ニ立テ禮ミ嗅シル男侘テ我ガ身ハ然ハ然ハ觀音ニ有ケレ" />
+    <LINE TYPE="本文" X="3114" Y="573" WIDTH="50" HEIGHT="1736" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="同クハ我レ法師ト成サム云テ其ノ庭ニ弓箭ヲ弃テ兵仗ヲ投テ忽ニ髻ヲ切テ法師ト成ヌ此ク出家ル見テ萬ノ人貴ビ悲" />
+    <LINE TYPE="本文" X="3039" Y="578" WIDTH="49" HEIGHT="1730" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ム事无限シ而ル間自然ラ此ノ男ノ知タル人出來テ見テ云ク彼ハ上野ノ國ニ有ル王藤大主。有シ萬ノ人此" />
+    <LINE TYPE="本文" X="2964" Y="579" WIDTH="48" HEIGHT="1730" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="レヲ聞テ名ヲ王藤觀音トゾ付 出家シテ後比叡ノ山ノ横川ニ登テ覺朝僧都ト云フ人ノ弟子ニ成テ有ケル五年許橫" />
+    <LINE TYPE="本文" X="2889" Y="574" WIDTH="49" HEIGHT="1733" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="川ニ有テ其ノ後ハ土佐ノ國ニソ行其ノ後其ノ有樣ヲ傳ヘ聞タル人无シ此レ希有ノ事也實ノ觀音ノ御ケル此ク出" />
+    <LINE TYPE="本文" X="2811" Y="574" WIDTH="52" HEIGHT="615" CONF="0.876" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="家スル佛ノ極テ貴キ也トナ語リ傳ヘタトヤ" />
+    <LINE TYPE="本文" X="2740" Y="612" WIDTH="42" HEIGHT="870" CONF="0.832" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="宇治拾遺物語卷六信濃國筑摩の湯に觀音沐浴の事" />
+  <LINE TYPE="本文" X="2665" Y="614" WIDTH="47" HEIGHT="1693" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今はむかし、信濃國筑摩の湯といふ所に、よろづの人の浴みける藥湯あり。その邊なる人の夢に見るや" />
+    <LINE TYPE="本文" X="2593" Y="615" WIDTH="44" HEIGHT="1692" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="う、明日の午の時に、觀音湯浴み給ふべしといふ。いかやうにてかおはしまさんずると問ふに、いらふる" />
+    <LINE TYPE="本文" X="2519" Y="612" WIDTH="47" HEIGHT="1696" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="やう、年三十ばかりの男の鬚くろきが、綾藺笠きて、ふしぐろなる箙、皮卷きたる弓もちて、紺の襖着た" />
+    <LINE TYPE="本文" X="2438" Y="615" WIDTH="48" HEIGHT="1693" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="るが、夏げの行膝はきて、葦毛の馬にのりてなん來べき。それを觀音としり奉るべしといふと見て夢さ" />
+    <LINE TYPE="本文" X="2365" Y="613" WIDTH="46" HEIGHT="1694" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="めぬ。おどろきて、夜あけて人々につげまはしければ、人々聞きつぎて、その湯に集まる事かぎりなし。" />
+    <LINE TYPE="本文" X="2291" Y="613" WIDTH="49" HEIGHT="1696" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="湯をかへ、めぐりを掃除し、しめを引き、花香を奉りて、居集まりて待ちたてまつる。やう〳〵午の時す" />
+    <LINE TYPE="本文" X="2216" Y="612" WIDTH="47" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ぎ、未になるほどに、たゞこの夢に見えつるにつゆたがはず見ゆる男の、顏よりはじめ、着たるもの、馬" />
+    <LINE TYPE="本文" X="2140" Y="614" WIDTH="46" HEIGHT="1696" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="何かに至るまで、夢に見しにたがはず。よろづの人、にはかに立ちて額をつく。この男大きにおどろき" />
+    <LINE TYPE="本文" X="2070" Y="619" WIDTH="44" HEIGHT="1686" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="て、心もえざりければ、よろづの人に問へども、たゞ拜みにをがみて、その事をいふ人なし。僧のありけ" />
+    <SHAPE><POLYGON POINTS="2071,577,2071,2313,3242,2313,3242,577" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="1912" Y="619" WIDTH="40" HEIGHT="1690" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="るが、手をすりて額にあてて、をがみ入りたるがもとへよりて、こはいかなる事ぞ。おのれを見て、かや" />
+    <LINE TYPE="本文" X="1837" Y="620" WIDTH="41" HEIGHT="1694" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="うにをがみ給ふはと、よこなまりたる聲にて問ふ。この僧、人の夢に見えけるやうを語る時、この男いふ" />
+    <LINE TYPE="本文" X="1766" Y="616" WIDTH="41" HEIGHT="1698" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="やう、おのれさいつごろ、狩をして馬より落ちて、右の肱をうち折りたれば、それをゆでんとてまうで來" />
+    <LINE TYPE="本文" X="1688" Y="616" WIDTH="43" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="たるなりといひて、とゆきかうゆきするほどに、人々しりに立ちてをがみのゝしる。男しわびて、我が身" />
+    <LINE TYPE="本文" X="1610" Y="618" WIDTH="42" HEIGHT="1696" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="はさは觀音にこそありけれ。さらば法師になりなんと思ひて、弓箙太刀刀きりすてて法師になりぬ。か" />
+    <LINE TYPE="本文" X="1538" Y="615" WIDTH="41" HEIGHT="1696" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="くなるを見て、よろづの人泣きあはれがる。さて見知りたる人出て來ていふやう、あはれかれは、上野國" />
+  <LINE TYPE="本文" X="1463" Y="618" WIDTH="41" HEIGHT="1696" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="におはする、ばとうぬしにこそいましけれといふを聞きて、これが名をば馬頭觀音とぞいひける。法師" />
+    <LINE TYPE="本文" X="1388" Y="619" WIDTH="41" HEIGHT="1692" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="になりて後、横川にのぼりて、覺朝僧都の弟子になりて、橫川に住みけり。その後は、土佐國にいにけり" />
+    <LINE TYPE="本文" X="1315" Y="616" WIDTH="39" HEIGHT="131" CONF="0.894" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="となん。" />
+    <SHAPE><POLYGON POINTS="1317,613,1317,2316,1952,2316,1952,613" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.719">
+    <LINE TYPE="割注" X="1014" Y="371" WIDTH="33" HEIGHT="141" CONF="0.784" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="足音一本蹄" />
+    <LINE TYPE="割注" X="991" Y="371" WIDTH="25" HEIGHT="104" CONF="0.637" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="音ニ作ル" />
+  <SHAPE><POLYGON POINTS="991,369,991,514,1047,514,1047,369" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="タイトル本文" X="1190" Y="729" WIDTH="53" HEIGHT="850" CONF="0.932" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="於鎭西武藏寺翁出家語 第十二" />
+  <SHAPE><POLYGON POINTS="1191,729,1191,1579,1243,1579,1243,729" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.941">
+    <LINE TYPE="本文" X="1082" Y="578" WIDTH="46" HEIGHT="1727" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="今昔佛ノ道ヲ行フ僧有ケリ鎭西ニ至テ流浪シケ□ノ國ニ□坂ト云フ所ニ道祖神有ケリ此ノ僧其ノ道祖神ノ祠ノ" />
+    <LINE TYPE="本文" X="1009" Y="576" WIDTH="44" HEIGHT="1728" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="邊ニ宿ケ夜ニ入テ寄リ臥タリ夜半許ニ人皆寢フ程ニ馬ノ足音數シテ人ノ多ク過グト聞クニ道祖在カ問フ" />
+    <LINE TYPE="本文" X="939" Y="575" WIDTH="45" HEIGHT="1732" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="音有リ此ノ僧此レヲ聞テ極テ怪シビ思フ此レハ希有ノ事カナ人ノ云々ニ有ラム怪シビ思フ程ニ此ノ祠ノ内ニ侍リト答" />
+    <LINE TYPE="本文" X="863" Y="576" WIDTH="46" HEIGHT="1734" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="音有リ僧此レヲ聞テ彌ヨ希有也ト思フニ亦通ル者ノ云ク明日ハ武藏寺ニヤ參リ給フト問サレ祠ノ内ニ云ク然モ不" />
+    <LINE TYPE="本文" X="785" Y="581" WIDTH="48" HEIGHT="1727" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="侍ラズ抑〻何ニ事ノ侍ルト云ヘバ通ル者明日武藏寺ニ新シキ佛ケ可出給シト梵天帝釋四大天王龍神八部皆集" />
+  <SHAPE><POLYGON POINTS="746,572,746,2311,1129,2311,1129,572" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3267" Y="658" WIDTH="31" HEIGHT="253" CONF="0.816" />
+  <BLOCK TYPE="柱" X="721" Y="654" WIDTH="35" HEIGHT="1352" CONF="0.272" />
+  <BLOCK TYPE="ノンブル" X="724" Y="1932" WIDTH="29" HEIGHT="85" CONF="0.845" />
+  <BLOCK TYPE="ノンブル" X="3275" Y="1928" WIDTH="26" HEIGHT="85" CONF="0.824" />
+  <BLOCK TYPE="ルビ" X="2482" Y="828" WIDTH="20" HEIGHT="67" CONF="0.695" />
+  <BLOCK TYPE="ルビ" X="1128" Y="1705" WIDTH="19" HEIGHT="598" CONF="0.651" />
+  <BLOCK TYPE="ルビ" X="3085" Y="1775" WIDTH="19" HEIGHT="72" CONF="0.649" />
+  <BLOCK TYPE="ルビ" X="1432" Y="828" WIDTH="18" HEIGHT="65" CONF="0.632" />
+  <BLOCK TYPE="ルビ" X="1804" Y="1506" WIDTH="22" HEIGHT="54" CONF="0.629" />
+  <BLOCK TYPE="ルビ" X="2710" Y="1514" WIDTH="19" HEIGHT="455" CONF="0.611" />
+  <BLOCK TYPE="ルビ" X="1052" Y="1642" WIDTH="18" HEIGHT="47" CONF="0.600" />
+  <BLOCK TYPE="ルビ" X="2186" Y="1731" WIDTH="19" HEIGHT="30" CONF="0.576" />
+  <BLOCK TYPE="ルビ" X="2564" Y="2198" WIDTH="21" HEIGHT="32" CONF="0.570" />
+  <BLOCK TYPE="ルビ" X="1578" Y="2198" WIDTH="19" HEIGHT="106" CONF="0.528" />
+  <BLOCK TYPE="ルビ" X="3237" Y="1686" WIDTH="18" HEIGHT="29" CONF="0.457" />
+  <BLOCK TYPE="ルビ" X="1545" Y="2208" WIDTH="22" HEIGHT="104" CONF="0.403" />
+  <BLOCK TYPE="ルビ" X="3014" Y="2113" WIDTH="21" HEIGHT="23" CONF="0.266" />
+  <BLOCK TYPE="ルビ" X="3182" Y="575" WIDTH="18" HEIGHT="28" CONF="0.261" />
+  <BLOCK TYPE="ルビ" X="991" Y="371" WIDTH="25" HEIGHT="104" CONF="0.253" />
+</PAGE>
+
+</OCRDATASET>

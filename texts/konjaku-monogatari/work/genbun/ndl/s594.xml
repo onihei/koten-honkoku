@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s594.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="タイトル本文" X="2770" Y="435" WIDTH="45" HEIGHT="245" CONF="0.330" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="甥、一本此上有" />
+    <LINE TYPE="本文" X="2742" Y="435" WIDTH="35" HEIGHT="73" CONF="0.300" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="欠文" />
+    <SHAPE><POLYGON POINTS="2740,433,2740,680,2815,680,2815,433" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.770">
+    <LINE TYPE="本文" X="3781" Y="903" WIDTH="44" HEIGHT="1002" CONF="0.542" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿五 平維茂別藤原諸任語第五" />
+    <SHAPE><POLYGON POINTS="3781,903,3781,1918,3824,1918,3824,903" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.490">
+    <LINE TYPE="本文" X="3777" Y="2089" WIDTH="38" HEIGHT="145" CONF="0.357" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="千百十八" />
+  <SHAPE><POLYGON POINTS="3777,2090,3777,2233,3815,2233,3815,2090" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3675" Y="776" WIDTH="61" HEIGHT="1695" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ト云テ。大音ヲ放テ立ケレバ。維茂惡ク云テクリト思テ。畏リテ和ラ立ス。盆无シト" />
+    <LINE TYPE="本文" X="3604" Y="769" WIDTH="61" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="思テ本ノ陸奥ノ國ヘ返ニクリ。彼ノ太郎介ラバ其ノ郎等共有テ皆此彼シテタリ。其" />
+    <LINE TYPE="本文" X="3532" Y="764" WIDTH="64" HEIGHT="1697" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="後彼太郞介殺シタル男三日計リ有テ。服ヲ黑クシテ出來タリ。守ノ前ニ忍テ愼々ム" />
+    <LINE TYPE="本文" X="3462" Y="766" WIDTH="62" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="出來タリケレバ。守ヨリ始メテ見ト見ル同僚皆泣クリ。其後此ノ男人ニ心ヲ被」置。" />
+    <LINE TYPE="本文" X="3391" Y="770" WIDTH="61" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ウルサキ者ニ被思シテゾ有クル程ニ。幾モ旡クテ病付テ死ニケレバ。守モ極ク良" />
+    <LINE TYPE="本文" X="3324" Y="774" WIDTH="59" HEIGHT="1700" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニチム思クル。然レバ祖ノ敵キ罸事ハ。極キ兵也ト云ヘドモ難メ有キ事也。其レニ此" />
+    <LINE TYPE="本文" X="3250" Y="761" WIDTH="62" HEIGHT="1711" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="男聊ク只一人シテ。然許ノ眷屬隙无ク守ル者ヲ。心ノ如ク罸チ得ルハ實ニ天道ノ許" />
+    <LINE TYPE="本文" X="3189" Y="770" WIDTH="55" HEIGHT="1193" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="シ給フ事ナメリトゾ。人讃ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3119" Y="807" WIDTH="55" HEIGHT="585" CONF="0.880" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="平維茂罸 藤原諸任 語第五。" />
+  <LINE TYPE="本文" X="3040" Y="757" WIDTH="63" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。實方中將ト云人。陸奧守ニ成テ其ノ國ニ下タリクルヲ。其ノ人ハ止事无キ公達" />
+    <LINE TYPE="本文" X="2971" Y="767" WIDTH="61" HEIGHT="1694" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="サレバ。國ノ内ノ可然キ兵共皆前々ノ守ニ不似ズ。此ノ守ヲ饗歷シテ夜ル盡ル" />
+    <LINE TYPE="本文" X="2897" Y="758" WIDTH="65" HEIGHT="1713" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="舘ノ宮仕怠ル事先カリタリ。而ル間其ノ國ニ平維茂ト云者有クリ。此ハ丹波守平貞" />
+    <LINE TYPE="本文" X="2827" Y="758" WIDTH="63" HEIGHT="1706" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="盛ト云クル兵ノ弟ニ。武藏權守重成ト云ガ子。上總守兼忠ガ太郞也。其ヲ曾祖伯父" />
+    <LINE TYPE="本文" X="2756" Y="757" WIDTH="64" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="貞盛ガ甥并ニ甥ガ子ナドヲ皆取リ集テ養子ニシクルニ。此ノ維茂ハ・甥ナルニ亦中" />
+    <LINE TYPE="本文" X="2687" Y="768" WIDTH="64" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ年若カリクレバ。十五郎ニ立テ養子ニシケレバ。字ヲ餘五君トハ云ケル也。亦其" />
+    <LINE TYPE="本文" X="2619" Y="758" WIDTH="63" HEIGHT="1703" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="時ニ藤原諸任ト云者有ケリ。此ハ田原藤太秀郷ト云ケル兵ノ孫也。字ヲバ澤勝ノ四" />
+    <SHAPE><POLYGON POINTS="2622,756,2622,2479,3734,2479,3734,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.867">
+    <LINE TYPE="本文" X="1056" Y="435" WIDTH="40" HEIGHT="215" CONF="0.455" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="諜、一本作愕" />
+    <SHAPE><POLYGON POINTS="1056,434,1056,650,1096,650,1096,434" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2111" Y="772" WIDTH="62" HEIGHT="1711" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="郎トナム云ケル。此ノ二人莫无キ田畠ノ事ヲ諍テ。各道理ヲ立テ守ニ訴ケルヲ。何" />
+    <LINE TYPE="本文" X="2041" Y="776" WIDTH="63" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="レモ理也タルニ。亦二人乍國ノ可然キ者ニテ有レバ。守否定メ不切ノ有クル程ニ。" />
+    <LINE TYPE="本文" X="1971" Y="768" WIDTH="64" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="守三年ト云ニ失ニケレバ。其後共ニ慾ノ憤リ不」止メ。互ニ不 安ラ」思テ有ル程ニ。" />
+    <LINE TYPE="本文" X="1903" Y="766" WIDTH="63" HEIGHT="1704" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="各此ノ事ヲ便无キ樣ニ中言スル者共有テ。不 吉樣ニ聞セクレバ。本ハ極ク中吉カ" />
+    <LINE TYPE="本文" X="1830" Y="775" WIDTH="63" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="リタル者共ノ只惡ニ惡ク成テ。互ニ我レヲバ然ヤ云クル。然コソ不 云ラメナド云" />
+    <LINE TYPE="本文" X="1759" Y="770" WIDTH="65" HEIGHT="1710" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="言ドモ。共ニ重ク成ニクレバ。實ニ會放テ大事ニナリニクリ。然レバ既ニ各ノ軍ヲ傭" />
+    <LINE TYPE="本文" X="1688" Y="769" WIDTH="62" HEIGHT="1711" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ可シ合戰ハ義ニ成ス。其後ハ牒ヲ通ハア目ヲ定テ。其ノ野ニテ合ハムト契ル。維茂" />
+    <LINE TYPE="本文" X="1619" Y="772" WIDTH="62" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ガ方ニハ兵三千人許リ有リ。諸任ガ方ニハ千餘人有ケレバ。軍ノ員モココナク劣タ" />
+    <LINE TYPE="本文" X="1547" Y="770" WIDTH="64" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="リ。然レバ此ノ戰ヒ止メテムト諸任云テ。常陸國樣へ赴ニタレバ。維茂此ヲ聞テ。然" />
+    <LINE TYPE="本文" X="1479" Y="775" WIDTH="60" HEIGHT="1690" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="レバコソ我ニ手向ハシテムヤナド息卷テ日來有クル程ニ。集タリクル兵共モ暫ヨ" />
+    <LINE TYPE="本文" X="1409" Y="776" WIDTH="60" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ソ養クレ。遙ニ久ク成スレバ。各要事有ナド云テ皆本國ニ返リヌ。亦中言スル者共" />
+    <LINE TYPE="本文" X="1338" Y="772" WIDTH="61" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="モ。澤勝ノ君ハ由无キ人ノ中言ニ依テ。益无キ戰モ不 好サ軍ノ員モ可モ可」合キニモ非" />
+    <LINE TYPE="本文" X="1267" Y="768" WIDTH="63" HEIGHT="1707" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ズ。亦此ノ論ヒ由无キ事也。常陸下野ナドニ通テ有ラムトナム云ナルナド。古キ樣" />
+    <LINE TYPE="本文" X="1196" Y="768" WIDTH="61" HEIGHT="1696" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ニ云成テ。安ラカニ本國ニ返リナムト思クル奴原ハ。口々ニ餘五ニ云ヒ聞セクレ" />
+  <LINE TYPE="本文" X="1125" Y="767" WIDTH="61" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="バ。餘五然コソハ有メト思テ。軍モ皆返シ遣テ緩ミテ居タルニ。十月ノ朔比ノ程ニ。" />
+    <LINE TYPE="本文" X="1054" Y="760" WIDTH="62" HEIGHT="1709" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="丑時許ニ前ニ大キナル池ノ有ルニ。居タル水鳥ノ俄ニ祿シク立ツ音ノシクレバ。餘" />
+    <SHAPE><POLYGON POINTS="1050,761,1050,2486,2172,2486,2172,761" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.755">
+    <LINE TYPE="本文" X="961" Y="896" WIDTH="47" HEIGHT="1331" CONF="0.596" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物頭卷廿五平維茂間藤原諸任語第五千百十九" />
+    <SHAPE><POLYGON POINTS="962,895,962,2222,1008,2222,1008,895" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3781" Y="903" WIDTH="44" HEIGHT="1002" CONF="0.306" />
+  <BLOCK TYPE="ノンブル" X="3777" Y="2089" WIDTH="38" HEIGHT="145" CONF="0.585" />
+</PAGE>
+
+</OCRDATASET>

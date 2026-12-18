@@ -1,0 +1,78 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s381.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.500">
+    <LINE TYPE="本文" X="3937" Y="276" WIDTH="45" HEIGHT="1931" CONF="0.314" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="comportion the the the the the the the the the and the and the and the and the a the a the and the a" />
+    <SHAPE><POLYGON POINTS="3937,282,3937,2265,3982,2265,3982,282" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="本文" X="3569" Y="448" WIDTH="37" HEIGHT="187" CONF="0.461" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ラ、一本作セ" />
+    <SHAPE><POLYGON POINTS="3569,448,3569,635,3606,635,3606,448" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.790">
+    <LINE TYPE="本文" X="3795" Y="904" WIDTH="42" HEIGHT="1366" CONF="0.670" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷十三 比叡山西七 六百九十六" />
+    <SHAPE><POLYGON POINTS="3795,905,3795,2271,3837,2271,3837,905" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="本文" X="2865" Y="450" WIDTH="40" HEIGHT="182" CONF="0.463" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ゲ、一本作リ" />
+    <SHAPE><POLYGON POINTS="2865,450,2865,632,2905,632,2905,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="3689" Y="766" WIDTH="54" HEIGHT="1704" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ヂ當ニ可知ル。此ノ塔ハ彼ノ持經ノ聖人ノ法花ヲ誦スル時。賓塔品ニ至テ出現シ" />
+    <LINE TYPE="本文" X="3620" Y="761" WIDTH="56" HEIGHT="1708" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="給ヘル所ノ塔也。而ルニ彼ノ聖人嗔恚ヲ以テ弟子童子ヲ呵噴シ罵詈ス。其ノ嗔恚ノ" />
+    <LINE TYPE="本文" X="3551" Y="766" WIDTH="57" HEIGHT="1708" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="火忽ニ出來テ寶塔ヲ燒也。若瞋恚ヲ止メテ經ヲ誦シ。微妙ノ寳塔世界ニ定滿ラム。" />
+    <LINE TYPE="本文" X="3482" Y="760" WIDTH="57" HEIGHT="1715" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="汝ヂ本國ニ返リ。速ニ聖人ニ此ノ事ヲ可吿シト聞ツル程ニ蘇テ來レル也ト云フ。" />
+    <LINE TYPE="本文" X="3410" Y="760" WIDTH="58" HEIGHT="1714" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="妻子眷屬蘇タルヲ見テ 喜ブ事无限シ。近キ過ノ人此ノ聖人ノ事ヲ開テ恠ミ思フ。" />
+    <LINE TYPE="本文" X="3338" Y="761" WIDTH="58" HEIGHT="1714" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="其ノ後此ノ人聖人ノ許ニ行テ冥途ノ事ヲ語ル。聖人此レヲ聞テ恥ヂ悔テ。弟子ヲ離" />
+    <LINE TYPE="本文" X="3270" Y="769" WIDTH="55" HEIGHT="1708" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="レ童子ヲ弃テヽ。獨リ居テ一心ニ法花經ヲ讀誦ス。俗亦彌ヨ持經者ヲ供養スル事无" />
+    <LINE TYPE="本文" X="3198" Y="768" WIDTH="57" HEIGHT="1705" CONF="0.829" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="限シ。聖人年來ヲ經ルニ。命終ル時ニ臨テ。身ニ病无クシテ法花經ヲ誦シテ死ニク" />
+    <LINE TYPE="本文" X="3133" Y="768" WIDTH="54" HEIGHT="1590" CONF="0.831" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="リ。然レバ聖人也ト云フトモ瞋恚ヲバ不可發ズトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3065" Y="808" WIDTH="52" HEIGHT="546" CONF="0.729" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="比叡山西塔僧道榮語第七。" />
+    <LINE TYPE="本文" X="2990" Y="760" WIDTH="57" HEIGHT="1709" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。比叡ノ山ノ西塔ニ道榮ト云フ僧住タリ。本近江ノ國ノ郡ノ人也。幼ニシ" />
+    <LINE TYPE="本文" X="2919" Y="768" WIDTH="56" HEIGHT="1700" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="テ比叡ノ山ニ登テ出家シテ。法花經ヲ受ク持テ日夜ニ讀誦シテ。十二年ヲ限テ山ヲ" />
+    <LINE TYPE="本文" X="2850" Y="761" WIDTH="55" HEIGHT="1705" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="出ル事无シ。花ヲ採ミ水ヲ汲テ佛ニ供養シ奉テ。經ヲ讀誦スル事彌ヨ不怠ズ。既ニ" />
+    <LINE TYPE="本文" X="2780" Y="763" WIDTH="55" HEIGHT="1713" CONF="0.837" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="十二年ヲ過テ。始テ舊里ニ行テ心ニ思ハシ。我レ本由ニ住スト云ヘドモ顯密ノ正教" />
+    <LINE TYPE="本文" X="2710" Y="771" WIDTH="55" HEIGHT="1707" CONF="0.840" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ於テ習ヒ得タル所无シ。今生ハ徒ニ過ナムトス。後世ノ貯元クバ此レ二世不得" />
+    <LINE TYPE="本文" X="2640" Y="772" WIDTH="55" HEIGHT="1706" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ノ身也。然レバ法花經ヲ書寫シ奉ラムト思テ。一部ヲ書畢テ後。智者ノ僧五人ヲ請" />
+    <SHAPE><POLYGON POINTS="2640,758,2640,2484,3749,2484,3749,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.692">
+    <LINE TYPE="本文" X="2080" Y="445" WIDTH="82" HEIGHT="244" CONF="0.377" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="シテ一木押木作" />
+    <LINE TYPE="本文" X="1982" Y="442" WIDTH="42" HEIGHT="240" CONF="0.379" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="非、一本押木元、" />
+    <LINE TYPE="本文" X="1946" Y="440" WIDTH="41" HEIGHT="77" CONF="0.337" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="恐行" />
+    <SHAPE><POLYGON POINTS="1948,430,1948,687,2160,687,2160,430" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.506">
+    <LINE TYPE="本文" X="1266" Y="453" WIDTH="58" HEIGHT="239" CONF="0.443" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="ビ、一本押本作" />
+    <SHAPE><POLYGON POINTS="1250,449,1250,693,1325,693,1325,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.922">
+    <LINE TYPE="本文" X="2108" Y="769" WIDTH="53" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ジテ供養ノ後。經ノ深キ養ヲ令説メ問答ヲ令决シム。如此キ一月ニ一度二度。若" />
+    <LINE TYPE="本文" X="2039" Y="775" WIDTH="54" HEIGHT="1698" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ハ五度六度書寫供養シケリ。年來ノ間此ノ善根ヲ修シテ遂ニ命終ラム時ヲ待ツ間。" />
+    <LINE TYPE="本文" X="1967" Y="761" WIDTH="56" HEIGHT="1710" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="道榮夢ニ。本山西塔ノ寶輪院ノ前ノ迹ニ金ノ多「非」寳ノ塔ヲ起タリ。其ノ庄嚴セル" />
+    <LINE TYPE="本文" X="1896" Y="760" WIDTH="55" HEIGHT="1719" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="事云ハム方无シ。道榮此レヲ見テ心ヲ至シテ敬ヒ禮ム間。一人ノ氣高キ俗有リ。其" />
+    <LINE TYPE="本文" X="1826" Y="772" WIDTH="56" HEIGHT="1700" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ノ形チ只人ト不見ズ。人ノ躰ヲ見ルニ梵天帝尺ニ似タリ。道榮ニ告テ宣ハム。汝ヂ" />
+    <LINE TYPE="本文" X="1756" Y="758" WIDTH="55" HEIGHT="1721" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="此ノ塔ヲバ知ヤ否ヤト。道榮不知ズト答フ。亦宣ハク。此レハ汝ガ經藏也。速ニ戸" />
+    <LINE TYPE="本文" X="1686" Y="768" WIDTH="54" HEIGHT="1712" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ヲ開テ可見シト。道榮此ノ言ニ隨テ堪テ塔ノ戶ヲ開テ見レバ。塔ノ內ニ多ノ經卷ヲ積" />
+    <LINE TYPE="本文" X="1614" Y="765" WIDTH="56" HEIGHT="1712" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="置ケリ。俗亦告テ宣ハク。汝ヂ此ノ經卷ヲバ知ヤ否ヤト。道榮不知ズト答フ。亦宣" />
+    <LINE TYPE="本文" X="1548" Y="776" WIDTH="54" HEIGHT="1696" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ハク。此ノ經ハ汝ガ今生ニ書寫シタル經ヲ此ノ塔ノ内ニ積ミ滿奉レル也。汝ヂ速ニ" />
+    <LINE TYPE="本文" X="1476" Y="766" WIDTH="56" HEIGHT="1708" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="此ノ塔ヲ具シ奉テ。兜率天ニ可生シト告グト見テ夢覺ス。其ノ後彌ヨ心ヲ至シテ" />
+    <LINE TYPE="本文" X="1409" Y="768" WIDTH="54" HEIGHT="1706" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="書寫供養スル事不闕ズ。而ルニ衰老ニ至テ行歩ニ不堪ズト云ヘドモ。事ノ縁有ル" />
+    <LINE TYPE="本文" X="1339" Y="776" WIDTH="54" HEIGHT="1703" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="ニ依テ下野ノ國ニ下リ住シテ。最後ニ至ル時普賢品ヲ書寫供養シ奉テ。其ノ文ヲ讀" />
+    <LINE TYPE="本文" X="1271" Y="767" WIDTH="53" HEIGHT="1713" CONF="0.837" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="誦シテ失ニタリ。夢ノ告ノ如クンバ。疑ヒ旡ク兜率天ニ生ゼル人也トナム。語リ傳" />
+    <LINE TYPE="本文" X="1205" Y="778" WIDTH="45" HEIGHT="254" CONF="0.691" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="46" STRING="ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1130" Y="817" WIDTH="50" HEIGHT="590" CONF="0.760" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="47" STRING="法性寺尊勝院僧道乘語第八。" />
+    <LINE TYPE="本文" X="1060" Y="771" WIDTH="52" HEIGHT="1707" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="49" STRING="今昔。法性寺ノ尊勝院ノ供僧ニテ道乘ト云フ僧有ケリ。比叡ノ山ノ西塔ノ正算僧都" />
+    <SHAPE><POLYGON POINTS="1058,758,1058,2486,2162,2486,2162,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.679">
+    <LINE TYPE="本文" X="968" Y="910" WIDTH="40" HEIGHT="1358" CONF="0.577" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="50" STRING="今昔物語卷十三 法性。寺勝院僧道乘語第八 六百九十十" />
+    <SHAPE><POLYGON POINTS="968,911,968,2266,1008,2266,1008,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.319">
+    <LINE TYPE="本文" X="837" Y="279" WIDTH="44" HEIGHT="2414" CONF="0.418" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="52" STRING="the the the the the the the the the the the the the the the the the the the the the the the the the " />
+  <SHAPE><POLYGON POINTS="837,279,837,2659,882,2659,882,279" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1948" Y="430" WIDTH="212" HEIGHT="257" CONF="0.291" />
+</PAGE>
+
+</OCRDATASET>

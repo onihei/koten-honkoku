@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s090.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.800">
+    <LINE TYPE="タイトル本文" X="2615" Y="462" WIDTH="44" HEIGHT="194" CONF="0.527" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="所ノ、イ本无" />
+  <SHAPE><POLYGON POINTS="2615,462,2615,657,2659,657,2659,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.792">
+    <LINE TYPE="本文" X="3604" Y="931" WIDTH="48" HEIGHT="842" CONF="0.598" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷二佛時受純陀供養給語" />
+    <SHAPE><POLYGON POINTS="3604,932,3604,1774,3652,1774,3652,932" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.529">
+    <LINE TYPE="キャプション" X="3602" Y="2130" WIDTH="38" HEIGHT="104" CONF="0.298" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="百十四" />
+  <SHAPE><POLYGON POINTS="3603,2131,3603,2234,3639,2234,3639,2131" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3486" Y="792" WIDTH="73" HEIGHT="1699" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="除リテ。汝ガ身ニ無上ノ法ヲ雨ラシテ。法力ヲ令生テ汝ニ檀婆羅密ヲ令具足ム" />
+  <LINE TYPE="本文" X="3417" Y="793" WIDTH="68" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ト。其時ニ御弟子ノ比丘等此ヲ聞テ皆歡喜シテ。音ヲ同クシテ讃テ云ク。善哉々々" />
+    <LINE TYPE="本文" X="3347" Y="791" WIDTH="67" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="純陀。佛既ニ汝ガ家後ノ供養ヲ受給ヘリ。汝ハ此レ實ノ佛子也ト。亦佛純陀ニ告テ" />
+    <LINE TYPE="本文" X="3274" Y="790" WIDTH="70" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="宣ハク。汝デ我レ及ビ比丘等ニ供養ヲ施シ奉ル支當ニ只此ノ時也。我レ只今涅槃ニ" />
+    <LINE TYPE="本文" X="3204" Y="793" WIDTH="68" HEIGHT="1708" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="入ナムトスト。如此三度宣フ。其時ニ佛ノ御言ヲ聞畢テ。音ヲ擧テ叫テ亦大衆ニ申" />
+    <LINE TYPE="本文" X="3136" Y="793" WIDTH="67" HEIGHT="1704" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="サク。大衆今諸ノ人相共ニ五躰ヲ地ニ投テ音ヲ同クシテ。佛涅槃ニ入給フ事無レト" />
+    <LINE TYPE="本文" X="3065" Y="790" WIDTH="68" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="勸メ給ヘト。其時ニ佛純陀ニ告テ宣ハク。汝叫ビ哭ク事無シ。自然ト其心亂ル。我レ" />
+    <LINE TYPE="本文" X="2995" Y="790" WIDTH="68" HEIGHT="1715" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="汝及ビ一切衆生ヲ哀ムガ爲ニ今日涅槃ニ入ナムトス。一切ノ法ハ不 久シテ皆滅" />
+    <LINE TYPE="本文" X="2924" Y="785" WIDTH="72" HEIGHT="1720" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="有ト宣テ。佛眉間ヨリ靑黃赤白紅紫等ノ光ヲ放テ純陀ガ身ヲ照シ給フ。純陀此ノ光" />
+    <LINE TYPE="本文" X="2855" Y="796" WIDTH="68" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ニ値奉擧テ。諸ノ歸議ヲ持テ佛ノ御許ニ近付キ參テ。泣キ悲テ白シテ言サク。願ク" />
+    <LINE TYPE="本文" X="2787" Y="800" WIDTH="67" HEIGHT="1704" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ハ佛猶我等ヲ哀ミ給ハムガ故ニ。命ヲ一切ニ住シ給ヘト。佛答テ宣ハク。汝ヲ世" />
+    <LINE TYPE="本文" X="2713" Y="798" WIDTH="69" HEIGHT="1704" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ久ク有セムト思ハムコリハ。速ニ最後ニ檀波羅密ヲ可シ行ス。其時ニ一切菩薩天" />
+    <LINE TYPE="本文" X="2646" Y="787" WIDTH="65" HEIGHT="1715" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="人諸ノ異類ノ衆會同管ニ唱ヘテ云ク。純陀ハ大福ヲ成ゼリ。我等ハ頑無シテ儲クル" />
+    <LINE TYPE="本文" X="2574" Y="783" WIDTH="67" HEIGHT="1717" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="所ノ供具皆空シト。其時ニ佛此ノ異類ノ所ノ衆會ノ願ヲ滿給ハムガ爲ニ。一々ノ毛" />
+    <LINE TYPE="本文" X="2506" Y="787" WIDTH="66" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="孔ヨリ無量ノ佛出給ヘリ。其ノ一々ノ佛ニ各無量ノ比丘僧有テ。此ノ異類ノ衆會ノ" />
+    <LINE TYPE="本文" X="2434" Y="784" WIDTH="69" HEIGHT="1715" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="供養ヲ受ク。但シ佛ハ自御手ヲ指シ延テ純陀ガ奉ル所ノ供養ヲ受給テケリ。其供養" />
+    <SHAPE><POLYGON POINTS="2436,783,2436,2507,3565,2507,3565,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="1969" Y="772" WIDTH="107" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="物員人石ニ成テ摩嶋豊國ニ滿テ。佛ノ神方ヲ以テノ故ニ皆脂ノ業會大衆ニ窮クル" />
+    <LINE TYPE="本文" X="1937" Y="780" WIDTH="69" HEIGHT="852" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ニ皆足ニケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1866" Y="815" WIDTH="75" HEIGHT="660" CONF="0.866" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="佛入涅槃給時遇羅喉羅語第。" />
+    <LINE TYPE="本文" X="1764" Y="763" WIDTH="106" HEIGHT="1708" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。佛涅槃ニ入參ハムト爲ル時ニ。無酸羅ノ思ハク。我レ佛ノ惡婆ニ入給ハムヲ" />
+    <LINE TYPE="本文" X="1691" Y="766" WIDTH="107" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="見ム禍ニ。總テ心更ニ不レ可ニ堪リ然レバ我レ他ノ世界ニ行テカヽル意ヲ見ザト思" />
+    <LINE TYPE="本文" X="1633" Y="767" WIDTH="103" HEIGHT="1705" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ナ。上方ノ恒河沙ノ世界ヲ延テ僅ノ世界有リ。其國ニ至テ有ル乎ヽル是ヲ見テ見" />
+    <LINE TYPE="本文" X="1550" Y="759" WIDTH="104" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="權ヲ見捨テ告テ宜ハク。汝ガ父弟雄牟尼佛既ニ惡婆ニ入給ヒナムトス。何デカ汝デ" />
+    <LINE TYPE="本文" X="1480" Y="757" WIDTH="112" HEIGHT="1717" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="其時ニ入給ハムヲ見ムニ悲ノ小難カリヌベケレバ。其ヲ不足ト思テ此ノ世界" />
+    <LINE TYPE="本文" X="1407" Y="763" WIDTH="113" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ走リ來レル也ト。帝ノ宣ハシ。汝デ極テ愚也。汝ガ父容迦本尼佛既ニ無禮ニ入禮" />
+    <LINE TYPE="本文" X="1345" Y="755" WIDTH="104" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="セナルト爲ル時ニ臨テ汝ヲ待チ給也。速ニ歸リ參テ宣後ノ虹專ニ可乎是也ト。雖" />
+    <LINE TYPE="本文" X="1275" Y="750" WIDTH="104" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="歐羅佛ノ教ヘニ隨テ泣々送リ參ヌ。釋迦佛ノ御弟子ノ比丘等ニ垂脆罪ハ來リタリ" />
+    <LINE TYPE="本文" X="1203" Y="751" WIDTH="110" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヤト問ヒ給フ法ニハ經驗業委給ハリ。御弟子ノ此正學經驗品ニ云ク。佛既ニ讃摩ニ" />
+    <LINE TYPE="本文" X="1133" Y="749" WIDTH="105" HEIGHT="1707" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="人訴ヒナムト爲ルニ。扶養儀忽ニ不ル見給ハ『其シテ待チ給ヘル也。遂ニ術傍ニ盡參" />
+    <LINE TYPE="本文" X="1061" Y="747" WIDTH="107" HEIGHT="1708" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ヲ謂ヘト動ケレバニ裝置係泣々參リ甞タルニ。佛樂護雅ヲ見除テ宜ハク。我レハ只" />
+    <LINE TYPE="本文" X="989" Y="745" WIDTH="114" HEIGHT="1706" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今頻度ヲ取ルベシ。永ク此界ヲ隔テムトス。汝デ我ヲ見ム事只今也。近ク來レト宣" />
+    <LINE TYPE="本文" X="923" Y="752" WIDTH="104" HEIGHT="1698" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ヘリ。羅殿経涙ニ而シテ去リタルニ。佛歌鞍釜ノ手ヲ捕ヘ於テ宜ハ。此新陀屋ハ此" />
+  <SHAPE><POLYGON POINTS="908,748,908,2484,2077,2484,2077,748" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.596">
+    <LINE TYPE="本文" X="847" Y="866" WIDTH="72" HEIGHT="934" CONF="0.446" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷二 仰入涅槃給時遇罷在" />
+  <SHAPE><POLYGON POINTS="839,868,839,2173,919,2173,919,868" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="847" Y="866" WIDTH="72" HEIGHT="934" CONF="0.464" />
+  <BLOCK TYPE="ノンブル" X="836" Y="2071" WIDTH="37" HEIGHT="104" CONF="0.628" />
+  <BLOCK TYPE="ノンブル" X="3602" Y="2130" WIDTH="38" HEIGHT="104" CONF="0.531" />
+</PAGE>
+
+</OCRDATASET>

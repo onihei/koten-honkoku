@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s216.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.684">
+    <LINE TYPE="本文" X="3107" Y="462" WIDTH="73" HEIGHT="247" CONF="0.695" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="思、此上恐有殿" />
+  <SHAPE><POLYGON POINTS="3107,462,3107,710,3180,710,3180,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.815">
+    <LINE TYPE="本文" X="3716" Y="926" WIDTH="41" HEIGHT="1361" CONF="0.747" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷七僧寫法華經教同法苦語第廿三三百六十六" />
+  <SHAPE><POLYGON POINTS="3716,927,3716,2286,3757,2286,3757,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.957">
+    <LINE TYPE="本文" X="3612" Y="785" WIDTH="53" HEIGHT="1710" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="也。此惠果和尚ノ同母ノ弟也。此惠道一生ノ間功徳ヲ修スル事無シ。只財ヲ好テ世" />
+    <LINE TYPE="本文" X="3542" Y="789" WIDTH="56" HEIGHT="1701" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ヲ渡ル。全ク余ノ哀ヲ不知。而ル間惠道身ニ病ヲ受テ死ヌ。三日ヲ經テ活テ語テ" />
+    <LINE TYPE="本文" X="3471" Y="786" WIDTH="56" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="云。我死シ時冥官ニ被駈テ。闇ク遠キ道ニ向ヘリキ。其時ニ一人ノ僧出來テ我ニ語" />
+    <LINE TYPE="本文" X="3400" Y="791" WIDTH="57" HEIGHT="1700" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="テ云ク。汝王ノ所ニ至ランニ。王若汝ヲ推問スル吏有バ。可答我昔法華經八部ヲ" />
+    <LINE TYPE="本文" X="3330" Y="786" WIDTH="56" HEIGHT="1710" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="書寫セント思フ願有キト。如此教ヘ畢テ忽ニ失ヌ。惠道即王ノ御前ニ至ルニ。王惠" />
+    <LINE TYPE="本文" X="3262" Y="786" WIDTH="54" HEIGHT="1709" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="道ヲ見テ問テ宣ク、汝何ナル功徳ヲカ修セルト。惠導僧ノ教ノ如クニ。法華經八部" />
+    <LINE TYPE="本文" X="3191" Y="794" WIDTH="58" HEIGHT="1699" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ヲ書寫セシト思願有ト云。王此ヲ聞テ咲フテ宣ハシ。既ニ願有リト云フ。若法華經" />
+    <LINE TYPE="本文" X="3122" Y="793" WIDTH="55" HEIGHT="1702" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ書寫スル事八部ニ及ビナバ。必八ノ地獄ヲ免ナント・思フ程ニ活カヘレリ。我僧" />
+    <LINE TYPE="本文" X="3050" Y="789" WIDTH="56" HEIGHT="1702" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ノ一言ノ教ニ依ルガ故ニ。人間ニ返ル皮ヲ得タリト。此夏ヲ語リ畢テ。泣々所有ノ" />
+    <LINE TYPE="本文" X="2983" Y="790" WIDTH="52" HEIGHT="1696" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="財ヲ捨テ。法華經八部ヲ書寫シテ。心ヲ至シテ供養シ奉リシトナン。語リ傳ヘタル" />
+    <LINE TYPE="本文" X="2841" Y="796" WIDTH="55" HEIGHT="1180" CONF="0.794" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="震旦絳州孤山僧寫法華經救同法苦語第二十三。" />
+  <LINE TYPE="本文" X="2771" Y="786" WIDTH="54" HEIGHT="1704" CONF="0.847" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="今昔。震旦ノ絳州ニ孤山有。永徽ノ比二人ノ僧彼山ニ有テ同房ニ住ス。一人ノ名ヲ" />
+    <LINE TYPE="本文" X="2702" Y="794" WIDTH="53" HEIGHT="1703" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="バ僧行ト云フ。三階ノ佛法ヲ行フ。一人ノ名ヲバ僧法ト云フ。法華三昧ヲ行フ。二人" />
+    <LINE TYPE="本文" X="2630" Y="794" WIDTH="57" HEIGHT="1703" CONF="0.849" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="トモニ佛法ヲ修行シテ皆出離ノ計ヲ求ム。而ルニ僧行前ニ死セリ。其後僧法觀世音" />
+    <LINE TYPE="本文" X="2560" Y="792" WIDTH="56" HEIGHT="1705" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="菩薩ニ祈請シテ。僧行ガ生所ヲ知ムト思フ。三年ヲ經テ後。僧法夢ニ忽ニ地獄ニ至" />
+    <SHAPE><POLYGON POINTS="2560,785,2560,2500,3663,2500,3663,785" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.658">
+    <LINE TYPE="本文" X="1775" Y="467" WIDTH="74" HEIGHT="250" CONF="0.725" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="僧、此下恐脫法" />
+    <SHAPE><POLYGON POINTS="1776,468,1776,717,1848,717,1848,468" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="2138" Y="799" WIDTH="52" HEIGHT="1706" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ見ニ。猛火盛ニテ不可近付。鐵ノ網七重ニ其上ニ覆ヘリ。鐵ノ扉四面ニ開キ削" />
+    <LINE TYPE="本文" X="2067" Y="793" WIDTH="55" HEIGHT="1711" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="テ甚ツク固シ。其中ニ百千ノ僧ノ淨戒ヲ犯シ身心ヲ不調セル。皆墮テ苦ヲ受ル支無" />
+    <LINE TYPE="本文" X="1996" Y="791" WIDTH="55" HEIGHT="1709" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="量也。其時ニ僧法獄卒ニ問テ云ク。此中ニ僧行ト云僧有リヤ否ヤト。獄卒答テ云ク。" />
+    <LINE TYPE="本文" X="1927" Y="792" WIDTH="55" HEIGHT="1707" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="有リト。僧法ノ云ク。我彼ノ慣行ヲ見ント思フト。獄卒答テ云ク。彼非僧更ニ不可レ" />
+    <LINE TYPE="本文" X="1859" Y="790" WIDTH="54" HEIGHT="1713" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="見。僧法ノ云ク。我等ハ此佛子也。何ゾ固ク此ヲ惜ムゾ。其時ニ獄卒鉾ヲ以テ黒キ炭" />
+    <LINE TYPE="本文" X="1790" Y="793" WIDTH="54" HEIGHT="1711" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ヲ貫テ。此僧行也ト云テ僧法ニ令見。僧此ノ黒キ炭ヲ見テ泣悲テ云ク。沙門僧行" />
+    <LINE TYPE="本文" X="1720" Y="790" WIDTH="53" HEIGHT="1706" CONF="0.832" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="何ゾ佛子ト此苦ヲ受ルゾ。願ハ我昔ノ形ヲ見ムト思フト。其時ニ獄卒活レト云フ" />
+    <LINE TYPE="本文" X="1650" Y="784" WIDTH="52" HEIGHT="1712" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ニ。黒キ炭忽ニ變ジテ昔ノ僧行ガ形ト成ヌ。但シ身躰皆燒爛タル事無限。僧法此ヲ" />
+    <LINE TYPE="本文" X="1579" Y="791" WIDTH="55" HEIGHT="1708" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="見テ泣悲。僧行僧法ニ語テ云ク。汝當ニ我此苦ヲ可救ト。僧法ガ云ク。何ガメ此ヲ" />
+    <LINE TYPE="本文" X="1510" Y="795" WIDTH="53" HEIGHT="1708" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="バ可救ト。僧行ガ云ク。我爲ニ法華經ヲ可書寫ト。僧法云。何ガ可書寫ト。僧行" />
+    <LINE TYPE="本文" X="1438" Y="800" WIDTH="55" HEIGHT="1698" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ノ云ク。一日ノ中ニ一部ヲ可書寫ト。僧法ノ云ク。我貧道ニシテ何ゾ一日ノ中ニ" />
+    <LINE TYPE="本文" X="1368" Y="794" WIDTH="54" HEIGHT="1709" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="書畢ムヤト。僧行云。我ガ此苦難 猛利" />
+    <LINE TYPE="本文" X="1298" Y="799" WIDTH="55" HEIGHT="1701" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ノ行ニ非ズバ。豈苦ヲ息ム支ヲ得ンヤト云フト見テ夢覺ス。僧法即衣鉢ヲ投弃テ。" />
+    <LINE TYPE="本文" X="1227" Y="794" WIDTH="56" HEIGHT="1698" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="書生四十人ヲ雇テ。一日ノ中ニ法華經一部ヲ書寫シ畢リテ。心ヲ至シテ僧行ガ爲ニ" />
+    <LINE TYPE="本文" X="1158" Y="794" WIDTH="54" HEIGHT="1704" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="供養シツ。其夜或人ノ夢ニ。僧行忽ニ地獄ノ苦ヲ離テ。切利天ニ生ゼリト見ケリト" />
+    <LINE TYPE="本文" X="1089" Y="803" WIDTH="49" HEIGHT="572" CONF="0.781" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="ナン。語リ傳ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="1098,789,1098,2507,2194,2507,2194,789" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="本文" X="992" Y="935" WIDTH="46" HEIGHT="1363" CONF="0.730" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷七僧寫法辛經教同法苦語第廿三百六十七" />
+    <SHAPE><POLYGON POINTS="992,935,992,2298,1037,2298,1037,935" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

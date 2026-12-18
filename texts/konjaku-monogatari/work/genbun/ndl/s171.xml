@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s171.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.895">
+    <LINE TYPE="タイトル本文" X="2657" Y="476" WIDTH="75" HEIGHT="236" CONF="0.351" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="地ノ、此下恐脫" />
+  <SHAPE><POLYGON POINTS="2657,475,2657,712,2732,712,2732,475" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="本文" X="3671" Y="944" WIDTH="48" HEIGHT="1360" CONF="0.545" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷五龜不信鶴教落地破甲語第二十四二百七十六" />
+    <SHAPE><POLYGON POINTS="3671,944,3671,2304,3719,2304,3719,944" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3560" Y="812" WIDTH="66" HEIGHT="1700" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="リト佛説キ給ヘリ。經教ニモ万ノ物ノ管ニハ龜鶴ヲ以テ譬ヘタリ。然ルニ天下旱魃" />
+    <LINE TYPE="本文" X="3492" Y="810" WIDTH="68" HEIGHT="1695" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="シテ此池ノ水失セテ我ガ命可」絶シ。汝デ我レヲ助クコト。鶴答ヘテ云ク。汝ガ云フ" />
+    <LINE TYPE="本文" X="3423" Y="803" WIDTH="67" HEIGHT="1708" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="所二ツ無シ。我理ヲ存セリ。實ニ汝ガ命明日ニ不可盡。極テ哀レニ思フ。我レハ天" />
+    <LINE TYPE="本文" X="3353" Y="804" WIDTH="68" HEIGHT="1708" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="下ヲ高クモ下クモ飛ビ蟠ル事心ニ任セタリ。春ハ天下ノ草木ノ花萊色々ニシテ目" />
+    <LINE TYPE="本文" X="3281" Y="803" WIDTH="68" HEIGHT="1710" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="出タキヲ見ル。夏ハ農業種々ニ生ヒ榮ヘテ樣々ナルヲ見ル。秋ハ由々ノ荒野ニ紅葉" />
+    <LINE TYPE="本文" X="3209" Y="813" WIDTH="70" HEIGHT="1694" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ノ妙ナルヲ見ル。冬ハ霜雪ノ寒水山河江河江河ニ水凍テ鏡ノ如クナルヲ見ル。如此ク" />
+    <LINE TYPE="本文" X="3139" Y="804" WIDTH="69" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="四季ニ隨テ何物カ妙ニ目出カラザル物ハ有ル。乃至極樂界ノ七資ノ池ノ自然ノ莊" />
+    <LINE TYPE="本文" X="3069" Y="804" WIDTH="71" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="嚴ヲモ我レ皆見ル。汝ハ只此ノ小池ノ内ダニ難知シ。汝ヲ見ルニ實ニ糸惜シト云。" />
+    <LINE TYPE="本文" X="3000" Y="801" WIDTH="68" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="然レバ汝ガ不云ル前ニ水ノ迫ニ將行ント思フ。但我レ汝ヲ背ニモ不能ハ。抱カン" />
+    <LINE TYPE="本文" X="2928" Y="812" WIDTH="67" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニモ力無シ。口ニ胸ヘンモ便リ無シ。只可爲キ樣ハ一ツノ木ヲ汝ニ令胸メテ。我" />
+    <LINE TYPE="本文" X="2858" Y="800" WIDTH="69" HEIGHT="1710" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="等ニシテ木ノ本末ヲ胸ヘテ將行カムト思フニ。汝ハ本ヨリ極テ物痛ク云フ物也。汝" />
+    <LINE TYPE="本文" X="2788" Y="806" WIDTH="68" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヂ我ニ問フ克有リ。亦我ニ誤テ云夏有ラバ。互ニ口開キナバ落テ汝ガ身命ハ被損" />
+    <LINE TYPE="本文" X="2717" Y="806" WIDTH="68" HEIGHT="1705" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ナム。何ト云バ。無答テ云ク。將行カムト宣ハヾ我レ口ヲ縫テ更々云支不有ラ。世" />
+    <LINE TYPE="本文" X="2649" Y="812" WIDTH="65" HEIGHT="1700" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ニ有ル者ノ不思ヤハ有。德ノ。失物也。汝猶信セツト。龜ノ云ク。猶" />
+    <LINE TYPE="本文" X="2578" Y="799" WIDTH="66" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="更ニ不云ジ。猶將行テト云ヘバ。鶴ニソ龜ニ木ヲ令」肋メテ。鷄ニシテ木ノ本末ヲ" />
+  <LINE TYPE="本文" X="2508" Y="798" WIDTH="68" HEIGHT="1704" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="胸ヘテ高ク飛ビ行ク時ニ。龜池ノ万内ニ習テ未ダ見モ不詈シテ。所ノ山川谿峯ノ" />
+    <SHAPE><POLYGON POINTS="2504,798,2504,2516,3628,2516,3628,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2084" Y="798" WIDTH="64" HEIGHT="1696" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="色々ニ目出キヲ見テ。極テ成ニ不堪シテ爰ハ何コゾト云。鶴モ亦忘テ此カト云フ" />
+    <LINE TYPE="本文" X="2015" Y="799" WIDTH="66" HEIGHT="1705" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="裡ニ口聞ニクレバ。龜落テ身命ヲ失テクリ。此ニ依テ物痛ク云ヒ習スル物ハ。身命" />
+    <LINE TYPE="本文" X="1942" Y="802" WIDTH="69" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヲモ不顧ル也。佛ノ守口攝意身莫犯等ノ文ハ此レヲ說給フナルベシ。亦世ノ人不" />
+    <LINE TYPE="本文" X="1885" Y="796" WIDTH="59" HEIGHT="1187" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="信ノ龜ハ甲破ト云ハ此支ヲ云フトゾ。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1818" Y="846" WIDTH="56" HEIGHT="540" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="龜爲猿被謀語第二十五。" />
+  <LINE TYPE="本文" X="1736" Y="794" WIDTH="68" HEIGHT="1709" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。天竺ノ海邊ニ一ノ山有リ。一ノ猿有テ菓ヲ食シテ世ヲ過ス。其ノ邊ノ海ニ二" />
+    <LINE TYPE="本文" X="1665" Y="805" WIDTH="68" HEIGHT="1696" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ龜有リ。夫妻也。妻ノ龜夫ノ龜ニ語テ云ク。我レ汝ガ子ヲ懷妊セリ。而ルニ我レ腹" />
+    <LINE TYPE="本文" X="1597" Y="807" WIDTH="65" HEIGHT="1690" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ痛有テ定メテ難產ナラム。汝デ我ニ藥ヲ食セバ。我身平カニテ汝ガ子ヲ生ジテム" />
+    <LINE TYPE="本文" X="1525" Y="804" WIDTH="66" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ト。夫答テ云ク。何ヲ以藥トハ可爲キト。妻ノ云ク。我レ聞クバ猿ノ肝ナム腹ノ痛" />
+    <LINE TYPE="本文" X="1455" Y="803" WIDTH="67" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ第一ノ藥ナルト云フニ。夫海ノ岸ニ行テ彼ノ猿ニ値テ云フ樣。汝ガ梅ニハ方ノ物" />
+    <LINE TYPE="本文" X="1386" Y="796" WIDTH="68" HEIGHT="1710" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="思也否ヤト。猿答テ云ク。常ニハ乏シキ也。龜ノ云ク。我ガ栖ノ近近ニコソ四季ノ藥" />
+    <LINE TYPE="本文" X="1312" Y="794" WIDTH="72" HEIGHT="1713" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="繭不 絕廣キ林ハ有シ。哀汝ヲ其所ニ將テ行テ飽マデ食セバヤト。殺謀ルヲバ不知" />
+    <LINE TYPE="本文" X="1244" Y="803" WIDTH="68" HEIGHT="1703" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="シテ悅テ。イデ我レ行カント云へバ。龜然ラバイキ給ヘト云テ。龜ノ背ニ猿ヲ將行" />
+    <LINE TYPE="本文" X="1175" Y="799" WIDTH="69" HEIGHT="1694" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ。龜ノ猿ニ云ク。汝ヂ不知ヤ實ニハ我ガ妻懐妊セリ。而ルニ腹病有ルニ依テ猿ノ" />
+    <LINE TYPE="本文" X="1108" Y="795" WIDTH="65" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="肝ナム其藥ナルト聞テ。汝ガ肝ヲ取ムガ爲ニ謀リテ將來ル也ト。猿ノ云ク。ナンヂ" />
+    <LINE TYPE="本文" X="1040" Y="796" WIDTH="66" HEIGHT="1706" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="甚ダ口惜シ。我ヲ隔ル心有ケリ。未ダ不聞ヤ我等ガ黨ハ本ヨリ身ノ中ニ肝無シ。只" />
+    <SHAPE><POLYGON POINTS="1041,792,1041,2510,2148,2510,2148,792" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.278">
+    <LINE TYPE="本文" X="947" Y="925" WIDTH="53" HEIGHT="1378" CONF="0.427" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷五色爲猿被謀語第廿五二百七十七" />
+    <SHAPE><POLYGON POINTS="947,926,947,2309,1000,2309,1000,926" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2991" Y="1155" WIDTH="22" HEIGHT="48" CONF="0.409" />
+</PAGE>
+
+</OCRDATASET>

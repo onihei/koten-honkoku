@@ -1,0 +1,58 @@
+[
+ {
+  "page": "s010L",
+  "j1": 0,
+  "j2": 6,
+  "ndl": "",
+  "opus": "宇治拾遺物語",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s010L",
+  "j1": 9,
+  "j2": 9,
+  "ndl": "○此話古事談卷三及び東齋隨筆傳殿-東宮の傳藤原道綱",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s011L",
+  "j1": 207,
+  "j2": 207,
+  "ndl": "平茸-茸の一種",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s012R",
+  "j1": 347,
+  "j2": 356,
+  "ndl": "",
+  "opus": "大かう山へ行きぬ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s013R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "よき―斧をさめの手―祕",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s013R",
+  "j1": 295,
+  "j2": 306,
+  "ndl": "",
+  "opus": "こは何ぞと騒ぎあへり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s013R",
+  "j1": 360,
+  "j2": 374,
+  "ndl": "",
+  "opus": "集り居たる鬼どもあざみ興ず。",
+  "rule": "opus:ndl-drop"
+ }
+]

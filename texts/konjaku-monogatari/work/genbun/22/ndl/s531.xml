@@ -1,0 +1,68 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s531.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.289">
+    <LINE TYPE="本文" X="3419" Y="462" WIDTH="72" HEIGHT="250" CONF="0.340" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="前、版作節、撮" />
+    <LINE TYPE="割注" X="3236" Y="469" WIDTH="44" HEIGHT="239" CONF="0.631" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="リ、一本作テ○" />
+    <LINE TYPE="割注" X="3205" Y="470" WIDTH="42" HEIGHT="221" CONF="0.515" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ゾ、據一本補" />
+    <SHAPE><POLYGON POINTS="3207,464,3207,709,3493,709,3493,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.762">
+    <LINE TYPE="本文" X="3827" Y="923" WIDTH="45" HEIGHT="1360" CONF="0.757" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿二時平大臣取國經大納言妻語第八九百九十二" />
+    <SHAPE><POLYGON POINTS="3827,922,3827,2286,3872,2286,3872,922" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.956">
+    <LINE TYPE="本文" X="3722" Y="784" WIDTH="56" HEIGHT="1704" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今昔。本院ノ左大臣ト申ス人御クリ。御名ヲバ時平トゾ申ケル。照宣公ト申タル關" />
+    <LINE TYPE="本文" X="3651" Y="785" WIDTH="61" HEIGHT="1705" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="自ノ御子也。本院ト云フ所ニナム住給ケル。年ハ僅ニ卅許ニシテ形チ美麗ニ有樣微" />
+    <LINE TYPE="本文" X="3575" Y="784" WIDTH="65" HEIGHT="1705" CONF="0.827" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="妙キ事无限シ。然レバ延喜ノ天皇此ノ大臣ヲ極キ者ニゾ思食タリケル。而ル間天" />
+    <LINE TYPE="本文" X="3510" Y="785" WIDTH="61" HEIGHT="1698" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="皇世間ヲ拈御マシケル時ニ。此ノ大臣内ニ參給タリケルニ。制ヲ破タル裝束ヲ事ノ" />
+    <LINE TYPE="本文" X="3439" Y="787" WIDTH="59" HEIGHT="1694" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="外ニ微妙クシテ參給タリクルヲ。天皇小蔀ヨリ御覽ジテ。御氣色糸惡ク成セ給テ。" />
+  <LINE TYPE="本文" X="3371" Y="785" WIDTH="59" HEIGHT="1707" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="忽ニ職事ヲ召テ仰セ給ヒタル樣。近來世間ニ過差ノ制密キ比。左ノ大臣ノ一ノ大臣" />
+    <LINE TYPE="本文" X="3302" Y="793" WIDTH="59" HEIGHT="1696" CONF="0.836" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ト云フ乍ラ。美麗ノ裝束事ノ外ニテ參タル便無キ事也。速ニ可罷出キ由慥ニ仰セ" />
+    <LINE TYPE="本文" X="3233" Y="797" WIDTH="56" HEIGHT="1695" CONF="0.849" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ヨト仰セ給ケレバ。綸言ヲ奉ツル職事ハ極テ恐リ思ヒケレドモ。篩〻フゾ然ミノ" />
+    <LINE TYPE="本文" X="3162" Y="792" WIDTH="57" HEIGHT="1706" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="仰セ候フト大臣ニ申ケレバ。大臣極テ驚キ畏マリテ。急ヤ出給ヒニタリ。隨身雜色" />
+    <LINE TYPE="本文" X="3092" Y="795" WIDTH="59" HEIGHT="1695" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ナド御前ニ參ケレバ。制シテ前モ令追メ不給デソ出給ヒクル。前駈共モ此ノ事ヲ" />
+    <LINE TYPE="本文" X="3020" Y="791" WIDTH="58" HEIGHT="1704" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="不知ズシテ悔ビ思ヒクリ。其ノ後一月許本院ノ御門ヲ閉テ簾ノ外ニモ不出給ズ" />
+    <LINE TYPE="本文" X="2953" Y="797" WIDTH="57" HEIGHT="1696" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="シテ。人參ケレバ勅勘ノ重ケレバトテゾ不會給ザリケル。後ニ程經テ被召テゾ" />
+    <LINE TYPE="本文" X="2880" Y="793" WIDTH="58" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="參給ヒタル。此レハ早ウ天皇ト吉ク□合セテ。他人ヲ古ク誡メムガ爲ニ搆サセ給ヘ" />
+    <LINE TYPE="本文" X="2810" Y="803" WIDTH="58" HEIGHT="1688" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ル事也ケリ。此ノ大臣ハ色メキ給ヘルナム少シ片輪ニ見エ給ヒタル。其ノ時ニ此ノ" />
+    <LINE TYPE="本文" X="2741" Y="796" WIDTH="57" HEIGHT="1696" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="大臣ノ御伯父ニテ國經ノ大納言ト云フ人有ケリ。其ノ大納言ノ御妻ニ在原ノ□" />
+    <LINE TYPE="本文" X="2671" Y="803" WIDTH="57" HEIGHT="1691" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ト云フ人ノ娘有ケリ。大納言ハ年八十ニ及テ。北ノ方ハ僅ニ廿ニ餘ル程ニテ。形チ" />
+    <SHAPE><POLYGON POINTS="2667,781,2667,2498,3783,2498,3783,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.813">
+    <LINE TYPE="本文" X="1673" Y="454" WIDTH="66" HEIGHT="246" CONF="0.299" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="ケル、一本此上" />
+    <SHAPE><POLYGON POINTS="1671,454,1671,701,1739,701,1739,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="2166" Y="778" WIDTH="61" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="端正ニシテ色メキタル人ニテナム有ケレバ。老タル人ニ具シタルヲ頗ル心不行ヌ" />
+    <LINE TYPE="本文" X="2097" Y="777" WIDTH="63" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="事ニゾ惡タリタル。甥ノ大臣色メキタル人ニテ。伯父ノ大納言ノ北ノ方美麗ナル由" />
+    <LINE TYPE="本文" X="2029" Y="784" WIDTH="62" HEIGHT="1701" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ヲ聞給テ。見マ欲キ心御ケレドモ力不及デ過給ケルニ。其比ノ□者ニテ兵衛ノ佐" />
+    <LINE TYPE="本文" X="1958" Y="775" WIDTH="63" HEIGHT="1710" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="平ノ定文ト云フ人有クリ。御子ノ孫ニテ不賤ヌ人也。字ヲバ平中トゾ云ケル。其比" />
+    <LINE TYPE="本文" X="1887" Y="787" WIDTH="62" HEIGHT="1698" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ノ色好ニテ人ノ妻娘宮仕人不見スハ少クナム有ケル。其平中此ノ大臣ノ御許ニ常" />
+    <LINE TYPE="本文" X="1816" Y="787" WIDTH="63" HEIGHT="1700" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ參クレバ。大臣若シ此ノ伯父ノ大納言ノ妻ヲバ此人ヤ見タラムト思給テ。冬ノ月" />
+    <LINE TYPE="本文" X="1747" Y="784" WIDTH="60" HEIGHT="1694" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ノ明カリケル夜平中參タリケルニ。大臣万ノ物語ナドシ給クル程ニ。夜モ深更ニク" />
+    <LINE TYPE="本文" X="1674" Y="779" WIDTH="63" HEIGHT="1707" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="リ。可咲キ事共語リケル次ニ。大臣平中ニ宣ハク。我ガ申サム事實ニ被思バ努不シ" />
+    <LINE TYPE="本文" X="1607" Y="775" WIDTH="62" HEIGHT="1699" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="隱ズメ宣ヘ。近來女ノ微妙キハ誰カ有ルト。平中ガ云ク御前ニテ申スハ傍痛キ事ニ" />
+  <LINE TYPE="本文" X="1536" Y="788" WIDTH="62" HEIGHT="1698" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ハ候ヘドモ。我ラ實ニ思ハヾ不 隱ズデ被仰バ申候也。藤大納言ノ北ノ方コソ實" />
+    <LINE TYPE="本文" X="1467" Y="786" WIDTH="64" HEIGHT="1694" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ニ世ニ不似ズ微妙キ女ハ御スレト。大臣ノ宣ハク。其レハ何デ被見シゾ。平中ガ" />
+    <LINE TYPE="本文" X="1398" Y="776" WIDTH="63" HEIGHT="1702" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="云ク。其ニ候ヒシ人ヲ知テ候ヒシガ申候ヒシ也。年老タル人ニ副タルヲ極ク侘シキ" />
+    <LINE TYPE="本文" X="1328" Y="775" WIDTH="62" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="事ニナム思タルト聞候ヒシカバ。破无ク搆テ云セテ候ヒシニ。不憾ズトナム思タ" />
+    <LINE TYPE="本文" X="1258" Y="784" WIDTH="62" HEIGHT="1702" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ル由ヲ聞候テ。不 意ズ忍テ見テ候ヒシ也。打解テ見ル事モ不 候ザリキト。大臣糸" />
+    <LINE TYPE="本文" X="1187" Y="777" WIDTH="62" HEIGHT="1697" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="惡キ態ヲモ被爲ケルカナトゾナム咲ヒ給ヒケル。然テ心ノ内ニ何デ此ノ人ヲ見ム" />
+    <LINE TYPE="本文" X="1117" Y="784" WIDTH="61" HEIGHT="1689" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ト思フ心深ク成ニケレバ。其ヨリ後ハ此ノ大納言ヲ伯父ニ御スレバ。事ニ觸テ畏マ" />
+    <SHAPE><POLYGON POINTS="1110,771,1110,2491,2227,2491,2227,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.580">
+    <LINE TYPE="本文" X="1027" Y="908" WIDTH="43" HEIGHT="997" CONF="0.633" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷廿二時平大臣取國經妻語第八" />
+  <SHAPE><POLYGON POINTS="1027,909,1027,1903,1069,1903,1069,909" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.456">
+    <LINE TYPE="本文" X="1022" Y="2095" WIDTH="41" HEIGHT="183" CONF="0.304" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="同九百九十三" />
+  <SHAPE><POLYGON POINTS="1022,2095,1022,2278,1063,2278,1063,2095" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1027" Y="908" WIDTH="43" HEIGHT="997" CONF="0.612" />
+  <BLOCK TYPE="ノンブル" X="1022" Y="2095" WIDTH="41" HEIGHT="183" CONF="0.696" />
+  <BLOCK TYPE="ルビ" X="3557" Y="969" WIDTH="23" HEIGHT="77" CONF="0.269" />
+</PAGE>
+
+</OCRDATASET>

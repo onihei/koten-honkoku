@@ -1,0 +1,89 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s524.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="割注" X="2779" Y="348" WIDTH="32" HEIGHT="136" CONF="0.853" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="渡レル南ノ" />
+    <LINE TYPE="割注" X="2756" Y="349" WIDTH="29" HEIGHT="138" CONF="0.692" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="國靈異記度" />
+  <LINE TYPE="割注" X="2728" Y="347" WIDTH="35" HEIGHT="139" CONF="0.856" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="南國ニ作ル" />
+    <SHAPE><POLYGON POINTS="2729,347,2729,489,2811,489,2811,347" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="割注" X="2414" Y="348" WIDTH="30" HEIGHT="131" CONF="0.842" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="我ヲノ下一" />
+    <LINE TYPE="割注" X="2384" Y="347" WIDTH="31" HEIGHT="133" CONF="0.802" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="本否字アリ" />
+  <SHAPE><POLYGON POINTS="2384,346,2384,482,2444,482,2444,346" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.711">
+    <LINE TYPE="本文" X="3289" Y="645" WIDTH="30" HEIGHT="251" CONF="0.516" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語集 卷二十" />
+  <LINE TYPE="本文" X="3288" Y="1898" WIDTH="30" HEIGHT="106" CONF="0.271" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="一〇四〇" />
+    <LINE TYPE="本文" X="3218" Y="598" WIDTH="39" HEIGHT="1658" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="羅門之妻所然云々。如最勝王經說。流水長者放十千魚。魚生天上。以册千珠現報流水長者。其斯謂之矣。" />
+    <SHAPE><POLYGON POINTS="3216,600,3216,2256,3315,2256,3315,600" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="タイトル本文" X="3106" Y="713" WIDTH="50" HEIGHT="973" CONF="0.953" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="豐前國膳廣國行冥途歸來語第十六" />
+  <SHAPE><POLYGON POINTS="3106,713,3106,1686,3156,1686,3156,713" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="2996" Y="559" WIDTH="42" HEIGHT="1730" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔文武天皇ノ御代ニ膳ノ廣國ト云フ者有ケリ豐前ノ國宮子ノ郡ノ小領也其ノ人ノ妻前ニ死テ後慶雲二年ト云フ" />
+    <LINE TYPE="本文" X="2920" Y="558" WIDTH="42" HEIGHT="1735" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="年ノ九月十五日廣國忽ニ死ヌ而ルニ三日ヲ經テ活テ傍ナル人ニ語テ云ク我レ死シ時ニ使二人來レリ一人ハ髮ヲ擧" />
+    <LINE TYPE="本文" X="2845" Y="568" WIDTH="41" HEIGHT="1724" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="一人ハ髪ヲ束小子也我レ此ノ二人ニ副テ行ク程ニ二ノ驛ヲ渡テ行クニ路ノ中ニ大ナル河有リ橋ヲ渡セリ金塗ヲ" />
+    <LINE TYPE="本文" X="2770" Y="556" WIDTH="40" HEIGHT="1737" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="以テ嚴レリ其レヲ渡テ行クニ彼方ニ極テ認キ所有リ我レ此ノ使ニ問テ云ク此レ何ナル所ゾト使ノ云ク渡レル南ノ國也ト" />
+  <LINE TYPE="本文" X="2697" Y="557" WIDTH="39" HEIGHT="1733" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="而ル間其ノ所ニ八ノ官人有リ皆釼ヲ佩タル兵也猶進ミ行バ金ノ宮有リ門ニ入テ見レバ王在マス黃金ノ座ニ居給ヘリ" />
+    <LINE TYPE="本文" X="2624" Y="559" WIDTH="41" HEIGHT="1736" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="王廣國ヲ見テ問テ宣ハク今汝ヲ召ツル事ハ汝ガ妻ノ愁ヘ申セル依ル也ト然レバ卽チ妻ヲ召タリ此レヲ見レバ我ガ昔ノ死" />
+    <LINE TYPE="本文" X="2549" Y="561" WIDTH="41" HEIGHT="1735" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="セル妻也ケリ鐵釘ヲ以テ頂ニ打リ釘ノ尻額ニ通ル額ニ打テル釘ハ頂ニ通ル又鐵ノ繩ヲ以テ四ノ枝ヲ縛テ八人シテ搔擧" />
+    <LINE TYPE="本文" X="2473" Y="559" WIDTH="44" HEIGHT="1734" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ將來レリ王廣國ニ問テ宣ハク汝此ノ女ヲバ知レリ否ト廣國申サク此レ我ガ昔ノ妻也ト王又宣ク此ノ罪ヲ蒙レル知レ" />
+    <LINE TYPE="本文" X="2399" Y="558" WIDTH="41" HEIGHT="1730" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ヤ否ト廣國申サク我レ不知ト然レバ女ニ問フニ女答テ云ク我レ昔シ死セシ時汝我ヲ不 惜シテ家ヨリ出シ 遣シガ故ニ" />
+    <LINE TYPE="本文" X="2323" Y="557" WIDTH="42" HEIGHT="1734" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="我レ其レヲ恨テ愁ヘル也ト王此レヲ聞テ廣國ニ宣ク汝ヂ罪无 速ニ家ニ可還ベシ汝ガ妻死シ時ノ事ヲ以テ猥ニ愁フ" />
+    <LINE TYPE="本文" X="2247" Y="558" WIDTH="42" HEIGHT="1735" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="不當ズト宣フ又宣ク若シ汝ガ父ヲ見ムト思ハヾ此ヨリ南方ニ行テ可見ト然レバ行テ見ルニ實ニ我ガ父在リ甚ダ熱キ" />
+    <LINE TYPE="本文" X="2170" Y="558" WIDTH="41" HEIGHT="1737" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="銅ノ柱ヲ令抱テ立タリ鐵ノ釘卅七ヲ其ノ身ニ打立タリ又鐵ノ杖ヲ以テ朝ニ三百段晝三百段夕ニ三百段合テ九百" />
+    <LINE TYPE="本文" X="2095" Y="555" WIDTH="43" HEIGHT="1738" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="段每日ニ打迫ム廣國此レヲ見テ悲テ父ニ問テ云ク君何ナル罪ヲ造テ此ノ苦ヲ受給 父ノ云ク我レ此ノ苦ヲ受ル事" />
+    <SHAPE><POLYGON POINTS="2095,555,2095,2298,3040,2298,3040,555" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.828">
+    <LINE TYPE="割注" X="1876" Y="350" WIDTH="38" HEIGHT="141" CONF="0.426" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="稿ハ稻ノ誤" />
+  <LINE TYPE="割注" X="1860" Y="350" WIDTH="26" HEIGHT="28" CONF="0.514" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="*" />
+    <SHAPE><POLYGON POINTS="1860,348,1860,492,1915,492,1915,348" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.814">
+    <LINE TYPE="割注" X="1354" Y="345" WIDTH="35" HEIGHT="134" CONF="0.830" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="一ノ衣服一" />
+    <LINE TYPE="割注" X="1325" Y="343" WIDTH="35" HEIGHT="139" CONF="0.739" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="本一人ノ衣" />
+    <LINE TYPE="割注" X="1294" Y="342" WIDTH="37" HEIGHT="141" CONF="0.702" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="服ニ作リ靈" />
+  <LINE TYPE="割注" X="1273" Y="343" WIDTH="33" HEIGHT="138" CONF="0.722" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="異記一年ニ" />
+    <LINE TYPE="割注" X="1242" Y="342" WIDTH="34" HEIGHT="54" CONF="0.714" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="作ル" />
+    <SHAPE><POLYGON POINTS="1242,341,1242,484,1389,484,1389,341" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="1937" Y="559" WIDTH="48" HEIGHT="1738" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="汝知リ我レ生 時妻子ヲ養ム爲ニ或ハ生命ヲ無シ或ハ八兩ノ綿ヲ人ニ借シテ强ニ十兩ニ倍シテ責メ取リ或ハ小" />
+    <LINE TYPE="本文" X="1860" Y="560" WIDTH="49" HEIGHT="1735" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="サキ斤ノ量ヲ以テ稿ヲ人ニ借シテ大斤ヲ以テ徴リ取リ或ハ人ノ物ヲ奪ヒ取リ或ハ他ノ女ヲ奸犯シ或ハ父母ニ不 孝養" />
+    <LINE TYPE="本文" X="1781" Y="558" WIDTH="52" HEIGHT="1744" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ズ師長ヲ不敬ズ或ハ奴婢ニ非ザル者ヲ奴婢ト稱シテ詈リ打ツ如此ノ罪ノ故ニ我ガ小サシ云ド卅七ノ釘ヲ被打" />
+    <LINE TYPE="本文" X="1706" Y="557" WIDTH="49" HEIGHT="1737" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="立テ每日ニ九百段ノ鐵ノ杖ヲ負テ被打迫ル痛哉悲哉悲哉何ナラ時ニカ我ガ此ノ罪ヲ安キ身ヲ得ム汝デ返テ" />
+    <LINE TYPE="本文" X="1629" Y="556" WIDTH="51" HEIGHT="1742" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="速ニ我ガ爲ニ佛ヲ造リ經ヲ寫テ我ガ罪ヲ除ク事ヲ令 得ヨ又我レ大地トシ七月ノ七日ニ汝ガ家ニ入シ時汝杖ヲ以テ懸" />
+    <LINE TYPE="本文" X="1554" Y="555" WIDTH="51" HEIGHT="1741" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="テ弃テキ又我レ赤キ犬 五月ノ五日汝ガ家ニ入シ時汝他ノ犬ヲ呼テ令昨テ打追シカ飢テ還ニキ又我レ狸トシ正月" />
+    <LINE TYPE="本文" X="1480" Y="559" WIDTH="50" HEIGHT="1738" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ノ一日ニ汝ガ家ニ入シ時飯及ビ種々ノ味物ヲ與ヘテ食ヒ令飽タリ其レヲ以テ三年ノ粮ヲ繼グ又我レ兄弟ノ上下ノ次" />
+    <LINE TYPE="本文" X="1405" Y="553" WIDTH="48" HEIGHT="1741" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="第无シテ理ヲ失 故ニ犬ト成テ不淨ノ物ヲ嗽テ返テ自ラ其ノ汁ヲ出セリ我レ必ズ赤キ犬ト可成シ凡ソ人米一升ヲ" />
+    <LINE TYPE="本文" X="1328" Y="551" WIDTH="53" HEIGHT="1742" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="人ニ施リ報ニ卅日ノ粮ヲ得タリ衣服一具ヲ人ニ施セリ報ニ一ノ衣服ヲ得タリ經ヲ令 依ヲ東方ノ金宮ニ住シ" />
+    <LINE TYPE="本文" X="1252" Y="552" WIDTH="51" HEIGHT="1745" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="願ニ隨テ天ニ生ル佛菩薩ノ像ヲ造 西方ノ極樂ニ生レム放生ヲ行ゼバ北方ノ淨土ニ生レム一日持齋セバ十年ノ粮" />
+    <LINE TYPE="本文" X="1173" Y="555" WIDTH="51" HEIGHT="1738" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ヲ得ム如此ク善惡ノ業ヲ造テ受ル所ノ報ヲ見テ□テ恐々ル返來テ本ノ大橋ノ許ニ至ヌ而ルニ守門ノ者庭ノ前ニ有テ" />
+    <LINE TYPE="本文" X="1099" Y="553" WIDTH="48" HEIGHT="1742" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="云ク此ノ内ニ入ヌル者ハ更ニ返出ル事无シト然レバ廣國暫ク徘徊ノ間一人ノ小子出來レリ守門ノ者ノ此ノ小子ヲ見" />
+    <LINE TYPE="本文" X="1026" Y="553" WIDTH="47" HEIGHT="1741" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="テ跪テ禮ス小子廣國ヲ呼テ片方ノ脇門ニ將至テ其ノ門ヲ押開テ廣國ヲ將出シツ小子廣國ニ告テ云ク汝速ニ此ヨリ可" />
+    <LINE TYPE="本文" X="952" Y="554" WIDTH="49" HEIGHT="1743" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="行シト廣國小子ニ問テ云ク汝ハ此レ誰ガ子ゾト小子答ヲ云ク汝ヂ我ヲ知ラム思ハヾ汝ガ幼稚ノ時ニ寫シ奉シ所ノ觀" />
+    <LINE TYPE="本文" X="875" Y="550" WIDTH="51" HEIGHT="1746" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="世音經此レ也ト云ヲ還入ヌト見ル程ニ卽チ活 其ノ後廣國冥途 シ見シ所ノ善惡ノ報ヲ委ク錄シテ世ニ流布セル也" />
+    <LINE TYPE="本文" X="805" Y="549" WIDTH="47" HEIGHT="783" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="人此レヲ知テ惡ヲ止テ善ヲ可修語リ傳タトヤ" />
+  <SHAPE><POLYGON POINTS="801,549,801,2304,1985,2304,1985,549" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="740" Y="642" WIDTH="34" HEIGHT="256" CONF="0.902" />
+  <BLOCK TYPE="柱" X="3289" Y="645" WIDTH="30" HEIGHT="251" CONF="0.253" />
+  <BLOCK TYPE="ノンブル" X="731" Y="1896" WIDTH="32" HEIGHT="100" CONF="0.842" />
+  <BLOCK TYPE="ノンブル" X="3288" Y="1898" WIDTH="30" HEIGHT="106" CONF="0.686" />
+  <BLOCK TYPE="ルビ" X="2963" Y="1273" WIDTH="17" HEIGHT="85" CONF="0.694" />
+  <BLOCK TYPE="ルビ" X="3041" Y="904" WIDTH="19" HEIGHT="70" CONF="0.687" />
+  <BLOCK TYPE="ルビ" X="2137" Y="708" WIDTH="20" HEIGHT="77" CONF="0.634" />
+  <BLOCK TYPE="ルビ" X="2811" Y="626" WIDTH="22" HEIGHT="564" CONF="0.621" />
+  <BLOCK TYPE="ルビ" X="1906" Y="824" WIDTH="19" HEIGHT="423" CONF="0.481" />
+  <BLOCK TYPE="ルビ" X="1595" Y="2128" WIDTH="19" HEIGHT="37" CONF="0.424" />
+  <BLOCK TYPE="ルビ" X="1140" Y="2014" WIDTH="19" HEIGHT="16" CONF="0.403" />
+  <BLOCK TYPE="ルビ" X="1601" Y="1053" WIDTH="21" HEIGHT="1094" CONF="0.358" />
+  <BLOCK TYPE="ルビ" X="1609" Y="1059" WIDTH="17" HEIGHT="18" CONF="0.269" />
+  <BLOCK TYPE="ルビ" X="2507" Y="2182" WIDTH="15" HEIGHT="51" CONF="0.264" />
+  <BLOCK TYPE="ルビ" X="2139" Y="710" WIDTH="20" HEIGHT="1150" CONF="0.256" />
+</PAGE>
+
+</OCRDATASET>

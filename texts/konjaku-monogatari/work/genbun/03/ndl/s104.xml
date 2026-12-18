@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s104.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.675">
+    <LINE TYPE="タイトル本文" X="2631" Y="470" WIDTH="45" HEIGHT="245" CONF="0.562" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ノ、原作ヲ、今意" />
+  <SHAPE><POLYGON POINTS="2631,470,2631,715,2676,715,2676,470" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.699">
+    <LINE TYPE="本文" X="3704" Y="932" WIDTH="43" HEIGHT="780" CONF="0.749" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷三舍衛城齊離比丘語" />
+  <SHAPE><POLYGON POINTS="3705,932,3705,1711,3746,1711,3746,932" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.488">
+    <LINE TYPE="本文" X="3702" Y="2107" WIDTH="41" HEIGHT="146" CONF="0.336" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="百四十二" />
+  <SHAPE><POLYGON POINTS="3703,2109,3703,2251,3743,2251,3743,2109" /></SHAPE>
+    </TEXTBLOCK>
+    <LINE TYPE="本文" X="3650" Y="1557" WIDTH="31" HEIGHT="37" CONF="0.328" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="〃" />
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="本文" X="3598" Y="789" WIDTH="57" HEIGHT="1711" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="疊ニ身ヲ裹テ生レ。亦佛ニ値ヒ奉テ疾道ヲ得ルゾト。佛阿難ニ告テ宜ハク。昔シ乃" />
+    <LINE TYPE="本文" X="3526" Y="790" WIDTH="58" HEIGHT="1711" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="往過去ノ九十一劫ノ時佛世ニ出給ヘリキ。毘雲戶佛ト申シキ。其時ニ一人ノ比丘有" />
+    <LINE TYPE="本文" X="3458" Y="794" WIDTH="57" HEIGHT="1701" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。常ニ國ノ中ノ人民ヲ勸メテ。佛ノ御許ニ令參テ法ヲ令閉カ」布施ヲ令行キ。" />
+    <LINE TYPE="本文" X="3389" Y="789" WIDTH="57" HEIGHT="1709" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="其時ニ女人有キ。名ヲ檀感加ト云フ。極テ貧窮シテ夫ヲ相具シタリト云ヘド。夫妻" />
+    <LINE TYPE="本文" X="3317" Y="793" WIDTH="58" HEIGHT="1707" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ中ニ只一ノ疊有リ。然レバ若シ夫此ヲ着テ出スレバ。妻ハ裸ニシテ家ニ有リ。妻" />
+    <LINE TYPE="本文" X="3248" Y="789" WIDTH="57" HEIGHT="1711" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="此ヲ着テ出スレバ夫ハ家ニアリ。其時ニ彼ノ比丘此ノ家ニ至テ妻ヲ勸メテ云ク。佛" />
+    <LINE TYPE="本文" X="3179" Y="795" WIDTH="56" HEIGHT="1706" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ出世ニハ難値シ。經法ハ難 聞シ。人身亦難 汝ヂ當ニ佛テ見奉リ。法ヲ說キ專" />
+    <LINE TYPE="本文" X="3107" Y="797" WIDTH="58" HEIGHT="1701" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニ布施ヲ可行ト。妻答テ云ク。我ガ夫出タリ。還リ來リナムニ語テ布施ヲ可行ト。" />
+    <LINE TYPE="本文" X="3039" Y="787" WIDTH="56" HEIGHT="1714" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="其ノ時ニ夫還リ來レリ。妻夫告テ云ク。比丘此ニ來テ布施ノ行ヲ勸ム。我レ汝ト共" />
+    <LINE TYPE="本文" X="2968" Y="794" WIDTH="57" HEIGHT="1704" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニ施セムト思フト。夫答テ云ク。我ガ家貧窮ニシテ。其心可有ト云ヘドモ何ヲ以テ" />
+    <LINE TYPE="本文" X="2898" Y="792" WIDTH="57" HEIGHT="1701" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="カ施セムト。妻ノ云ク。我等前ノ世ニ施ヲ不』行ゼ。故ニ今ノ世ニ貧病ノ身ト生ジタ" />
+    <LINE TYPE="本文" X="2829" Y="793" WIDTH="59" HEIGHT="1705" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="リ。今世ニ亦不施バ後々ノ世亦如此キ有ラム。汝ヂ只我レヲ許セ。施ヲ行ゼント思" />
+    <LINE TYPE="本文" X="2759" Y="797" WIDTH="59" HEIGHT="1702" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="フ。夫此レヲ聞テ思ハク。我ガ妻ハ密ニ財物ヲ貯ヘタルニヤ有ラム。我レ此レテ許" />
+    <LINE TYPE="本文" X="2689" Y="796" WIDTH="58" HEIGHT="1707" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="サムト。夫ノ云ク。汝ガ心ニ任ス。可レ施キ物有ラバ速ニ可」行シト。妻ノ云ク。汝ヂ身" />
+    <LINE TYPE="本文" X="2620" Y="798" WIDTH="58" HEIGHT="1705" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ノ上ノ垢疊ヲ脫ケ其レヲ施サムト思フト。夫ノ云ク。汝ト我レトガ中ニ只此ノ一疊" />
+    <LINE TYPE="本文" X="2552" Y="798" WIDTH="57" HEIGHT="1704" CONF="0.850" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノミ有リ。此ヲ施シテハ何ヲ以テカ着物トセムト。妻ノ云ク。汝ヂ我レ貧窮ニメ着" />
+  <SHAPE><POLYGON POINTS="2554,784,2554,2508,3664,2508,3664,784" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="本文" X="2109" Y="797" WIDTH="62" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="物無シト云ドモ。此ヲ施シナバ後ノ世ニ必ズ福ヲ得ム。汝ヂ惜ム心無カレト。夫妻" />
+    <LINE TYPE="本文" X="2041" Y="805" WIDTH="59" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ノ言ヲ開テ其心ヲ感ジテ喜ブ支無限リシテ此ヲ許シヌ。然レバ妻比丘ニ告テ内" />
+    <LINE TYPE="本文" X="1968" Y="804" WIDTH="62" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ呼ビ入テ疊ヲ脫テ授ク與。比丘ノ云ク。何ゾ面ノアタリニ不 施メ。內ニ呼ビ入テ" />
+    <LINE TYPE="本文" X="1897" Y="795" WIDTH="63" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="密ニ施スルゾト。妻ノ云ク。我等夫妻ノ中ニ只此ノ疊ノミ有テ亦可着他ノ物無シ。" />
+    <LINE TYPE="本文" X="1831" Y="794" WIDTH="62" HEIGHT="1710" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="女ノ躰穢惡ニシ。然レバ面ニテ不脫ル也。比丘此レテ受ケ畢テ爲ニ咒願シ" />
+    <LINE TYPE="本文" X="1758" Y="797" WIDTH="62" HEIGHT="1709" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ出ス。即チ比丘佛ノ御許ニ至テ。此ノ疊ヲ手ニ捧テ大衆ニ告テ云ク。淸淨ナル布" />
+    <LINE TYPE="本文" X="1689" Y="792" WIDTH="63" HEIGHT="1703" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="施此ノ疊ニ過タルハ無シ。其時ニ國王在マシテ。后ト其法ヲ開ムガ爲ニ佛ノ御許ニ" />
+    <LINE TYPE="本文" X="1618" Y="794" WIDTH="63" HEIGHT="1700" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="詣デヽ其處ニ有リ。此ノ比丘ノ言ヲ開テ。后即チ瓔珞ト 金ノ衣トヲ脫テ彼ノ女ノ" />
+    <LINE TYPE="本文" X="1551" Y="793" WIDTH="60" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="許ニ送リ遣ス。國王亦衣服ヲ脫テ送テ遣ス。其ノ夫亦法ヲ聞ムガ爲ニ佛御許ニ詣タ" />
+    <LINE TYPE="本文" X="1479" Y="796" WIDTH="62" HEIGHT="1706" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="リ。佛爲ニ法ヲ說テ令開カ給フ。昔シ彼ノ時ノ妻ト云ハ今ノ齊離比丘尼此レ也。" />
+    <LINE TYPE="本文" X="1410" Y="791" WIDTH="60" HEIGHT="1702" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="此ノ功德ニ依テ。其ヨリ以來九十一刧ノ間惡道ニ不墮シテ。常ニ天上人中ニ生レ" />
+    <LINE TYPE="本文" X="1340" Y="795" WIDTH="59" HEIGHT="1705" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ福貴ノ報ヲ溶タル事如シ此ク」シ。亦我ニ依テ道ヲ得ル也ト説キ給ヘリトナム。語" />
+    <LINE TYPE="本文" X="1283" Y="796" WIDTH="45" HEIGHT="352" CONF="0.822" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1209" Y="840" WIDTH="51" HEIGHT="351" CONF="0.836" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="阿育王女子語第。" />
+    <LINE TYPE="本文" X="1127" Y="789" WIDTH="63" HEIGHT="1715" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔。天竺ニ佛阿難及ビ諸ノ比丘ト共ニ前後ニ圍繞セラレテ。王舍城ニ入テ乞食" />
+    <LINE TYPE="本文" X="1056" Y="796" WIDTH="62" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="シ給クリ。巷ノ中ニ至リ給フニ二人ノ小兒有リ。一人ヲバ德ト云ヒ。一人ヲバ勝ト" />
+    <SHAPE><POLYGON POINTS="1047,787,1047,2513,2173,2513,2173,787" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.664">
+    <LINE TYPE="本文" X="965" Y="923" WIDTH="47" HEIGHT="687" CONF="0.789" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷三 阿育王女子語" />
+  <SHAPE><POLYGON POINTS="966,923,966,1609,1011,1609,1011,923" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.633">
+    <LINE TYPE="本文" X="961" Y="2115" WIDTH="41" HEIGHT="140" CONF="0.556" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="38" STRING="百四十三" />
+    <SHAPE><POLYGON POINTS="961,2116,961,2254,1002,2254,1002,2116" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3702" Y="2107" WIDTH="41" HEIGHT="146" CONF="0.536" />
+  <BLOCK TYPE="ルビ" X="2604" Y="883" WIDTH="23" HEIGHT="37" CONF="0.279" />
+  <BLOCK TYPE="ルビ" X="3375" Y="1069" WIDTH="21" HEIGHT="38" CONF="0.256" />
+</PAGE>
+
+</OCRDATASET>

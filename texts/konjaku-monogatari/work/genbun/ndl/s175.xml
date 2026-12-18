@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s175.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.311">
+    <LINE TYPE="本文" X="3706" Y="959" WIDTH="45" HEIGHT="1369" CONF="0.734" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷五 七十余人流造他國語第卅二 二百八十四" />
+    <SHAPE><POLYGON POINTS="3599,820,3599,2528,3750,2528,3750,820" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3599" Y="830" WIDTH="56" HEIGHT="1693" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ヲ盡シテ削ルト云ヘドモ。一旬ヲ經ルニ一片ヲ不削得。其ノ體ハ今猶有トナム。語" />
+    <LINE TYPE="本文" X="3540" Y="824" WIDTH="41" HEIGHT="344" CONF="0.801" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3463" Y="864" WIDTH="52" HEIGHT="685" CONF="0.851" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="七十餘人流 遣他國語第三十二。" />
+    <LINE TYPE="本文" X="3387" Y="815" WIDTH="58" HEIGHT="1710" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="今昔。天竺ニ七十ニ余ル人ヲ他國ニ流シ遣ル國有リケリ。其國ニ一人ノ大臣有リ。" />
+    <LINE TYPE="本文" X="3320" Y="815" WIDTH="57" HEIGHT="1710" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="老タル母ヲ相具シタリ。朝暮ニ母ヲ見テ孝養スル事無限リ。如此クシテ過ル間" />
+    <LINE TYPE="本文" X="3249" Y="827" WIDTH="57" HEIGHT="1701" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニ。此母既ニ七十ニ餘リヌ。朝ニ見テ夕ニ不ミ見ス」ソラ尙不審サ難シ。何况ヤ遙" />
+    <LINE TYPE="本文" X="3181" Y="819" WIDTH="57" HEIGHT="1707" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ナル國ニ流遣テ永ク不見克更ニ可堪キニ非ズト思テ。子ノ大臣密ニ土ノ室ヲ掘" />
+    <LINE TYPE="本文" X="3109" Y="817" WIDTH="58" HEIGHT="1707" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ。家ノ角ニ隱シ居ヘツ。家ノ人ソラ此レテ不ミ知ラ。况ヤ世ノ人知支無シ。カクテ" />
+    <LINE TYPE="本文" X="3039" Y="815" WIDTH="58" HEIGHT="1711" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="年ヲ經ル裡ニ隣ノ國ヨリ同ジ樣ナル牡馬二疋ヲ遺セテ云ク。此ノ二疋ガ祖子ヲ定" />
+    <LINE TYPE="本文" X="2968" Y="819" WIDTH="57" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="メテ可注遣シ。若シ不然バ軍ヲ發シテ七日ノ内ニ國テ亡サムト云タリ。其ノ時" />
+    <LINE TYPE="本文" X="2899" Y="824" WIDTH="57" HEIGHT="1701" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ國王此ノ大臣ヲ召テ。此ノ吏ヲ何ガ可爲キ。若シ思ヒ得タル事アラバ申セト仰" />
+    <LINE TYPE="本文" X="2827" Y="818" WIDTH="58" HEIGHT="1703" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="セ給。大臣ノ申サク。此ノ事輙ク可申事ニ非ズ。罷出テ思ヒ廻シテ可申シト云テ。" />
+    <LINE TYPE="本文" X="2756" Y="815" WIDTH="57" HEIGHT="1706" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="心ノ内ニ思フ樣。我ガ隱シ置タル母ハ年老タレバ。如此ノ事聞タルヤ有ラント思" />
+    <LINE TYPE="本文" X="2683" Y="819" WIDTH="59" HEIGHT="1699" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ急ギ出ヌ。忍テ母ノ室ニ行テ然々ノ事ナシ有。何樣ニカ可申ス」ト。若シ聞給ヒ" />
+    <LINE TYPE="本文" X="2617" Y="816" WIDTH="57" HEIGHT="1698" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="タル夏ヤ有ト云ニ。母答テ云ク。昔シ若カリシ時ニ我レ此度ヲ聞キ。同樣ナル馬ノ" />
+    <LINE TYPE="本文" X="2545" Y="811" WIDTH="60" HEIGHT="1711" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="祖子ヲ定ムルニハ。二ツノ馬ノ中ニ草ヲ置テ可見シ。進テ起テ食ラバ子ト知リ。任" />
+    <SHAPE><POLYGON POINTS="2545,813,2545,2533,3660,2533,3660,813" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2145" Y="826" WIDTH="67" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="セテノドカニ食ヲバ祖ト可知ル。カク樣ニゾ聞シト云フ。聞テ還リ參タルニ。國王" />
+    <LINE TYPE="本文" X="2080" Y="825" WIDTH="64" HEIGHT="1704" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ何ト思ヒ得タルト問給ニ。大臣母ノ(言ノ如クカク樣ニナゾ思ヒ得テ侍ルト申ス。" />
+    <LINE TYPE="本文" X="2006" Y="817" WIDTH="70" HEIGHT="1719" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="國王尤モ可 然ト宣フ。忽ニ草ヲ召テ二ツノ馬ノ中ニ置テ見ルニ。一ツハ起キ食フ。" />
+    <LINE TYPE="本文" X="1935" Y="826" WIDTH="70" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="一ハ此ガ食ヒ并タルヲノドカニ食フ。此ヲ見テ祖子ヲ知テ各札ヲ付テ還シ遣シツ。" />
+    <LINE TYPE="本文" X="1864" Y="816" WIDTH="74" HEIGHT="1715" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="其後亦同樣ニ創タル木ノ漆塗タル木ヲ造テ。此ガ本末ヲ定メコトテ奉レリ。國王此" />
+    <LINE TYPE="本文" X="1796" Y="816" WIDTH="70" HEIGHT="1704" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="大臣ヲ召テ。亦此ヲバ何トスベキト問給ヘバ。大臣前ノ如ク申シテ出ヌ。母ノ室ニ" />
+    <LINE TYPE="本文" X="1724" Y="816" WIDTH="71" HEIGHT="1703" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="行テ亦然々ノ夏ナム有ト云ヘバ。母ノ云ク。其レハ糸安キ芟也。水ニ浮テ見ニ。少シ" />
+    <LINE TYPE="本文" X="1654" Y="820" WIDTH="66" HEIGHT="1704" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="シヅム方ヲ本ト可知シト。大臣返リ參リテ此由ヲ申セバ。即水ニ入テ見給フニ。少" />
+  <LINE TYPE="本文" X="1585" Y="822" WIDTH="68" HEIGHT="1703" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="シ沈ム方ヲ本ト付テ遣シツ。其ノ後亦象ヲ遣テ。此ノ象ノ重サノ員計ヘテ奉レト申" />
+    <LINE TYPE="本文" X="1514" Y="818" WIDTH="69" HEIGHT="1701" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="シタリ。其ノ時ニ國王如此ノ云ヒ遺スルハイミシキ態カナト思シ煩テ。此大臣ヲ" />
+    <LINE TYPE="本文" X="1446" Y="813" WIDTH="69" HEIGHT="1713" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="召テ。此レハ何ガ可爲キト。今度ハ更ニ難 思得」キ哀也ト。大臣モ實ニ然カ侍ル克" />
+    <LINE TYPE="本文" X="1377" Y="810" WIDTH="68" HEIGHT="1710" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="也。雖然ト罷出テ思ヒ廻シテ申シ侍ト云テ出ス。國王思ス樣。此大臣我前ニテモ" />
+    <LINE TYPE="本文" X="1308" Y="811" WIDTH="67" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="可思得 キニ。カク家ニ出ツヽ思ヒ得テ來ルハ頗ル不 心得。家ニ何タル克ノ" />
+    <LINE TYPE="本文" X="1236" Y="796" WIDTH="68" HEIGHT="1713" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="有ルニヤト思ヒ疑ヒ給フ。而ル間大臣還リ參ス。國王此文ヲモ難ニ心得」クヤ有ラム" />
+    <LINE TYPE="本文" X="1167" Y="817" WIDTH="67" HEIGHT="1697" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ト思ヒテ。何ゾト開給バ。大臣申シテ云ク。此ヲ聊モ思ヒ得テ侍リ。象ヲ舟ニ乘セテ" />
+    <LINE TYPE="本文" X="1097" Y="812" WIDTH="69" HEIGHT="1698" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="水ニ浮ベツ。況程ノ水際ニ墨ヲ書テ注ヲ付ツ。其ノ後ニ象ヲ下シツ。次ニ舟ニ石ヲ" />
+    <SHAPE><POLYGON POINTS="1097,809,1097,2538,2214,2538,2214,809" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.481">
+    <LINE TYPE="本文" X="1011" Y="947" WIDTH="45" HEIGHT="999" CONF="0.542" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷五 七十余人流遣他國語第卅二" />
+  <SHAPE><POLYGON POINTS="1011,947,1011,1943,1056,1943,1056,947" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.596">
+    <LINE TYPE="本文" X="1005" Y="2136" WIDTH="39" HEIGHT="179" CONF="0.423" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="二百八十五" />
+    <SHAPE><POLYGON POINTS="1005,2137,1005,2315,1043,2315,1043,2137" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1011" Y="947" WIDTH="45" HEIGHT="999" CONF="0.531" />
+  <BLOCK TYPE="柱" X="1005" Y="2136" WIDTH="39" HEIGHT="179" CONF="0.380" />
+  <BLOCK TYPE="ルビ" X="3302" Y="1978" WIDTH="20" HEIGHT="111" CONF="0.560" />
+  <BLOCK TYPE="ルビ" X="1779" Y="1852" WIDTH="23" HEIGHT="78" CONF="0.452" />
+  <BLOCK TYPE="ルビ" X="3512" Y="995" WIDTH="21" HEIGHT="24" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="1638" Y="2086" WIDTH="19" HEIGHT="110" CONF="0.302" />
+</PAGE>
+
+</OCRDATASET>

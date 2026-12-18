@@ -1,0 +1,40 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s549.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.296">
+    <LINE TYPE="タイトル本文" X="2752" Y="316" WIDTH="324" HEIGHT="89" CONF="0.356" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="62873" />
+  <SHAPE><POLYGON POINTS="2753,316,2753,403,3076,403,3076,316" /></SHAPE>
+    </TEXTBLOCK>
+    <LINE TYPE="本文" X="3247" Y="646" WIDTH="47" HEIGHT="1363" CONF="0.415" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物法集 卷三十 一〇九〇" />
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="3247" Y="648" WIDTH="33" HEIGHT="250" CONF="0.353" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語集 卷二十" />
+  <LINE TYPE="本文" X="3260" Y="1901" WIDTH="31" HEIGHT="104" CONF="0.464" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="一〇九〇" />
+    <LINE TYPE="本文" X="3171" Y="605" WIDTH="50" HEIGHT="1690" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="殊にすぐれたりけり。朱雀院の御時より、村上の御門の御時などは、さかりにいみじき舍人にて、人もゆ" />
+    <LINE TYPE="本文" X="3103" Y="607" WIDTH="45" HEIGHT="1690" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="るし思ひけり。年たかくなりて、西の京に住みけり。隣なりける人俄に死にけるに、この厚行とぶらひ" />
+    <LINE TYPE="本文" X="3029" Y="608" WIDTH="47" HEIGHT="1692" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="に行きて、その子にあひて、別れの間の事どもとぶらひけるに、この死にたる親を出ださんに、門あしき" />
+    <LINE TYPE="本文" X="2951" Y="607" WIDTH="50" HEIGHT="1694" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="方に向へり。さればとて、さてあるべきにあらず、門よりこそ出だすべき事にてあれといふを聞きて、厚" />
+    <LINE TYPE="本文" X="2876" Y="608" WIDTH="50" HEIGHT="1691" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="行がいふやう、あしき方より出ださん事、ことに然るべからず。かつはあまたの御子たちのため、ことに" />
+    <LINE TYPE="本文" X="2804" Y="614" WIDTH="50" HEIGHT="1688" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="いまはしかるべし。厚行がへだての垣をやぶりて、それより出だし奉らん。かつは生き給ひたりし時、事" />
+    <LINE TYPE="本文" X="2726" Y="611" WIDTH="51" HEIGHT="1687" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="にふれて情のみありし人なり。かゝる折だにもその恩を報じ申さずば、何をもてかむくい申さんとい" />
+    <LINE TYPE="本文" X="2651" Y="617" WIDTH="55" HEIGHT="1688" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="へば、子どものいふやう、無緣なる人の家より出ださんことあるべきにあらず。忌の方なりとも、我が門" />
+    <LINE TYPE="本文" X="2580" Y="612" WIDTH="49" HEIGHT="1691" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="よりこそ出ださめといへども、僻言なしたまひそ。たゞ厚行が門よりいだし奉らんといひてかへりぬ。" />
+    <LINE TYPE="本文" X="2503" Y="612" WIDTH="52" HEIGHT="1693" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="我が子どもにいふやう、隣の主の死にたるいとほしければ、とぶらひに行きたりつるに、あの子ども" />
+    <LINE TYPE="本文" X="2428" Y="617" WIDTH="49" HEIGHT="1687" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="のいふやう、忌の方なれども、門は一つなれば、これよりこそ出ださめといひつれば、いとほしく思ひ" />
+    <LINE TYPE="本文" X="2355" Y="616" WIDTH="48" HEIGHT="1692" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="て、中の垣をやぶりて、我が門より出だし給へといひづるといふに、妻子ども聞きて、不思議の事したま" />
+    <LINE TYPE="本文" X="2277" Y="619" WIDTH="51" HEIGHT="1687" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ふ親かな。いみじき穀斷の聖なりとも、かゝる事する人やはあるべき。身思はぬといひながら、我が門よ" />
+    <LINE TYPE="本文" X="2204" Y="619" WIDTH="49" HEIGHT="1688" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="り隣の死人出だす人やある。かへす〴〵もあるまじき事なりと、皆いひあへり。厚行、僻言ないひあひ" />
+    <LINE TYPE="本文" X="2130" Y="617" WIDTH="48" HEIGHT="1690" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="そ。たゞ厚行がせんやうにまかせて見給へ。物忌じ、奇しく忌むやつは、命もみじかく、はか〴〵しきこ" />
+    <LINE TYPE="本文" X="2055" Y="619" WIDTH="50" HEIGHT="1688" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="となし。たゞ物忌まぬは、命もながく子孫も榮ゆ。いたく物いみ、奇しきは人といはず。愚を思ひ知り、身" />
+    <SHAPE><POLYGON POINTS="2052,606,2052,2311,3250,2311,3250,606" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.931">
+    <LINE TYPE="タイトル本文" X="1065" Y="1201" WIDTH="302" HEIGHT="326" CONF="0.931" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="欠" />
+  <SHAPE><POLYGON POINTS="1065,1200,1065,1527,1367,1527,1367,1200" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="2751" Y="312" WIDTH="326" HEIGHT="216" CONF="0.260" />
+  <BLOCK TYPE="柱" X="2751" Y="312" WIDTH="326" HEIGHT="216" CONF="0.428" />
+  <BLOCK TYPE="ノンブル" X="3259" Y="1901" WIDTH="32" HEIGHT="104" CONF="0.361" />
+  <BLOCK TYPE="ルビ" X="2323" Y="935" WIDTH="19" HEIGHT="73" CONF="0.630" />
+  <BLOCK TYPE="ルビ" X="2180" Y="1331" WIDTH="18" HEIGHT="165" CONF="0.600" />
+</PAGE>
+
+</OCRDATASET>

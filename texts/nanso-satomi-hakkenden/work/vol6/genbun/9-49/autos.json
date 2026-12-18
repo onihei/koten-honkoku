@@ -1,0 +1,98 @@
+[
+ {
+  "page": "s238R",
+  "j1": 553,
+  "j2": 566,
+  "ndl": "",
+  "opus": "結びて相背ざらん照据なり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s243R",
+  "j1": 29,
+  "j2": 37,
+  "ndl": "",
+  "opus": "整て、今日は城を",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s243R",
+  "j1": 206,
+  "j2": 207,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s244R",
+  "j1": 7,
+  "j2": 8,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s245R",
+  "j1": 417,
+  "j2": 418,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s248R",
+  "j1": 559,
+  "j2": 560,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s250R",
+  "j1": 149,
+  "j2": 155,
+  "ndl": "",
+  "opus": "亡父の志を、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s250R",
+  "j1": 216,
+  "j2": 217,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s253R",
+  "j1": 147,
+  "j2": 155,
+  "ndl": "",
+  "opus": "各病著に假托て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s254R",
+  "j1": 560,
+  "j2": 569,
+  "ndl": "",
+  "opus": "父東良の風ありて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s254L",
+  "j1": 113,
+  "j2": 114,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s257R",
+  "j1": 377,
+  "j2": 382,
+  "ndl": "",
+  "opus": "、某の事は",
+  "rule": "opus:ndl-drop"
+ }
+]

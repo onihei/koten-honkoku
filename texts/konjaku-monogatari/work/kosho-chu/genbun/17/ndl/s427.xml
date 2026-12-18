@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s427.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.823">
+    <LINE TYPE="割注" X="3126" Y="386" WIDTH="38" HEIGHT="136" CONF="0.512" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="怖フハ怖ヅ" />
+  <LINE TYPE="割注" X="3105" Y="388" WIDTH="31" HEIGHT="81" CONF="0.677" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ノ誤カ" />
+    <SHAPE><POLYGON POINTS="3106,386,3106,524,3165,524,3165,386" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.830">
+    <LINE TYPE="本文" X="3266" Y="679" WIDTH="32" HEIGHT="255" CONF="0.437" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語集 卷十七" />
+    <LINE TYPE="本文" X="3188" Y="594" WIDTH="43" HEIGHT="1737" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="行テ父母兄弟ニ此ノ事ヲ告テ我ガ爲ニ善根ヲ令修テ我ガ苦ヲ拔キ給ハ然ラバ我レ世々ニモ其ノ恩ヲ不可忘ズト云" />
+    <LINE TYPE="本文" X="3113" Y="596" WIDTH="43" HEIGHT="1736" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="テ失ヌ延好此レヲ聞テ恐レ怖フト云哀ビノ心ヲ發シテ立山ヲ出デテ忽ニ彼ノ七條ノ邊ニ至テ試ニ彼ノ女ノ云ヒシ所" />
+    <LINE TYPE="本文" X="3037" Y="595" WIDTH="44" HEIGHT="1735" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ尋ネ問フニ實ニ女ノ云シ違フ事无父母兄弟有リ延好彼等ニ値テ此ノ事ヲ告ルニ父母兄弟此レヲ聞テ皆涙ヲ" />
+    <LINE TYPE="本文" X="2962" Y="592" WIDTH="43" HEIGHT="1742" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="流シテ泣キ悲テ喜ブ事无限シ其ノ後忽ニ佛師ヲ語テ三尺ノ地藏菩薩ノ像一體ヲ造リ奉リ法華經三部ヲ書寫シテ亭" />
+    <LINE TYPE="本文" X="2887" Y="594" WIDTH="46" HEIGHT="1735" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="子ノ院ノ堂シ法會ヲ儲テ供養シ奉リツ其ノ日ノ講師大原ノ淨源供奉ト云フ人也法ヲ説クニ聞ク者皆涙ヲ不流ズト" />
+    <LINE TYPE="本文" X="2815" Y="594" WIDTH="43" HEIGHT="1739" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="云フ事无シ地藏菩薩ノ利益他ニ勝レ給ヘリ地藏講ニ一兩度參ル女ノ苦ニ代リ給フ事既ニ如此シ況ヤ心ヲ至シテ念" />
+    <LINE TYPE="本文" X="2739" Y="595" WIDTH="44" HEIGHT="1717" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ジ奉リ其ノ形像ヲ造リ畫キ奉ラム人ヲ助ケ給ハム事ヲ思ヒ遺テ世ノ人皆地藏菩薩ヲ歸依シ可奉語リ傳タトヤ" />
+    <SHAPE><POLYGON POINTS="2728,589,2728,2334,3248,2334,3248,589" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.716">
+    <LINE TYPE="タイトル本文" X="2665" Y="705" WIDTH="40" HEIGHT="344" CONF="0.761" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="(第三條註文ヲ見ヨ)" />
+  <SHAPE><POLYGON POINTS="2665,705,2665,1049,2705,1049,2705,705" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.867">
+    <LINE TYPE="タイトル本文" X="2591" Y="630" WIDTH="41" HEIGHT="834" CONF="0.709" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="三國傳記卷九山臥延好立山ニテ亡女言傳スル事" />
+  <LINE TYPE="本文" X="2515" Y="630" WIDTH="42" HEIGHT="1700" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="和ニ云ク、中比修行(者?)延好ト云フ山伏、越中ノ立山ニ登リ、一夜山ニ止マル。丑ノ刻計リニ、影ノ如" />
+    <LINE TYPE="本文" X="2438" Y="634" WIDTH="41" HEIGHT="1691" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="クナル人來テ悲ミ泣ク聲有リ。延好怪ンデ誰人ゾト問フ。忍ビアエヌ氣色ニテ答テ云ク、我レ本ハ平ノ" />
+    <LINE TYPE="本文" X="2363" Y="629" WIDTH="40" HEIGHT="1699" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="京七條ノ西ノ洞院東向キノ北ノ端、平ノ門ノ家ノ娘ナリ。父母兄弟皆今ニ在リ。我レ果報ツタナクシテ" />
+    <LINE TYPE="本文" X="2291" Y="629" WIDTH="40" HEIGHT="1704" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="命ヲ失ヘリ。罪業深ケレバ此山ノ地獄ニ墮ツ。然ニ我レ生前ニ、人ノサソヒニテ、祇墮林寺ノ地藏講ノ聽" />
+    <LINE TYPE="本文" X="2216" Y="630" WIDTH="41" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="聞ヲ二度スル故ニ、地藏我ガ苦ニ替ラセ給フ。其外ノ善根惣テ不修。此地獄ニハ、夜三度晝三度ノ苦患" />
+    <LINE TYPE="本文" X="2142" Y="634" WIDTH="40" HEIGHT="1686" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ヲ受ル也。一ニハ、猛炎ムセビ焦ルヽ事炭燼ノ如シ。二ニハ、劔ノ山ヲ登リ下ル事、骨肉皆徹盡ス。三ニ" />
+    <LINE TYPE="本文" X="2075" Y="642" WIDTH="39" HEIGHT="1678" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ハ、鬼來テ人打ツ事、楷ノ數三百六十四也。此三ノ內ニ、二度ノ聽聞ニ依テ、二ノ苦ヲバ地藏菩薩代ツテ" />
+    <SHAPE><POLYGON POINTS="2075,627,2075,2333,2632,2333,2632,627" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.924">
+    <LINE TYPE="本文" X="1933" Y="646" WIDTH="36" HEIGHT="1688" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="受ケ給フ。故ニ乘大悲大慈誓願、脫自業自得苦果。責鬼ニ杖種セラルヽ事未遁、楷骨ヲ徹リテ苦痛難" />
+    <LINE TYPE="本文" X="1862" Y="645" WIDTH="40" HEIGHT="1693" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="堪。我レ生レシ時、朝ニハ向鸞鏡事容餝、夕ニハ撫蟬翼薫衣裳。其鏡未ダ大臣ノ許ニ有リ。其ヲ撃" />
+    <LINE TYPE="本文" X="1787" Y="643" WIDTH="43" HEIGHT="1692" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="テ地藏菩薩ヲ供養シテ、此苦ヲ助ケヨト、父母ニ告ゲ給ハリ候ヘ。生々世々ニ奉報恩ト云フ。延好是ヲ" />
+    <LINE TYPE="本文" X="1710" Y="642" WIDTH="43" HEIGHT="1698" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="聞テ哀レニ思テ、其旨ヲ領掌シヌ。夜ニ及ンデ、深更ニ獄卒忽ニ來テ、彼ノ女ヲ縛リ劔ノ杖ニ懸テ、鐵杖" />
+    <LINE TYPE="本文" X="1634" Y="644" WIDTH="42" HEIGHT="1688" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ヲ以テ打ツ事三百六十四棒、五體ヨリ血ヲナガシ、六根離亂セリ。又傍ヲ見レバ、猛火俄ニ燼上リ、其中ニ" />
+    <LINE TYPE="本文" X="1559" Y="642" WIDTH="42" HEIGHT="1694" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="地藏菩薩御座シ、恭クモ忍辱慈悲ノ御膚ヲ焦ガシ給フ。又刀山釼樹ノ刄ニ、地藏菩薩楞嚴三昧ノ御姿ヲ" />
+    <LINE TYPE="本文" X="1485" Y="642" WIDTH="43" HEIGHT="1698" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="被破、代苦ノ血ヲ流シ給フ。凡ソ地藏尊ハ叩等活地獄樞、慇ニ助受苦罪人、交阿鼻焦熱炎、忝モ代定" />
+    <LINE TYPE="本文" X="1409" Y="641" WIDTH="43" HEIGHT="1698" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="業衆生」ト云ヘリ。實哉ト貴ク思ヒ、下向ノ後、道ノ便リニ不有レドモ、花洛ニ入テ、此子細ヲ彼ノ父母" />
+    <LINE TYPE="本文" X="1334" Y="649" WIDTH="42" HEIGHT="1692" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ニ語リケレバ、家中ノ者ドモ、歎キ悲ム事無限。軈テ三尺ノ地藏菩薩ヲ造リ、淨土ノ三部經ヲ書テ、布施" />
+    <LINE TYPE="本文" X="1264" Y="651" WIDTH="39" HEIGHT="1689" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ニ鏡ヲ取リ添エテ、亭子ノ院ニテ供養ス。導師ハ大原ノ靜源供奉ナリ。一音無碍ノ說法ハ、四攝禪定ノ花" />
+    <LINE TYPE="本文" X="1189" Y="646" WIDTH="42" HEIGHT="1686" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ撃ゲ、四弁弘誓ノ諷誦ハ、五分法身ノ月ヲ薫ゼリ。其夜大臣ノ夢ニ、白キ者紫雲ノ上ニ乘テ、昨日午ノ" />
+    <LINE TYPE="本文" X="1115" Y="642" WIDTH="43" HEIGHT="1693" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="時ニ、我ハ極樂ニ生レ侍ル也。結縁ノ人々ヲモ、必ズ引導シ奉ルベシト告ゲテ、西ヲ指シテ飛ビ歸ヘルト" />
+    <LINE TYPE="本文" X="1042" Y="640" WIDTH="37" HEIGHT="437" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="見ル事コソ貴ケレト云々。" />
+  <SHAPE><POLYGON POINTS="1039,640,1039,2343,1968,2343,1968,640" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="タイトル本文" X="962" Y="713" WIDTH="42" HEIGHT="419" CONF="0.797" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="(本書卷十四第七條參閱)" />
+  <SHAPE><POLYGON POINTS="962,714,962,1132,1004,1132,1004,714" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="タイトル本文" X="840" Y="751" WIDTH="54" HEIGHT="911" CONF="0.910" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="京住女人依地藏助得活語 第廿八" />
+  <SHAPE><POLYGON POINTS="840,751,840,1664,894,1664,894,751" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3266" Y="679" WIDTH="32" HEIGHT="255" CONF="0.519" />
+  <BLOCK TYPE="柱" X="745" Y="690" WIDTH="34" HEIGHT="1357" CONF="0.492" />
+  <BLOCK TYPE="ノンブル" X="3268" Y="1962" WIDTH="29" HEIGHT="78" CONF="0.779" />
+  <BLOCK TYPE="ノンブル" X="748" Y="1968" WIDTH="30" HEIGHT="81" CONF="0.490" />
+  <BLOCK TYPE="ルビ" X="1528" Y="1533" WIDTH="19" HEIGHT="61" CONF="0.624" />
+  <BLOCK TYPE="ルビ" X="2116" Y="972" WIDTH="16" HEIGHT="48" CONF="0.482" />
+  <BLOCK TYPE="ルビ" X="2731" Y="2035" WIDTH="16" HEIGHT="173" CONF="0.331" />
+</PAGE>
+
+</OCRDATASET>

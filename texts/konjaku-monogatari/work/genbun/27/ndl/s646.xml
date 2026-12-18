@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s646.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.739">
+    <LINE TYPE="本文" X="3480" Y="442" WIDTH="68" HEIGHT="238" CONF="0.528" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ケレバ、一本作" />
+    <SHAPE><POLYGON POINTS="3479,442,3479,680,3549,680,3549,442" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="本文" X="3815" Y="904" WIDTH="45" HEIGHT="1383" CONF="0.640" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿七桃蘭桂穴指出兒手招人語第三千二百二十二" />
+    <SHAPE><POLYGON POINTS="3815,904,3815,2287,3860,2287,3860,904" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3710" Y="754" WIDTH="55" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="其ノ大臣失テ後ハ。其ノ子孫ニテ有ケル人ノ宇隨ノ院ニ奉タリケル也。然レバ宇剛" />
+    <LINE TYPE="本文" X="3640" Y="768" WIDTH="54" HEIGHT="1696" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ院其ノ川原ノ院ニ住セ給ケル時ニ。醍醐ノ天皇ハ御子ニ御セバ。度〻行幸有テ微" />
+    <LINE TYPE="本文" X="3569" Y="756" WIDTH="55" HEIGHT="1703" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="妙カリケリ。然テ院ノ住セ給ケル時ニ。夜半許ニ西ノ臺ノ塗籠ヲ開テ。人ノソヨメ" />
+    <LINE TYPE="本文" X="3500" Y="761" WIDTH="56" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="キテ參ル氣色ノ有クレバ。院見遣セ給ケルニ。日ノ裝束直シクシタル人ノ。大刀帶" />
+    <LINE TYPE="本文" X="3432" Y="763" WIDTH="55" HEIGHT="1701" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ笏取リ畏リテ。二間許去キテ居タリケルヲ。院彼ハ何ニ人ヅト問セ給ケレバ。此" />
+    <LINE TYPE="本文" X="3359" Y="761" WIDTH="55" HEIGHT="1696" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ家ノ主ニ候フ翁也ト申ケレバ。院融ノ大臣カト問セ給ヒケレバ。然ニ候フト申ス" />
+    <LINE TYPE="本文" X="3289" Y="768" WIDTH="57" HEIGHT="1688" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ。院其レハ何ゾト問ハセ給マヘバ。家ニ候ヘバ住候フニ。此ク御マセバ忝ク所セ" />
+    <LINE TYPE="本文" X="3220" Y="768" WIDTH="56" HEIGHT="1686" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ク思給フル也。何ガ可ノ仕キト申セバ。院其レハ糸異樣ノ事也。我レハ人ノ家ヲヤハ" />
+    <LINE TYPE="本文" X="3149" Y="763" WIDTH="55" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="押取テ居タル。大臣ノ子孫ノ得サセタレバコソ住メ。者ノ靈也ト云ヘドモ事ノ理ヲ" />
+    <LINE TYPE="本文" X="3079" Y="773" WIDTH="59" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="モ不知ズ。何デ此ハ云ゾト高ヤカニ仰セ給ケレバ。靈怪消ツ樣ニ失ニクリ。其ノ後" />
+    <LINE TYPE="本文" X="3010" Y="765" WIDTH="57" HEIGHT="1707" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="亦現ルヽ事无カリケリ。其ノ時ノ人此ノ事ヲ聞テ院ヲゾ忝ク申ケル。猶只人ニハ似" />
+    <LINE TYPE="本文" X="2940" Y="769" WIDTH="54" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="サセ不給ザリクリ。此ノ大臣ノ靈ニ合テ此樣ニ至ヤカニ。異人ハ否不答シカシト" />
+    <LINE TYPE="本文" X="2872" Y="770" WIDTH="46" HEIGHT="749" CONF="0.884" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="ゾ云クルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2802" Y="816" WIDTH="49" HEIGHT="709" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="桃薗柱穴指出兒手招人語第三。" />
+  <LINE TYPE="本文" X="2731" Y="770" WIDTH="55" HEIGHT="1701" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。桃蘭ト云ハ今ノ世尊寺也。木ハ寺ニモ无クテ有ケル時ニ。西ノ宮ノ左ノ大臣ナ" />
+    <LINE TYPE="本文" X="2663" Y="773" WIDTH="54" HEIGHT="1704" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ム住給ケル。其ノ時ニ寢殿ノ辰巳ノ母屋ノ柱ニ。木ノ節ノ穴開タリケリ。夜ルニ成" />
+    <SHAPE><POLYGON POINTS="2662,758,2662,2478,3766,2478,3766,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2181" Y="775" WIDTH="52" HEIGHT="1691" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="レバ其ノ木ノ節ノ穴ヨリ小サキ見ノ手ヲ指出テ。人ヲ招ク事ナム有クル。大臣此レ" />
+    <LINE TYPE="本文" X="2111" Y="775" WIDTH="52" HEIGHT="1703" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヲ聞給テ糸奇異ク恠ビ驚テ。其ノ穴ノ上ニ經ヲ結付奉タリケレドモ尙招ケレバ。佛" />
+    <LINE TYPE="本文" X="2042" Y="771" WIDTH="52" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ヲ懸奉タリクレドモ招ク事尙不 止ザリタリ。此ク樣ミスレドモ敢テ不 止ラズ。一" />
+    <LINE TYPE="本文" X="1969" Y="763" WIDTH="53" HEIGHT="1708" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="夜三夜ヲ隔テ。夜半許ニ人ノ皆寢スル程ニ必ズ招ク也クリ。而ル間或ル人亦試ムト" />
+    <LINE TYPE="本文" X="1900" Y="767" WIDTH="53" HEIGHT="1699" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="思テ。征箭ヲ一筋其穴ニ指入タリケレバ。其ノ征箭ノ有クル限ハ招ク事无カリケレ" />
+    <LINE TYPE="本文" X="1833" Y="769" WIDTH="52" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="バ。其後箭抦ヲバ拔テ。征箭ノ身ノ限ヲ穴ニ深ク打入レタリケレバ。其ヨリ後ハ招" />
+    <LINE TYPE="本文" X="1761" Y="770" WIDTH="52" HEIGHT="1705" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ク事絶ニクリ。此レヲ思フニ心得ス事也。定メテ者ノ靈ナドノ爲ル事ニコソハ有" />
+    <LINE TYPE="本文" X="1693" Y="768" WIDTH="51" HEIGHT="1702" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="クメ。其レニ征箭ノ驗當ニ佛經ニ增リ奉テ恐ムヤハ。然レバ其ノ時ノ人皆此レヲ" />
+    <LINE TYPE="本文" X="1623" Y="762" WIDTH="51" HEIGHT="1163" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="聞テ。此ナム恠シビ疑ヒケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1555" Y="809" WIDTH="50" HEIGHT="635" CONF="0.909" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="冷泉院東洞院僧都殿靈語第四。" />
+    <LINE TYPE="本文" X="1482" Y="759" WIDTH="53" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。泉院ヨリハ南。東ノ洞院ヨリ東ノ角ハ。僧都殿ト云フ極タル惡キ所也。然レ" />
+    <LINE TYPE="本文" X="1413" Y="767" WIDTH="51" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="バ打解テ人住ム事无カリケリ。而ルニ其ノ冷泉院ヨリハ只北ハ。左大弁ノ宰相源ノ" />
+    <LINE TYPE="本文" X="1341" Y="757" WIDTH="53" HEIGHT="1712" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="扶義ト云ケル人ノ家也。其ノ左大弁ノ宰相ノ良ハ讃岐ノ守源ノ是輔ト云ケル人也。" />
+    <LINE TYPE="本文" X="1271" Y="758" WIDTH="52" HEIGHT="1708" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="其レニ其ノ家ニテ見ケレバ。向ノ僧都殿ノ戌亥ノ角ニハ大キニ高キ榎ノ木有ケリ。" />
+    <LINE TYPE="本文" X="1201" Y="758" WIDTH="52" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="彼レハ誰ソ時ニ成レバ。寢殿ノ前ヨリ赤キ單衣ノ飛デ。彼ノ戌亥ノ榎ノ木ノ方樣ニ" />
+    <LINE TYPE="本文" X="1132" Y="762" WIDTH="51" HEIGHT="1703" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="飛デ行テ木ノ末ニナム登ケル。然レバ此人レヲ見テ恐テ當リヘモ不寄ザリタル" />
+  <SHAPE><POLYGON POINTS="1130,758,1130,2481,2236,2481,2236,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.812">
+    <LINE TYPE="本文" X="1037" Y="893" WIDTH="44" HEIGHT="1405" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿七冷泉院東洞院僧都殿靈語第四千二百二十三" />
+    <SHAPE><POLYGON POINTS="1038,893,1038,2298,1081,2298,1081,893" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2167" Y="998" WIDTH="20" HEIGHT="92" CONF="0.613" />
+  <BLOCK TYPE="ルビ" X="2989" Y="1761" WIDTH="23" HEIGHT="37" CONF="0.445" />
+  <BLOCK TYPE="ルビ" X="3479" Y="1610" WIDTH="22" HEIGHT="75" CONF="0.368" />
+</PAGE>
+
+</OCRDATASET>

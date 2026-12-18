@@ -1,0 +1,74 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s409.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="本文" X="3218" Y="573" WIDTH="47" HEIGHT="1730" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="ノ後此ノ寺ノ靈驗揭焉勝利不思議也此レニ依テ國ノ諸ノ人上中下ノ男女首ヲ促テ參リ集ル事雲ノ如トシ然レバ" />
+    <LINE TYPE="本文" X="3142" Y="571" WIDTH="47" HEIGHT="1738" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="出來ル所信施ノ物山岳ニ滿テ置ク所无シ藏明本ヨリ施ノ心深人ノ乞フニ隨テ物ヲ施シケ此レ偏ニ地藏菩薩ノ利" />
+    <LINE TYPE="本文" X="3067" Y="569" WIDTH="49" HEIGHT="1734" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="生方便ノ故也然レバ人專ニ地藏ニ可仕シ其ノ淸水寺靈驗揭焉 于 今國ノ人首ヲ擧テ 詣グル所也 ヲ語リ傳ク" />
+    <LINE TYPE="本文" X="3001" Y="574" WIDTH="27" HEIGHT="89" CONF="0.846" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ルトヤ" />
+    <LINE TYPE="本文" X="2922" Y="684" WIDTH="37" HEIGHT="342" CONF="0.820" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="(第三條註文ヲ見ヨ)" />
+    <SHAPE><POLYGON POINTS="2924,570,2924,2308,3286,2308,3286,570" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.947">
+    <LINE TYPE="タイトル本文" X="2800" Y="722" WIDTH="54" HEIGHT="848" CONF="0.945" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="沙彌藏念世稱地藏變化語 第八" />
+  <SHAPE><POLYGON POINTS="2800,722,2800,1571,2854,1571,2854,722" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.951">
+    <LINE TYPE="本文" X="2692" Y="569" WIDTH="47" HEIGHT="1741" CONF="0.942" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今昔陸奧ノ國ノ國府ニ小松寺ト云フ寺有リ中比一ノ沙彌有テ其ノ寺ニ住ス名ヲバ藏念ト云フ此レハ平ノ將門ガ孫" />
+    <LINE TYPE="本文" X="2617" Y="569" WIDTH="45" HEIGHT="1741" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="良門ガ子也彼ノ良門ハ金泥ノ大般若經一部ヲ書寫供養セル者也此ノ沙彌月ノ廿四日ニ生タル故ニ父母有テ地藏" />
+    <LINE TYPE="本文" X="2541" Y="569" WIDTH="46" HEIGHT="1742" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="菩薩ニ寄テ藏念トハ云フ也此ノ沙彌幼ノ時ヨリ專ニ地藏菩薩ヲ念ジ奉テ起居ニ就テモ常ニ心ヲ係テ怠ル事无シ亦其" />
+    <LINE TYPE="本文" X="2462" Y="574" WIDTH="46" HEIGHT="1736" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ノ沙彌ノ形チ美麗シ見ル人皆此レヲ讃ム亦其ノ音微妙聞ク者皆此レヲ貴ア人此ノ沙彌ヲ名付テ地藏小院ト云" />
+    <LINE TYPE="本文" X="2388" Y="574" WIDTH="44" HEIGHT="1736" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="フ凡ソ此ノ沙彌其ノ行甚ダ奇特也門々戶々ニ行テ自ラ錫杖ヲ振テ地藏ノ名ヲ唱ヘテ人ニ令聞ム日々夜々ニ行テ口" />
+    <LINE TYPE="本文" X="2315" Y="575" WIDTH="47" HEIGHT="1731" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニ寶螺ヲ吹テ地藏ノ悲願ヲ讃ム此レニ依テ心發ス人世ニ多カリ熱生放逸ヲ業ト爲ル人也ト云 此ノ沙彌ヲ見テハ" />
+    <LINE TYPE="本文" X="2239" Y="569" WIDTH="48" HEIGHT="1742" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="卽チ惡心ヲ止メテ忽ニ善心ヲ發ス然レバ沙彌ヲ地藏菩薩ノ大悲ノ化現也トゾ云ヒケ如 此￣ 經ルニ沙彌齡" />
+    <LINE TYPE="本文" X="2160" Y="572" WIDTH="52" HEIGHT="1726" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="七十ニ滿テ獨リ深キ山ニ入テ跡ヲ暗クシ失ナ然レバ國内ノ貴賤ノ男女此ノ沙彌ノ失ヌル事ヲ惜ムデ尋求ムト云フ。" />
+  <LINE TYPE="本文" X="2087" Y="573" WIDTH="43" HEIGHT="1734" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="値フ事无クシ皆掌ヲ合ヒテ彼ノ沙彌ノ入ル方ノ山ニ向テ悲ビ歎キテ禮拜シケ國ノ人皆地藏小院ハ此レ實ニ生身ノ地" />
+    <SHAPE><POLYGON POINTS="2083,566,2083,2314,2740,2314,2740,566" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.815">
+    <LINE TYPE="割注" X="1568" Y="361" WIDTH="38" HEIGHT="139" CONF="0.828" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="ノ名號以下" />
+    <LINE TYPE="割注" X="1511" Y="360" WIDTH="42" HEIGHT="139" CONF="0.747" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="條所引ノ靈" />
+    <LINE TYPE="割注" X="1459" Y="360" WIDTH="41" HEIGHT="134" CONF="0.728" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="錯雜混入セ" />
+    <LINE TYPE="割注" X="1421" Y="361" WIDTH="47" HEIGHT="136" CONF="0.666" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="シモノナラ" />
+    <SHAPE><POLYGON POINTS="1417,360,1417,502,1607,502,1607,360" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="本文" X="1937" Y="568" WIDTH="42" HEIGHT="1729" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="藏菩薩ニ在シテ而ルニ我等罪重キガ故ニ忽ニ我等ヲ弃テヽ淨土ニ返リ給ヌル也アリ云テ歎キ悲ビ合ハ聞" />
+    <LINE TYPE="本文" X="1867" Y="575" WIDTH="47" HEIGHT="906" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ユル事无失畢テ止此此奇異ノ事也奇異ノ事也トヤ" />
+  <SHAPE><POLYGON POINTS="1865,568,1865,2297,1979,2297,1979,568" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.906">
+    <LINE TYPE="タイトル本文" X="1794" Y="606" WIDTH="39" HEIGHT="377" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="○地藏菩薩靈驗記卷中" />
+    <LINE TYPE="本文" X="1719" Y="606" WIDTH="49" HEIGHT="1700" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="奥州小松寺ニ藏念房ト白ス沙彌アリ、是ハ良門ノ苗裔ナリ。抑〻此良門ト申スハ、金泥ノ大般若經ヲ書寫" />
+    <LINE TYPE="本文" X="1642" Y="613" WIDTH="50" HEIGHT="1694" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="シ供養シタリシ人ナリ。業ノ所招、一子ナキコトヲ哀シミ、諸ノ佛神ニ祈求シ申シケル、一時妻女ノ夢" />
+    <LINE TYPE="本文" X="1566" Y="615" WIDTH="48" HEIGHT="1691" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ニ、小僧來リテ宿ヲ假リ玉フ。吾ハ是地藏菩薩ナリ。且クトノ玉フホドニ、アマリノ喜サニ懷ヲノ名號" />
+    <LINE TYPE="本文" X="1491" Y="614" WIDTH="48" HEIGHT="1692" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ誦シ、手ニハ念珠ヲ不舍、心ニ慈仁ヲ思ヒ、三業勇猛ニ精進シテ、眞ノ導師トモ云ベシ。去ホドニ威驗" />
+    <LINE TYPE="本文" X="1414" Y="610" WIDTH="48" HEIGHT="1699" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="自在ニシテ、蹈波乘雲テ來去シ玉フゴトニ、地藏ノ像ヲ負奉リ玉ヘリ。木食草衣ノ形體、樹下石上ノ栖" />
+    <LINE TYPE="本文" X="1340" Y="613" WIDTH="47" HEIGHT="1695" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ト見エシモ、花池寶閣ノ淨土、七寶莊嚴ノ床トゾ覺フ。化導ノ功ヲ菩薩ニ讓リ奉ルトテ、年齡百歲ニ充" />
+    <LINE TYPE="本文" X="1264" Y="615" WIDTH="47" HEIGHT="1694" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="テ、廿四日ノ曉、錫杖ヲ取テ履ヲ踏ミ、庭上ニ出玉ヘバ、白雲下テ上人ヲ覆フト思ヘバ、雲上遙ニ登リ玉" />
+    <LINE TYPE="本文" X="1191" Y="618" WIDTH="48" HEIGHT="1692" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ヒ。又三十五日ヲ經テ亦皈リ給テ、又飛去玉ヒヌ。自爾已來不現。良ニ神變不測ノ上人、地藏ノ變作、等" />
+    <LINE TYPE="本文" X="1115" Y="610" WIDTH="49" HEIGHT="1700" CONF="0.941" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="流法身トヤ申スベキ。寔ニ無爲ノ指南、寂滅ノ主ナルベシ。如是事ヲ聞ニ付テモ、皈依シ奉ルベキハ、此" />
+    <LINE TYPE="本文" X="1040" Y="612" WIDTH="39" HEIGHT="322" CONF="0.928" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="尊可賴悲願ナリ。」" />
+    <SHAPE><POLYGON POINTS="1039,606,1039,2312,1827,2312,1827,606" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="タイトル本文" X="916" Y="726" WIDTH="55" HEIGHT="854" CONF="0.951" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="僧淨源祈 地藏絹與老母語 第九" />
+  <SHAPE><POLYGON POINTS="916,725,916,1580,971,1580,971,725" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.452">
+    <LINE TYPE="本文" X="810" Y="575" WIDTH="52" HEIGHT="1738" CONF="0.943" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="今昔比叡ノ山ノ橫川ニ僧有ケリ名ヲバ淨源ト云フ俗姓ハ紀ノ氏慶祐阿闍梨ト云フ人ノ入室寫瓶ノ弟子也年來山" />
+  <SHAPE><POLYGON POINTS="749,578,749,2312,862,2312,862,578" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="742" Y="660" WIDTH="32" HEIGHT="254" CONF="0.850" />
+  <BLOCK TYPE="柱" X="3294" Y="653" WIDTH="31" HEIGHT="259" CONF="0.374" />
+  <BLOCK TYPE="ノンブル" X="753" Y="1937" WIDTH="31" HEIGHT="74" CONF="0.847" />
+  <BLOCK TYPE="ノンブル" X="3300" Y="1929" WIDTH="29" HEIGHT="85" CONF="0.364" />
+  <BLOCK TYPE="ルビ" X="1614" Y="1458" WIDTH="20" HEIGHT="49" CONF="0.594" />
+  <BLOCK TYPE="ルビ" X="3292" Y="655" WIDTH="35" HEIGHT="1361" CONF="0.512" />
+  <BLOCK TYPE="ルビ" X="3263" Y="837" WIDTH="23" HEIGHT="1064" CONF="0.377" />
+  <BLOCK TYPE="ルビ" X="2195" Y="2276" WIDTH="24" HEIGHT="33" CONF="0.375" />
+  <BLOCK TYPE="ルビ" X="3192" Y="2186" WIDTH="20" HEIGHT="23" CONF="0.351" />
+  <BLOCK TYPE="ルビ" X="2278" Y="1778" WIDTH="20" HEIGHT="191" CONF="0.320" />
+  <BLOCK TYPE="ルビ" X="2274" Y="1766" WIDTH="18" HEIGHT="204" CONF="0.273" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s132.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.542">
+    <LINE TYPE="本文" X="3684" Y="937" WIDTH="56" HEIGHT="1327" CONF="0.473" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷四天竺大天語第廿三百九十八" />
+    <SHAPE><POLYGON POINTS="3684,936,3684,2266,3740,2266,3740,936" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.956">
+    <LINE TYPE="本文" X="3609" Y="805" WIDTH="38" HEIGHT="53" CONF="0.694" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ヤ。" />
+    <LINE TYPE="本文" X="3527" Y="847" WIDTH="54" HEIGHT="394" CONF="0.834" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="天竺大天語第廿三。" />
+    <LINE TYPE="本文" X="3435" Y="794" WIDTH="77" HEIGHT="1711" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔。天竺ニ佛涅槃ニ入給テ四百年來ニ。未度羅國ト云フ國ニ大天ト云人有リ。其" />
+    <LINE TYPE="本文" X="3366" Y="801" WIDTH="75" HEIGHT="1699" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ父畜ノ爲ニ大海ニ浮テ他國ヘ行ヌ。其ノ間大天此ノ世ニ端正美麗勝タラン女ヲ" />
+    <LINE TYPE="本文" X="3294" Y="795" WIDTH="76" HEIGHT="1710" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="以テ妻トセント思テ求ルニ。不求得シテ家ニ歸タルニ。其母端正美麗ニシテ。世" />
+    <LINE TYPE="本文" X="3280" Y="1973" WIDTH="26" HEIGHT="108" CONF="0.250" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ヒサシク" />
+  <LINE TYPE="本文" X="3222" Y="803" WIDTH="77" HEIGHT="1702" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ニ此レニ勝タル女ナカリケリト見チ。母ヲ娶テ妻トセリ。月來相ヒ棲ム程ニ。父數" />
+    <LINE TYPE="本文" X="3156" Y="798" WIDTH="73" HEIGHT="1702" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ月ヲ經テ海ヨリ還リ來テ岸ニ着ク裡ニ。大天思フ樣。我レ母ヲ妻トスルニ依テ。" />
+    <LINE TYPE="本文" X="3087" Y="793" WIDTH="72" HEIGHT="1701" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="又還リ來リナバ。定メテ我レヲ善シト不」思フ。未ダ陸ニ未ダ陸ニ不 上前ニ行キ向テ" />
+    <LINE TYPE="本文" X="3015" Y="792" WIDTH="75" HEIGHT="1704" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="父ヲ殺シツ。其ノ後思フ支無クシテ棲ム裡ニ。大天白地ニ外ニ行タル間ニ。母隣ニ" />
+    <LINE TYPE="本文" X="2946" Y="791" WIDTH="75" HEIGHT="1712" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="行テ暫ク有ルヲ。大天遂ヲ此ヲ密ニ隣ニ行テ他ノ男ニ要スルゾト思ヒテ。大ニ瞋" />
+    <LINE TYPE="本文" X="2874" Y="795" WIDTH="76" HEIGHT="1707" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ成テ母ヲ捕ヘテ打殺シツ。既ニ父母ヲ殺シツ。大天此ノ度ヲ耻テ怖シテ本ノ栖" />
+    <LINE TYPE="本文" X="2806" Y="794" WIDTH="75" HEIGHT="1700" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ去テ。遙カニ遠キ所ニ行キ住ム程ニ。此ノ本ノ國ニ有シ一人ノ羅漢ノ比丘有ケ" />
+    <LINE TYPE="本文" X="2739" Y="791" WIDTH="72" HEIGHT="1704" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="リ。其ノ羅漢大天ガ今住ム所ニ來リ有ケルヲ。其ノ時ニ大天此ノ羅漢ヲ見テ思フ樣。" />
+    <LINE TYPE="本文" X="2665" Y="785" WIDTH="74" HEIGHT="1707" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="我レ本ノ栖ニシテ父母ヲ殺ニキ。此ノ支ヲ耻ヂ恐ルヽニ依テ此ノ腎ニ住ム。爰ニシ" />
+    <LINE TYPE="本文" X="2599" Y="790" WIDTH="69" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ父母ヲ殺セリシ夏ヲ深ク隱ス。而ルニ此羅漢此ニ來レリ。定メテ人ニ語ラント" />
+    <LINE TYPE="本文" X="2526" Y="793" WIDTH="73" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ス。然レバ只□如シ。此羅漢ヲ失テント思テ羅漢ヲ殺シツ。然レバ既ニ三逆罪ヲ" />
+    <SHAPE><POLYGON POINTS="2529,785,2529,2511,3634,2511,3634,785" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.850">
+    <LINE TYPE="タイトル本文" X="1694" Y="466" WIDTH="40" HEIGHT="186" CONF="0.590" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ト、恐當作ヲ" />
+  <SHAPE><POLYGON POINTS="1694,466,1694,652,1734,652,1734,466" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.940">
+    <LINE TYPE="本文" X="2104" Y="785" WIDTH="53" HEIGHT="433" CONF="0.780" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="犯ツ。其後大天下文闕" />
+  <LINE TYPE="本文" X="2030" Y="829" WIDTH="55" HEIGHT="689" CONF="0.844" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="龍樹俗時作隱形藥語第二十四。" />
+    <LINE TYPE="本文" X="1944" Y="783" WIDTH="72" HEIGHT="1709" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="今昔。西天竺ニ龍樹菩薩ト申ス聖人在シケリ。始メ俗ニ在ケル時ニハ。外道ノ典籍" />
+    <LINE TYPE="本文" X="1874" Y="787" WIDTH="70" HEIGHT="1707" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ノ法ヲ習ヘリ。其時ニ俗三人有テ。語ヒ合テ隱居ノ藥ヲ造ル。其藥ヲ造ル樣ハ。寄" />
+    <LINE TYPE="本文" X="1803" Y="784" WIDTH="71" HEIGHT="1711" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="生ヲ五寸ニ切テ隱干ニ百日干テ。其レヲ以テ造ル藥ニナン有ケル。其レヲ以テ其" />
+    <LINE TYPE="本文" X="1735" Y="782" WIDTH="68" HEIGHT="1706" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="法ヲ習テ。其ノ本ヲ警ニ持シツレバ。隱レ蓑ト云ラン物ノ樣ニ。形ヲ隱シテ人見ル" />
+    <LINE TYPE="本文" X="1662" Y="782" WIDTH="70" HEIGHT="1712" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="支無シ。而ルニ此ノ三人ノ俗心ヲ合セテ。此ノ隱形ノ藥ト頭ニ至チ。國王ノ宮ニ入" />
+    <LINE TYPE="本文" X="1592" Y="790" WIDTH="68" HEIGHT="1703" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="テ諸ノ后妃ヲ犯ス。后遂形ハ不見ス者ノ寄リ來テ觸ルレバ。恐チ怖レテ國王ニ忍" />
+    <LINE TYPE="本文" X="1520" Y="791" WIDTH="71" HEIGHT="1702" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="テ申ス。近來形ハ不見ヌ者ノ。寄リ來テ觸ル者ナン有ルト。國王此ノ吏ヲ聞テ。智" />
+    <LINE TYPE="本文" X="1456" Y="788" WIDTH="67" HEIGHT="1703" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="リ御クル人ニテ思ヒ給フ樣。此レハ隱形藥ヲ造テカク爲ルニコソ有メレ。此ヲ可" />
+    <LINE TYPE="本文" X="1386" Y="786" WIDTH="70" HEIGHT="1700" CONF="0.861" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="爲キ樣ハ。粉テ王宮ノ内ニ隙無ク蒔テン。然レバ身ヲ隱ス者也ト云フトモ。足ノ" />
+    <LINE TYPE="本文" X="1313" Y="784" WIDTH="71" HEIGHT="1705" CONF="0.861" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="形付テ粉ヲシカン方ハ騷ガシク顯ハレナント被搆テ。粉ヲ多ク召テ宮ノ内ニ隙無" />
+    <LINE TYPE="本文" X="1246" Y="792" WIDTH="68" HEIGHT="1692" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ク蒔ツ。粉ト云ハ八ウニ也。此ノ三人ノ者宮ノ內ニ有ル時ニ。此ノ粉テ蒔キ込ツレ" />
+    <LINE TYPE="本文" X="1175" Y="792" WIDTH="68" HEIGHT="1701" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="バ。足ノ跡ノ顯ハルヽニ隨テ。大刀拔タル者共ヲ多ク入レテ。足跡ノ付ク所ヲ押量" />
+    <LINE TYPE="本文" X="1108" Y="790" WIDTH="67" HEIGHT="1703" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="リテ切レバ。二人ハ切リ伏ラレヌ。今一人ハ龍樹菩薩ニ在マス。被切レ侘ビテ。后" />
+    <LINE TYPE="本文" X="1039" Y="793" WIDTH="67" HEIGHT="1692" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ノ御裳ノ裾ヲ曳キ被ギテ臥シ給テ。心ノ内ニ多ノ願ヲ發シ給フ。其ノ氣ニヤ有リケ" />
+    <SHAPE><POLYGON POINTS="1035,774,1035,2512,2154,2512,2154,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.644">
+    <LINE TYPE="本文" X="948" Y="921" WIDTH="52" HEIGHT="1249" CONF="0.533" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷四龍樹俗時作隱形藥語第廿四百五" />
+    <LINE TYPE="本文" X="945" Y="2106" WIDTH="38" HEIGHT="153" CONF="0.451" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="百九十九" />
+    <SHAPE><POLYGON POINTS="946,924,946,2256,999,2256,999,924" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="945" Y="2106" WIDTH="38" HEIGHT="153" CONF="0.265" />
+  <BLOCK TYPE="ルビ" X="3280" Y="1973" WIDTH="26" HEIGHT="108" CONF="0.512" />
+  <BLOCK TYPE="ルビ" X="1645" Y="1944" WIDTH="20" HEIGHT="57" CONF="0.470" />
+  <BLOCK TYPE="ルビ" X="1572" Y="2454" WIDTH="26" HEIGHT="35" CONF="0.277" />
+</PAGE>
+
+</OCRDATASET>

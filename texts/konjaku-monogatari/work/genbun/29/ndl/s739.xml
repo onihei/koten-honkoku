@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s739.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.696">
+    <LINE TYPE="本文" X="3425" Y="436" WIDTH="71" HEIGHT="249" CONF="0.522" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="町、一本作維" />
+    <LINE TYPE="本文" X="3315" Y="435" WIDTH="39" HEIGHT="247" CONF="0.263" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="目、一本此上右" />
+    <LINE TYPE="本文" X="3283" Y="436" WIDTH="38" HEIGHT="138" CONF="0.276" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="維衡二字" />
+    <LINE TYPE="本文" X="3179" Y="440" WIDTH="39" HEIGHT="209" CONF="0.774" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="ノ、據一本補" />
+    <SHAPE><POLYGON POINTS="3180,433,3180,684,3497,684,3497,433" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.887">
+    <LINE TYPE="タイトル本文" X="3831" Y="896" WIDTH="43" HEIGHT="1362" CONF="0.596" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔物語卷廿九丹波守平貞盛取兒千語第廿五千四百二十" />
+  <SHAPE><POLYGON POINTS="3831,897,3831,2258,3874,2258,3874,897" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="3730" Y="756" WIDTH="48" HEIGHT="1706" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔平ノ貞盛ノ朝臣ト云フ兵有クリ。丹波ノ守ニテ有ケル時。其ノ國ニ有ケルニ身" />
+    <LINE TYPE="本文" X="3661" Y="768" WIDTH="48" HEIGHT="1686" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ悪キ瘡ノ出タリケレバ。□ノ□ト云止ゴトナキ醫師ヲ迎ヘ下シテ見セケレ" />
+    <LINE TYPE="本文" X="3586" Y="766" WIDTH="52" HEIGHT="1687" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="バ。醫師此レヲ極シク可愼キ瘡也。然レバ兒干ト云フ藥ヲ求メテ可治キ也其レ" />
+    <LINE TYPE="本文" X="3516" Y="768" WIDTH="50" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ハ人ニ不知セヌ藥也。日來經バ其レモ難聞カリナム。疾ク可ニ求給キ也ト云テ外" />
+    <LINE TYPE="本文" X="3445" Y="766" WIDTH="51" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ナル所ニ出ス。然レバ守我ガ子ノ左ヱ門ノ尉□ト云フヲ呼テ。我ガ瘡ヲバ疵ト此" />
+    <LINE TYPE="本文" X="3377" Y="769" WIDTH="50" HEIGHT="1685" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ノ醫師ハ見テケリ。極ジキ態カナ。増メ此ノ藥ヲ求メバ更ニ世ニ隱レ不有之。然レ" />
+    <LINE TYPE="本文" X="3306" Y="766" WIDTH="50" HEIGHT="1693" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="バ其妻コソ懷妊シタナレ。其レ我レニ得サセヨト云フヲ開クニ・目モ暗テ更ニ物不" />
+    <LINE TYPE="本文" X="3237" Y="761" WIDTH="50" HEIGHT="1704" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="思ズ。然リトテ可惜キ樣无レバ早ウ疾ク召セト答フレバ。貞盛糸喜シ。然ラバ其" />
+    <LINE TYPE="本文" X="3168" Y="767" WIDTH="51" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ハ暫シ外ニ御シテ葬リノ儲ケヲセヨト云ヒ固メツ。然テ□此ノ醫師ノ許ニ行テ。" />
+    <LINE TYPE="本文" X="3098" Y="757" WIDTH="52" HEIGHT="1708" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="此ル事ナム有ルト泣〻ク語リケレバ。醫師モ此ヲ聞テ泣ヌ。然テ云フ樣。此事ヲ聞" />
+    <LINE TYPE="本文" X="3028" Y="765" WIDTH="50" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="クニ實ニ奇異シ。已搆ヘムト云テ舘ニ行テ何ゾ藥ハ有ヤト守ニ問ヘバ。守其レガ糸" />
+    <LINE TYPE="本文" X="2957" Y="760" WIDTH="52" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="難クヲ无キ也然レバ左ヱ門ノ尉ノ妻ノ懷妊シタルヲ乞得タルト答フレバ。醫師其" />
+    <LINE TYPE="本文" X="2888" Y="764" WIDTH="50" HEIGHT="1700" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="レラバ何ニセム我カ胤ハ藥ニ不成ズ。疾ク求メ舊給ヘト云ヘバ。守歎テ然ハ何カ可" />
+    <LINE TYPE="本文" X="2819" Y="763" WIDTH="50" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="」爲キ尋子コト云フニ。人有テ御炊ノ女ヨソ懷妊シテ六月ニ成スレト云ケレバ。然" />
+    <LINE TYPE="本文" X="2751" Y="766" WIDTH="48" HEIGHT="1696" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ラバ其レヲ疾ク取セコト云テ開テ見ケレバ。女子ニテ有クレハ弃テクリ。然レバ外" />
+    <LINE TYPE="本文" X="2680" Y="767" WIDTH="51" HEIGHT="1691" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ニ亦求メテ守生キニケリ。然テ醫師ニ吉キ馬裝束米ナド員不知取セテ返シ上スト" />
+  <SHAPE><POLYGON POINTS="2676,756,2676,2466,3779,2466,3779,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2208" Y="768" WIDTH="58" HEIGHT="1694" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ。子ノ左工門ノ尉ヲ呼デ密ニ云ク。我ガ瘡ハ疵ニテ有クレバ兒干ヲコソ付テクレ" />
+    <LINE TYPE="本文" X="2139" Y="769" WIDTH="54" HEIGHT="1697" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ト世ニ弘ゴリテ聞ニナムトス。公モ我レヲバ憑モシキ者ニ思シ食テ。夷亂レタリト" />
+    <LINE TYPE="本文" X="2068" Y="763" WIDTH="56" HEIGHT="1702" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ陸奥ノ國ヘモ遣サムトスナリ。其レニ其ノ人ニコソ被射ニケレト聞エムハ極キ" />
+    <LINE TYPE="本文" X="1999" Y="762" WIDTH="55" HEIGHT="1711" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="事ニハ非ズヤ。然レバ此ノ醫師ヲ搆ヘテ失ナヒテムト思フヲ。今日京ヘ上セムニ行" />
+    <LINE TYPE="本文" X="1929" Y="763" WIDTH="56" HEIGHT="1714" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="會テ射致セト云ケレバ。左ヱ門ノ尉糸安キコトニ候フ。罷上ラムヲ山ニ罷會テ。強" />
+    <LINE TYPE="本文" X="1856" Y="764" WIDTH="59" HEIGHT="1711" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="盜ヲ造テ射致シ候ヒナム。然レバ夕サリ懸テ出シ立サセ可給キ也ト云ヘバ。守然" />
+    <LINE TYPE="本文" X="1787" Y="770" WIDTH="55" HEIGHT="1706" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ナヽリトテ。左ヱ門ノ尉ゾ其ノ搆ヘ仕ラムトテ急ギ出ス。然テ忍テ左工門ノ尉醫師" />
+    <LINE TYPE="本文" X="1719" Y="768" WIDTH="56" HEIGHT="1706" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ會テ密ニ云ク。然〻ノコトヲナム守宣フ。其レラバ何ガ可ノ爲キト云ヘバ。醫師奇" />
+  <LINE TYPE="本文" X="1648" Y="760" WIDTH="56" HEIGHT="1714" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="異ク思テ。只何ニモ共ニ量ラヒテ助ケ可給キ也ト云ヘバ。左ヱ門ノ尉ノ云ク。上給" />
+    <LINE TYPE="本文" X="1578" Y="775" WIDTH="56" HEIGHT="1682" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ハムニ山マデ送リニ被付ル判官代ヲバ馬ニ乘セテ。其ハ歩ニテ山ヲ越エ給ヘ。一" />
+    <LINE TYPE="本文" X="1510" Y="765" WIDTH="55" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="日ノ事ノ世〻ニモ難忘ク要ク候ヘバ此ク告申ス也ト。醫師手ヲ摺テ喜ブ。然ル氣" />
+    <LINE TYPE="本文" X="1440" Y="762" WIDTH="57" HEIGHT="1710" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="无クテ出シ立レバ。西ノ時計ニ出立ヌ。左工門ノ尉ガ教ヘツルマヽニ。山ニテ醫師" />
+    <LINE TYPE="本文" X="1368" Y="757" WIDTH="58" HEIGHT="1710" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="馬ヨリ下テ從者ノ樣ニ成テ行クニ盜人出來ヌ。盜人馬ニ乘テ行ク判官代ヲ主ヅト" />
+    <LINE TYPE="本文" X="1297" Y="761" WIDTH="58" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="思フ樣ニテ。搆ヘタル事ナレバ射致シツ。從者共ハ皆迯テ散ニクレバ。醫師平カニ" />
+    <LINE TYPE="本文" X="1225" Y="762" WIDTH="60" HEIGHT="1701" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="京ニ上着ニケリ。左ヱ門ノ尉ハ舘ニ返テ射致シツル由ヲ守ニ云ケレバ。守喜テ有ケ" />
+    <LINE TYPE="本文" X="1157" Y="765" WIDTH="58" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ル間ニ醫師ハ存ツテ京ニ有テ。判官代ヲ射致シテクレバ。守此ハ何ニシタル事ゾト" />
+    <SHAPE><POLYGON POINTS="1156,759,1156,2478,2262,2478,2262,759" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="タイトル本文" X="1061" Y="897" WIDTH="47" HEIGHT="1393" CONF="0.641" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷廿九丹波守平貞盛取兒干語第廿五千四百二十一" />
+  <SHAPE><POLYGON POINTS="1060,897,1060,2290,1108,2290,1108,897" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="2047" Y="2568" WIDTH="34" HEIGHT="33" CONF="0.669" />
+</PAGE>
+
+</OCRDATASET>

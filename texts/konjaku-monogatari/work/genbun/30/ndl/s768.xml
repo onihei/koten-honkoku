@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s768.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.785">
+    <LINE TYPE="タイトル本文" X="3569" Y="436" WIDTH="37" HEIGHT="212" CONF="0.554" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="奉、イ本作擧" />
+  <SHAPE><POLYGON POINTS="3569,436,3569,648,3606,648,3606,436" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.874">
+    <LINE TYPE="タイトル本文" X="3876" Y="896" WIDTH="41" HEIGHT="1398" CONF="0.705" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷三十大納言如被取内舍人語第八千四百七十六" />
+  <SHAPE><POLYGON POINTS="3876,896,3876,2294,3917,2294,3917,896" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3769" Y="749" WIDTH="54" HEIGHT="1712" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="許思ヱクム。ヤガテ其コニ泣臥ニケリ。然テ二日許其ニ有ケル程ニ女ノ祖ノ大貳此" />
+    <LINE TYPE="本文" X="3700" Y="761" WIDTH="54" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ト聞テ。鎭西ヨリ數ノ人ヲ遣セテ尋ケルニ。亦少將ノ祖ノ大納言ノ許トヨリモ少將" />
+    <LINE TYPE="本文" X="3630" Y="758" WIDTH="54" HEIGHT="1707" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="鎭西ヘ行ニケリト聞テ。人ヲ遣ケルニ共ニ木ノ本ニ尋テ來リ會ニクリ。此ト見テ便" />
+    <LINE TYPE="本文" X="3562" Y="759" WIDTH="54" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="喜ビ乍ラ何デ少將殿ハト間ケレ可答キ方先シ。奉クシテ然ミト云ケレバ。使奇" />
+    <LINE TYPE="本文" X="3491" Y="760" WIDTH="55" HEIGHT="1708" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="異ク泣迷ヘドモ更ニ甲斐无シ。鎭西ノ使ハ今ハ甲斐无ト云テ。女ヲ去來給ヘトテ鎭" />
+    <LINE TYPE="本文" X="3424" Y="761" WIDTH="52" HEIGHT="1374" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="西ヘ將行カムト爲レドモ。泣迷テ泣臥シテ起モ不上子バ。使(下文問)" />
+    <LINE TYPE="本文" X="3351" Y="807" WIDTH="52" HEIGHT="660" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="大納言娘被取內舍人語第八。" />
+    <LINE TYPE="本文" X="3281" Y="760" WIDTH="54" HEIGHT="1701" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔。□天皇ノ御代ニ大納言□ノ□ト云フ人有ケリ。子共數有ケル中ニ形チ" />
+    <LINE TYPE="本文" X="3211" Y="759" WIDTH="57" HEIGHT="1699" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="美麗有樣微妙キ女子一人有ケリ。父ノ大納言此ヲ愛シ悲デ。片時傍ヲ不放ズシテ" />
+  <LINE TYPE="本文" X="3144" Y="761" WIDTH="53" HEIGHT="1702" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="養ヒ傳テ天皇ニ奉ラムトシケルニ。其ノ家ニ侍ニテ被仕クル内舍人□ノ□ト" />
+    <LINE TYPE="本文" X="3071" Y="767" WIDTH="55" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="云フ者有クリ。事ノ縁有テ其ノ家ノ入立ニテ近ク被仕ケル程ニ。自然ラ髴ニ此ノ" />
+    <LINE TYPE="本文" X="3001" Y="766" WIDTH="54" HEIGHT="1708" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="姫君ヲ見テクリ。形チ有樣氣ハヒノ世ニ不似ズ嚴カリクルヲ見テ。此ノ男忽ニ愛" />
+    <LINE TYPE="本文" X="2932" Y="764" WIDTH="54" HEIGHT="1712" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="欲ノ心深ク發テ。思ヒ可ノ寄クモ非ヌ事ナレ。其ノ後ハ万ノ事不思ズシテ夜ル晝" />
+    <LINE TYPE="本文" X="2861" Y="766" WIDTH="55" HEIGHT="1707" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="只此ノ姫君ノ有樣ノミ心ニ懸リテ。見マ欲ク離レ堪ク思エタル程ニ。畢ニハ病ニ成" />
+    <LINE TYPE="本文" X="2794" Y="770" WIDTH="53" HEIGHT="1700" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ物ナドモ敢テ不食ハズシテ可」死キ程ニ成ニケレバ「返ミス思ヒ繚テ。其ノ姫君ノ" />
+    <LINE TYPE="本文" X="2723" Y="767" WIDTH="54" HEIGHT="1703" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="御方ニ有ケル女ニ會テ。極タル大事ニテ殿ニ可申キ事ノ候ヲ。姫御前ニ申サムト" />
+    <SHAPE><POLYGON POINTS="2722,754,2722,2478,3825,2478,3825,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2238" Y="782" WIDTH="61" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="思給ウルヲ。其ノ事申シ給ヘト云ケレバ。女何事ヲ申サムト云クレバ。男此ノ事ヲ極" />
+    <LINE TYPE="本文" X="2166" Y="793" WIDTH="61" HEIGHT="1695" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="タル素事ニテ。人傳テニハ否不申マジキ支ニテナム有ルヲ「己レ年來此ノ殿ニ仕" />
+    <LINE TYPE="本文" X="2097" Y="791" WIDTH="61" HEIGHT="1697" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="テ内外无キ身也。忝クモ端ニ立出サセ給ヒタラバ。不」人傳デ細カニ申サムト□" />
+    <LINE TYPE="本文" X="2027" Y="790" WIDTH="60" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ム思給ウルト云ケレバ。女其ノ由ヲ聞テ姫君ニ此クナム申スト忍ビヤカニ酷クレ" />
+    <LINE TYPE="本文" X="1956" Y="791" WIDTH="62" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="バ。姫君何事ニカ有ラム。實ニ其ノ男ハ親ク被仕ル者ナレバ可憚キニモ非ズ。自" />
+    <LINE TYPE="本文" X="1884" Y="784" WIDTH="63" HEIGHT="1698" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ラ聞カムト□云ケレバ。女此ノ由ヲ告レバ□喜キ物カラ心騒キテ心ニ思ケル" />
+    <LINE TYPE="本文" X="1817" Y="778" WIDTH="59" HEIGHT="1707" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="權ハ。今ハ生テ世ニ可有クモ不思エザリケレバ。同死ニテ此ノ姫君ヲ取テ本意ヲ" />
+  <LINE TYPE="本文" X="1747" Y="779" WIDTH="62" HEIGHT="1708" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="遂テ後ニ。身ヲモ投テ死ナムト思ヒ得テ此モ云也ナリ。然バ男世ニ有ラム事殘リ少" />
+    <LINE TYPE="本文" X="1677" Y="781" WIDTH="62" HEIGHT="1702" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ク思エテ。万ゾ心細ク哀レニ思エケレド。此ノ心難ニ思止」クテ彼ノ女ニ會テ。彼ノ" />
+    <LINE TYPE="本文" X="1608" Y="782" WIDTH="60" HEIGHT="1696" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="事何カニ尚急ギ可申キ支ニテナム有ルト責ケレバ。女此ノ由ヲ姫君ニ申シクレ" />
+    <LINE TYPE="本文" X="1537" Y="788" WIDTH="61" HEIGHT="1691" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="バ。姫君何心モ无ク端ニ出テ。妻戸ノ有ル簾ノ内ニ立テ聞ムト爲ル。夜ナレバ人モ" />
+    <LINE TYPE="本文" X="1468" Y="784" WIDTH="61" HEIGHT="1696" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="无シ。男延ノ際ニ近ク寄ヲ打出シ可申キ事モ无ケレバ。暫ク居タルニ奇異キ態フモ" />
+    <LINE TYPE="本文" X="1394" Y="787" WIDTH="63" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="シテムズルカナ。今ハ我身ハ限也クリト思ヒ煩ヒクレドモ。只此ノ思ヒノ燃燒クガ" />
+    <LINE TYPE="本文" X="1325" Y="785" WIDTH="63" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="如クニ思エケレバ。然ハレ死ナムト思テ立走テ。簾ノ内ニ飛入テ娘君ヲ掻抱テ。飛ブ" />
+    <LINE TYPE="本文" X="1255" Y="790" WIDTH="61" HEIGHT="1691" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ガ如クニシテ其ノ家ヲ出デ。遙ニ去テ人モ无カリタル所ニ將行ニケル。其ノ家ニハ" />
+    <LINE TYPE="本文" X="1184" Y="787" WIDTH="62" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="姫君失給ヒニタリ。噪合テ大納言ヨリ始テ一家ノ上中下ノ人騷迷ケル事无限シ。" />
+    <SHAPE><POLYGON POINTS="1190,776,1190,2491,2300,2491,2300,776" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.889">
+    <LINE TYPE="タイトル本文" X="1091" Y="921" WIDTH="49" HEIGHT="1403" CONF="0.680" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷三十大納言娘被取内舍人語第八千四百七十七" />
+  <SHAPE><POLYGON POINTS="1091,921,1091,2324,1140,2324,1140,921" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

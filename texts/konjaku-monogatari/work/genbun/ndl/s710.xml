@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s710.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.440">
+    <LINE TYPE="本文" X="3116" Y="474" WIDTH="79" HEIGHT="247" CONF="0.630" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="茹、一本作薪似、" />
+    <SHAPE><POLYGON POINTS="3113,473,3113,722,3194,722,3194,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.855">
+    <LINE TYPE="タイトル本文" X="3888" Y="936" WIDTH="46" HEIGHT="1368" CONF="0.608" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿八紀助延郎等唇被昨龜語第卅三千三百五十" />
+  <SHAPE><POLYGON POINTS="3888,935,3888,2305,3933,2305,3933,935" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.950">
+    <LINE TYPE="本文" X="3783" Y="806" WIDTH="58" HEIGHT="1691" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ハムト爲ル程ニ。龜俄ニ頸ヲ急ト指出テ。男ノ上下ノ唇ヲ深ク昨合セツ。引放タム" />
+    <LINE TYPE="本文" X="3715" Y="799" WIDTH="56" HEIGHT="1700" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ト爲レドモ龜ノ上下ノ齒ヲ咋違テ昨タレバ。彌ヨ咋入リニコソ咋入レ免サムヤハ。" />
+    <LINE TYPE="本文" X="3641" Y="793" WIDTH="61" HEIGHT="1712" CONF="0.823" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="其ノ時ニ男手ヲ披テ含モリ音ニ叫ベトモ。可爲キ樣モ无クテ目ヨリ淚ヲ落シテ迷" />
+    <LINE TYPE="本文" X="3573" Y="801" WIDTH="57" HEIGHT="1703" CONF="0.804" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="フ。然レバ異者共皆寄テ。刀ノ峰ヲ以テ龜ノ甲ヲ打テバ。龜彌ヨ昨入リニ昨入ル。然" />
+    <LINE TYPE="本文" X="3501" Y="804" WIDTH="59" HEIGHT="1701" CONF="0.824" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="レバ男手搔テ迷フ事无限シ。異者共ハ此ク迷フヲ見テ糸惜ガルニ。亦外ニ向テ咲" />
+    <LINE TYPE="本文" X="3429" Y="802" WIDTH="59" HEIGHT="1695" CONF="0.793" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="フ者モ有ケリ。而ル間一人ノ男有テ。龜ノ頸ヲフツト切ツレバ龜ノ躰ハ落ス。頸ハ" />
+    <LINE TYPE="本文" X="3360" Y="796" WIDTH="58" HEIGHT="1711" CONF="0.811" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="昨ヒ乍ラ留マリタルヲ。物ニ押宛テ龜ノ口脇ヨリ刀ヲ入レテ頸ヲ破テ。其ノ後ニ仙" />
+    <LINE TYPE="本文" X="3287" Y="803" WIDTH="60" HEIGHT="1702" CONF="0.773" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ノ頸頤ヲ引放チツレバ。錐ノ崎ノ樣ナル龜ノ齒共昨ヒ被違ニケレバ。其レヲ和ラ搆" />
+    <LINE TYPE="本文" X="3219" Y="800" WIDTH="58" HEIGHT="1704" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="テ棍拔ギニ拔グ時ニ。上下ノ唇ヨリ黒血走ル事无眼シ。走リ畢ツレバ其ノ後ニ蓮" />
+    <LINE TYPE="本文" X="3151" Y="801" WIDTH="57" HEIGHT="1698" CONF="0.743" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ノ葉ヲ煮テ。其レヲ以テ茄ケレバ大キニ腫ニクリ。其ノ後膿返ツヽ久クナム病ク" />
+  <LINE TYPE="本文" X="3082" Y="804" WIDTH="56" HEIGHT="1700" CONF="0.803" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ル。此レヲ見聞ク人。主ヨリ始メテ糸惜トハ不云デ極ミ咲ヒナムシタル。本ヨリ片" />
+    <LINE TYPE="本文" X="3009" Y="795" WIDTH="60" HEIGHT="1704" CONF="0.804" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="白タリタル男ノ虚□ヲ好ケレバ。此ル白事ヲモシテ病迷ヒテ。人ニモ憾ミ被咲ケ" />
+    <LINE TYPE="本文" X="2940" Y="801" WIDTH="58" HEIGHT="1705" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ル也。其ノ後ハ虚□不好云テナム有ケレバ。同僚ノ者共其レニ付テモ咲ヒケリ。此" />
+    <LINE TYPE="本文" X="2869" Y="804" WIDTH="57" HEIGHT="1694" CONF="0.799" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="レヲ思フニ龜ノ頸ハ四五寸ト指出ヅル物ヲ。口ヲ指ヨセテ吸ハムトセムニハ。當ニ" />
+    <LINE TYPE="本文" X="2796" Y="798" WIDTH="60" HEIGHT="1708" CONF="0.832" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="不被咋ヌ樣ハ有ナムヤ。此レハ世ノ人上モ下モ由旡カラム虚□シテ。猿樂ニ然樣" />
+    <LINE TYPE="本文" X="2726" Y="803" WIDTH="58" HEIGHT="1700" CONF="0.797" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ナラム危キ戯レ事ハ可止シ。此ル白事シテ被惱ミ咲ル男ナム有クルトナム。語" />
+    <SHAPE><POLYGON POINTS="2726,793,2726,2509,3844,2509,3844,793" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.775">
+    <LINE TYPE="本文" X="1693" Y="457" WIDTH="69" HEIGHT="244" CONF="0.585" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ウ、一木元、下" />
+    <SHAPE><POLYGON POINTS="1693,456,1693,702,1762,702,1762,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.828">
+    <LINE TYPE="本文" X="1233" Y="453" WIDTH="35" HEIGHT="208" CONF="0.612" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="リ、恐當作シ" />
+    <SHAPE><POLYGON POINTS="1233,453,1233,661,1269,661,1269,453" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.889">
+    <LINE TYPE="本文" X="2139" Y="785" WIDTH="44" HEIGHT="350" CONF="0.564" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2062" Y="810" WIDTH="54" HEIGHT="667" CONF="0.728" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="筑前守藤原章家侍錯語第卅四。" />
+    <LINE TYPE="本文" X="1982" Y="777" WIDTH="66" HEIGHT="1713" CONF="0.817" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="今昔。筑前ノ前司藤原ノ章家ト云フ人有キ。其ノ人ノ父ハ定任トゾ云ケル。其レモ筑" />
+    <LINE TYPE="本文" X="1911" Y="777" WIDTH="63" HEIGHT="1709" CONF="0.813" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="前ノ守ニテ有ケル時ニ。此ノ章家ノ朝臣ハ未ダ年若クシテ官モ不成デ。四郞君ト" />
+    <LINE TYPE="本文" X="1841" Y="778" WIDTH="65" HEIGHT="1706" CONF="0.809" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="云テ曹司住ニテゾ有ケル。時ニ見目事〻シクシテ鬚長ク。繃シキ氣色有テ兵立括シ" />
+    <LINE TYPE="本文" X="1768" Y="781" WIDTH="64" HEIGHT="1707" CONF="0.778" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="タル侍有ケリ。名ヲバ賴方トゾ云ケル。其レガ章家ガ曹司ニテ侍共數居合テ。可然" />
+    <LINE TYPE="本文" X="1699" Y="777" WIDTH="62" HEIGHT="1711" CONF="0.778" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="キ事ナドシテ物食ケル。次デニ章家ハ既ニ物食畢テ下シウヲ取出テ。物食畢タル侍" />
+    <LINE TYPE="本文" X="1628" Y="773" WIDTH="65" HEIGHT="1705" CONF="0.761" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="共ノ主ノ下シヲ分テ。次第ニ下リ樣ニ置ケル程ニ。此ノ賴方ガ許ニ成テ。本食ケル" />
+    <LINE TYPE="本文" X="1557" Y="772" WIDTH="65" HEIGHT="1706" CONF="0.777" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="器ニ今少シ殘タリケルニ。下シウヲ指遣タリケレバ。異者共ノ爲樣ニ我ガ器ニ受テ" />
+    <LINE TYPE="本文" X="1487" Y="784" WIDTH="65" HEIGHT="1696" CONF="0.744" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="コソハ食ハムズラメト。侍共皆見ケル程ニ。頼方主ノ器ヲ取テ。我ガ器ニハ不移ズ" />
+    <LINE TYPE="本文" X="1417" Y="782" WIDTH="64" HEIGHT="1703" CONF="0.746" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="シテ思ヒ忘レテ。主ノ器乍ラザブ〴〵ト掻含ケルヲ。異者共此レヲ見テ。彼レハ何" />
+    <LINE TYPE="本文" X="1350" Y="779" WIDTH="64" HEIGHT="1704" CONF="0.756" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="カニ御器乍ラハ食ヒツルゾト云ケルニ。賴方其ノ時ニ思ヒ出テ。實ニ然ゾカシ。錯" />
+    <LINE TYPE="本文" X="1277" Y="783" WIDTH="66" HEIGHT="1700" CONF="0.796" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="シテケリト思ケルニ。吉ク臆病シニケレハ含タリケル飯ヲコソ。其ノ御器ニ亦吐入" />
+    <LINE TYPE="本文" X="1208" Y="781" WIDTH="65" HEIGHT="1695" CONF="0.774" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="レタリケレバ。只其ノ器乍ラ食ツルヲダニ。侍共モ主モ穢ナリト見ツルニ。睡加ハ" />
+    <LINE TYPE="本文" X="1140" Y="777" WIDTH="64" HEIGHT="1705" CONF="0.783" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="リ乍ラ含タル飯ヲ器ニ吐入レタリケレバ。長キ鬚ニ懸リナドシテ有ケレバ。巾ヒ繚" />
+    <LINE TYPE="本文" X="1066" Y="780" WIDTH="62" HEIGHT="1703" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ナドシケルコソ極テ僊ク弊カリケレ。異侍共此レヲ見テ立テ外ニテゾ咲ヒケル。實" />
+    <SHAPE><POLYGON POINTS="1054,766,1054,2525,2200,2525,2200,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.271">
+    <LINE TYPE="本文" X="972" Y="909" WIDTH="57" HEIGHT="1391" CONF="0.379" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷廿八藤原章家侍錯語第卅四千三百五十一" />
+    <SHAPE><POLYGON POINTS="972,909,972,2300,1029,2300,1029,909" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

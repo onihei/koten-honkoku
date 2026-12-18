@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s759.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.781">
+    <LINE TYPE="割注" X="3165" Y="475" WIDTH="40" HEIGHT="214" CONF="0.828" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="准、恐當作候" />
+    <LINE TYPE="割注" X="3100" Y="477" WIDTH="38" HEIGHT="241" CONF="0.669" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ラセ、原作ツト、" />
+  <LINE TYPE="割注" X="3064" Y="476" WIDTH="34" HEIGHT="115" CONF="0.748" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今意改" />
+    <SHAPE><POLYGON POINTS="3064,474,3064,718,3206,718,3206,474" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.716">
+    <LINE TYPE="本文" X="3829" Y="941" WIDTH="46" HEIGHT="1390" CONF="0.704" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷三十會平定文女出家語第二千四百五十八" />
+    <SHAPE><POLYGON POINTS="3829,940,3829,2332,3874,2332,3874,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.957">
+    <LINE TYPE="本文" X="3729" Y="803" WIDTH="53" HEIGHT="1701" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="テ五六日ニ成ヌ。然レバ女泣ニノミ泣デ物モ不 食ザリケリ。仕フ者共モ思ヒ歎テ。" />
+    <LINE TYPE="本文" X="3659" Y="799" WIDTH="53" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="此テ人ニ不被知デ止給テ。然リトテ可有キ事ニモ非ズ。異有樣ヲモ爲セ給ヘカ" />
+    <LINE TYPE="本文" X="3588" Y="807" WIDTH="51" HEIGHT="1701" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="シナド云ケル程ニ。女人ニモ不知セデ髮ヲ掻切テ尼ニ成ニケリ。仕フ者共ナド此" />
+    <LINE TYPE="本文" X="3519" Y="805" WIDTH="52" HEIGHT="1703" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="レヲ見テ集テ泣迷クレドモ更ニ甲斐无シ。糸心疎キ身ナレバ死ナムト思フモ。否不" />
+    <LINE TYPE="本文" X="3449" Y="803" WIDTH="52" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="レ被ニ死子バ此ク成テ行ヒヲセムモ。紊此ヲ云ソ不騷ソトナム主ノ尼云クル。此ヲ平" />
+    <LINE TYPE="本文" X="3381" Y="798" WIDTH="52" HEIGHT="1703" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="中ガ久ク不否信ザリクレバ樣ハ。彼ノ會テノ朝返ケルマヽニ文ヲ遣セムトシク" />
+    <LINE TYPE="本文" X="3309" Y="802" WIDTH="54" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ル程ニ。文子ノ院ノ殿上人ニテ常召仕ハセ給ヒクレバ。院ヨリ急ギ參レト召有ケ" />
+    <LINE TYPE="本文" X="3239" Y="806" WIDTH="54" HEIGHT="1702" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="レバ。万ヲ弃テ急ギ參タリクルニ。ヤガテ御共ニ大井ニ將御シニケレバ。其ニ五六" />
+    <LINE TYPE="本文" X="3170" Y="801" WIDTH="52" HEIGHT="1705" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="日ト准ケル程ニ。彼ノ所ニ何ニ惰シト思フラムト心苦シク思ケレドモ。今日返ラセ" />
+    <LINE TYPE="本文" X="3101" Y="795" WIDTH="55" HEIGHT="1711" CONF="0.848" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="給フ今日返ラセ給フト云ケル程ニ。今〻ト思フ樣ニテ此ク五六日ニモ成ニケンハ。" />
+  <LINE TYPE="本文" X="3036" Y="796" WIDTH="50" HEIGHT="1705" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="辛クシテ返ラセ給フマヽニ彼ノ所ニ疾ク行テ。有ツル有樣モ云開ナムト思フ程ニ。" />
+    <LINE TYPE="本文" X="2963" Y="798" WIDTH="53" HEIGHT="1710" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="人來テ此ノ御文奉ラムト云ヲ臨テ見レバ。彼ノ人ノ乳母子此レヲ見ルニ。背□ヲ此" />
+    <LINE TYPE="本文" X="2894" Y="797" WIDTH="52" HEIGHT="1711" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="方ヘト云フ。先ヅ文ヲ取入レテ見レバ。糸顏シキ紙ニ切タル髪ヲ掻蟠テ異タリ。糸" />
+    <LINE TYPE="本文" X="2823" Y="797" WIDTH="51" HEIGHT="685" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="恠ト思テ文ヲ見レバ此ク書タリ。" />
+    <LINE TYPE="本文" X="2754" Y="898" WIDTH="44" HEIGHT="1456" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="アマノカハヨソナルモノトキヽシカドワガメノマヘノナミダナリケリ" />
+    <LINE TYPE="本文" X="2681" Y="806" WIDTH="53" HEIGHT="1692" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ト。平中此レヲ見ルニ目モ暗レテ心肝ヲ迷。此ノ使ニ問フニ早ウ御髮下サセ給ヒテ" />
+    <SHAPE><POLYGON POINTS="2678,794,2678,2513,3786,2513,3786,794" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.762">
+    <LINE TYPE="本文" X="1913" Y="453" WIDTH="64" HEIGHT="242" CONF="0.593" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="予ケ、恐當作即" />
+    <SHAPE><POLYGON POINTS="1912,453,1912,695,1977,695,1977,453" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.935">
+    <LINE TYPE="本文" X="2169" Y="783" WIDTH="82" HEIGHT="1691" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ト。然レバ女房迷モ極クナム泣キ喋リ侍ル。己ガ心ニモ然許也シ御髪ゾト見侍レ" />
+    <LINE TYPE="本文" X="2103" Y="785" WIDTH="79" HEIGHT="1691" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="バ。糸冑痛クナルト使モ泣クバ。平中モ此レヲ聞見ルニ涙落テ不シ開敢ズ。然リト" />
+    <LINE TYPE="本文" X="2047" Y="780" WIDTH="63" HEIGHT="800" CONF="0.842" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="テ可有キニ非テパ泣ミク返事此ナム。" />
+    <LINE TYPE="本文" X="1963" Y="788" WIDTH="76" HEIGHT="1493" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="一世ヲワブルナミダナガレテハザクトモアマノカハヤハナガルベカラム" />
+    <LINE TYPE="本文" X="1887" Y="780" WIDTH="82" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ト。糸奇異クテ更ニ物モ不思ニズ。自ラ只今參テトナム云タリタル。其ノ後予ク平" />
+    <LINE TYPE="本文" X="1817" Y="771" WIDTH="82" HEIGHT="1711" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="中行タリケレバ。尼ハ塗籠ニ開籠リテ何カニモ云フ事无カリケレバ。平中仕フ女房" />
+    <LINE TYPE="本文" X="1748" Y="772" WIDTH="82" HEIGHT="1707" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="共ニ會テゾ。泣〻ク此ル障リノ有ルヲモ知セ不メ給デ。奇異カリケル御心カナト云" />
+    <LINE TYPE="本文" X="1678" Y="776" WIDTH="81" HEIGHT="1702" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ返ニケル。此レモ男ノ志ノ旡キガ至ス所也。何ナル事有上モ此ル事有ラゾト云遺" />
+    <LINE TYPE="本文" X="1610" Y="775" WIDTH="78" HEIGHT="1704" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ラムハ安カルベキ事ナルニ。然モ不云ズシテ五六日ヲ經レバ。女ノ心ニ疎シト思" />
+    <LINE TYPE="本文" X="1542" Y="782" WIDTH="74" HEIGHT="1690" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ハム理也カシ。但シ女ノ前ノ世ノ報ノ有クレバ。此レニ依テ此ク出家シタルニコソ" />
+    <LINE TYPE="本文" X="1496" Y="779" WIDTH="53" HEIGHT="717" CONF="0.833" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="ハ有ラメトカム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1422" Y="810" WIDTH="60" HEIGHT="641" CONF="0.859" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="近江守娘通淨藏大德語第三。" />
+    <LINE TYPE="本文" X="1330" Y="763" WIDTH="83" HEIGHT="1711" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔。近江守□ノ□ト云人有クリ。家豐ニン子共數有クル中ニ一人ノ娘有ケリ。年" />
+    <LINE TYPE="本文" X="1258" Y="763" WIDTH="83" HEIGHT="1706" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="未ダ若クシテ形チ美麗ニ覺長ク有樣微妙カリケレバ。父母此レヲ悲ビ愛シテ。片時" />
+    <LINE TYPE="本文" X="1190" Y="764" WIDTH="79" HEIGHT="1705" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="目ヲ放ツ事モ无クテ養ケル程ニ。止事无キ御子上達部ナド數夜這ケレドモ。父守有" />
+    <LINE TYPE="本文" X="1122" Y="765" WIDTH="80" HEIGHT="1692" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="テ略ク天皇ニ奉ラムト思テ。聟取モ不爲デ傅ケルニ。此ノ娘物ノ氣ニ煩テ日來ニ" />
+    <LINE TYPE="本文" X="1033" Y="894" WIDTH="62" HEIGHT="1407" CONF="0.761" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷三寸近江守孃通淨藏大徳語第三千四百五十九" />
+    <SHAPE><POLYGON POINTS="1063,761,1063,2486,2247,2486,2247,761" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3082" Y="1014" WIDTH="18" HEIGHT="126" CONF="0.376" />
+</PAGE>
+
+</OCRDATASET>

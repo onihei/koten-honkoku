@@ -1,0 +1,186 @@
+[
+ {
+  "page": "s331R",
+  "j1": 32,
+  "j2": 33,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s331R",
+  "j1": 262,
+  "j2": 266,
+  "ndl": "",
+  "opus": "考るに、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s331L",
+  "j1": 131,
+  "j2": 132,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s332R",
+  "j1": 382,
+  "j2": 387,
+  "ndl": "",
+  "opus": "左に錄す。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s332R",
+  "j1": 400,
+  "j2": 401,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s332R",
+  "j1": 424,
+  "j2": 431,
+  "ndl": "",
+  "opus": "（夷灊郡）政木",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s334R",
+  "j1": 252,
+  "j2": 292,
+  "ndl": "",
+  "opus": "說に据るに、二十六城悉里見氏に屬せし事知るべし。獨廳南の城主のみ、甲州に屬せり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s338R",
+  "j1": 64,
+  "j2": 74,
+  "ndl": "",
+  "opus": "言多くとも緩やかに、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s338R",
+  "j1": 184,
+  "j2": 207,
+  "ndl": "",
+  "opus": "二百九十餘筆に及べり。這他刊布せざる筆記雜纂、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s339R",
+  "j1": 199,
+  "j2": 205,
+  "ndl": "",
+  "opus": "と謬思ひて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s339R",
+  "j1": 440,
+  "j2": 446,
+  "ndl": "",
+  "opus": "刊行の書肆、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s339L",
+  "j1": 13,
+  "j2": 18,
+  "ndl": "",
+  "opus": "开を宅眷に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s339L",
+  "j1": 243,
+  "j2": 252,
+  "ndl": "",
+  "opus": "あるべくもあらず。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s342R",
+  "j1": 365,
+  "j2": 375,
+  "ndl": "",
+  "opus": "开を正すに由もなし。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s343R",
+  "j1": 560,
+  "j2": 566,
+  "ndl": "",
+  "opus": "五年己辰秋、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s344L",
+  "j1": 41,
+  "j2": 42,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s345R",
+  "j1": 467,
+  "j2": 472,
+  "ndl": "",
+  "opus": "、竹の都は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s346R",
+  "j1": 450,
+  "j2": 462,
+  "ndl": "",
+  "opus": "ずる者もあらん歟とて、言",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s346L",
+  "j1": 531,
+  "j2": 541,
+  "ndl": "",
+  "opus": "是まで續出さゞるは、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s348R",
+  "j1": 215,
+  "j2": 230,
+  "ndl": "",
+  "opus": "譬ば安房の富山の如きは、士人、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s349R",
+  "j1": 242,
+  "j2": 246,
+  "ndl": "",
+  "opus": "「倘」と",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s349R",
+  "j1": 253,
+  "j2": 254,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s349R",
+  "j1": 256,
+  "j2": 257,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ }
+]

@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s729.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.718">
+    <LINE TYPE="本文" X="3761" Y="460" WIDTH="40" HEIGHT="237" CONF="0.689" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="レ、一本作シケ" />
+  <SHAPE><POLYGON POINTS="3760,459,3760,697,3801,697,3801,459" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.763">
+    <LINE TYPE="本文" X="3828" Y="955" WIDTH="48" HEIGHT="1394" CONF="0.677" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿九放免共爲強盜入人家被捕語第六千三百八十八" />
+    <SHAPE><POLYGON POINTS="3828,955,3828,2350,3875,2350,3875,955" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3715" Y="807" WIDTH="67" HEIGHT="1707" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="驚テ深キ契有ケル人ニテ。□郎等トモ无ク雜色トモ无ク兵ノ道ニ達レル者共五十" />
+    <LINE TYPE="本文" X="3648" Y="810" WIDTH="67" HEIGHT="1707" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="人計ゾ。明日ノ夕ニ竊ニ遣ラムト云クレバ。□喜デ返ニクリ。亦ノ夜ニ成テ。彼兵者" />
+    <LINE TYPE="本文" X="3578" Y="807" WIDTH="67" HEIGHT="1699" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="弓箭兵村共ヲバ。或ハ物ニ崇ミ。或ハ長櫃ニ入レナドソ。然リ氣无キ樣ニテ前ニ" />
+    <LINE TYPE="本文" X="3512" Y="807" WIDTH="64" HEIGHT="1710" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="遣テ。彼ニ成テ兵共ハ只ノ樣ニテ。一人ヅヽゾ其ノ家ニ行テ隱レテ居タリケル。漸" />
+    <LINE TYPE="本文" X="3439" Y="812" WIDTH="67" HEIGHT="1701" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ク其ノ時ニ成テ或ハ調度ヲ負ヒ。或ハ打物ヲ取テ。皆甲冑ヲ着テ手ヲ祇テ待タリ。" />
+    <LINE TYPE="本文" X="3366" Y="806" WIDTH="68" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="亦出テモ迯ル事有バトテ。少〻ハ外ノ辻〻ニモ立テタリグリ。放免共ハ努ミ此ノ事" />
+    <LINE TYPE="本文" X="3295" Y="812" WIDTH="68" HEIGHT="1699" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヲ不知ズシテ。只偏ニ仲人ノ男ヲ憑テ夜打渡更ル程ニ。其ノ家ニ行テ門ヲ押セバ。" />
+    <LINE TYPE="本文" X="3227" Y="805" WIDTH="66" HEIGHT="1704" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="男支度シタル事ナレバ行テ門ヲ開ルマヽニ。走リ返テ板敷ノ下ニ深ク這入ス。其ノ" />
+    <LINE TYPE="本文" X="3157" Y="804" WIDTH="65" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="時ニ放免共ハラ〳〵ト入ルニ立テ。兵共儲タル事ナレバ正ニ愚ナラムヤハ。獨リ宛" />
+    <LINE TYPE="本文" X="3086" Y="812" WIDTH="67" HEIGHT="1690" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ捕ヘツ。盗人ハ十人計有クルニ。艶メ兵共ノ四五十人兼テ儲テ待タムニハ。」聊ニ" />
+    <LINE TYPE="本文" X="3015" Y="804" WIDTH="68" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="不動サズシテ皆捕ヘテ。車宿ノ柱ニ縛リ付テ。其ノ夜ハ有テ夜明テ夜明テ後ニ見レバ。皆" />
+    <LINE TYPE="本文" X="2947" Y="803" WIDTH="65" HEIGHT="1703" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="目ラシバ叩テ被縛付テ有リ。此ル奴原獄ニ禁サタリトモ、後ニ出ナバ定メテ惡キ" />
+    <LINE TYPE="本文" X="2878" Y="803" WIDTH="72" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="心有ナムト思クレバ。然リ氣无クテ人ニモ不知ゼヌク。夜ニ入テ竊ニ外ニ將行テ" />
+    <LINE TYPE="本文" X="2809" Y="803" WIDTH="68" HEIGHT="1703" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="皆射勉サセテケリ。然レバ強盜シニ其ノ家ニ行テ被打毀タル樣ニテナム止ニケ" />
+    <LINE TYPE="本文" X="2737" Y="811" WIDTH="69" HEIGHT="1695" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ル。由旡キ物欲クシテ命ヲ亡ス奴原カナ。□ハ賢キ男ノ徳ニ命ヲゾ存シタリタルト" />
+    <LINE TYPE="本文" X="2682" Y="811" WIDTH="49" HEIGHT="491" CONF="0.854" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="ナム語リ傳ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="2683,801,2683,2522,3786,2522,3786,801" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="2180" Y="810" WIDTH="54" HEIGHT="710" CONF="0.861" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="藤大夫□家入强盜被捕語第七。" />
+  <LINE TYPE="本文" X="2096" Y="766" WIDTH="70" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="今昔猪熊ト綾ノ小路トニ藤大夫□ト云フ者住ケリ。受領ノ共ニヤ有クム田舍ニ" />
+    <LINE TYPE="本文" X="2025" Y="769" WIDTH="69" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="行テ返リ上タリケルニ。物共多ク持來テ續ケルヲ。隣ニ有ケル盜心有ケル者見テ。" />
+    <LINE TYPE="本文" X="1955" Y="764" WIDTH="67" HEIGHT="1710" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="此樣ノ態シクル得意共ヲ數語ヒ集メテ。強盜ニテ其ノ家ニ入ニケリ。家ノ内ニ有ク" />
+    <LINE TYPE="本文" X="1884" Y="767" WIDTH="70" HEIGHT="1707" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ル人。皆或ハ物ノ迫ニ隱レ。或ハ板敷ノ下ニ這入ヌ。待受テ戰フ人一人モ无クレバ。" />
+    <LINE TYPE="本文" X="1814" Y="761" WIDTH="69" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="盜人共系靜ニ家ノ内ノ万ノ物ヲ掠テ。露殘ス物无ク皆取テ去ス。而ル間板敷ノ下ニ" />
+    <LINE TYPE="本文" X="1741" Y="762" WIDTH="73" HEIGHT="1715" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="迯入タル小男ノ催臥セル有ケリ。盜人ノ物取畢テ返ル時ニ。其ノ盜人ツ。此ク板敷" />
+    <LINE TYPE="本文" X="1674" Y="768" WIDTH="69" HEIGHT="1697" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ノ下ニ隱レ居ル小男ノ。盗人ノ板敷ヨリ走リ下ル足ヲ掻抱テ引クレバ。盜人怪シニ" />
+    <LINE TYPE="本文" X="1604" Y="759" WIDTH="68" HEIGHT="1715" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="倒ニケリ。其ノ上ニ此ノ小男壓懸テ。盜人ノ□ヲ刀ヲ拔テ二刀三刀突ケレバ。盜人" />
+    <LINE TYPE="本文" X="1532" Y="761" WIDTH="69" HEIGHT="1712" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="足ヲ被取テ痛ク倒レニクレバ。胸ヲ突テ物モ不思エザリクルニ。此ク□ヲ數度被" />
+    <LINE TYPE="本文" X="1462" Y="763" WIDTH="69" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="笑ニケレバ。此モ彼モ不爲デヤガテ死ニタリ。其ノ時ニ此ノ小男盜人ノ二ノ二ノ足ノ" />
+    <LINE TYPE="本文" X="1394" Y="760" WIDTH="69" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="頭ヲ取。板敷ノ下ニ奧樣ニ深ク引入レツ。然テ此ノ小男ハ然リ氣无キ樣ニテ出來タ" />
+    <LINE TYPE="本文" X="1326" Y="765" WIDTH="72" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="レバ。迯隱レタリツル者共盜人去スレハ皆出來テ限リ分タリ。本被 剝クル者ハ種" />
+    <LINE TYPE="本文" X="1257" Y="765" WIDTH="68" HEIGHT="1702" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニテ篩フ。家ノ内ノ万ノ物共皆被 踏壊シ被打損」タル事无限シ。盜人ハ物ヲ取" />
+    <LINE TYPE="本文" X="1190" Y="758" WIDTH="67" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="畢テ猪能下ニ出テ走ケルニ。隣ノ者其ノ起合テ箭ヲ射懸ケレバ。散ミニ迯テ去ニク" />
+    <LINE TYPE="本文" X="1112" Y="764" WIDTH="75" HEIGHT="1705" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="リ。其レニ此ノ一人ガ被突致タルヲモ否不知ズ。夜半過テ入タル盜人ナレバ其" />
+    <SHAPE><POLYGON POINTS="1104,757,1104,2480,2235,2480,2235,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.600">
+    <LINE TYPE="本文" X="1023" Y="897" WIDTH="56" HEIGHT="1406" CONF="0.673" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷廿九 藤大夫家□入强盜被捕語第七 千三百八十九" />
+    <SHAPE><POLYGON POINTS="1023,897,1023,2304,1079,2304,1079,897" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1023" Y="897" WIDTH="56" HEIGHT="1406" CONF="0.269" />
+  <BLOCK TYPE="ノンブル" X="3761" Y="460" WIDTH="40" HEIGHT="237" CONF="0.314" />
+</PAGE>
+
+</OCRDATASET>

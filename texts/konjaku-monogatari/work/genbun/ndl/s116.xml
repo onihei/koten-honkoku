@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s116.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="タイトル本文" X="2563" Y="459" WIDTH="38" HEIGHT="174" CONF="0.598" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="指、常作拔" />
+  <SHAPE><POLYGON POINTS="2563,459,2563,633,2601,633,2601,459" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="3539" Y="787" WIDTH="36" HEIGHT="59" CONF="0.745" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="ヤ。" />
+  <TEXTBLOCK CONF="0.845">
+    <LINE TYPE="本文" X="3632" Y="927" WIDTH="39" HEIGHT="1319" CONF="0.782" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷四狗拏羅太子扶眼俵法力得眼語第四百六十六" />
+  <SHAPE><POLYGON POINTS="3633,926,3633,2245,3671,2245,3671,926" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="3458" Y="825" WIDTH="48" HEIGHT="827" CONF="0.918" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="狗撃羅太子扶眼依法力得眼語第四。" />
+    <LINE TYPE="本文" X="3386" Y="780" WIDTH="52" HEIGHT="1697" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="今昔。天竺ニ阿育王ト申ス大王御ケリ。一人ノ太子有リ。狗孥羅ト云フ。形貞端正ニ" />
+    <LINE TYPE="本文" X="3317" Y="783" WIDTH="52" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="シテ心姓正直也。惣テ万支人ニ勝レタリ。然レバ父ノ大王寵愛シ給フ克無限リ。此" />
+    <LINE TYPE="本文" X="3246" Y="778" WIDTH="52" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="太子ハ前ノ后ノ子也。今ノ后ハ繼母ニテゾ有クル。其レニ此ノ太子ノ有樣ヲ后見" />
+    <LINE TYPE="本文" X="3178" Y="784" WIDTH="52" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ。愛欲ノ心ヲ發シテ更ニ他支無シ。此ノ后ノ名ヲバ帝尸羅刃ト云フ。后此支ヲ思" />
+    <LINE TYPE="本文" X="3107" Y="787" WIDTH="53" HEIGHT="1691" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ヒ歎クニ不堪ズシテ。終ニ人無キ隙ヲ許シテ。太子ノ在マス所ニ密ニ寄テ。太子ニ" />
+    <LINE TYPE="本文" X="3040" Y="777" WIDTH="50" HEIGHT="1705" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="取リ懸リテ忽ニ懐抱セントス。太子其心無クシテ驚テ逃去ヌ。后大ニ怨ヲナシテ。" />
+    <LINE TYPE="本文" X="2968" Y="776" WIDTH="53" HEIGHT="1707" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="靜ナル隙ヲ計テ大王ニ言サク。此太子ハ我レヲ思ヒ懸タル也。大王速ニ其心得給テ" />
+  <LINE TYPE="本文" X="2896" Y="779" WIDTH="52" HEIGHT="1701" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="太子ヲ試ミ給ベシト。大王此ノ言ヲ聞テ。此レ定テ后ノ際謀也ト思フ。大王密ニ" />
+    <LINE TYPE="本文" X="2826" Y="778" WIDTH="52" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="太子ヲ呼テ宣ハク。汝ヂ同宮ニ有ラバ自然ラ惡キ處有ベシ。一ノ國ヲ汝ニ與ヘム。" />
+    <LINE TYPE="本文" X="2757" Y="776" WIDTH="51" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="其ノ所ニ行テ住シテ我ガ宣旨ニ可隨シト。カク譬ヒ宣旨有リト云ドモ。我ガ齒印" />
+    <LINE TYPE="本文" X="2686" Y="775" WIDTH="52" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="無クバ不可用ズト云テ。徳刄尸羅國ト云遠キ所ニ送リ給ヒツ。太子其國ニ住シテ" />
+    <LINE TYPE="本文" X="2616" Y="775" WIDTH="51" HEIGHT="1704" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="有ル程ニ。繼母ノ后此ノ事ヲ思フニ猶極テ不安ズ思テ搆フル樣。大王ニ酒ヲ善ク" />
+    <LINE TYPE="本文" X="2545" Y="777" WIDTH="53" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="令」呑テ。極テ醉テ臥給ヘル間ニ。密ニ此齒印ヲ指取ツ。其後太子ノ住給フ徳刄戸羅" />
+    <LINE TYPE="本文" X="2476" Y="776" WIDTH="53" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="國ヘ總テ宣旨ヲ下ス樣。速ニ太子ノ二ノ眼ヲ抜キ捨テ。太子ヲ國ノ境ノ外ニ可追" />
+    <SHAPE><POLYGON POINTS="2476,772,2476,2488,3543,2488,3543,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.904">
+    <LINE TYPE="タイトル本文" X="1444" Y="451" WIDTH="43" HEIGHT="195" CONF="0.425" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="那、上文作契" />
+  <SHAPE><POLYGON POINTS="1445,450,1445,646,1487,646,1487,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="2011" Y="775" WIDTH="62" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="却」シト使ヲ望テ下シツ。使彼ノ國ニ行着テ宣旨ヲ與フ。太子此ノ宣旨ヲ見給フニ。" />
+    <LINE TYPE="本文" X="1941" Y="776" WIDTH="63" HEIGHT="1710" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="我ガ二ノ眼ヲ拔キ捨テ我レヲ可迫シト有リ。現ニ大王ノ齒印有レバ可疑キニ非" />
+    <LINE TYPE="本文" X="1872" Y="776" WIDTH="62" HEIGHT="1706" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ズ。歎キ悲ム心深シト云ヘドモ。我レ父ノ宣旨ヲ不可背ト云テ。忽ニ旃荼羅ヲ召" />
+    <LINE TYPE="本文" X="1802" Y="777" WIDTH="63" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ。哭々ク二ノ眼ヲ扶キ捨ツ。其間城ノ内ノ人皆此レヲ見テ悲ビ不哭者ナシ。其" />
+    <LINE TYPE="本文" X="1731" Y="772" WIDTH="62" HEIGHT="1708" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="後太子宮ヲ出ヅヽ道ニ迷ヒ給ヒヌ。妻許ヲ具シテ。其レヲ指南ニテ何コトモ無ク" />
+    <LINE TYPE="本文" X="1663" Y="771" WIDTH="61" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="迷ヒ行給フ。亦相ヒ副ヘル者一人モ無シ。父ノ大王此ノ支ヲ露不シ知給ズ。カヽル" />
+    <LINE TYPE="本文" X="1593" Y="774" WIDTH="62" HEIGHT="1703" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="程ニ。太子父ノ大王ノ宮ニ自然ヲ迷ヒ至レリ。何ゴトモ不知ズ馬ノ厩ニ立寄タル" />
+    <LINE TYPE="本文" X="1525" Y="781" WIDTH="60" HEIGHT="1695" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ。人有テ見レバ女ニ被曳テ一人ノ皆タル人有リ。如此キ流浪シ給フ裡ニ。樣モ" />
+    <LINE TYPE="本文" X="1452" Y="774" WIDTH="62" HEIGHT="1710" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="疲レ形モ衰ヘ給ニクレバ。更ニ宮ノ人太子ト云哀ヲ不思懸ズ馬ノ廐ニ宿シヌ。夜" />
+    <LINE TYPE="本文" X="1382" Y="781" WIDTH="61" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ臨テ琴ヲ曳ク。大王高樓ニ在マシテ。髯ニ此ノ琴ノ音ヲ聞給フニ。我ガ子ノ狗那" />
+    <LINE TYPE="本文" X="1317" Y="775" WIDTH="59" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="羅太子ノ引給ヒシ琴ニ似タリ然レバ使ヲ遣シテ此ノ琴引ハ何コゾ。誰人ノ引ゾト" />
+    <LINE TYPE="本文" X="1244" Y="772" WIDTH="60" HEIGHT="1712" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="問給フニ。使馬ノ廐ニ尋テ至テ見レバ。一人ノ百人有テ琴ヲ引ク。妻ヲ具セリ。使誰" />
+  <LINE TYPE="本文" X="1174" Y="773" WIDTH="60" HEIGHT="1712" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="人ゾカクハ有ゾト問ヘバ。盲人答テ云ク。我ハ此レ阿育王ノ子狗那羅太子也。徳刄" />
+    <LINE TYPE="本文" X="1104" Y="776" WIDTH="60" HEIGHT="1704" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="尸羅國ニ有リシ間。父ノ大王ノ旨ニ依テ二ノ眼ヲ抉リ捨テ。國ノ境ヲ追ヒ出サレ" />
+    <LINE TYPE="本文" X="1035" Y="779" WIDTH="58" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="タレバ。如此キ迷ヒ行也ト云フ。使驚テ急キ還リ參テ此由ヲ申ス。大王是ヲ開給" />
+    <LINE TYPE="本文" X="965" Y="778" WIDTH="62" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="テ肝迷ヒ心失テ。盲人ヲ召テ亥ノ有リ樣ヲ問ヒ給フニ。上件ノ吏ヲ申ス。大王此レ" />
+    <SHAPE><POLYGON POINTS="964,769,964,2486,2071,2486,2071,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.794">
+    <LINE TYPE="本文" X="869" Y="922" WIDTH="50" HEIGHT="1323" CONF="0.646" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷四狗琴羅太子挾眼依法力得眼語第四百六十七" />
+    <SHAPE><POLYGON POINTS="869,923,869,2245,919,2245,919,923" /></SHAPE>
+    </TEXTBLOCK>
+    <BLOCK TYPE="ルビ" X="1779" Y="2005" WIDTH="24" HEIGHT="71" CONF="0.526" />
+  <BLOCK TYPE="ルビ" X="1362" Y="2411" WIDTH="22" HEIGHT="69" CONF="0.329" />
+  <BLOCK TYPE="ルビ" X="2526" Y="1754" WIDTH="18" HEIGHT="52" CONF="0.270" />
+</PAGE>
+
+</OCRDATASET>

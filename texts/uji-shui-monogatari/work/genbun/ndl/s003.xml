@@ -1,0 +1,27 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s003.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.919">
+    <LINE TYPE="タイトル本文" X="1275" Y="437" WIDTH="42" HEIGHT="141" CONF="0.922" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="緒言" />
+  <SHAPE><POLYGON POINTS="1275,437,1275,578,1317,578,1317,437" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.988">
+    <LINE TYPE="本文" X="1182" Y="436" WIDTH="52" HEIGHT="1683" CONF="0.960" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="宇治拾遺物語は其作者詳ならず、この書の成れるは順德天皇の建保年間にあり。序文には宇" />
+    <LINE TYPE="本文" X="1106" Y="436" WIDTH="51" HEIGHT="1672" CONF="0.954" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="治大納言が今昔物語に漏れたる事どもを拾ひ集めたるを、後人また追加して成りたる由いへ" />
+    <LINE TYPE="本文" X="1027" Y="439" WIDTH="52" HEIGHT="1679" CONF="0.956" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="れど、全く信ずるに足らず。全篇百九十六段の記事中今昔と同じ話八十餘あり、又隆國薨後" />
+    <LINE TYPE="本文" X="950" Y="436" WIDTH="50" HEIGHT="1678" CONF="0.945" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="の事に屬するもの三十餘あり、今昔の遺漏を拾へるものにもあらず、隆國の作にもあらざる" />
+    <LINE TYPE="本文" X="873" Y="438" WIDTH="49" HEIGHT="1679" CONF="0.944" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="こと明なり。これらの考證について其詳細を知らんと欲する人は、故佐藤誠實博士の宇治拾" />
+    <LINE TYPE="本文" X="802" Y="434" WIDTH="39" HEIGHT="167" CONF="0.922" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="遺物語考" />
+    <LINE TYPE="割注" X="819" Y="621" WIDTH="28" HEIGHT="137" CONF="0.880" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="史學雜誌第" />
+  <LINE TYPE="割注" X="793" Y="622" WIDTH="27" HEIGHT="137" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="十編第二號" />
+    <LINE TYPE="本文" X="792" Y="780" WIDTH="48" HEIGHT="1336" CONF="0.942" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="を見るべし。要するに作者の見聞、又は今昔物語、古事談等に據りて、種" />
+    <LINE TYPE="本文" X="718" Y="433" WIDTH="49" HEIGHT="1684" CONF="0.957" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="種の話説を次第もなく書き列ねたるものながら、文章眞率にして素朴愛すべく、同種類の書" />
+    <LINE TYPE="本文" X="651" Y="432" WIDTH="38" HEIGHT="473" CONF="0.954" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="中最も勝れたるものなり。" />
+    <LINE TYPE="本文" X="565" Y="433" WIDTH="46" HEIGHT="1685" CONF="0.956" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="今物語は藤原信實の著にして、主として其時代の歌物語を記す、此書もと數十卷ありきと見" />
+    <LINE TYPE="本文" X="486" Y="435" WIDTH="48" HEIGHT="1683" CONF="0.955" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="え、仁和寺書籍目録には今物語廿七册存すとあり、されど今傳はるものは僅に一卷なり。信" />
+    <LINE TYPE="本文" X="408" Y="431" WIDTH="48" HEIGHT="1683" CONF="0.954" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="實は長良の裔從五位上皇后宮少進爲隆(寂超)の孫にして、繪畫に長け和歌をよくせし隆信の" />
+    <SHAPE><POLYGON POINTS="409,429,409,2121,1233,2121,1233,429" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="326" Y="642" WIDTH="36" HEIGHT="219" CONF="0.766" />
+</PAGE>
+
+</OCRDATASET>

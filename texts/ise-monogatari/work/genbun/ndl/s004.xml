@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s004.jpg" WIDTH="3789" HEIGHT="2695">
+  <TEXTBLOCK CONF="0.414">
+    <LINE TYPE="タイトル本文" X="3291" Y="644" WIDTH="38" HEIGHT="142" CONF="0.409" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="伊勢物語" />
+  <SHAPE><POLYGON POINTS="3291,644,3291,786,3329,786,3329,644" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.985">
+    <LINE TYPE="本文" X="3177" Y="513" WIDTH="48" HEIGHT="978" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="ところなむ、いるまの郡みよし野の里なりける。" />
+    <LINE TYPE="本文" X="3107" Y="581" WIDTH="50" HEIGHT="1426" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="「みよし野の田のむの雁もひたぶるに君がかたにぞよるとなくなる」。" />
+    <LINE TYPE="本文" X="3037" Y="513" WIDTH="49" HEIGHT="294" CONF="0.918" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="婿がねかへし、" />
+    <LINE TYPE="本文" X="2969" Y="582" WIDTH="51" HEIGHT="1445" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="「我がかたによると鳴くなるみよし野の田のむの雁をいつかわすれむ」" />
+    <LINE TYPE="本文" X="2901" Y="513" WIDTH="48" HEIGHT="1239" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="となむ。ひとの國にても、なほかゝることなむやまざりける。" />
+    <LINE TYPE="本文" X="2833" Y="514" WIDTH="48" HEIGHT="1323" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="むかし、男あづまへ行きけるに、友だちに道よりいひおこせける、" />
+    <LINE TYPE="本文" X="2763" Y="577" WIDTH="48" HEIGHT="1439" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="「わするなよほどは雲ゐになりぬともそらゆく月のめぐりあふまで」。" />
+    <LINE TYPE="本文" X="2691" Y="509" WIDTH="53" HEIGHT="1872" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="昔、男ありけり。人のむすめをぬすみて武藏野へゐて行くほどに、盜人なりければ、國の守に" />
+  <LINE TYPE="本文" X="2622" Y="512" WIDTH="53" HEIGHT="1869" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="からめられにけり。女をばくさむらのなかに隱しおきて逃げにけり。道くる人、「この野は盜" />
+    <LINE TYPE="本文" X="2557" Y="513" WIDTH="48" HEIGHT="836" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="人あなり」とて、火つけむとす。女わびて、" />
+    <LINE TYPE="本文" X="2486" Y="577" WIDTH="52" HEIGHT="1405" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="「武藏野は今日はな燒きそわか草のつまもこもれりわれもこもれり」" />
+    <LINE TYPE="本文" X="2417" Y="512" WIDTH="51" HEIGHT="1120" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="とよみけるを聞きて、女をばとりて共にゐていにけり。" />
+    <LINE TYPE="本文" X="2346" Y="509" WIDTH="52" HEIGHT="1870" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="昔、武藏なる男、京なる女のもとに、「聞ゆればはづかし、聞えねは苦し」とかきてうはがきに" />
+    <LINE TYPE="本文" X="2273" Y="507" WIDTH="53" HEIGHT="1542" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="「むさしあぶみ」と書きておこせてのちおともせずなりにければ、京より女、" />
+    <LINE TYPE="本文" X="2206" Y="577" WIDTH="52" HEIGHT="1406" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="「武藏鐙さすがにかけてたのむには訪はぬもつらしとふもうるさし」" />
+    <LINE TYPE="本文" X="2139" Y="512" WIDTH="47" HEIGHT="887" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="とあるを見てなむ、堪へがたき心ちしける。" />
+    <LINE TYPE="本文" X="2066" Y="540" WIDTH="54" HEIGHT="1511" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="「訪へばいふとはねばうらむ武藏あぶみかゝるをりにや人はしぬらむ」。" />
+    <SHAPE><POLYGON POINTS="2065,501,2065,2383,3226,2383,3226,501" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="1718" Y="497" WIDTH="65" HEIGHT="1871" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="むかし、男、みちの國にすゞろにゆきいたりにけり。そこなる女、京の人はめづらかにやおぼ" />
+    <LINE TYPE="本文" X="1657" Y="489" WIDTH="57" HEIGHT="1099" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="えけむ、せちにおもへる心なむありける。さてかの女、" />
+    <LINE TYPE="本文" X="1582" Y="554" WIDTH="62" HEIGHT="1439" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="「なかなかに戀に死なずはくはこにぞなるべかりける玉の緒ばかり」。" />
+    <LINE TYPE="本文" X="1509" Y="491" WIDTH="66" HEIGHT="1871" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="歌さへぞひなびたりける。さすがにあはれとや思ひけむ、いきてねにけり。夜ふかく出でに" />
+    <LINE TYPE="本文" X="1456" Y="487" WIDTH="49" HEIGHT="234" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ければ、女、" />
+    <LINE TYPE="本文" X="1371" Y="551" WIDTH="61" HEIGHT="1533" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="「夜も明けばきつにはめなでやくたかけのまだきになきてせなをやりつる」" />
+    <LINE TYPE="本文" X="1318" Y="487" WIDTH="47" HEIGHT="740" CONF="0.914" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="といへるに、男京へなむまかるとて、" />
+    <LINE TYPE="本文" X="1237" Y="532" WIDTH="64" HEIGHT="1458" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="「栗原のあねはのまつの人ならばみやこのつとにいざといはましを」" />
+    <LINE TYPE="本文" X="1172" Y="484" WIDTH="57" HEIGHT="1293" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="といへりければよろこぼひておもひけらしとぞいひ居りける。" />
+    <LINE TYPE="本文" X="1093" Y="486" WIDTH="66" HEIGHT="1877" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="むかしみちのくににて、なでふ事なき人のめに通ひけるに、あやしうさやうにてあるべき" />
+    <LINE TYPE="本文" X="1038" Y="485" WIDTH="51" HEIGHT="574" CONF="0.859" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="女ともあらず見えければ、" />
+  <LINE TYPE="本文" X="956" Y="549" WIDTH="63" HEIGHT="1401" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="「しのぶ山しのびてかよふ道もがな人のこゝろのおくも見るべく」。" />
+    <LINE TYPE="本文" X="883" Y="483" WIDTH="68" HEIGHT="1639" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="女限りなくめでたしと思へど、さるさがなきえびす心を見てはいかゞはせむ』。" />
+    <LINE TYPE="本文" X="812" Y="482" WIDTH="69" HEIGHT="1868" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="昔、紀の有常といふ人ありけり。みよのみかどにつかうまつりて、時にあひけれど、後は世か" />
+    <LINE TYPE="本文" X="741" Y="482" WIDTH="69" HEIGHT="1872" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="はり時うつりにければ、世の常の人のごともあらず。人がらは心うつくしうあてはかなると" />
+    <LINE TYPE="本文" X="671" Y="482" WIDTH="71" HEIGHT="1873" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="を好みて、こと人にも似ず貧しくてもなほ昔よかりし時の心ながら、世の常のことも知ら" />
+    <LINE TYPE="本文" X="601" Y="479" WIDTH="72" HEIGHT="1873" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ず、年頃あひなれたるめ、やうやうとこはなれて、つひに尼になりて、姉のさきだちて足にな" />
+    <SHAPE><POLYGON POINTS="601,481,601,2376,1782,2376,1782,481" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.323">
+    <LINE TYPE="タイトル本文" X="514" Y="614" WIDTH="42" HEIGHT="144" CONF="0.302" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="伊勢物語" />
+  <SHAPE><POLYGON POINTS="514,614,514,758,556,758,556,614" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3291" Y="644" WIDTH="38" HEIGHT="142" CONF="0.691" />
+  <BLOCK TYPE="柱" X="514" Y="614" WIDTH="42" HEIGHT="144" CONF="0.672" />
+  <BLOCK TYPE="ノンブル" X="1970" Y="2240" WIDTH="31" HEIGHT="57" CONF="0.662" />
+  <BLOCK TYPE="ノンブル" X="1825" Y="2222" WIDTH="29" HEIGHT="49" CONF="0.453" />
+</PAGE>
+
+</OCRDATASET>

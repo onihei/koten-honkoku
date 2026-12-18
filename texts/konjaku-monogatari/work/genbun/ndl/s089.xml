@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s089.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.557">
+    <LINE TYPE="本文" X="3640" Y="919" WIDTH="44" HEIGHT="832" CONF="0.379" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二佛入涅槃告衆會給語" />
+  <SHAPE><POLYGON POINTS="3640,920,3640,1752,3684,1752,3684,920" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.379">
+    <LINE TYPE="本文" X="3639" Y="2110" WIDTH="34" HEIGHT="107" ORDER="1" STRING="百十二" />
+  <SHAPE><POLYGON POINTS="3639,2110,3639,2217,3673,2217,3673,2110" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3525" Y="778" WIDTH="67" HEIGHT="1707" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="汝ヲ捕ラヘムト云フテ。閣王大臣ヲ具シテ佛ノ御許ニ參ラムトス。既ニ出立ニ車五" />
+    <LINE TYPE="本文" X="3457" Y="779" WIDTH="70" HEIGHT="1707" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="万二千兩ニ皆法幢幡蓋ヲ懸タリ。大象五百ニ皆七寳ヲ負セリ。其所從ノ大臣ノ類幾" />
+    <LINE TYPE="本文" X="3386" Y="781" WIDTH="68" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ク。既ニ沙羅林ニ至テ佛ノ御前ニ進ミ參ル。佛王ヲ見給テ。彼レハ大王阿闍世カト" />
+    <LINE TYPE="本文" X="3315" Y="776" WIDTH="68" HEIGHT="1712" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="問給フ。既チ果ヲ證シテ授記ヲ蒙レリ。佛ノ宣ハク。若シ我レ汝ヲ道ニ不入バ不" />
+    <LINE TYPE="本文" X="3246" Y="779" WIDTH="66" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="可有。今汝我許ニ來レリ。既ニ佛道ニ入ゾト。此ヲ以テ思ニ。父テ殺セル阿闍世王" />
+    <LINE TYPE="本文" X="3173" Y="777" WIDTH="67" HEIGHT="1709" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="佛ヲ見奉リテ。三界ノ感ヲ斷ツテ初果ヲ得タリ。カヽレバ佛ヲ見奉ル功德無量ト" />
+    <LINE TYPE="本文" X="3122" Y="781" WIDTH="48" HEIGHT="513" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="ナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3047" Y="823" WIDTH="55" HEIGHT="592" CONF="0.894" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="佛入涅槃告衆會給語第。" />
+    <LINE TYPE="本文" X="2966" Y="774" WIDTH="67" HEIGHT="1715" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今世。釋迦如來四十餘年ノ間。天上人中ニシテ一切衆生ノ爲ニ種々ノ法ヲ説テ教化" />
+    <LINE TYPE="本文" X="2895" Y="783" WIDTH="69" HEIGHT="1703" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シ給テ。年既ニ至リ給テ。民舍離圖ニシテ同難ニ告テ宜ハク。我今身躰皆痛シ。今三" />
+    <LINE TYPE="本文" X="2826" Y="777" WIDTH="68" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="月有テ涅槃ニ可入ト也ト。同難佛ニ白シテ言サク。佛ハ既ニ一切ノ病ヲ遁レ給ヘ" />
+    <LINE TYPE="本文" X="2757" Y="779" WIDTH="72" HEIGHT="1706" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="リ。何故ニ今痛ミ給ヘルト。其時ニ佛起キ給テ大ニ光ヲ放テ世界ヲ照シ給フ。結跏" />
+    <LINE TYPE="本文" X="2687" Y="775" WIDTH="72" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="趺坐シ給ヘリ。此光リニ倣ヘル衆生苦ヲ免レ樂ヲ受ク其後足舍離國ヨリ猶戶那城" />
+    <LINE TYPE="本文" X="2618" Y="785" WIDTH="69" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ至リ給テ。沙羅林ノ雙樹ノ間ニ師子ノ床ニ臥シ給ヒヌ。阿難ニ告テ宜ハク。汝ヂ" />
+    <LINE TYPE="本文" X="2545" Y="774" WIDTH="71" HEIGHT="1714" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="當ニ知ベシ。我今涅槃ニ入トス。盛ナル者ハ必ズ衰フ。生ズル者ハ定テ死スル事也。" />
+    <LINE TYPE="本文" X="2477" Y="775" WIDTH="68" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="亦文殊ニ告テ宣ハク。我ガ背ヲ痛ム事ハ今大衆ノ爲ニ說カム。二ノ因緣有テ病ハ無" />
+    <SHAPE><POLYGON POINTS="2480,767,2480,2490,3591,2490,3591,767" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2010" Y="770" WIDTH="113" HEIGHT="1710" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="也。一ニハ一切來生ヲ哀ミ。二ニハ稱スル人ニ粟ヲ施ス。而ルニ苦無量切ノ中磐端" />
+    <LINE TYPE="本文" X="1943" Y="776" WIDTH="109" HEIGHT="1694" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ道ヲ修シテ。常ニ殺生ヲ利益シテ不ル苦惱」リキ。刑ヒ有ル者ニハ種々ノ藥ヲ施シ" />
+    <LINE TYPE="本文" X="1872" Y="768" WIDTH="113" HEIGHT="1693" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="キ。何ニ依テカ我斯ヒ可有ル。但シ視書シ其ノ背ヲ打タリシニ依テ。今回ノ時ニ" />
+    <LINE TYPE="本文" X="1805" Y="759" WIDTH="112" HEIGHT="1703" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="因テ其果觀ヲ感ズル事ヲ顯ハス也ト。其時ニ伽葉書陽菩婆天臣ヲ召テ律ノ御請ノ" />
+    <LINE TYPE="本文" X="1730" Y="757" WIDTH="115" HEIGHT="1714" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="相ヲ問ヒ給フ。大臣申テ云ク。佛會ニ混嚼シ給ヒナルトス。能ノ藥不」可レ川ト。加葉" />
+    <LINE TYPE="本文" X="1664" Y="755" WIDTH="115" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="諸所及ビ諸ノ大衆大臣ノ言ヲ聞テ欺キ修ム事無限リ。大臣モ亦同ク悲歎ク事不" />
+    <LINE TYPE="本文" X="1601" Y="751" WIDTH="103" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="趣カアラ『凡ソ人天大乘佛ノ淫擊シ給ヒナムト爲ルヲ見フ。誰カハ不シ歎ルトナム。" />
+    <LINE TYPE="本文" X="1581" Y="749" WIDTH="57" HEIGHT="397" CONF="0.881" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1487" Y="790" WIDTH="81" HEIGHT="777" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="佛入涅槃給時受純随供養幣第。" />
+  <LINE TYPE="本文" X="1381" Y="741" WIDTH="118" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。佛蘭繪ニ入給ハント爲ル時ニ。其直ニ一人ノ優婆甚有クリ。名ラバ純陀ト云。" />
+    <LINE TYPE="本文" X="1313" Y="740" WIDTH="114" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="此レ神戸那城ノ王呼ノ子也。其同額十五人ト共ニ座ヲ起テ。佛ノ御許ニ鑑ミ參テ。" />
+    <LINE TYPE="本文" X="1247" Y="734" WIDTH="111" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="佛ニ向ヒ奉リテ掌テ公ヲ涙ヲ流シ忍テ禮拜シ奉テ。佛及ビ大衆ニ由テ言サク。則" />
+    <LINE TYPE="本文" X="1175" Y="735" WIDTH="108" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="クハ偉我ラテ哀ビ給テ。我等ガ取後ノ供養ヲ受給へ。佛涅槃ニ入給ヒナム後ハ我" />
+    <LINE TYPE="本文" X="1103" Y="729" WIDTH="117" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="等ヲ更ニ良テ如ク濟フ人不ニ有ク。我等貨籍ニシテ飢ヘ困マル半發ニ堪ルベシ。此ニ" />
+    <LINE TYPE="本文" X="1035" Y="727" WIDTH="118" HEIGHT="1702" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="就テ我等傳ニ而ヒ奉テ將來ノ食ヲ求メムト思フ。曰クハ我等ヲ哀シ給テ。少數書ヲ" />
+    <LINE TYPE="本文" X="966" Y="725" WIDTH="114" HEIGHT="1702" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="受給ヒテ徃想毅ニ入給ヘト。其時ニ佛經院ニ告テ宣ハシ。甚敢我レ汝ガ爲ニ貧病ヲ" />
+    <SHAPE><POLYGON POINTS="956,726,956,2482,2122,2482,2122,726" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.507">
+    <LINE TYPE="本文" X="896" Y="863" WIDTH="71" HEIGHT="831" CONF="0.306" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷二 佛時受純陀供養給謂" />
+  <SHAPE><POLYGON POINTS="896,864,896,1694,966,1694,966,864" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="896" Y="863" WIDTH="71" HEIGHT="831" CONF="0.735" />
+  <BLOCK TYPE="柱" X="3640" Y="919" WIDTH="44" HEIGHT="832" CONF="0.692" />
+  <BLOCK TYPE="ノンブル" X="875" Y="2055" WIDTH="41" HEIGHT="105" CONF="0.823" />
+  <BLOCK TYPE="ノンブル" X="3639" Y="2110" WIDTH="34" HEIGHT="107" CONF="0.635" />
+</PAGE>
+
+</OCRDATASET>

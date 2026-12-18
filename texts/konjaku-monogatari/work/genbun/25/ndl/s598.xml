@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s598.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.859">
+    <LINE TYPE="本文" X="3233" Y="445" WIDTH="39" HEIGHT="204" CONF="0.404" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヌ、一本作ス" />
+    <SHAPE><POLYGON POINTS="3232,444,3232,650,3272,650,3272,444" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.754">
+    <LINE TYPE="本文" X="3803" Y="909" WIDTH="51" HEIGHT="1365" CONF="0.732" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿五源頼光朝臣射狐語第六千百二十六" />
+    <SHAPE><POLYGON POINTS="3804,909,3804,2277,3854,2277,3854,909" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="3697" Y="770" WIDTH="63" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="勝ヲバ射取テ頸ヲ切ツ。其後餘五軍ヲ率シテ澤膀ガ家樣ニ行ク。家ノ者共ハ我ガ君" />
+    <LINE TYPE="本文" X="3632" Y="779" WIDTH="61" HEIGHT="1696" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ハ戰爲得テ來ルカトテ。食物ヲ儲テ喜デ待ケル程ニ。餘五ガ軍共是非无ク打入テ屋" />
+    <LINE TYPE="本文" X="3561" Y="766" WIDTH="63" HEIGHT="1710" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="其ニ火ヲ。付ケ向フ者ヲバ射致シテ。人ヲ入レテ澤時カ妻ヲバ女房一人ヲ具シテ引" />
+    <LINE TYPE="本文" X="3491" Y="763" WIDTH="63" HEIGHT="1712" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="出シテ。馬ニ乘セテ市女笠ヲ着セテ現ニモ不見セ女房フモ同樣ニシテ餘五ガ馬" />
+    <LINE TYPE="本文" X="3419" Y="775" WIDTH="65" HEIGHT="1689" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ニ傍ニ立テ。屋共ニ火皆付テ。凡ソ女ヲバ上下手ナ不懸ツ。男ト云ハム者ヲバ見ヱ" />
+    <LINE TYPE="本文" X="3347" Y="771" WIDTH="63" HEIGHT="1701" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ムニ隨テ射臥コト云クレバ。片端ヨリ皆射殺シツ。其中ニ不意ニ迯ル者モ有ケリ。" />
+    <LINE TYPE="本文" X="3276" Y="760" WIDTH="65" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="燒畢テ後日暮方ニ返ルニ。彼ノ大君ガ家ノ門ニ打寄テ。自ハ否不參入ラ。澤勝ノ" />
+    <LINE TYPE="本文" X="3208" Y="766" WIDTH="64" HEIGHT="1705" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="君ノ妻ニハ聊ニ恥モ不見セ。此ク御妹ニ御座スレバ其レニ憚リ申テ。慥ニ將奉タ" />
+    <LINE TYPE="本文" X="3140" Y="767" WIDTH="63" HEIGHT="1706" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ル也ト云ヒ入サセスレバ。大君喜デ門ヲ開テ。妹ノ君ノ女房ヲ受取テ給ハリスル由" />
+    <LINE TYPE="本文" X="3068" Y="770" WIDTH="64" HEIGHT="1692" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヲ云ヒ出シタレバ。使ハ返ス。其ヨリ餘五ハ本ノ所ニ返ニシリ。其ヨリ後ナム此ノ" />
+    <LINE TYPE="本文" X="2996" Y="759" WIDTH="69" HEIGHT="1711" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="維茂ハ。東八ヶ國ニ名ヲ擧テ。彌コ並ヒ无キ兵ニ被云クル。其ノ子ノ左衞門大夫夫邊" />
+    <LINE TYPE="本文" X="2937" Y="760" WIDTH="58" HEIGHT="1138" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="定ガ子孫。公ニ仕テ于今有トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2868" Y="805" WIDTH="57" HEIGHT="709" CONF="0.832" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="春宮大進源賴光朝臣射 狐語第六。" />
+  <LINE TYPE="本文" X="2787" Y="758" WIDTH="66" HEIGHT="1713" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。三條院ノ天皇ノ春宮ニテ御座ケル時。東三條ニ御座クルニ。寢殿ノ南面ニ春宮" />
+    <LINE TYPE="本文" X="2717" Y="759" WIDTH="66" HEIGHT="1712" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="行カモ給ヒタルニ。西ノ透渡殿ニ殿上人二三人許候クリ。而ル間辰巳ノ方ナル御堂" />
+    <LINE TYPE="本文" X="2650" Y="764" WIDTH="65" HEIGHT="1693" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ西ノ檐ニ。狐ノ出來テ臥シ丸ビテ臥セリクルニ。源賴光朝臣ノ春宮大進ニ候クル" />
+    <SHAPE><POLYGON POINTS="2652,757,2652,2481,3763,2481,3763,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.895">
+    <LINE TYPE="本文" X="1297" Y="440" WIDTH="40" HEIGHT="245" CONF="0.250" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="一本〇ク、原作" />
+    <LINE TYPE="本文" X="1259" Y="438" WIDTH="54" HEIGHT="200" CONF="0.345" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="リ、線一本攺" />
+    <SHAPE><POLYGON POINTS="1258,433,1258,686,1373,686,1373,433" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.963">
+    <LINE TYPE="本文" X="2149" Y="768" WIDTH="58" HEIGHT="1707" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ニ。此レハ多田ノ滿仲入道ノ子ニテ極タル兵也ケレバ。公モ其道ニ仕ハセ給ヒ。世" />
+    <LINE TYPE="本文" X="2082" Y="767" WIDTH="55" HEIGHT="1707" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ニモ被恐テ士有ケル。其レガ其ノ時ニ候ケルニ。春宮御弓トヒキメトヲ給ヒテ。彼" />
+    <LINE TYPE="本文" X="2009" Y="769" WIDTH="58" HEIGHT="1705" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ辰巳ノ櫓ニ有ル狐射コト仰セ給ケルバ。賴光ガ申ス樣。更ニ否不 射候ハジ。異人" />
+    <LINE TYPE="本文" X="1940" Y="773" WIDTH="58" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ハ射□シテ候フトモ弊クモ不 賴光ニ至テハ射□候ヒナム无限リ恥ニ可候" />
+    <LINE TYPE="本文" X="1870" Y="767" WIDTH="57" HEIGHT="1701" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シ。然リトテ射宛候ハムニ於テハ可有キ事ニモ不候ハ若ク候ヒシ時自然ラ鹿ナ" />
+    <LINE TYPE="本文" X="1801" Y="763" WIDTH="55" HEIGHT="1701" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ドニ罷合テ。慕々レカラ子ドモ射候ヒシヲ。今ハ絶テ然ル事モ不仕候ハ子バ。此ノ" />
+    <LINE TYPE="本文" X="1730" Y="759" WIDTH="56" HEIGHT="1714" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="權ノ當物ナドハ今ハ箭ノ落ル所モ思ニ不候ト申テ。暫ク不射事ハ此ク申サム程" />
+    <LINE TYPE="本文" X="1661" Y="768" WIDTH="58" HEIGHT="1692" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ニ。迯テヤ去スルト思フ程ニ。惡サハ西向ニ居テ吉ク眠テ可迯クモ非ズ。而ル間マ" />
+    <LINE TYPE="本文" X="1592" Y="767" WIDTH="55" HEIGHT="1695" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="メヤカニ射ヨト責サセ給ヘバ。賴光辭ビ申シ煩テ。御弓ヲ取テヒキメヲ番テ亦申ス" />
+    <LINE TYPE="本文" X="1520" Y="758" WIDTH="56" HEIGHT="1714" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="樣。力ノ候ハヾコソ仕リ候ハメ。此ク遠キ物ハヒキメハ重ク候フ。征箭シヽコソ射" />
+    <LINE TYPE="本文" X="1451" Y="759" WIDTH="55" HEIGHT="1704" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="候ヘ。ヒキメハ更ニ否ヤ不射付候ラム。箭ノ道ニ落テ候ハムハ射□シテ候ハムヨ" />
+    <LINE TYPE="本文" X="1380" Y="760" WIDTH="57" HEIGHT="1705" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="リモ嗚呼奇候シ。此ハ何ニ可仕キ事ニカ候ラムト。紐差乍ラ表ノ衣ノ袖ヲマクリ。" />
+  <LINE TYPE="本文" X="1308" Y="757" WIDTH="59" HEIGHT="1705" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="弓頭ヲ少シ臥セテ。弓ヲ箇ツカノ有ル限リ引キ絡テ箭ヲ放タレバ。箭ノ行クモ暗ク" />
+    <LINE TYPE="本文" X="1235" Y="760" WIDTH="59" HEIGHT="1708" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="テ不見エヌ程ニ。即ヂ狐ノ胸ニ射宛テツ。狐頭ヲ立テ轉テ逆樣ニ池ニ落入ス。力弱" />
+    <LINE TYPE="本文" X="1168" Y="761" WIDTH="56" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="キ御弓ニ重キヒキメヲ以テ射レバ。極ク弓勢射ル者也トモ。不射付」ノ箭ハ道ニ可" />
+    <LINE TYPE="本文" X="1098" Y="758" WIDTH="58" HEIGHT="1702" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="落キ也。其レニ此狐ヲ射落シツルハ希有ノ事也ト。宮ヨリ始奉テ。候フ殿上人共モ" />
+    <SHAPE><POLYGON POINTS="1096,754,1096,2482,2211,2482,2211,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.502">
+    <LINE TYPE="本文" X="1004" Y="887" WIDTH="47" HEIGHT="1380" CONF="0.580" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷廿五源頼光朝臣射狐語第六千百二十七" />
+  <SHAPE><POLYGON POINTS="1004,890,1004,2269,1050,2269,1050,890" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3941" Y="2490" WIDTH="28" HEIGHT="213" CONF="0.304" />
+  <BLOCK TYPE="ルビ" X="1435" Y="1038" WIDTH="22" HEIGHT="80" CONF="0.406" />
+  <BLOCK TYPE="ルビ" X="1282" Y="2423" WIDTH="24" HEIGHT="41" CONF="0.272" />
+</PAGE>
+
+</OCRDATASET>

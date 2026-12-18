@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s274.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.731">
+    <LINE TYPE="本文" X="2657" Y="419" WIDTH="41" HEIGHT="246" CONF="0.519" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="共子云々、恐有" />
+    <LINE TYPE="本文" X="2617" Y="432" WIDTH="44" HEIGHT="233" CONF="0.313" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="談説、共イ本作" />
+    <SHAPE><POLYGON POINTS="2592,418,2592,669,2699,669,2699,418" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.834">
+    <LINE TYPE="本文" X="3805" Y="887" WIDTH="43" HEIGHT="1369" CONF="0.608" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十 臣下孔子道行値童子間申語七 四百八十二" />
+    <SHAPE><POLYGON POINTS="3806,887,3806,2256,3848,2256,3848,887" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="3697" Y="752" WIDTH="57" HEIGHT="1709" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="孔丘ヲ世ニ孔子ト云フ此レ也。身ノ長九尺六寸也。心賢クシテ悟リ深シ。幼稚ノ時" />
+    <LINE TYPE="本文" X="3628" Y="758" WIDTH="57" HEIGHT="1698" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ニハ老子ニ隨テ文籍ヲ習フニ。不悟得ト云フ支無シ。長大ノ後ニハ身ノ才廣クシ" />
+    <LINE TYPE="本文" X="3557" Y="754" WIDTH="58" HEIGHT="1713" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ。弟子其ノ數多シ。然レバ公ニ仕ヘテハ政ヲ直シ。私ニ行テハ人ヲ敎フ。惣ベテ事" />
+    <LINE TYPE="本文" X="3485" Y="756" WIDTH="59" HEIGHT="1698" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="トシテ不愚ナラ。此ニ依テ國ノ人皆首ヲ侶テ貴ブ支無限シ。而ル間孔子車ニ乘テ" />
+    <LINE TYPE="本文" X="3415" Y="746" WIDTH="58" HEIGHT="1716" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="還テ行キ給フニ。其ノ道ニ七歳計ノ量三人有テ戯レ遊ブ。其ノ中ニ一人ノ童不＿レ戯" />
+    <LINE TYPE="本文" X="3345" Y="747" WIDTH="59" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="遊シテ。道ニ當テ土ヲ以テ城ノ形ヲ造レリ。其ノ時ニ孔子其側ニ來リ給ヒテ。童ニ" />
+    <LINE TYPE="本文" X="3275" Y="747" WIDTH="57" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="語テ云ク。汝等速ニ道ヲ避テ我ガ車ヲ可過シト。童咲テ云ク。未タ不聞車ヲ避ル" />
+    <LINE TYPE="本文" X="3202" Y="746" WIDTH="60" HEIGHT="1712" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="城ヲバ。但シ城ヲ去ル車ヲバ聞クト。然レバ孔子車ヲ去テ城ノ外ヨリ過ギ給ヌ。孔" />
+    <LINE TYPE="本文" X="3133" Y="744" WIDTH="57" HEIGHT="1714" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="子童ニ問テ云ク。汝ガ姓名何ゾト。童答テ云ク。姓ハ長也。我レ年八歳ナルガ故ニ字" />
+    <LINE TYPE="本文" X="3062" Y="745" WIDTH="58" HEIGHT="1713" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="無キ也ト。孔子ノ云。汝ヂ知レリヤ。何レノ樹ニカ枝無キ。何レノ牛ニカ犢無キ。何" />
+    <LINE TYPE="本文" X="2992" Y="750" WIDTH="56" HEIGHT="1704" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="レノ馬ニカ聊無キ。何レノ夫ニカ婦無キ。何レノ女ニカ夫無キ。何ノ山ニカ石無キ。" />
+    <LINE TYPE="本文" X="2921" Y="745" WIDTH="58" HEIGHT="1709" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="何レノ水ニカ魚無キ。何ノ人ニカ字無キヤト。童答テイハク。枯木ニハ枝無シ。土牛" />
+    <LINE TYPE="本文" X="2851" Y="746" WIDTH="57" HEIGHT="1708" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ニハ犢無シ。木馬ニハ駒無シ。仙人ニハ婦無シ。玉女ニハ夫無シ。大山ニハ石無シ。" />
+    <LINE TYPE="本文" X="2780" Y="743" WIDTH="57" HEIGHT="1712" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="井ノ水ニハ魚無シ。空城ニハ夫無シ。小兒ニハ字無シト。孔子此レヲ聞テ。此ノ童貝" />
+    <LINE TYPE="本文" X="2710" Y="750" WIDTH="56" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ者ニハ非ザリケリト思テ過ギ給ヒヌ。亦孔子道ヲ行キ給フニ。七八歳計ノ二人ノ" />
+    <LINE TYPE="本文" X="2639" Y="746" WIDTH="58" HEIGHT="1705" CONF="0.829" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="童道ニ値ヒヌ。共子ニ問テ云ク。一人ノ童ノ云ク。日ノ始メテ出ヅル時ハ日遠シ。日" />
+    <LINE TYPE="本文" X="2622" Y="1055" WIDTH="33" HEIGHT="317" CONF="0.253" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING=". . . ." />
+  <SHAPE><POLYGON POINTS="2634,745,2634,2465,3757,2465,3757,745" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.676">
+    <LINE TYPE="本文" X="2165" Y="415" WIDTH="44" HEIGHT="240" CONF="0.523" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="熱ク云々、恐有" />
+    <LINE TYPE="本文" X="2135" Y="411" WIDTH="38" HEIGHT="243" CONF="0.371" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="誤" />
+    <SHAPE><POLYGON POINTS="2136,410,2136,656,2209,656,2209,410" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="2122" Y="731" WIDTH="52" HEIGHT="1712" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="中ニ至テハ日近シト。先ノ童亦返シテ云ク。日ノ出ル時ハ熱クシテ湯ヲ探ガ如シ。" />
+    <LINE TYPE="本文" X="2050" Y="736" WIDTH="54" HEIGHT="1710" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="日中ニ至スレバ凉シト。後ノ童亦返テ云ク。日ノ出ル時ハ凉シ。日中ニ至リヌレバ" />
+    <LINE TYPE="本文" X="1982" Y="732" WIDTH="53" HEIGHT="1713" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="熱クシテ湯ヲ探ルガ如シ。豈ニ日ノ出ヅル時□日中ヲ遠シト云ハンヤ。" />
+    <LINE TYPE="本文" X="1909" Y="735" WIDTH="55" HEIGHT="1715" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="如此ク二人シテ諍テ問フト云ヘドモ。孔子裁リ給フコト不能。其ノ時ニ二人ノ小" />
+    <LINE TYPE="本文" X="1840" Y="735" WIDTH="54" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="兒咲テ云ク。孔子ハ悟リ廣クメ不知克不在ゾトコソ知リ奉ルニ。極メテ踈ニヨ" />
+    <LINE TYPE="本文" X="1766" Y="744" WIDTH="56" HEIGHT="1704" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ在シケレト。孔子此ヲ聞キ給テ。此ノ二人ノ童ヲ感ジテ。只者ニハ非ル者也タリ" />
+    <LINE TYPE="本文" X="1699" Y="742" WIDTH="54" HEIGHT="1708" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="トナム讃メ給ヒケル。昔ハ小兒モ如此キ賢カリケル也。只孔子諸ノ弟子共ヲ引具" />
+    <LINE TYPE="本文" X="1627" Y="744" WIDTH="55" HEIGHT="1705" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="シテ道ヲ行キ給ケルニ。道ノ適ナル垣ヨリ馬ノ頭ヲ指出テ有ケルヲ見給テ。孔子此" />
+    <LINE TYPE="本文" X="1560" Y="745" WIDTH="53" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ牛ノ指出タルト宣ヒケレバ。弟子共ラ正シク馬ヲ牛ト宣フ怪キ事也ト思ケレド" />
+    <LINE TYPE="本文" X="1488" Y="747" WIDTH="56" HEIGHT="1700" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="モ。樣有ラント思テ。ノ給意ヲ各ノ心得ント思ヒケルニ。顔回ト云フ第一ノ御弟子" />
+    <LINE TYPE="本文" X="1419" Y="749" WIDTH="55" HEIGHT="1692" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="一里ヲ行テ心得クル樣。日讀ノ午ト云フ字ヲ。頭ヲ指出シテ書タルヲ牛ト云フ字ニ" />
+    <LINE TYPE="本文" X="1347" Y="741" WIDTH="57" HEIGHT="1705" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="テ有レバ。此ゾ然カ也トゾ答ヘ給クル。次々ノ御弟子共次第ニ十六町ヲ行テ心得ケ" />
+    <LINE TYPE="本文" X="1276" Y="746" WIDTH="57" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ル。然バ人ノ心ノ疾キ遲キ顯也。孔子ハ此ク知リ廣ク在シクレバ。世ノ人皆首ヲ信" />
+    <LINE TYPE="本文" X="1212" Y="743" WIDTH="50" HEIGHT="897" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="テ貴トビ敬ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1139" Y="747" WIDTH="54" HEIGHT="748" CONF="0.839" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="孔子逍遙値榮啓期聞言語第十。" />
+  <LINE TYPE="本文" X="1067" Y="737" WIDTH="55" HEIGHT="1714" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="今昔。震旦ニ孔子□云フ所ニ。林ノ中ノ岳ノ有ル所ニ行テ逍遙シ給ケリ。孔" />
+    <SHAPE><POLYGON POINTS="1066,733,1066,2452,2176,2452,2176,733" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.864">
+    <LINE TYPE="タイトル本文" X="972" Y="873" WIDTH="44" HEIGHT="1372" CONF="0.616" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷十孔子逍遙値榮啓期聞言語第十四百八十三" />
+  <SHAPE><POLYGON POINTS="972,873,972,2244,1016,2244,1016,873" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2103" Y="1947" WIDTH="24" HEIGHT="75" CONF="0.480" />
+  <BLOCK TYPE="ルビ" X="1541" Y="1232" WIDTH="22" HEIGHT="55" CONF="0.362" />
+  <BLOCK TYPE="ルビ" X="1750" Y="1924" WIDTH="20" HEIGHT="40" CONF="0.312" />
+  <BLOCK TYPE="ルビ" X="2622" Y="1055" WIDTH="33" HEIGHT="317" CONF="0.300" />
+</PAGE>
+
+</OCRDATASET>

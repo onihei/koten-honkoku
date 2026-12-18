@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s150.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.823">
+    <LINE TYPE="本文" X="3592" Y="517" WIDTH="44" HEIGHT="220" CONF="0.537" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ツ、此下或脱ル" />
+    <LINE TYPE="本文" X="3561" Y="514" WIDTH="33" HEIGHT="39" CONF="0.314" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="字" />
+    <SHAPE><POLYGON POINTS="3558,513,3558,737,3637,737,3637,513" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="本文" X="3684" Y="972" WIDTH="50" HEIGHT="1371" CONF="0.612" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷五固王爲盜人被盜夜光玉語第三二百三十四" />
+    <SHAPE><POLYGON POINTS="3684,972,3684,2342,3734,2342,3734,972" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3577" Y="840" WIDTH="63" HEIGHT="1697" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ナム置タルト云ハヾ。其時ニ有所ヲ慥ニ聞テ。人ヲ遣テ取ラムト云事ヲ謀リツ・也ク" />
+  <LINE TYPE="本文" X="3506" Y="833" WIDTH="67" HEIGHT="1708" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="リ。サテ女ノ不ニ虛言 ス人ノ生ルヽ天地ト云ヲ聞テ。玉ノ盜人ウナヅク。女ノ云ク。" />
+    <LINE TYPE="本文" X="3435" Y="828" WIDTH="64" HEIGHT="1706" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="盜ヤシタリシト。盜人ノ其答ヲバ不言シテ。此ノ居並タル女ヲ毎面ニ守リワタス" />
+    <LINE TYPE="本文" X="3365" Y="839" WIDTH="69" HEIGHT="1699" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ。偏ク頭頸ヲ曳入レテ云フ芟無シ。度々問フト云ドモ更ニ不答へ。女問ヒ煩テ云" />
+    <LINE TYPE="本文" X="3292" Y="837" WIDTH="70" HEIGHT="1701" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ク。カク云事無キ人ハ此大ニ不生ト云テ追下シツ。國王謀リ佗ビ給ヒテ思ヒ得給" />
+    <LINE TYPE="本文" X="3226" Y="836" WIDTH="65" HEIGHT="1703" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="フ樣。此盜人ヲ大臣ニ成テム。我レト一心ニ成シテ謀リ試ムト思ヒ給テ大臣ニ被" />
+    <LINE TYPE="本文" X="3156" Y="829" WIDTH="66" HEIGHT="1710" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="成ヌ。其後ハ其無キ事モ大小ニ付テ。皆此人ニ云合セ給フコト無限リ。睦ビヲ成" />
+    <LINE TYPE="本文" X="3085" Y="821" WIDTH="68" HEIGHT="1718" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="給テ後身ニ露隱シタル支無ク互ニ成ス。其後天皇大臣ニ宣フ樣ハ。我内々ニ思フ吏" />
+    <LINE TYPE="本文" X="3017" Y="829" WIDTH="68" HEIGHT="1708" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ナン有ル。先年ニ並無キ寶ト思ヒシ玉ヲナン被盜ニシ。其レ返シ得ムト思ヘ可" />
+    <LINE TYPE="本文" X="2946" Y="830" WIDTH="67" HEIGHT="1694" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="得權モ無シ。其レ盜タラン人ヲ尋チテ還シ得ラバ。此國半國ヲ分テ令知ト思フ" />
+    <LINE TYPE="本文" X="2877" Y="840" WIDTH="67" HEIGHT="1685" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ。其ノ由宣旨下セト仰セ給フ。時ニ大臣ノ思ハク。我玉ヲ盜シ立ハ身ノ故也。而ル" />
+    <LINE TYPE="本文" X="2805" Y="832" WIDTH="68" HEIGHT="1692" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ國半國ヲ分テ可知バ玉ヲ深ク隱シテ盆無シ。此時ニ申出テ半國ヲ分テ知ラント" />
+    <LINE TYPE="本文" X="2734" Y="823" WIDTH="71" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="思得テ。軟ラ歩ミ寄テ國王ニ申テ云ク。己レコソ其玉ヲ盜テ持テ候ヘ。國半國ヲ" />
+    <LINE TYPE="本文" X="2663" Y="819" WIDTH="68" HEIGHT="1713" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="分テ可給バ其レヲ奉ラムト。其ノ時ニ大王無限リ喜テ半國ヲ可知宣旨ヲ被下" />
+    <LINE TYPE="本文" X="2593" Y="829" WIDTH="67" HEIGHT="1692" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ス。大臣玉ヲ取出テ國王ニ來リツ。國王ノ宣ハク。此ノ玉ヲ得ツル無限リ」喜トス" />
+    <LINE TYPE="本文" X="2525" Y="828" WIDTH="66" HEIGHT="1694" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ル所也。年來思ヒツル本尚今ナン叶ヌ。大臣永ク可」知」半國ヲ。抑モ先年ニ天樓ヲ" />
+    <SHAPE><POLYGON POINTS="2527,821,2527,2543,3639,2543,3639,821" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.868">
+    <LINE TYPE="本文" X="2058" Y="489" WIDTH="40" HEIGHT="195" CONF="0.549" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="得、恐當作待" />
+    <SHAPE><POLYGON POINTS="2058,489,2058,684,2098,684,2098,489" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.859">
+    <LINE TYPE="本文" X="1845" Y="490" WIDTH="38" HEIGHT="187" CONF="0.641" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="カ、或當作ケ" />
+    <SHAPE><POLYGON POINTS="1845,489,1845,677,1883,677,1883,489" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="2101" Y="810" WIDTH="62" HEIGHT="1709" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="造テ昇タリシ時云支無クシテ頸ヲ曳入テ有シハ何ナリシ克ゾト。大臣ノ申サク。先" />
+    <LINE TYPE="本文" X="2031" Y="806" WIDTH="66" HEIGHT="1707" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="年ニ盜ヲ仕ガ爲ニ僧房ニ入タリシニ。比丘經ヲ讀ミ奉テ不寢シカバ。寢ルヲ得ト" />
+    <LINE TYPE="本文" X="1961" Y="815" WIDTH="64" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ壁ノ邊リニ立副ヲ聞テ立タリシニ。比丘經ヲ讀ム樣ハ。天人ハ目不瞬居ル。人間" />
+    <LINE TYPE="本文" X="1891" Y="813" WIDTH="61" HEIGHT="1694" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ハ目瞬ト讀ミ奉リシニ聞シカバ。天人ハ目不瞬ト知タルニ。此樓ノ上ニ居並ビタ" />
+    <LINE TYPE="本文" X="1819" Y="808" WIDTH="63" HEIGHT="1696" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="リシ女ハ皆目瞬カバ天ニハ非ズ也ケリト思テ。申ス支無クシテ止ニシ也。盜ヲ仕ル" />
+    <LINE TYPE="本文" X="1751" Y="804" WIDTH="61" HEIGHT="1695" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="事無カラマシカバ其時ニ被謀テ辛キ日ヲ見マシ。今日大臣ニ成リテ半國ノ王トハ" />
+    <LINE TYPE="本文" X="1679" Y="804" WIDTH="65" HEIGHT="1707" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="成ザラマシ。此レ偏ニ盜ノ德也トナム云クル。此ハ經ノ說也トゾ語リシ。然レバ惡" />
+    <LINE TYPE="本文" X="1609" Y="807" WIDTH="66" HEIGHT="1703" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="キ吏ト善事トハ差別有ル事無シ。只同ジ事也。智無キ者ノ善惡異也トハ弁ル也。彼" />
+    <LINE TYPE="本文" X="1543" Y="812" WIDTH="62" HEIGHT="1701" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ノ鷲順摩羅ハ佛ノ御指ヲ不切バ。忽ニ道ヲ可成ニ非ズ。阿闍世王父ヲ不 殺バ何" />
+    <LINE TYPE="本文" X="1473" Y="806" WIDTH="63" HEIGHT="1696" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="デカ生死ヲ可免ル。盜人玉ヲ不盜バ大臣ノ位ニ昇ラムヤ。此ヲ以テ善惡一ツ也ト" />
+    <LINE TYPE="本文" X="1415" Y="802" WIDTH="50" HEIGHT="681" CONF="0.825" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="可知トナン。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1341" Y="848" WIDTH="56" HEIGHT="902" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="一角仙人被負女人從山來王城語第四" />
+    <LINE TYPE="本文" X="1265" Y="796" WIDTH="63" HEIGHT="1696" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔。天竺ニ一人ノ仙人有リ。名ヲバ一角仙人ト云フ。額ニ角一ツ生タリ。此故ニ一" />
+    <LINE TYPE="本文" X="1194" Y="798" WIDTH="64" HEIGHT="1699" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="角仙人トハ云也。深キ山ニ行テ年多ク積ニケリ。雲ニ乘テ空ヲ飛ビ。高キ山ヲ動シ" />
+    <LINE TYPE="本文" X="1125" Y="803" WIDTH="60" HEIGHT="1695" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="テ禽獸ヲ隨フ。而ル間ニ俄ニ大ナル雨降テ道極テ惡シク成タルニ。此仙人何ナルニ" />
+    <LINE TYPE="本文" X="1054" Y="807" WIDTH="60" HEIGHT="1698" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="カ有ケン。思モ不敢ヘ歩ヨリ行キ給ヒケルニ。山峻シクシテ不意ニ蹈スベリテ倒" />
+    <SHAPE><POLYGON POINTS="1050,798,1050,2520,2169,2520,2169,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.803">
+    <LINE TYPE="本文" X="961" Y="950" WIDTH="45" HEIGHT="1353" CONF="0.657" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷五一角仙人被負女人來王城語第四二百三十万" />
+    <SHAPE><POLYGON POINTS="961,950,961,2303,1006,2303,1006,950" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3484" Y="2164" WIDTH="22" HEIGHT="86" CONF="0.394" />
+  <BLOCK TYPE="ルビ" X="2011" Y="2226" WIDTH="25" HEIGHT="216" CONF="0.350" />
+  <BLOCK TYPE="ルビ" X="2799" Y="1010" WIDTH="24" HEIGHT="74" CONF="0.329" />
+</PAGE>
+
+</OCRDATASET>

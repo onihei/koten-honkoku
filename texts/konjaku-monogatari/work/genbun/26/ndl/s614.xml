@@ -1,0 +1,54 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s614.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.582">
+    <LINE TYPE="本文" X="3808" Y="906" WIDTH="41" HEIGHT="1346" CONF="0.600" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語第廿六藤原明衡行女許語第四千百五十五" />
+    <SHAPE><POLYGON POINTS="3809,905,3809,2266,3849,2266,3849,905" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="3705" Y="770" WIDTH="47" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="許トテ借ラセ給ツレバ。借シ奉テ我レハ此ニ臥タル也。希有ノ錯ヲスラムト云フ時" />
+    <LINE TYPE="本文" X="3635" Y="780" WIDTH="48" HEIGHT="1693" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ニゾ。明衡驚テ何事ゾト云ケレバ。此ノ男其ノ人也ケリト聞付テ。己ハ甲斐殿ノ雜" />
+    <LINE TYPE="本文" X="3564" Y="777" WIDTH="51" HEIGHT="1697" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="色某丸ト申ス者ニ候フ。殿ノ御クルヲ不知給シテ。一家ノ君ニコソ御マセ。殆羈" />
+    <LINE TYPE="本文" X="3495" Y="772" WIDTH="49" HEIGHT="1698" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="キ錯ヲナム仕リ候ヒヌベカリシト。然〻ノ事ニ依テ竊ヘ伺ヒ候ツルニ。臥所ニ當テ" />
+    <LINE TYPE="本文" X="3425" Y="769" WIDTH="49" HEIGHT="1709" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="男女ノ氣ハヒノ聞エ候ツレバ。然レバヨト思給ニテ撥ニ寄テ。刀ヲ拔テ軍中ヲ捜得" />
+    <LINE TYPE="本文" X="3354" Y="770" WIDTH="51" HEIGHT="1707" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ。肱ヲ持チ上テ候ツル程ニ。月影ノ漏入タルニ。希有ニ御指貫ノ抉ヲ見付候テ。急" />
+    <LINE TYPE="本文" X="3282" Y="777" WIDTH="52" HEIGHT="1692" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ト思給ヘツル樣。己等ガ妻ノ許ニ密男トテ。此樣ノ指貫著タル人ハコモ不來者ヲ。" />
+    <LINE TYPE="本文" X="3213" Y="771" WIDTH="50" HEIGHT="1708" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="人違ヘ仕タラムハ。極カルベキ事カナト思給ヘテナム。勝ヲ引テ綏俟ツル。極テ御指" />
+    <LINE TYPE="本文" X="3142" Y="771" WIDTH="51" HEIGHT="1708" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="貫ノ袂ヲ見付テ□哥異キ錯ヲ仕リ候ハムニト云ケレバ。明衡此ヲ聞クニ肝心緩" />
+    <LINE TYPE="本文" X="3073" Y="775" WIDTH="50" HEIGHT="1698" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ奇異ク思クル。其ノ甲斐殿ト云ハ此ノ明衡ノ妹ノ男ニテ。藤原公業ト云人也ク" />
+    <LINE TYPE="本文" X="3003" Y="772" WIDTH="51" HEIGHT="1694" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="リ。此ノ男ハ其ノ人ノ雜色也ケレバ。常ニ明衝ノ許ニ使ニ來クレバ。明暮レ見ユル" />
+    <LINE TYPE="本文" X="2934" Y="771" WIDTH="50" HEIGHT="1695" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="男也クリ。實ニ不思懸指貫ノ挾ノ徳ニ。希有ノ命フコソ存シタリクシ。然レバ人ハ" />
+    <LINE TYPE="本文" X="2865" Y="770" WIDTH="50" HEIGHT="1709" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="忍ブト云ヒ乍。賤所ナドニハ立寄マデキ也ケリトゾ。開人モ云ケル。但シ其レモ宿世" />
+    <LINE TYPE="本文" X="2793" Y="778" WIDTH="52" HEIGHT="1696" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ報也。不」死シキ報ノ有レバコソ賤ノ下簡ナレドモ然思ヒ廻セ。可」死キ報有マシ" />
+    <LINE TYPE="本文" X="2720" Y="776" WIDTH="53" HEIGHT="1703" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="カバ。思ヒ廻ス事モ无ク突致シナマシ。然レバ諸ノ事皆宿報ト可知シトナム。語" />
+    <LINE TYPE="本文" X="2658" Y="777" WIDTH="43" HEIGHT="348" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="リ傳ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="2663,770,2663,2479,3755,2479,3755,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2154" Y="838" WIDTH="48" HEIGHT="585" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="陸奧國府官大夫介子語第五。" />
+  <LINE TYPE="本文" X="2086" Y="790" WIDTH="48" HEIGHT="1702" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。陸奧ノ國ニ勢徳有ル者兄弟有ケリ。兄ハ弟ヨリハ何事モ事ノ外ニ増テゾ有ケ" />
+    <LINE TYPE="本文" X="2014" Y="797" WIDTH="50" HEIGHT="1703" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ル。國ノ介ニテ政ヲ取行ヒケレバ。國ノ廳チニ常ニ有テ。家ニ居タル事ハ希ニゾ有" />
+    <LINE TYPE="本文" X="1945" Y="796" WIDTH="49" HEIGHT="1696" CONF="0.933" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ケル。家ハ舘ヨリ百町許去テゾ有ケル。字ヲバ大夫ノ介トナン云ケル。其ガ若カリケ" />
+    <LINE TYPE="本文" X="1875" Y="799" WIDTH="51" HEIGHT="1695" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ル時子モ旡リケレバ。我ガ財可 傳キ人无トテ。子ヲ强ニ願クル程ニ。年モ漸ク老ニ" />
+    <LINE TYPE="本文" X="1806" Y="795" WIDTH="50" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="クリ。妻ノ年ハ四十ニ餘ルマデナシ。今ハ子産ン事モ不思懸程ニ懷妊シニタリ。夫" />
+    <LINE TYPE="本文" X="1736" Y="791" WIDTH="49" HEIGHT="1704" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="妻共ニ此ヲ喜ビ思フ程ニ。月滿テ端正美麗ナル男子ヲ産バ。父母此ヲ悲ミ愛メ目ヲ" />
+    <LINE TYPE="本文" X="1665" Y="792" WIDTH="50" HEIGHT="1708" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="不放養フ程ニ。其母程无ク死クリ。歎キ悲ム事不愚トイヘ共甲斐无シテ止ヌ。父" />
+    <LINE TYPE="本文" X="1594" Y="794" WIDTH="52" HEIGHT="1708" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="此ノ兒ノ物ノ心知テ長ビムマデハ。繼母不見ト云テ妻ヲ儲ル事无シ。只此介ガ弟" />
+    <LINE TYPE="本文" X="1522" Y="800" WIDTH="52" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="モ子モ旡リケルニ合セテ。此ノ甥ノ兒ノ極テ嚴クレバ。我モ此兒ヲ子ト憑マムト云" />
+    <LINE TYPE="本文" X="1452" Y="795" WIDTH="51" HEIGHT="1710" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="クレバ。父ノ介モ母モ无テ我獨リ此ヲ養フニ。身ノ急サニテ常ハ否不見程ノ不審" />
+    <LINE TYPE="本文" X="1381" Y="801" WIDTH="50" HEIGHT="1701" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ニ。同心ニ被思ハ喜キ事也ト云テ養ハスレバ。弟迎へ取テゾ悲ビ養ヒクル。而ル間" />
+    <LINE TYPE="本文" X="1312" Y="792" WIDTH="49" HEIGHT="1703" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="兒ノ年十一二ニ成ヌ。長シク成マヽニハ形ノ端正ナルニ合セテ。心バヘサヘ嚴クテ" />
+    <LINE TYPE="本文" X="1243" Y="793" WIDTH="51" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="人ノ爲ニ強ニ旡ク。教フル文ナドヲモ悟リ讀習ヒケレバ。祖〻ノ悲ビ愛スルハ然" />
+    <LINE TYPE="本文" X="1173" Y="794" WIDTH="51" HEIGHT="1699" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ル者ニテ。被仕ル從者共ニ至マデ。此兒ヲ愛シ傳ケリ。而ル間其國ニ可 然者ノ。男ニ" />
+    <LINE TYPE="本文" X="1103" Y="791" WIDTH="50" HEIGHT="1712" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="送レテ寡ニテ有女在ケリ。此介ガ妻モ旡テ有ヲ聞テ。此兒ノ後見セント懃ニ令云" />
+    <SHAPE><POLYGON POINTS="1101,788,1101,2504,2202,2504,2202,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.793">
+    <LINE TYPE="タイトル本文" X="1005" Y="927" WIDTH="41" HEIGHT="1374" CONF="0.511" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷廿六陸奧國府官大夫介子語第五千百五十九" />
+  <SHAPE><POLYGON POINTS="1005,927,1005,2301,1046,2301,1046,927" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3808" Y="906" WIDTH="41" HEIGHT="1346" CONF="0.470" />
+  <BLOCK TYPE="柱" X="1005" Y="927" WIDTH="41" HEIGHT="1374" CONF="0.462" />
+  <BLOCK TYPE="ノンブル" X="3814" Y="2092" WIDTH="32" HEIGHT="177" CONF="0.422" />
+</PAGE>
+
+</OCRDATASET>

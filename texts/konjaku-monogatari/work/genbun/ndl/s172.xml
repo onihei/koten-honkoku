@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s172.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.840">
+    <LINE TYPE="本文" X="3297" Y="497" WIDTH="63" HEIGHT="217" CONF="0.429" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="一々、惑當作マ" />
+    <SHAPE><POLYGON POINTS="3296,497,3296,714,3359,714,3359,497" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.833">
+    <LINE TYPE="本文" X="3665" Y="960" WIDTH="58" HEIGHT="1361" CONF="0.725" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷五林中育象爲母致孝語第廿六二百七十八" />
+    <SHAPE><POLYGON POINTS="3666,959,3666,2318,3723,2318,3723,959" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3556" Y="818" WIDTH="75" HEIGHT="1698" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="傍ノ本ニ懸置タル也。汝ヂカシコニテ云マシカバ。我肝亦他ノ猿ノ肝モ取テ進メマ" />
+    <LINE TYPE="本文" X="3482" Y="822" WIDTH="80" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="シ。譬ヒ自ラ殺シ給ヒタリトモ。身ノ内ニ肝ノ有ラバコソ其益ハ有ラヌ。極チ不便" />
+    <LINE TYPE="本文" X="3416" Y="822" WIDTH="74" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ナル態カナト云ヘバ。龜猿ノ云事ヲ實ト信ジテ。然ラバイザ將還ラム。肝ヲ取テ給" />
+    <LINE TYPE="本文" X="3346" Y="825" WIDTH="74" HEIGHT="1687" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ヘト云ヘバ。猿其ハ糸安キ支也。有ツル所ヘダニ行着ナバ事ニモ非ヌ支也ト云ヘ" />
+    <LINE TYPE="本文" X="3274" Y="820" WIDTH="76" HEIGHT="1700" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="バ。龜前ノ如ク背ニ乘セテ本ノ所ニ到ス。打下シタレバ縱下ルヽ一々ニ走テ本ノ末" />
+    <LINE TYPE="本文" X="3205" Y="819" WIDTH="75" HEIGHT="1691" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ遙ニ昇ヌ。日下シテ猿乳ニ向テ云ク。龜幕無シヤ身ニ離クル肝モヤ有ト云へバ。" />
+    <LINE TYPE="本文" X="3138" Y="805" WIDTH="73" HEIGHT="1708" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="龜早ク謀リタルニコソ有クレト思テ。可爲キ方無クテ木ノ末ニ有ル猿ニ向テ。可」" />
+    <LINE TYPE="本文" X="3071" Y="808" WIDTH="75" HEIGHT="1710" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="云樣無キマヽニ打見上テ云。猿墓無ヤ何ナル大海ノ底ニカ菓ハ有ルト云テ海ニ入" />
+    <LINE TYPE="本文" X="3000" Y="816" WIDTH="72" HEIGHT="1688" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニタリ。昔モ獸ハカク墓無ク有ケル。人モ愚癡ナル此等ガ如シ。カクナム語リ傳ヘ" />
+    <LINE TYPE="本文" X="2959" Y="809" WIDTH="39" HEIGHT="206" CONF="0.768" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="タルトヤ。" />
+  <LINE TYPE="本文" X="2873" Y="848" WIDTH="59" HEIGHT="689" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="林中盲象爲母致孝語第二十六。" />
+    <LINE TYPE="本文" X="2787" Y="802" WIDTH="73" HEIGHT="1715" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。天竺ニ一ノ林有リ。其ノ林ノ中ニ一ノ旨タル母娘有ケリ。一ノ子ノ象有ナ。其" />
+    <LINE TYPE="本文" X="2714" Y="803" WIDTH="72" HEIGHT="1701" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="母ノ旨ニシテ行ク事モ無クシテ居タルヲ養ケリ。萬賦ヲ求テ令食ス。清キ水ヲク" />
+    <LINE TYPE="本文" X="2645" Y="809" WIDTH="71" HEIGHT="1695" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ミテ令飮ム。如此ニ養テ年來ヲ經ル程ニ。一人ノ人有テ此ノ林ノ中ニ入テ。忽チ" />
+    <LINE TYPE="本文" X="2575" Y="814" WIDTH="70" HEIGHT="1689" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ道ニ達テ出ル事ヲ不得シテ。悲ビ歎ク事無限リ。此ノ象ノ子此ノ人道ニ迷ヘル" />
+    <LINE TYPE="本文" X="2505" Y="807" WIDTH="71" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ヲ見フ。哀ビノ心ヲ發シテ道ヲ返シ送リツ。此ノ人悅テ既ニ由ヲ出スレバ家ニ返リ" />
+    <SHAPE><POLYGON POINTS="2503,804,2503,2529,3634,2529,3634,804" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.763">
+    <LINE TYPE="タイトル本文" X="1972" Y="473" WIDTH="43" HEIGHT="234" CONF="0.393" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="象、以下恐有誤" />
+  <SHAPE><POLYGON POINTS="1938,469,1938,707,2015,707,2015,469" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.725">
+    <LINE TYPE="タイトル本文" X="1705" Y="472" WIDTH="41" HEIGHT="236" CONF="0.266" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="依テ、以下恐有" />
+  <SHAPE><POLYGON POINTS="1674,470,1674,708,1747,708,1747,470" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2101" Y="805" WIDTH="54" HEIGHT="1703" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヌ。國王ニ申ス樣。我レ香象ノ住ム林ヲ知レリ。此レ見モ知ヌ世ニ無キ象也。速ニ彼" />
+    <LINE TYPE="本文" X="2031" Y="802" WIDTH="54" HEIGHT="1699" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ可ニ捕給シト。國王此支ヲ聞テ自ラ軍ヲ引將レテ彼林ニ行キ給フ。此ノ申ス人ヲ" />
+    <LINE TYPE="本文" X="1959" Y="796" WIDTH="56" HEIGHT="1708" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="指南ニテ行テ象ヲ狩ル。此ノ人象ノ有ル所ヲ指テ王ニ申ス。其時ニ象二ノ臂自然ラ" />
+    <LINE TYPE="本文" X="1892" Y="796" WIDTH="53" HEIGHT="1712" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="折テ地ニ落ス。人ノ切リ落ガ如ク也。王此ヲ見テ驚キ怪ミ給ト云ヘドモ。猶象ノ子" />
+    <LINE TYPE="本文" X="1820" Y="803" WIDTH="54" HEIGHT="1698" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ捕ヘテ宮ニ將至テ擊ギツ。象擊レテ後更ニ水草ヲ不食。廐ノ者此レヲ見テ怪ム" />
+    <LINE TYPE="本文" X="1750" Y="801" WIDTH="54" HEIGHT="1705" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="デ國王ニ申ス。此ノ象水草ヲ不メ食ト。國王自象ノ所ニ行キ此ノ事ヲ問ヒ給フ。汝ヂ" />
+    <LINE TYPE="本文" X="1680" Y="797" WIDTH="54" HEIGHT="1714" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="何ナレバ水草ヲ不」食ゾト。象答テ云ク。我ガ母盲シタルニ依テ命ヲ持ツ。而ルニ角" />
+    <LINE TYPE="本文" X="1612" Y="795" WIDTH="52" HEIGHT="1717" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="被捕ヌレバ母ヲ養フ者無クシテ。日來ニ成スレバ定テ餓スラム。此レヲ思フニ悲" />
+    <LINE TYPE="本文" X="1542" Y="807" WIDTH="54" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ心深シ。我レ何デカ水草ノ食ヲ喰ハムト申ス。時ニ國王此レヲ聞テ。哀ノ心ヲ發" />
+    <LINE TYPE="本文" X="1470" Y="801" WIDTH="55" HEIGHT="1711" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="シテ象ヲ放チ遣ツ。象悅テ林ニ返ス。其ノ象ノ子ト云ハ今ノ釋迦佛ニ在マス。菩薩" />
+    <LINE TYPE="本文" X="1401" Y="796" WIDTH="56" HEIGHT="1712" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="樹ノ東ニ尼連禪那川ヲ渡テ大ナル林有リ。其ノ中ニ卒都婆有リ。其ノ北ニ池有リ。" />
+    <LINE TYPE="本文" X="1336" Y="796" WIDTH="52" HEIGHT="1189" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="其所ニナム此ノ盲象ハ住ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1268" Y="843" WIDTH="51" HEIGHT="712" CONF="0.886" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="40" STRING="象足蹈立株人令拔語第二十七。" />
+    <LINE TYPE="本文" X="1195" Y="796" WIDTH="56" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="今昔。天竺ニ一人ノ比丘有ケリ。深キ山ノ中ヲ通ル間ニ。遙ニ大象ヲ見テ。比丘恐レ" />
+    <LINE TYPE="本文" X="1128" Y="802" WIDTH="54" HEIGHT="1707" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="ヲ成シテ高キ木ニ急ギ昇テ。茂キ葉ノ中ニ隱レ居タル程ニ。象木ノ下ヲ通ル。比丘" />
+  <LINE TYPE="本文" X="1059" Y="796" WIDTH="52" HEIGHT="1706" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="隱レ得タリト思フニ象不意ニ見付ツ。比丘彌ヨ恐ルヽ程ニ。象木ノ木ニ寄來テ鼻ヲ" />
+    <SHAPE><POLYGON POINTS="1056,793,1056,2516,2158,2516,2158,793" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.715">
+    <LINE TYPE="本文" X="963" Y="941" WIDTH="44" HEIGHT="1008" CONF="0.585" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷五象足踏立株人令拔語第廿七" />
+    <LINE TYPE="本文" X="964" Y="2135" WIDTH="36" HEIGHT="174" CONF="0.464" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="46" STRING="二百七十九" />
+    <SHAPE><POLYGON POINTS="963,941,963,2303,1006,2303,1006,941" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

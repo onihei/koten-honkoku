@@ -1,0 +1,69 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s459.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.940">
+    <LINE TYPE="本文" X="3209" Y="605" WIDTH="42" HEIGHT="1696" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="無間地獄の業をばつくり給ふぞ。誠にかなしきことなり。たゞ寂心をころせといひて、とりつきてなく" />
+    <LINE TYPE="本文" X="3137" Y="612" WIDTH="42" HEIGHT="1687" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="ことおびたゞし。陰陽師のいはく、仰せらるゝ事尤も道理なり。世の過ぎがたければ、さりとてはとて、" />
+    <LINE TYPE="本文" X="3064" Y="609" WIDTH="43" HEIGHT="1694" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="かくのごとく仕るなり。しからずば何わざをしてかは、妻子をばやしなひ、わがいのちをも續ぎ侍らん。" />
+    <LINE TYPE="本文" X="2988" Y="606" WIDTH="45" HEIGHT="1697" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="道心なければ、上人にもならず、法師のかたちに侍れど、俗人のごとくなれば、後世のこといかゞとかな" />
+    <LINE TYPE="本文" X="2914" Y="609" WIDTH="44" HEIGHT="1689" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="しく侍れど、世のならひにて侍れば、かやうにはべるなりといふ。上人のいふやう、それはさもあれ、い" />
+    <LINE TYPE="本文" X="2840" Y="607" WIDTH="44" HEIGHT="1699" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="かゞ三世如來の御首に冠をば着給ふ。不幸にたへずして、かやうのことし給はゞ、堂つくらん料に勸進" />
+    <LINE TYPE="本文" X="2765" Y="607" WIDTH="44" HEIGHT="1699" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="しあつめたる物どもを、汝になんたぶ。一人菩提に勸むれば、堂寺造るに勝りたる功德なりといひて、弟" />
+    <LINE TYPE="本文" X="2691" Y="606" WIDTH="44" HEIGHT="1699" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="子どもをつかはして、材木とらんとて勸進しあつめたるものを、皆はこびよせて、この陰陽師にとらせ" />
+    <LINE TYPE="本文" X="2616" Y="610" WIDTH="40" HEIGHT="636" CONF="0.831" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="つ。さてわが身は京に上り給ひにけり。" />
+    <SHAPE><POLYGON POINTS="2626,605,2626,2308,3252,2308,3252,605" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.878">
+    <LINE TYPE="タイトル本文" X="2538" Y="681" WIDTH="43" HEIGHT="700" CONF="0.825" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="(今鏡誠の道ノ卷。東齋隨筆佛法類等參閱)" />
+  <SHAPE><POLYGON POINTS="2537,681,2537,1382,2581,1382,2581,681" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="割注" X="2327" Y="362" WIDTH="35" HEIGHT="143" CONF="0.815" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="筑前諸本筑" />
+    <LINE TYPE="割注" X="2301" Y="362" WIDTH="29" HEIGHT="104" CONF="0.762" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="後ニ作ル" />
+  <SHAPE><POLYGON POINTS="2301,360,2301,506,2361,506,2361,360" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.938">
+    <LINE TYPE="タイトル本文" X="2422" Y="720" WIDTH="53" HEIGHT="726" CONF="0.951" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="攝津守源滿仲出家語 第四" />
+  <SHAPE><POLYGON POINTS="2422,720,2422,1446,2475,1446,2475,720" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.931">
+    <LINE TYPE="本文" X="2318" Y="564" WIDTH="47" HEIGHT="1738" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="今昔圓融院ノ天皇ノ御代ニ左ノ馬ノ頭源ノ滿仲ト云フ人有ケリ筑前守經基ト云ケル人ノ子也世ニ並ビ无キ兵ニテ" />
+    <LINE TYPE="本文" X="2239" Y="568" WIDTH="49" HEIGHT="1741" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="有サレ公ケモ此レヲ止事无キ者ニ 思食ケル亦大臣公卿ヨリ始テ世ノ人皆此レヲ用ヰテ有ケル階モ不賤ズ水尾天皇" />
+    <LINE TYPE="本文" X="2166" Y="573" WIDTH="46" HEIGHT="1729" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ノ近キ御後サレ年來公ケニ仕サレ國々ノ司ヲシ勢徳モ並ビ无キ者ニテ有ケル終ニハ攝津守ヲ有ケル年漸ク老ニ臨テ" />
+  <LINE TYPE="本文" X="2091" Y="565" WIDTH="46" HEIGHT="1734" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="攝津ノ國ノ豐島ノ郡ニ多々ト云フ所ニ家ヲ造テ籠居リ數ノ子共有ケリ皆兵ノ道ニ達レリ其ノ中ニ一人ノ僧有ケリ" />
+    <SHAPE><POLYGON POINTS="2092,564,2092,2308,2363,2308,2363,564" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="1925" Y="579" WIDTH="43" HEIGHT="1725" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="名ヲバ源賢ト云フ比叡ノ山ノ僧トシ飯室ノ深禪僧正ノ弟子也父ノ許ニ多々ニ行ク無生ノ罪ヲ見テ歎キ悲テ" />
+    <LINE TYPE="本文" X="1855" Y="577" WIDTH="47" HEIGHT="1726" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="横川ニ返リ上テ源信僧都ノ許ニ詣テテ語テ云ク己ガ父ノ有樣ヲ見給フル極ク悲キ也年ハ既ニ六十ニ餘メ殘ノ命幾ニ" />
+    <LINE TYPE="本文" X="1778" Y="575" WIDTH="51" HEIGHT="1735" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="非ズ見レバ鷹四五十ヲ繫テ夏飼セサ生量リ无シ鷹ノ夏飼ト云フハ生命ヲ斷ツ第一ノ事也亦河共ニ築テ令打テ" />
+    <LINE TYPE="割注" X="1772" Y="1060" WIDTH="24" HEIGHT="42" CONF="0.339" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ル一" />
+  <LINE TYPE="本文" X="1699" Y="575" WIDTH="50" HEIGHT="1737" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="多ノ魚ヲ捕リ亦多ノ鷲ヲ飼テ生類ヲ令食シメ亦常ニ海ニ網ヲ令曳メ數ノ郞等ヲ山ニ遣テ鹿ヲ令狩ル事陳无シ此" />
+    <LINE TYPE="本文" X="1623" Y="580" WIDTH="50" HEIGHT="1730" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="レハ我ガ居所シ爲ル所ノ無生也其ノ外ニ遠ク知ル所々ニ宛テ令 然ル所ノ物ノ員計ハ可 盡キニ非ズ亦我ガ心ニ違フ" />
+    <LINE TYPE="本文" X="1549" Y="575" WIDTH="51" HEIGHT="1740" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="者有レバ虫ヲ 笑ス樣ニ無シツ少シ宜シト思フ罪ニハ足手ヲ切ル罪ヲ造リ積テハ後ノ世ニ何許ナル苦ヲ受クヲ思" />
+    <LINE TYPE="本文" X="1474" Y="576" WIDTH="50" HEIGHT="1736" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="給極テ悲ク思ニ候フゾ此レ何デ法師ニ成ラム思フ心付思給ヲレ怖シ申シ可出クモ无キニ此レ構テ出家ノ心" />
+    <LINE TYPE="本文" X="1401" Y="576" WIDTH="49" HEIGHT="1735" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="付サセ給ヒ 鬼ノ樣ナル心テ候止事无キ聖人ヲ宣ハム事ヲバ可信キ樣キ樣ニヲ見エ候フト源信僧都答ヲ云ク" />
+    <LINE TYPE="本文" X="1328" Y="575" WIDTH="48" HEIGHT="1738" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="實ニ極テ糸惜キ事ニテ侍カシ然樣ノ人ヲ勸メテ令出家ノ出家ノ功徳ヲ非ズ多ノ生類ヲ然ス事ノ止タラ无限" />
+    <LINE TYPE="本文" X="1247" Y="576" WIDTH="54" HEIGHT="1732" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="功德ナル然レバ己レ構ヘ試ム但シ己レ一人シテ難構シ覺雲阿闍梨院源君ヲ共ニ可構キ事ニ有ツレ其ハ前立テ" />
+    <LINE TYPE="本文" X="1174" Y="576" WIDTH="47" HEIGHT="1739" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="多々ニ御シテ居給タレ己ハ此ノ二人ノ人ヲ倡テ修行スル次ニ和君ノ御尋ネテ行タル樣ニテ其ヘ行カム其ノ時ニ君" />
+    <LINE TYPE="本文" X="1099" Y="576" WIDTH="51" HEIGHT="1738" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="騷テ然々ノ止事无キ聖人達ナム修行ノ次ニ己レ問ヒニ坐シタ守ニ宣ヘ 己等ヲバ聞テ渡カラ其レニ驚キ畏ル氣色" />
+    <LINE TYPE="本文" X="1025" Y="575" WIDTH="49" HEIGHT="1736" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="有ラバ君ノ宣ハム樣ハ此ノ聖人達ハ公ケノ召 ニ速ニ山ヲ下ヌ人共レニ修行ノ次ニ此ニ御 希有ノ事也然レバ" />
+    <LINE TYPE="本文" X="955" Y="577" WIDTH="49" HEIGHT="1733" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="此ル次ニ聊ノ功德造テ法ヲ令 說テ聞キ給ヘ此ノ人達ノ說キ給ハム聞キ給デコ若干ノ罪ヲモ滅シ命ヲモ長ク成シ給ムム" />
+    <LINE TYPE="本文" X="889" Y="575" WIDTH="49" HEIGHT="1740" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="勸ヨ然ラバ其ノ說經ノ次ニ可出家キ事ヲ說キ令聞ム只物語ニモ守ノ身ニ染ム許云ヒ令聞メ進ヲ云ヘバ源賢" />
+    <LINE TYPE="本文" X="811" Y="577" WIDTH="48" HEIGHT="1730" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="君喜ビ乍ラ多々ニ返リ行ヌ源信僧都ハ彼ノ二人ニ會テ云ク然々ノ事構ムガ爲ニ攝津ノ國ニ可 行シ諸共ニ御セト二" />
+    <SHAPE><POLYGON POINTS="804,570,804,2316,1967,2316,1967,570" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="742" Y="659" WIDTH="35" HEIGHT="256" CONF="0.846" />
+  <BLOCK TYPE="柱" X="3283" Y="655" WIDTH="32" HEIGHT="254" CONF="0.811" />
+  <BLOCK TYPE="ノンブル" X="3287" Y="1926" WIDTH="30" HEIGHT="81" CONF="0.839" />
+  <BLOCK TYPE="ノンブル" X="751" Y="1938" WIDTH="32" HEIGHT="74" CONF="0.832" />
+  <BLOCK TYPE="ルビ" X="2286" Y="1963" WIDTH="21" HEIGHT="28" CONF="0.577" />
+  <BLOCK TYPE="ルビ" X="1218" Y="1211" WIDTH="18" HEIGHT="47" CONF="0.535" />
+  <BLOCK TYPE="ルビ" X="1828" Y="2110" WIDTH="17" HEIGHT="36" CONF="0.495" />
+  <BLOCK TYPE="ルビ" X="2132" Y="1406" WIDTH="27" HEIGHT="465" CONF="0.484" />
+  <BLOCK TYPE="ルビ" X="935" Y="2006" WIDTH="18" HEIGHT="105" CONF="0.467" />
+  <BLOCK TYPE="ルビ" X="1302" Y="2130" WIDTH="20" HEIGHT="31" CONF="0.461" />
+  <BLOCK TYPE="ルビ" X="2135" Y="1398" WIDTH="19" HEIGHT="68" CONF="0.414" />
+  <BLOCK TYPE="ルビ" X="1900" Y="1646" WIDTH="15" HEIGHT="70" CONF="0.377" />
+</PAGE>
+
+</OCRDATASET>

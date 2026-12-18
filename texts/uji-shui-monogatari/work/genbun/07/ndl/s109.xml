@@ -1,0 +1,31 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s109.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2219" Y="565" WIDTH="43" HEIGHT="1604" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="をとり卷きて、既に殺さんとし給ふ、今は逃ぐべき方なし、いかゞすべきといひて泣く" />
+    <LINE TYPE="本文" X="2140" Y="564" WIDTH="43" HEIGHT="1607" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="泣く去りぬ。かせき驚きて、大王の御輿の許へ歩み寄るに、狩人ども矢をはげて射んと" />
+    <LINE TYPE="本文" X="2063" Y="563" WIDTH="42" HEIGHT="1608" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="す。大王の給ふやう、かせき恐る〻事なくして來たれり、定めてやうあるらん、射るこ" />
+    <LINE TYPE="本文" X="1984" Y="564" WIDTH="43" HEIGHT="1607" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="となかれ。その時狩人ども矢をはづして見るに、御輿の前に跪きて申さく、我毛の色を" />
+    <LINE TYPE="本文" X="1905" Y="565" WIDTH="43" HEIGHT="1604" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="恐る〻によりて、この山に深く隱れ住めり、しかるに大王いかにして、我住所をば知り" />
+    <LINE TYPE="本文" X="1827" Y="564" WIDTH="42" HEIGHT="1607" CONF="0.940" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="給へるぞやと申すに、大王の給ふ、この輿の側にある顏に痣のある男、告け申したるによ" />
+    <LINE TYPE="本文" X="1748" Y="566" WIDTH="42" HEIGHT="1607" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="りて來たれるなり。かせき見るに、顏に痣ありて御輿の傍に居たり。わが助けたりし男" />
+    <LINE TYPE="本文" X="1667" Y="565" WIDTH="44" HEIGHT="1608" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="なり。かせきかれに向ひていふやう、命を助けたりし時、この恩何にても報じ盡し難き" />
+    <LINE TYPE="本文" X="1590" Y="566" WIDTH="43" HEIGHT="1605" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="よしいひしかば、こ〻に我あるよし人に語るべからざるよし、かへす〳〵契りし所なり、" />
+    <LINE TYPE="本文" X="1509" Y="565" WIDTH="45" HEIGHT="1605" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="しかるに今その恩を忘れて、殺させ奉らんとす、いかに汝水に溺れて死なんとせし時、" />
+    <LINE TYPE="本文" X="1430" Y="565" WIDTH="45" HEIGHT="1601" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="わが命をかへりみず、泳ぎよりて助けし時、汝眼なく喜びし事は覺えずやと、深く怨み" />
+    <LINE TYPE="本文" X="1362" Y="568" WIDTH="36" HEIGHT="1596" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="たる氣色にて涙を埀れて泣く。その時に大王、同じく涙を流しての給はく、汝は畜生な" />
+  <SHAPE><POLYGON POINTS="1365,562,1365,2173,2262,2173,2262,562" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="365" Y="522" WIDTH="964" HEIGHT="1489" CONF="0.931" />
+  <BLOCK TYPE="柱" X="2325" Y="576" WIDTH="35" HEIGHT="218" CONF="0.914" />
+  <BLOCK TYPE="柱" X="320" Y="548" WIDTH="34" HEIGHT="217" CONF="0.831" />
+  <BLOCK TYPE="ノンブル" X="2321" Y="1775" WIDTH="33" HEIGHT="92" CONF="0.892" />
+  <BLOCK TYPE="ノンブル" X="300" Y="1759" WIDTH="34" HEIGHT="95" CONF="0.711" />
+  <BLOCK TYPE="ルビ" X="1393" Y="2049" WIDTH="16" HEIGHT="105" CONF="0.768" />
+  <BLOCK TYPE="ルビ" X="1869" Y="1349" WIDTH="17" HEIGHT="285" CONF="0.748" />
+  <BLOCK TYPE="ルビ" X="2184" Y="1223" WIDTH="15" HEIGHT="81" CONF="0.745" />
+  <BLOCK TYPE="ルビ" X="1790" Y="1577" WIDTH="18" HEIGHT="544" CONF="0.674" />
+  <BLOCK TYPE="ルビ" X="1788" Y="1577" WIDTH="17" HEIGHT="79" CONF="0.671" />
+  <BLOCK TYPE="ルビ" X="2032" Y="1569" WIDTH="15" HEIGHT="11" CONF="0.418" />
+</PAGE>
+
+</OCRDATASET>

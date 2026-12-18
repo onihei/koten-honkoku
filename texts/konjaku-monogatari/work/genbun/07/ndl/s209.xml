@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s209.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.664">
+    <LINE TYPE="タイトル本文" X="2740" Y="478" WIDTH="77" HEIGHT="246" CONF="0.478" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="相渉而重複者當" />
+  <SHAPE><POLYGON POINTS="2729,477,2729,725,2818,725,2818,477" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.772">
+    <LINE TYPE="本文" X="3718" Y="953" WIDTH="56" HEIGHT="1360" CONF="0.810" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷七石壁寺偈聞般若經生人語第十三百九十二" />
+  <SHAPE><POLYGON POINTS="3718,953,3718,2300,3774,2300,3774,953" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="本文" X="3608" Y="807" WIDTH="74" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="汝今三寶ノ物ヲ誤用テ罪ヲ得ル支無限。我持テル所ノ經ハ即此金剛般若經也。若" />
+    <LINE TYPE="本文" X="3538" Y="809" WIDTH="77" HEIGHT="1699" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="此經ヲ自一卷フモ書寫シテ心ヲ至シテ受持セバ。一生ノ間ノ三賓ノ物ヲ製用セル" />
+    <LINE TYPE="本文" X="3465" Y="808" WIDTH="80" HEIGHT="1706" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="罪ヲ滅スル支ヲ得テムト。法藏此ヲ閑テ罪皆滅スル支得テ即病愈ス。其後金剛般若" />
+    <LINE TYPE="本文" X="3396" Y="807" WIDTH="80" HEIGHT="1704" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="經百部ヲ書寫シ。心ヲ至シテ受持讀誦シテ廢ルヽ支無シ。法政遂ニ命終シテ閻魔王" />
+    <LINE TYPE="本文" X="3327" Y="814" WIDTH="79" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ御前ニ至ル。王法藏ヲ見問テ宣ク。師一生ノ間何ナル福業ヲカ造レルト。法藏答" />
+    <LINE TYPE="本文" X="3257" Y="811" WIDTH="77" HEIGHT="1703" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ云ク。我佛像ヲ造リ。金剛般若經百部ヲ書寫シテ諸ノ人ニ令轉讀。亦一切經八百" />
+    <LINE TYPE="本文" X="3188" Y="805" WIDTH="76" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="卷ヲ書寫セリ。晝夜ニ般若經ヲ受持スル寶不廢闕」ト。王此言ヲ聞テ宣ク。師ノ遣" />
+    <LINE TYPE="本文" X="3121" Y="810" WIDTH="75" HEIGHT="1697" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="レル所ノ功德甚大キニシテ不可思議也ト宣フ。即使ヲ藏ノ中ニ造シテ。功德ノ箱ヲ" />
+    <LINE TYPE="本文" X="3047" Y="803" WIDTH="78" HEIGHT="1707" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="取テ王ノ前ニ持來ル。王自ヲ開テ此ヲ勘ヘ給フニ。法藏ノ云フ所ニ違フ衰無シ。然" />
+    <LINE TYPE="本文" X="2981" Y="809" WIDTH="77" HEIGHT="1692" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="レバ王法藏ヲ讀テ宜ク。師ノ功德不可思議也。速ニ師ヲ放チ遣スト。法藏活テ寺ニ" />
+    <LINE TYPE="本文" X="2907" Y="801" WIDTH="77" HEIGHT="1708" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="有テ諸ノ人ヲ化シ。亦諸ノ般若ヲ讀誦ス。亦諾ノ功徳ヲ修シテ怠ル支無シ。法藏病" />
+    <LINE TYPE="本文" X="2845" Y="796" WIDTH="71" HEIGHT="1708" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="無シテ命長シ。遂ニ命終ル時。十方ノ淨土ニ生レム。此法藏活テ人ニ向テ語リケル" />
+    <LINE TYPE="本文" X="2793" Y="809" WIDTH="55" HEIGHT="628" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ。如此語リ傳ル也ケリトヤ。" />
+    <LINE TYPE="本文" X="2710" Y="841" WIDTH="66" HEIGHT="1091" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="雲旦并州石壁寺倶聞金剛般若經「徃」生人語第十。" />
+    <LINE TYPE="本文" X="2627" Y="798" WIDTH="80" HEIGHT="1701" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。雲旦ノ弁州ニ一ノ寺有。名ヲバ石壁寺ト云フ。其寺ニ一人ノ老僧住ケリ。若キ" />
+    <LINE TYPE="本文" X="2557" Y="806" WIDTH="77" HEIGHT="1700" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ヨリ三条ニ犯ス所無シテ。常ニ法華經及金剛般若經ヲ讀誦シテ怠ル支無。而ル間此" />
+  <SHAPE><POLYGON POINTS="2558,798,2558,2523,3684,2523,3684,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.717">
+    <LINE TYPE="本文" X="2106" Y="478" WIDTH="44" HEIGHT="209" CONF="0.545" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="定、恐當作而" />
+    <SHAPE><POLYGON POINTS="2106,478,2106,687,2150,687,2150,478" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="本文" X="2112" Y="797" WIDTH="87" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="僧ノ住ム房櫓ノ上ニ出來テ。巣ヲ食テ二ノ子ヲ生タリ。僧此他ノ子ヲ哀テ。常ニ食" />
+    <LINE TYPE="本文" X="2037" Y="797" WIDTH="91" HEIGHT="1709" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="物ノ時々毎ニ。食ヲ分テ更ニ持行テ此ヲ養ツ。鶴ノ子漸ク勢長シテ未ダ羽不生。定" />
+    <LINE TYPE="本文" X="1971" Y="801" WIDTH="95" HEIGHT="1707" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ルニ飛習ハムトシテ是ヨリ記程ニ。他ノ義不獲得シテ土ニ落ス。即乍ニ死ス。僧" />
+    <LINE TYPE="本文" X="1898" Y="800" WIDTH="91" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="此ヲ見テ哀ビノ心深シテ。暗惑テ忽ニ土ヲ掘テ此ヲ愧ツ。其後三月計ヲ經テ信ノ夢" />
+    <LINE TYPE="本文" X="1833" Y="802" WIDTH="88" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ。二人ノ見來テ僧ニ向テ云ク。我等前世ニ少罪ヲ犯セルニ依テ。鶴ノ子ト生レテ" />
+    <LINE TYPE="本文" X="1757" Y="795" WIDTH="94" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="聖人ノ房ノ樽ニ有シ間。聖人養育ヲ得テ。既ニ勢長シテ巢コリ立間。不慮ノ外ニ" />
+    <LINE TYPE="本文" X="1689" Y="796" WIDTH="90" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="土ニ落テ死ニキ。而ルニ聖人ノ常ニ法華經及金剛般若經ヲ轉續シ給フヲ開シ功徳" />
+    <LINE TYPE="本文" X="1622" Y="802" WIDTH="87" HEIGHT="1696" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ依テ。今人間ニ生ズル良ヲ可得。即此ノ寺ノ邊ヲ十餘里ヲ去テ。万" />
+    <LINE TYPE="本文" X="1549" Y="798" WIDTH="89" HEIGHT="1693" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ其鄕其縣其家ニ生レントスト云ト見テ夢覺ヌ。其後僧十月ヲ過テ實否ヲ知ムガ" />
+    <LINE TYPE="本文" X="1482" Y="791" WIDTH="90" HEIGHT="1696" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="爲ニ。彼夢ニ見シ所ヲ問テ行ヲ尋スルニ。有人ノ家ニ一人ノ女有テ。同時ニ二人ノ" />
+    <LINE TYPE="本文" X="1411" Y="785" WIDTH="93" HEIGHT="1707" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="男子ヲ産セリト。人有テ云ヲ開テ。其家ニ行テ尋ルニ。二人ノ男子ヲ見。僧兒ニ向" />
+    <LINE TYPE="本文" X="1347" Y="791" WIDTH="92" HEIGHT="1695" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="テ。汝等ハ此傳兒カト喚ニ。二人兒共ニ然也ト答フ。僧兄ノ答テ聞。亦夢ニ見シ所ニ" />
+    <LINE TYPE="本文" X="1273" Y="788" WIDTH="88" HEIGHT="1697" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="違フ更無レバ。哀ニ悲シキ度無限。然レバ其母ニ向テ。木ノ有樣及夢ニ見テ尋來レ" />
+    <LINE TYPE="本文" X="1204" Y="791" WIDTH="92" HEIGHT="1698" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ル由ヲ語ル。母及〔家ノ人此事ヲ聞テ。皆涙ヲ流シテ哀ガル哀漏レ限。" />
+  <LINE TYPE="本文" X="1134" Y="785" WIDTH="88" HEIGHT="1695" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="僧深キ契ヲ成シテ本ノ寺ニ返リス。此ヲ以テ思フニ。諸ノ僧有テ經ヲ讀師セム時ニ" />
+    <LINE TYPE="本文" X="1063" Y="784" WIDTH="87" HEIGHT="1704" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="諸ノ鳥獸見ニバ必讀テ可令聞也。鳥獸分別無シト云ヘドモ。法ヲ耳ニ觸ツレバ必" />
+    <SHAPE><POLYGON POINTS="1052,780,1052,2516,2201,2516,2201,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.767">
+    <LINE TYPE="本文" X="968" Y="912" WIDTH="73" HEIGHT="1353" CONF="0.742" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷七石壁寺翁聞般若輕往生人語第十三百五十三" />
+    <SHAPE><POLYGON POINTS="968,913,968,2265,1040,2265,1040,913" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

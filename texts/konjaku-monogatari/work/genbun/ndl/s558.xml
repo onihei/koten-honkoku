@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s558.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.768">
+    <LINE TYPE="本文" X="3700" Y="418" WIDTH="74" HEIGHT="255" CONF="0.609" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="四一ガ、一木作" />
+    <SHAPE><POLYGON POINTS="3700,418,3700,674,3774,674,3774,418" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.280">
+    <LINE TYPE="本文" X="3831" Y="879" WIDTH="51" HEIGHT="1336" CONF="0.527" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿四弓削是雄占夢語第十四千四十六" />
+    <SHAPE><POLYGON POINTS="3831,880,3831,2212,3882,2212,3882,880" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3725" Y="746" WIDTH="64" HEIGHT="1706" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="テ云ク。汝ヂ明目家ニ返ル事无カレ。汝ヲ害セムト爲ル者汝ガ家ニ有リト。□□ガ云" />
+    <LINE TYPE="本文" X="3655" Y="752" WIDTH="66" HEIGHT="1700" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ク。我レ日來東國ニ有テ疾ク家ニ返ラム事ヲ願フニ。今此ニ來テ又此ニテ徒ニ亦數" />
+    <LINE TYPE="本文" X="3580" Y="747" WIDTH="65" HEIGHT="1705" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="日テ可過キニ非ズ。亦數ノ公物私物其員有リ。何カ此ニ留ラムヤ。但シ何ニシテカ" />
+    <LINE TYPE="本文" X="3511" Y="745" WIDTH="63" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="彼ノ難ヲバ可逝キト。是雄ガ云ク。汝デ尚強ニ明日家ニ返ラムト思ハヾ。汝ヲ殺害" />
+    <LINE TYPE="本文" X="3441" Y="747" WIDTH="63" HEIGHT="1703" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="セムト爲ル者ハ家ノ丑寅ノ角ナル所ニ隱レ居タル也。然レバ汝ヂ先ヅ家ニ行着テ。" />
+    <LINE TYPE="本文" X="3370" Y="745" WIDTH="63" HEIGHT="1707" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="物共ヲバ皆取置セテ後。汝ヂ一人弓ニ箭ヲ番テ丑寅ノ角ニ然樣ノ者ノ隱居スベカ" />
+    <LINE TYPE="本文" X="3302" Y="751" WIDTH="64" HEIGHT="1707" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ラム所ニ向テ。弓ヲ引テ押宛テ云ハム樣ハ。己レ我東國ヨリ返上ルヲ侍テ。今日我" />
+    <LINE TYPE="本文" X="3235" Y="756" WIDTH="61" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ殺害スムト爲ル事ヲ兼テ知レリ。早ク罷リ出コ。不出バ速ニ射殺シテムト云ヘ。" />
+    <LINE TYPE="本文" X="3163" Y="748" WIDTH="62" HEIGHT="1713" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="然ラバ法術ヲ以テ不」顯ト云フトモ。自然ラ事顯シナムト敎ヘツ。其敎ヘヲ得" />
+    <LINE TYPE="本文" X="3094" Y="753" WIDTH="62" HEIGHT="1704" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ明ル日京ニ急返ス。家ニ行着タレバ。家ノ人御座タリト云テ騷ギ喋ル事先ニ限リ。" />
+    <LINE TYPE="本文" X="3022" Y="747" WIDTH="62" HEIGHT="1715" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="□一人ハ不入シテ物共ヲバ皆取置セテ。□ハ弓ニ籥ヲ番テ丑寅ノ角ノ方ヲ廻" />
+    <LINE TYPE="本文" X="2955" Y="752" WIDTH="60" HEIGHT="1711" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ見ルニ。一間ナル所ニ声ヲ懸タリ。此ナメリト思テ弓ヲ引テ箭ヲ差宛テ云ク。己" />
+  <LINE TYPE="本文" X="2884" Y="758" WIDTH="63" HEIGHT="1705" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="レ我ガ上ルヲ待テ今日我ヲ殺害セムトス。我其由ヲ兼テ知タリ。早ク罷出コ。不出" />
+    <LINE TYPE="本文" X="2812" Y="759" WIDTH="62" HEIGHT="1705" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="バ射殺シテムト云フ。其時ニ薦ノ中ヨリ法師一人出タリ。即從者ヲ呼テ此ヲ搦テ問" />
+    <LINE TYPE="本文" X="2744" Y="765" WIDTH="61" HEIGHT="1698" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ。法師暫クハ此彼云テ不□强ニ聞ケレバ。遂ニ落テ云ク。隱シ可キ事ニモ非" />
+    <LINE TYPE="本文" X="2672" Y="757" WIDTH="60" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ズ。己ガ主ノ御房ノ年來此殿ノ上ニ棲奉リ給ツルニ。今日上給フ由ヲ聞キ給テ其ヲ" />
+    <SHAPE><POLYGON POINTS="2670,744,2670,2466,3791,2466,3791,744" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="本文" X="2126" Y="436" WIDTH="40" HEIGHT="203" CONF="0.676" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="テ、一本作ニ" />
+    <SHAPE><POLYGON POINTS="2126,436,2126,639,2166,639,2166,436" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.842">
+    <LINE TYPE="本文" X="1700" Y="431" WIDTH="39" HEIGHT="207" CONF="0.561" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ヂ、一本作デ" />
+    <SHAPE><POLYGON POINTS="1700,431,1700,638,1739,638,1739,431" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="2156" Y="756" WIDTH="69" HEIGHT="1700" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="待テ必ズ殺シ奉レト。此殿ノ上ノ被仰ラレバ罷隱レテ候ツルニ。兼テ知ラセ給ヒ" />
+    <LINE TYPE="本文" X="2084" Y="765" WIDTH="73" HEIGHT="1700" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニケレバト□此ヲ聞テ我宿報賢クシテ。彼是難ト同宿ノ命ヲ存スル事ヲ喜ブ。亦" />
+    <LINE TYPE="本文" X="2014" Y="754" WIDTH="75" HEIGHT="1711" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="是雄ガ此ク占ヘバ實ナル事感シテ。先ヅ是雄ガ方ニ向テ拜シケリ。其後法師ヲバ檢" />
+    <LINE TYPE="本文" X="1944" Y="752" WIDTH="73" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="非違使ニ取セアケリ。妻ラバ永ク不ハ棲成ニケリ。此ヲ思フニ。年來ノ妻也ト心ハ" />
+    <LINE TYPE="本文" X="1876" Y="755" WIDTH="71" HEIGHT="1707" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="不可」緩。女ノ心ハ此ル者モ有ル也。亦是雄ガ占不可思議也。昔ハ此ク新タナル陰" />
+    <LINE TYPE="本文" X="1820" Y="752" WIDTH="57" HEIGHT="900" CONF="0.870" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="陽師ノ有ケル也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1749" Y="800" WIDTH="56" HEIGHT="717" CONF="0.859" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="賀茂忠行道傳子保憲語第十五。一" />
+    <LINE TYPE="本文" X="1663" Y="749" WIDTH="74" HEIGHT="1714" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。賀茂忠行ト云陰陽師有ケリ。道ニ付テ古ニモ不耻ヂ當時モ肩ヲ並ブ者无シ。" />
+    <LINE TYPE="本文" X="1596" Y="749" WIDTH="69" HEIGHT="1703" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="然レバ公私ニ此テ止事无キ者ニ被用タル。而ルニ人有テ此思行ニ秡ヲ爲サセケレ" />
+    <LINE TYPE="本文" X="1529" Y="756" WIDTH="67" HEIGHT="1702" CONF="0.850" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="バ。患行秡ノ所ニ行カムトテ出立タルニ。其忠行ガ子保憲其時ニ十歳許ノ量ニテ有" />
+  <LINE TYPE="本文" X="1454" Y="755" WIDTH="69" HEIGHT="1706" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ケルニ。父忠行ガ出クル强ニ悉クレバ。其兒ヲ車ニ乘セテ具シテ將行ニケル。種殿" />
+    <LINE TYPE="本文" X="1384" Y="759" WIDTH="70" HEIGHT="1695" CONF="0.857" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ニ行テ忠行ハ秡テ爲ルニ兒ハ其傍ニ居タリ。緩畢ヌレバ姦ヲ爲ル人モ返ス。忠行モ" />
+    <LINE TYPE="本文" X="1312" Y="750" WIDTH="70" HEIGHT="1710" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="此兒ヲ具シテ返ルニ。車ニテ兒ノ祖ニ云樣。父古曾ト呼ヘバ。忠行何ゾト云ヘバ。兒" />
+    <LINE TYPE="本文" X="1245" Y="757" WIDTH="71" HEIGHT="1694" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ノ云ク。種ノ所ニテ我ガ見ツル氣色怖氣ナル躰シタル者共ノ人ニモ非ヌガ。□ニ" />
+    <LINE TYPE="本文" X="1173" Y="746" WIDTH="74" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="亦人ノ形ノ樣ニシテ二三十人許出來テ兼居テ。居エタル物共ヲ取食テ其造置タル" />
+    <LINE TYPE="本文" X="1104" Y="745" WIDTH="75" HEIGHT="1703" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="船車馬ナドニ乘テコソ散〻ニ返ツレ。其レハ何ゾ父ヨト問ヘバ。忠行此ヲ聞テ思フ" />
+    <SHAPE><POLYGON POINTS="1103,749,1103,2471,2227,2471,2227,749" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.714">
+    <LINE TYPE="本文" X="1014" Y="880" WIDTH="54" HEIGHT="1341" CONF="0.815" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔物語卷廿四賀茂忠行道傳子保憲語第十五千四十七" />
+  <SHAPE><POLYGON POINTS="1014,880,1014,2219,1067,2219,1067,880" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

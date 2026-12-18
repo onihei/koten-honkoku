@@ -1,0 +1,82 @@
+[
+ {
+  "page": "s240L",
+  "j1": 466,
+  "j2": 470,
+  "ndl": "",
+  "opus": "宿老を、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s250R",
+  "j1": 14,
+  "j2": 19,
+  "ndl": "",
+  "opus": "且下回に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s250R",
+  "j1": 45,
+  "j2": 56,
+  "ndl": "",
+  "opus": "丶大庵に十僧法筵を資く",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s250L",
+  "j1": 217,
+  "j2": 218,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s251L",
+  "j1": 349,
+  "j2": 359,
+  "ndl": "",
+  "opus": "輙かるべかりしに、期",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s254R",
+  "j1": 227,
+  "j2": 238,
+  "ndl": "",
+  "opus": "らせ給ふを見て、喚まゐ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s254L",
+  "j1": 564,
+  "j2": 568,
+  "ndl": "",
+  "opus": "又那河原",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s256R",
+  "j1": 96,
+  "j2": 103,
+  "ndl": "",
+  "opus": "、索難させ給は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s258L",
+  "j1": 525,
+  "j2": 530,
+  "ndl": "",
+  "opus": "しかるに、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s260L",
+  "j1": 105,
+  "j2": 106,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

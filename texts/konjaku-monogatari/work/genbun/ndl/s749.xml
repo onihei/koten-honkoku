@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s749.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.871">
+    <LINE TYPE="タイトル本文" X="3892" Y="893" WIDTH="47" HEIGHT="1400" CONF="0.589" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿九肥後國鷲咋殺蠅語第卅三千四百三十八" />
+  <SHAPE><POLYGON POINTS="3892,893,3892,2294,3939,2294,3939,893" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="本文" X="3785" Y="758" WIDTH="57" HEIGHT="1713" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="付ナムニハ何能ヲカセマシ。此狗ハ極カリケル我ガ爲メノ此ノ不ハ世ス財ニコソ有" />
+    <LINE TYPE="本文" X="3716" Y="768" WIDTH="54" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ケレト思テ。狗ヲ具シテ家ニ返ニケリ。此レヲ思フニ實ニ狗ヲ致タラマシカバ。狗" />
+    <LINE TYPE="本文" X="3646" Y="770" WIDTH="55" HEIGHT="1696" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="モ死テ主モ其ノ後雌ニ被呑マシ。然レバ然樣ナラムコトヲバ古〻ク思ヒ靜メテ。" />
+    <LINE TYPE="本文" X="3576" Y="760" WIDTH="53" HEIGHT="1700" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="何ナラムコトヲモ可爲キ也。此ル希有ノコトナム有ケルトナム語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="3526" Y="765" WIDTH="32" HEIGHT="62" CONF="0.643" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="ヤ。" />
+    <LINE TYPE="本文" X="3440" Y="804" WIDTH="53" HEIGHT="587" CONF="0.672" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="肥後國鷲昨穀雌語第卅三。" />
+    <LINE TYPE="本文" X="3365" Y="754" WIDTH="58" HEIGHT="1711" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。肥後ノ國□ノ郡ニ住ケル者有ケリ。家ノ前ニ大キナル榎ノ木ノ枝滋ク差覆" />
+    <LINE TYPE="本文" X="3296" Y="758" WIDTH="57" HEIGHT="1695" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="タルガ有クル下ニ。鷲尿ヲ造テ其レニ鷲ヲ置テナム飼ケル。其レニ人數有テ見ケレ" />
+    <LINE TYPE="本文" X="3225" Y="759" WIDTH="59" HEIGHT="1690" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="バ。大キナル軸ノ七八尺計ナルガ。其ノ榎ノ木ノ下枝ヨリ傳ヒ下テ鷲屋樣ニ下ケル" />
+    <LINE TYPE="本文" X="3155" Y="760" WIDTH="58" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ。此ノ蠅ノセム樣見ムト云テ集テ見クレバ。雌下枝ヨリ傳ヒ下テ鷲屋ノ上ニ下" />
+    <LINE TYPE="本文" X="3087" Y="745" WIDTH="55" HEIGHT="1704" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="テ。蟠居テ頭ヲ延ベテ鷲屋ノ内ヲ下樣ニ臨ケルニ。其ノ時ニ鷲ハ吉ク寢入タリケレ" />
+    <LINE TYPE="本文" X="3015" Y="753" WIDTH="58" HEIGHT="1697" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="バ。雖此レヲ見テ鷲屋ノ柱ヨリ漸ク傳ヒ下テ。鷲ノ寢入タルヲ軸頭ヲ以テ鷲ノ腹ノ" />
+    <LINE TYPE="本文" X="2947" Y="747" WIDTH="56" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="許ニ口ヲ宛ツ。然テ口ヲ開テ鷲ノ砦ヲ本マデ呑ゾ。尾ヲ以テ鷲ノ頭ヨリ始メテ。身" />
+    <LINE TYPE="本文" X="2877" Y="756" WIDTH="55" HEIGHT="1694" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ五ツ辛卷六辛卷許卷テ。尚殘タル尾ヲ以テ鷲ノ片足ヲ三返リ許卷テ縛ル樣ニス" />
+    <LINE TYPE="本文" X="2806" Y="756" WIDTH="59" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="レバ。毛ハ上テ軸ハ沈ミテ鷺ノ細ク武音ニ強ク卷キ辛ム。其ノ時ニ鷲目ヲ打見開テ" />
+    <LINE TYPE="本文" X="2735" Y="748" WIDTH="57" HEIGHT="1709" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="有ルニ。指ヲ被」呑タレバ目ヲ塞デ亦寢入ス。此レヲ見ル人此ノ黨ハ此ノ軸ニ截レ蕩" />
+    <SHAPE><POLYGON POINTS="2736,750,2736,2473,3842,2473,3842,750" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.780">
+    <LINE TYPE="タイトル本文" X="2257" Y="440" WIDTH="37" HEIGHT="133" CONF="0.564" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ニ、一本" />
+  <SHAPE><POLYGON POINTS="2256,440,2256,573,2294,573,2294,440" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.850">
+    <LINE TYPE="本文" X="1609" Y="443" WIDTH="37" HEIGHT="172" CONF="0.699" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="ノ、一本无" />
+    <SHAPE><POLYGON POINTS="1609,443,1609,615,1646,615,1646,443" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2235" Y="767" WIDTH="48" HEIGHT="1692" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ニタルニコソ有メシ。此ノ鷲ハ死ムトス。去來打放テムナド云フ者モ有リ。亦極キ" />
+    <LINE TYPE="本文" X="2164" Y="757" WIDTH="53" HEIGHT="1703" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="事有トモ其ノ驚恤ニ不破蕩サ。只爲ム樣ヲ見コト云フ人モ有クレバ。此モ彼モ" />
+    <LINE TYPE="本文" X="2095" Y="755" WIDTH="50" HEIGHT="1710" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="不爲デ見ケル程ニ。慾亦目ヲ見開チ顏ヲ此彼篩ルニ。蒂ヲ本マデ呑テ下樣ニ引下" />
+    <LINE TYPE="本文" X="2029" Y="765" WIDTH="49" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ル樣ニ爲レバ。其ノ時ニ驚不被卷ヌ方ノ足ヲ持上テ。頸肩ノ程マデ卷タル軸ヲ。鷲" />
+    <LINE TYPE="本文" X="1955" Y="762" WIDTH="51" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="爪ヲ以テ圖デ急ト引テ踏ワレバ。蒂ヲ呑タリツル雌ノ類モ拔テ離レヌ。亦彼卷タ" />
+    <LINE TYPE="本文" X="1886" Y="766" WIDTH="50" HEIGHT="1702" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ル片足ヲ持上ヲ翼懸テ卷レタルヲ。亦雕デ初ノ如ク引テ亦踏ヘツ。然テ前ノ度闌タ" />
+    <LINE TYPE="本文" X="1816" Y="763" WIDTH="51" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="リツル所ヲ持上テ。フツリト咋切ツ。然レバ蝋ノ頭ノ方一尺許切レヌ。亦後ニ團タ" />
+    <LINE TYPE="本文" X="1746" Y="757" WIDTH="50" HEIGHT="1714" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="リツルヲ足ヲ持上テ亦咋切ツ。然テ亦足卷タリツル殘ヲ咋切ツ。此ク三切レニ咋切" />
+    <LINE TYPE="本文" X="1675" Y="764" WIDTH="50" HEIGHT="1709" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ。皆ヲ以テ昨ツヽ前ニ指置テ。身篩打シ翼疏シ尾ナド打振テ。露事シタリドモ不" />
+    <LINE TYPE="本文" X="1606" Y="760" WIDTH="49" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="思タラデ有ケレバ。此レヲ見ル者ノ共。彼ノコモ糞軸ニ不ハ破蕩ツト云ツル者ハ。" />
+    <LINE TYPE="本文" X="1536" Y="759" WIDTH="51" HEIGHT="1701" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="然レバコソ極キ事有トモ被」蕩ナムヤ。此レハ物ノ王ナレバ尚魂ハ餘ノ獸ニハ殊ナ" />
+    <LINE TYPE="本文" X="1466" Y="766" WIDTH="49" HEIGHT="1697" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ル者也ナト云テゾ讃メ除ケル。此ヲ思フニ雌ノ魂ノ極テ除キ也。本ヨリ雖ハ我ヨリ" />
+    <LINE TYPE="本文" X="1395" Y="760" WIDTH="51" HEIGHT="1712" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="大キナル物ヲ呑ムトハ云乍ラ。鷲ヲ思ヒ懸ルガ極テ愚ナル也。然レバ人モ此レヲ以" />
+    <LINE TYPE="本文" X="1325" Y="763" WIDTH="53" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="テ可知シ。我ニ増タラム物ヲ傾ク犯サムト思ハム心ハ努〻可止シ。此ク返テ我ガ" />
+    <LINE TYPE="本文" X="1257" Y="760" WIDTH="49" HEIGHT="1019" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="命ヲ命ヲ失フ事有ル也トナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1185" Y="796" WIDTH="50" HEIGHT="697" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="民部卿忠文鷹知本主語第卅四。" />
+  <SHAPE><POLYGON POINTS="1188,756,1188,2477,2285,2477,2285,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.892">
+    <LINE TYPE="タイトル本文" X="1089" Y="900" WIDTH="43" HEIGHT="1399" CONF="0.707" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷廿九民部卿忠文鷹知本主語第卅四千四百三十九" />
+  <SHAPE><POLYGON POINTS="1089,901,1089,2299,1132,2299,1132,901" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

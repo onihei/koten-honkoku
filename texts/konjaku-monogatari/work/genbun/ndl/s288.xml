@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s288.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.820">
+    <LINE TYPE="タイトル本文" X="2886" Y="484" WIDTH="42" HEIGHT="191" CONF="0.568" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ニ、イ本作之" />
+  <SHAPE><POLYGON POINTS="2886,483,2886,675,2927,675,2927,483" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="タイトル本文" X="3793" Y="951" WIDTH="56" HEIGHT="1294" CONF="0.707" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十盜人入國王倉盜財殺父語第卅三五百十" />
+  <SHAPE><POLYGON POINTS="3793,951,3793,2244,3849,2244,3849,951" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3679" Y="824" WIDTH="79" HEIGHT="1703" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ノ頸ニ書キ廻ス。其ノ後筆ヲ置テ。劔ヲ拔テ瓶子ノ頭ニ宛テヽ。敵ノ王ニ向テ云ク。" />
+    <LINE TYPE="本文" X="3607" Y="813" WIDTH="80" HEIGHT="1714" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="汝ガ若干ノ軍ハ我ガ一ノ劔ニ可當キニ非ズ。汝デ王ヨリ始メテ軍等皆其ノ頸ヲ見" />
+    <LINE TYPE="本文" X="3539" Y="822" WIDTH="77" HEIGHT="1702" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="コ。此ノ瓶子の頭に書き廻したル墨。皆汝等ガ顕ニ避タラム。我レ此ノ瓶子の頸ヲ" />
+    <LINE TYPE="本文" X="3465" Y="819" WIDTH="80" HEIGHT="1699" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="一刀ニ打落シナバ。墨ノ汝等ガ頭ニ廻リタラムモノ皆落チナムトスト。敵ノ王ヨリ" />
+    <LINE TYPE="本文" X="3400" Y="803" WIDTH="79" HEIGHT="1714" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="始メテ若干ノ軍。此レヲ聞テ互ニ其類ヲ見ルニ。一人トシテ其ノ墨ヲ遁レタル人モ" />
+    <LINE TYPE="本文" X="3329" Y="809" WIDTH="77" HEIGHT="1702" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="チフツ。王ヨリ始メ皆壘ノ廻リタル事瓶子ノ如シ。太子ハ目ヲ見虞ラカシテ。既ニ" />
+    <LINE TYPE="本文" X="3260" Y="804" WIDTH="81" HEIGHT="1718" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="瓶子ノ頸ヲ打落シテムトス。其時ニ敵ノ國ノ王忽ニ馬ヨリ下テ。兩ノ手ヲ合セテ太" />
+    <LINE TYPE="本文" X="3189" Y="801" WIDTH="79" HEIGHT="1721" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="子ニ向テ居タリ。若干ノ軍ハ皆弓ヲハヅシ矢ヲ棄テヽ而フ土ニ付テ臥セリ。王ノ云" />
+    <LINE TYPE="本文" X="3119" Y="810" WIDTH="84" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ク。我今ヨリ後太子ヲ君トメ傳キ奉ラム。願クハ太子强ヲ免シ給ヘト請フ。其ノ時" />
+    <LINE TYPE="本文" X="3049" Y="814" WIDTH="81" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニ太子タバヲ燒テ手ニ付テ。天皇ノ位ニ昇スト名乘ル。敵ノ國ノ王ハ仕リ人ト名乘" />
+    <LINE TYPE="本文" X="2983" Y="810" WIDTH="76" HEIGHT="1635" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ隨テ還リニグリ。然レバ難有キ國ニテゾ有ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2922" Y="846" WIDTH="67" HEIGHT="936" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="震旦盜人入國王倉盜財殺父語第三十三。" />
+  <LINE TYPE="本文" X="2837" Y="798" WIDTH="82" HEIGHT="1714" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。饗旦ノ□代ニ。國王ノ財寳ヲ納置タル大ナル庫藏有ケリ。其ノ藏ニ財寳" />
+    <LINE TYPE="本文" X="2770" Y="809" WIDTH="77" HEIGHT="1702" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヲ盜ミ取ラムガ爲ニ盜人二人入ニケリ。祖子也。祖ハ藏ノ内ニ入テ財寳ヲ取リ出" />
+    <LINE TYPE="本文" X="2697" Y="810" WIDTH="80" HEIGHT="1697" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ス。子ハ外ニ立テ取出ス物ヲ受ケ取テ立テリ。而ル間藏ヲ護ル者等來ル。外ニ立テ" />
+    <LINE TYPE="本文" X="2628" Y="806" WIDTH="79" HEIGHT="1703" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ル子其氣色ヲ見フ思ハク。人來ルト云フトモ我レハ迯テ不可捕。誠ニ有ル我ガ祖" />
+    <SHAPE><POLYGON POINTS="2629,800,2629,2529,3759,2529,3759,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.390">
+    <LINE TYPE="本文" X="2057" Y="471" WIDTH="69" HEIGHT="246" CONF="0.389" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="知、此下恐有令" />
+    <SHAPE><POLYGON POINTS="2046,465,2046,720,2127,720,2127,465" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2128" Y="805" WIDTH="54" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ハ迯ゲ得ム事不能シテ必ズ捕レナムトス。生テ耻ヲ見ヨリハ。不如祖ヲ殺シテ。" />
+    <LINE TYPE="本文" X="2056" Y="794" WIDTH="57" HEIGHT="1703" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="誰人ト云フ事ヲ不知シテ止ナムトヲモヒ得テ。子近ク寄テ祖ニ云ク。既ニ人來ニ" />
+    <LINE TYPE="本文" X="1985" Y="799" WIDTH="55" HEIGHT="1713" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ケリ。何ガセムト爲ルト。祖此レヲ聞テ何コニ有ルソト云テ。藏ノ内ニ乍立顏ヲ指" />
+    <LINE TYPE="本文" X="1915" Y="796" WIDTH="55" HEIGHT="1712" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="出タルヲ。子其祖ノ頸ヲ太刀ヲ以テ打落シテ。頸ヲ取テ迯去リヌ。其時ニ藏ノ護リ" />
+    <LINE TYPE="本文" X="1844" Y="795" WIDTH="54" HEIGHT="1718" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="者共藏ノ前ニ來テ見ルニ。藏ノ戸打チ破タリ。人入ニケリト見ユ。驚キ騷テ登テ見" />
+    <LINE TYPE="本文" X="1773" Y="804" WIDTH="55" HEIGHT="1708" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レバ。藏ノ內ニ血多ク流タリ。怪ムデ吉ク見レバ。クビ無キ死人有リ。亦藏ノ財物多" />
+    <LINE TYPE="本文" X="1703" Y="802" WIDTH="55" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ク失タリ。然レバ國王ニ此由ヲ申シ上グ。國王ノ宣ク。其ノ藏ノウチニ頸無クメ有" />
+    <LINE TYPE="本文" X="1635" Y="800" WIDTH="55" HEIGHT="1712" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ラム死人ハ。此レ藏ニ入レル盜人也。此レ祖子ナラバ。祖ハ藏ノ内ニシテ財物ヲ取" />
+    <LINE TYPE="本文" X="1564" Y="795" WIDTH="56" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="出シ。子ハ外ニ立テ其レヲ受ケ取ル間。人來リ會ヌレバ內ヨリ迯ゲムニ不可出ク" />
+    <LINE TYPE="本文" X="1492" Y="796" WIDTH="58" HEIGHT="1715" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="可被捕。ナヲ誰人ト不令 知ガ爲ニ。子父ガ類ヲ取テ過ニケルナラムト心得給" />
+    <LINE TYPE="本文" X="1419" Y="806" WIDTH="59" HEIGHT="1708" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="テ。其國ノ習ヒトシ本ヨリ祖死テ後。日ノ善惡ヲ不撰三日ノ内ニ必ズ葬スル事定" />
+    <LINE TYPE="本文" X="1352" Y="806" WIDTH="56" HEIGHT="1704" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="レル習也然レバ其ノ頸無キ人ヲ取出シテ。道ノ辻ニ令 棄置 メテ。竊ニ人ヲ遣シ" />
+    <LINE TYPE="本文" X="1283" Y="804" WIDTH="57" HEIGHT="1703" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="テ令見ム。此ノ盜人我ガ祖ヲバ取出テヽ辻ニ置ツト見テ。此レ必ズ人付テ護ルラ" />
+  <LINE TYPE="本文" X="1214" Y="805" WIDTH="56" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ムト心得テ。日晩方ニ成テ搆ヘテ吉ク醉ヌベキ酒ヲ求メテ。多ク瓶ニ入レテ肴ヲ相" />
+    <LINE TYPE="本文" X="1144" Y="799" WIDTH="57" HEIGHT="1716" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="具シテ。我レハ異躰ノ樣ヲ作テ。此レヲ荷持テ其ノ死人ノ迫ヲ過グ。彼ノ護ル者共" />
+    <LINE TYPE="本文" X="1072" Y="801" WIDTH="58" HEIGHT="1715" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="終日ニ護リ疲レテ飢ベニケレバ。此酒肴ヲ荷ヒ持テ通ヲ。奪ヒ取テ吉飮ミツ。其後" />
+    <SHAPE><POLYGON POINTS="1068,796,1068,2518,2186,2518,2186,796" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.813">
+    <LINE TYPE="タイトル本文" X="972" Y="941" WIDTH="47" HEIGHT="1321" CONF="0.659" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷十盜人入國王倉盜財殺父語第卅三五百十一" />
+  <SHAPE><POLYGON POINTS="972,941,972,2261,1019,2261,1019,941" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="2048" Y="467" WIDTH="67" HEIGHT="49" CONF="0.289" />
+  <BLOCK TYPE="ノンブル" X="2048" Y="467" WIDTH="67" HEIGHT="49" CONF="0.290" />
+  <BLOCK TYPE="ルビ" X="1123" Y="2197" WIDTH="21" HEIGHT="57" CONF="0.374" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,50 @@
+[
+ {
+  "page": "s195L",
+  "j1": 17,
+  "j2": 29,
+  "ndl": "",
+  "opus": "千千三畷に師弟奸婬を屠る",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s196R",
+  "j1": 238,
+  "j2": 243,
+  "ndl": "",
+  "opus": "うち咳き、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s196R",
+  "j1": 480,
+  "j2": 491,
+  "ndl": "",
+  "opus": "、腰折田と喚做す村あり",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s197L",
+  "j1": 184,
+  "j2": 190,
+  "ndl": "",
+  "opus": "閏五月朔日、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s198R",
+  "j1": 142,
+  "j2": 143,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s214L",
+  "j1": 481,
+  "j2": 489,
+  "ndl": "",
+  "opus": "、果すべき幇助を",
+  "rule": "opus:ndl-drop"
+ }
+]

@@ -1,0 +1,31 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s009.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.991">
+    <LINE TYPE="本文" X="1264" Y="451" WIDTH="46" HEIGHT="1639" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="世に宇治大納言物語といふ物あり、此大納言は隆國といふ人なり、西宮殿御門の孫俊賢大" />
+    <LINE TYPE="本文" X="1186" Y="451" WIDTH="44" HEIGHT="1645" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="納言の第二の男なり、年たかうなりては、あつさをわびていとまを申して、五月より八月" />
+    <LINE TYPE="本文" X="1105" Y="452" WIDTH="49" HEIGHT="1646" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="までは平等院一切經藏の南の山ぎはに南泉房といふ所にこもりゐられけり、さて宇治大納" />
+  <LINE TYPE="本文" X="1028" Y="450" WIDTH="44" HEIGHT="1644" CONF="0.948" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="言とはきこえけり。もとゞりをゆひわけてをかしげなる姿にて、むしろを板にしきてすゞ" />
+    <LINE TYPE="本文" X="947" Y="450" WIDTH="47" HEIGHT="1649" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="みゐはべりて、大なるうちはをもてあふがせなどして、往來の者たかきいやしきをいはず" />
+    <LINE TYPE="本文" X="869" Y="452" WIDTH="47" HEIGHT="1647" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="よびあつめ、むかし物語をせさせて、我はうちにそひふして、かたるにしたがひておほき" />
+    <LINE TYPE="本文" X="800" Y="450" WIDTH="47" HEIGHT="1650" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="なる双紙にか〻れけり。天竺のこともあり、大唐のこともあり、日本のこともあり、それ" />
+    <LINE TYPE="本文" X="721" Y="448" WIDTH="48" HEIGHT="1654" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="がうちにたふときこともあり、あはれなる事もあり、きたなき事もあり、少々はそら物語" />
+    <LINE TYPE="本文" X="641" Y="451" WIDTH="49" HEIGHT="1649" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="もあり、利口なることもあり、さま〴〵樣々なり。世の人これをけうじ見る、十五帖なり。" />
+    <LINE TYPE="本文" X="563" Y="452" WIDTH="47" HEIGHT="1649" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="その正本はつたはりて、侍從俊貞といひし人のもとにぞありける。いかになりにけるにか、" />
+    <LINE TYPE="本文" X="484" Y="451" WIDTH="47" HEIGHT="1650" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="後にさかしき人々かきいれたるあひだ、物語おほくなれり、大納言よりのちの事かき入れ" />
+    <LINE TYPE="本文" X="405" Y="449" WIDTH="47" HEIGHT="1652" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="たる本もあるにこそ、さるほどに今の世に又物がたりかきいれたるいできたれり、大納言" />
+    <SHAPE><POLYGON POINTS="406,446,406,2105,1311,2105,1311,446" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="335" Y="642" WIDTH="30" HEIGHT="36" CONF="0.359" />
+  <BLOCK TYPE="ノンブル" X="335" Y="642" WIDTH="30" HEIGHT="36" CONF="0.701" />
+  <BLOCK TYPE="ノンブル" X="325" Y="1826" WIDTH="30" HEIGHT="8" CONF="0.432" />
+  <BLOCK TYPE="ルビ" X="683" Y="616" WIDTH="23" HEIGHT="1383" CONF="0.833" />
+  <BLOCK TYPE="ルビ" X="608" Y="533" WIDTH="20" HEIGHT="526" CONF="0.803" />
+  <BLOCK TYPE="ルビ" X="1146" Y="553" WIDTH="24" HEIGHT="1529" CONF="0.801" />
+  <BLOCK TYPE="ルビ" X="846" Y="531" WIDTH="19" HEIGHT="826" CONF="0.789" />
+  <BLOCK TYPE="ルビ" X="1226" Y="455" WIDTH="24" HEIGHT="1638" CONF="0.781" />
+  <BLOCK TYPE="ルビ" X="990" Y="1483" WIDTH="17" HEIGHT="57" CONF="0.762" />
+  <BLOCK TYPE="ルビ" X="1303" Y="1322" WIDTH="18" HEIGHT="764" CONF="0.737" />
+  <BLOCK TYPE="ルビ" X="1068" Y="451" WIDTH="21" HEIGHT="1091" CONF="0.706" />
+</PAGE>
+
+</OCRDATASET>

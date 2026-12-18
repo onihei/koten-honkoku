@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s532.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.599">
+    <LINE TYPE="割注" X="3435" Y="457" WIDTH="38" HEIGHT="203" CONF="0.870" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ノ、據一本補" />
+    <LINE TYPE="割注" X="3304" Y="451" WIDTH="42" HEIGHT="248" CONF="0.850" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="、據一一本補" />
+  <SHAPE><POLYGON POINTS="3303,450,3303,700,3474,700,3474,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.313">
+    <LINE TYPE="本文" X="3819" Y="909" WIDTH="40" HEIGHT="1366" CONF="0.542" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿二 時平大臣取國經妻語第八九百九十四" />
+  <SHAPE><POLYGON POINTS="3818,914,3818,2273,3859,2273,3859,914" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.932">
+    <LINE TYPE="本文" X="3712" Y="775" WIDTH="51" HEIGHT="1707" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="リ給ケレバ。大納言ハ難有ク忝キ事ニナム思給ヒケル。妻取給ハムト爲ルヲバ不知" />
+    <LINE TYPE="本文" X="3642" Y="775" WIDTH="52" HEIGHT="1706" CONF="0.842" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ズ大臣心ノ内ニハ可咲クナム思給ヒケル。此テ正月ニ成ス。前〻ハ不然スニ。大" />
+    <LINE TYPE="本文" X="3572" Y="771" WIDTH="52" HEIGHT="1698" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="臣三日ノ間ニ一日參ラムト大納言ノ許ニ云ヒ遣リ給ケレバ。大納言此レヲ聞テヨ" />
+    <LINE TYPE="本文" X="3501" Y="775" WIDTH="53" HEIGHT="1696" CONF="0.818" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="リ。家ヲ造リ瑩キ極キ御儲ヲナム營ケルニ。正月ノ三日ニ成テ大臣可然キ上達部" />
+    <LINE TYPE="本文" X="3432" Y="770" WIDTH="54" HEIGHT="1709" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="殿上人少〻引具メ。大納言ノ家ニ御ス。大納言物ニ當テ喜ビ給フ事无限シ。御主" />
+    <LINE TYPE="本文" X="3363" Y="777" WIDTH="53" HEIGHT="1693" CONF="0.745" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="ナド儲タル程現ニ理ト見ユ。申時打下ル程ニ渡給ヘレバ。御坏ナド度〻參ル程ニ" />
+  <LINE TYPE="本文" X="3295" Y="774" WIDTH="53" HEIGHT="1699" CONF="0.798" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="日モ暮ス。歌詠ヒ遊ビ給フ程ニ譫ク微妙シ。其ノ中ニモ左ノ大臣ノ御形ヨリ始メ" />
+    <LINE TYPE="本文" X="3226" Y="772" WIDTH="53" HEIGHT="1696" CONF="0.819" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="歌詠ビ給ヘル有樣世ニ不似ズ微妙ケレバ。万ノ人目ヲ付テ讃メ奉ルニ。此ノ大納言" />
+    <LINE TYPE="本文" X="3155" Y="782" WIDTH="53" HEIGHT="1687" CONF="0.790" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ノ北ノ方ハ。大臣ノ居給ヘル高ノ簾ヨリ近クテ見ルニ大臣ノ御形チ音氣ハヒ薰ノ" />
+    <LINE TYPE="本文" X="3084" Y="776" WIDTH="53" HEIGHT="1695" CONF="0.823" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="香ヨリ始テ。世ニ不似ズ微妙キヲ見ルニ。我ガ身ノ宿世心疎ク思エ。何ナル人此ル" />
+    <LINE TYPE="本文" X="3014" Y="776" WIDTH="54" HEIGHT="1696" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="人ニ副テ有ラム。我レハ年老テ舊皇キ人ニ副タルガ事ニ觸テ六借ク思ユルニ。彌コ" />
+    <LINE TYPE="本文" X="2944" Y="773" WIDTH="52" HEIGHT="1712" CONF="0.847" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="此ノ大臣ヲ見奉ルニ心置所旡ク侘シク思エ。大臣詠ヒ遊ビ給テモ常ニ此ノ簾ノ方" />
+    <LINE TYPE="本文" X="2873" Y="782" WIDTH="54" HEIGHT="1702" CONF="0.808" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ尻目ニ見遣リ給フ。眼見ナドノ耻カシ氣ナル事云ハム方无シ。簾ノ内サヘ破无" />
+    <LINE TYPE="本文" X="2802" Y="782" WIDTH="52" HEIGHT="1698" CONF="0.834" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="シ。大臣ノ賴咲テ見遣セ給フモ。何ニ思給フニカ有ラムト恥カシ。而ル間夜モ漸ク" />
+    <LINE TYPE="本文" X="2731" Y="776" WIDTH="53" HEIGHT="1708" CONF="0.827" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="深更テ皆人痛ク醉ニタリ。然レバ皆紐解キ袒テ舞ヒ戯ル事无限シ。此クテ既ニ返" />
+    <LINE TYPE="本文" X="2660" Y="776" WIDTH="53" HEIGHT="1710" CONF="0.800" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="リ給ヒナムト爲ルニ。大納言大臣ニ申シ給ハク痛ク醉セ給ヒニタメリ。御車ヲ此" />
+    <SHAPE><POLYGON POINTS="2654,769,2654,2487,3769,2487,3769,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.759">
+    <LINE TYPE="本文" X="2078" Y="436" WIDTH="72" HEIGHT="246" CONF="0.442" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="體、一本元、或" />
+    <SHAPE><POLYGON POINTS="2075,436,2075,682,2149,682,2149,436" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.833">
+    <LINE TYPE="本文" X="1822" Y="438" WIDTH="38" HEIGHT="200" CONF="0.353" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="ツ、一本作へ" />
+    <SHAPE><POLYGON POINTS="1821,438,1821,638,1860,638,1860,438" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="本文" X="2138" Y="766" WIDTH="68" HEIGHT="1692" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ニ若シ寄セテ奉レト。大臣宣ハク。糸便无キ事也。何デカ然ル事ハ候ハム。痛ク醉ヒ" />
+    <LINE TYPE="本文" X="2069" Y="766" WIDTH="70" HEIGHT="1699" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ナム。此殿ニ候ヒテ醉醒テコソハ罷出メナド有ルニ。他ノ上達部達モ極テ吉キ事也" />
+    <LINE TYPE="本文" X="1995" Y="766" WIDTH="74" HEIGHT="1698" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="トテ。御車ヲ橋隱ノ本ニ只寄セニ寄スル程ニ。曳出物ニ極キ馬二疋ヲ引タリ。御送" />
+    <LINE TYPE="本文" X="1926" Y="758" WIDTH="73" HEIGHT="1712" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="物ニ衍ナド取出タリ。大臣大納言ニ宣フ樣。此ル醉ノ次ニ申ス便无キ事ナレ。家" />
+    <LINE TYPE="本文" X="1854" Y="757" WIDTH="74" HEIGHT="1699" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="禮ノ爲ニ此ク參タルニ。實ニ喜ト思食サバ心殊ナラム曳出物ヲ給ヘト。大納言極テ" />
+    <LINE TYPE="本文" X="1787" Y="755" WIDTH="76" HEIGHT="1709" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="醉タル内ニモ。我レハ伯父ナレドモ大納言ノ身ナルニ。一ノ大臣ノ來給フル事ヲ極" />
+    <LINE TYPE="本文" X="1711" Y="763" WIDTH="74" HEIGHT="1698" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ク喜ク思タルニ。此ク宣ヘバ我ガ身置所无クテ。大臣ノ尻目ニ懸テ簾ノ内ヲ常ニ見" />
+    <LINE TYPE="本文" X="1640" Y="755" WIDTH="78" HEIGHT="1707" CONF="0.841" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="遣リ給ソヲ煩ハシト思テ。此ル者持タリケリト見セ奉ラムト思テ。醉狂タル心ニ我" />
+    <LINE TYPE="本文" X="1570" Y="763" WIDTH="76" HEIGHT="1689" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ハ此ノ副タル人ヲコソハ極トハ思ヘ。極キ大臣ニ御マストモ此許ノ者ヲバ否ヤ不" />
+    <LINE TYPE="本文" X="1500" Y="751" WIDTH="78" HEIGHT="1710" CONF="0.819" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="持給」ザラム。翁ノ許ニハ此ル者コツ候ヘ。此レテ曳出物ニ奉ルト云フ。屏風ヲ押疊" />
+  <LINE TYPE="本文" X="1431" Y="761" WIDTH="72" HEIGHT="1699" CONF="0.842" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ミテ簾ヨリ手ヲ指入テ。北ノ方ノ袖ヲ取テ引寄セラ。此ニ候フト云ケレバ。大臣實" />
+    <LINE TYPE="本文" X="1362" Y="763" WIDTH="74" HEIGHT="1684" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ニ參タル甲斐有テ今コソ喜ク候ヘト宣テ。大臣寄ヲ引ヘテ居給ヒヌレバ。大納言ハ" />
+    <LINE TYPE="本文" X="1289" Y="753" WIDTH="81" HEIGHT="1698" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="立去キヌ。他ノ上達部殿上人ハ今ハ出給ヒ子。大臣ハ世モ久ク不出給ジト手掻ク" />
+    <LINE TYPE="本文" X="1221" Y="756" WIDTH="75" HEIGHT="1701" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="バ。各目ヲ食セテ或ハ出ヌ。或ハ立隱レテ何ナル事カ有ルトテ見ムトテ有ル人モ有" />
+    <LINE TYPE="本文" X="1154" Y="756" WIDTH="73" HEIGHT="1699" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="リ。大臣ハ痛ク醉タリ。今ハ然バ車寄セヨ術无シト宣テ。車ハ庭ニ引入レタレバ。人" />
+    <LINE TYPE="本文" X="1082" Y="748" WIDTH="71" HEIGHT="1707" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="多ク寄テ指寄セツ。大納言寄テ車ノ簾持上ゲツ。大臣此ノ北ノ方ヲ搔抱テ。車ニ打" />
+    <SHAPE><POLYGON POINTS="1074,747,1074,2475,2209,2475,2209,747" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.496">
+    <LINE TYPE="本文" X="987" Y="886" WIDTH="58" HEIGHT="1373" CONF="0.547" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿二時平大臣取國經妻語第八九百九十五" />
+  <SHAPE><POLYGON POINTS="985,888,985,2257,1045,2257,1045,888" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="987" Y="886" WIDTH="58" HEIGHT="1373" CONF="0.344" />
+  <BLOCK TYPE="柱" X="3821" Y="2094" WIDTH="36" HEIGHT="178" CONF="0.254" />
+</PAGE>
+
+</OCRDATASET>

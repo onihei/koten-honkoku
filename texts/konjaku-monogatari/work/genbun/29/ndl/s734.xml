@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s734.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.849">
+    <LINE TYPE="本文" X="3280" Y="425" WIDTH="38" HEIGHT="218" CONF="0.643" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="線、一本作葬" />
+    <SHAPE><POLYGON POINTS="3280,424,3280,643,3318,643,3318,424" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.854">
+    <LINE TYPE="キャプション" X="3838" Y="892" WIDTH="55" HEIGHT="1333" CONF="0.673" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿九穆垂於關山盧死殺人語第十九千四百七" />
+    <SHAPE><POLYGON POINTS="3838,892,3838,2224,3893,2224,3893,892" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3733" Y="749" WIDTH="73" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="門ノ下ニ待立テケルニ。山城ノ方ヨリ人其ノ數來タル音ノシクレバ其レニ不見ニ" />
+    <LINE TYPE="本文" X="3660" Y="756" WIDTH="74" HEIGHT="1701" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="シト以テ。門ノ上層ニ和テ擡ツキ登タリケルニ見レバ火泥ニ燃シタリ。盜人愉ト思" />
+    <LINE TYPE="本文" X="3590" Y="755" WIDTH="75" HEIGHT="1701" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ運子ヨリ臨ケレバ。若き女ノ死デ臥タル有リ。其ノ枕上ニ火ヲ燃シテ。年極ク老" />
+    <LINE TYPE="本文" X="3523" Y="754" WIDTH="73" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="タル翅ノ白髪白キガ其ノ死人ノ枕上ニ居テ。死人ノ髮ヲカナグリ拔キ取ル也クリ。" />
+    <LINE TYPE="本文" X="3451" Y="746" WIDTH="75" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="盜人此レヲ見ルニ心モ不得子バ。此レハ若シ鬼ニヤ有ラムト思テ。怖タレドモ若シ" />
+    <LINE TYPE="本文" X="3376" Y="748" WIDTH="80" HEIGHT="1711" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="死人ニテモゾ有ル。恐シテ試ムトテ思テ。和ラ戸ヲ開テ刀ヲ拔テ。己ハト云テ走寄" />
+    <LINE TYPE="本文" X="3309" Y="754" WIDTH="73" HEIGHT="1705" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="クレバ。難手迷ヒヲシテ手ヲ摺テ迷ヘバ。盜人此ハ何ゾノ嫗ノ此ハシ居タルゾト問" />
+    <LINE TYPE="本文" X="3238" Y="754" WIDTH="74" HEIGHT="1697" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="クレバ。嫗己ガ主ニテ御マシツル人ノ失給ヘルヲ繚フ人ノ旡ケレバ。此ヲ置奉タル" />
+    <LINE TYPE="本文" X="3170" Y="748" WIDTH="73" HEIGHT="1706" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="也。其ノ御髪ノ長ニ餘テ長ケレバ。其ヲ拔取テ劵ニセムトテ拔ク也。助ケ給ヘト云" />
+    <LINE TYPE="本文" X="3096" Y="754" WIDTH="75" HEIGHT="1701" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ケレバ。盜人死人ノ着タル衣ト嫗ノ着タル衣ト抜取テアル髪トヲ奪取テ。下走テ迯" />
+    <LINE TYPE="本文" X="3026" Y="753" WIDTH="72" HEIGHT="1702" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ去ニクリ。然テ其ノ上ノ層ニハ死人ノ骸ゾ多カリケル。死タル人ノ非ナド否不" />
+    <LINE TYPE="本文" X="2958" Y="749" WIDTH="70" HEIGHT="1698" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="爲ヲバ此ノ門ノ上ニゾ置ケル。此ノ事ハ其ノ盜人ノ人ニ語クルヲ聞綴テ此ク語リ" />
+    <LINE TYPE="本文" X="2911" Y="746" WIDTH="46" HEIGHT="305" CONF="0.742" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2830" Y="796" WIDTH="59" HEIGHT="720" CONF="0.838" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="袴垂於關山虐死致人語第十九。" />
+    <LINE TYPE="本文" X="2751" Y="747" WIDTH="72" HEIGHT="1702" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。袴垂ト云フ盜人有クリ。盜ヲ以テ業トシテ有クレバ被捕テ獄ニ被嫁禁タ" />
+    <LINE TYPE="本文" X="2682" Y="753" WIDTH="73" HEIGHT="1698" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ルガ。大赦ニ彼ノ掃テ出ニタルガ。可ニ立寄」キ所モ无ク可」爲キ方モ不思ザリクレ" />
+    <SHAPE><POLYGON POINTS="2679,744,2679,2461,3812,2461,3812,744" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.808">
+    <LINE TYPE="本文" X="1964" Y="423" WIDTH="64" HEIGHT="250" CONF="0.375" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="來、一本此上有" />
+    <LINE TYPE="本文" X="1951" Y="424" WIDTH="40" HEIGHT="75" CONF="0.322" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="出字" />
+    <LINE TYPE="タイトル本文" X="1964" Y="423" WIDTH="64" HEIGHT="250" CONF="0.255" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="來、一本此上有" />
+  <SHAPE><POLYGON POINTS="1951,421,1951,673,2027,673,2027,421" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.793">
+    <LINE TYPE="本文" X="1206" Y="419" WIDTH="46" HEIGHT="250" CONF="0.432" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="十廿、一本作三" />
+    <LINE TYPE="本文" X="1172" Y="424" WIDTH="44" HEIGHT="245" CONF="0.351" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="十〇二、一本作" />
+    <SHAPE><POLYGON POINTS="1140,419,1140,672,1252,672,1252,419" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2159" Y="757" WIDTH="68" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="バ。關山ニ行テ露身ニ懸タル物モ无ク。裸ニテ虚死ヲシテ路遏ニ臥セリケレバ。路" />
+    <LINE TYPE="本文" X="2090" Y="758" WIDTH="71" HEIGHT="1709" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="チ行キ違フ者共此レヲ見テ。此レハ何ニシテ死タル者ニカ有ラム。疵モナキハト見" />
+    <LINE TYPE="本文" X="2018" Y="749" WIDTH="71" HEIGHT="1720" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="繚ヒ云ヒ喋ケル程ニ。古キ馬ニ乘タル兵ノ調度ヲ負テ數ノ郎等眷屬ヲ具テ。京ノ方" />
+    <LINE TYPE="本文" X="1947" Y="760" WIDTH="71" HEIGHT="1697" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ヨリ來タリケルガ。此ク人ノ多ク立約テ物ヲ具ルヲ見テ。馬ヲ急ト留メテ從者ヲ" />
+    <LINE TYPE="本文" X="1879" Y="749" WIDTH="67" HEIGHT="1711" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="寄セテ。彼レハ何ヲ見ルゾト見セケレバ。從者走リ寄テ見テ。疵モ旡キ死人ノ候ア" />
+    <LINE TYPE="本文" X="1807" Y="751" WIDTH="69" HEIGHT="1712" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="也ト云クレバ。主然カ開クマヽニ引紐テ弓ヲ取リ直シテ。馬ヲ押去テ死人ノ有ル方" />
+    <LINE TYPE="本文" X="1739" Y="759" WIDTH="66" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ニ目ヲ懸テ過クレバ。此レテ見ル人手ヲ叩テ咲ヒケリ。然許郎等眷屬ヲ具シタル兵" />
+    <LINE TYPE="本文" X="1670" Y="758" WIDTH="67" HEIGHT="1699" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ノ死人ニ合テ心地凉スハ。極キ武者カナト咲ヒ嘲クリクリ。程ニ武者ハ過ギ行ニケ" />
+    <LINE TYPE="本文" X="1602" Y="754" WIDTH="64" HEIGHT="1703" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="リ。其ノ後人皆行キ散ナドシテ死人ノ邊ニ人モ旡リタル程ニ。亦武者ノ通ル有ケ" />
+    <LINE TYPE="本文" X="1530" Y="756" WIDTH="69" HEIGHT="1707" CONF="0.850" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="リ。此レハ郎等眷屬モ旡シ。只測度ヲ負テ此ノ死人ニ只打ニ打懸リテ。哀レナル者" />
+    <LINE TYPE="本文" X="1462" Y="756" WIDTH="66" HEIGHT="1706" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="カナ。何ニシテ死タルニカ有ラム。疵モ无キヲト云テ弓ヲ以テ差引ナド爲ルヲ。此" />
+    <LINE TYPE="本文" X="1392" Y="760" WIDTH="67" HEIGHT="1697" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ノ死人ヤガテ其ノ弓ニ取リ付テ起走テ。馬ヨリ引落シテ祖ノ敵ヲバ此クゾ爲ルト" />
+    <LINE TYPE="本文" X="1320" Y="751" WIDTH="69" HEIGHT="1709" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="云フマヽニ。武者ノ前ニ差タル刀ヲ引拔テ差シ致シテケリ。然テ其ノ水旱袴ヲ曳剥" />
+    <LINE TYPE="本文" X="1251" Y="753" WIDTH="67" HEIGHT="1698" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="テ打着テ。弓胡録ヲ取テ搔負テ。其馬ニ這乘テ飛ガ如クニ東樣ニ行クルニ。同樣ニ" />
+    <LINE TYPE="本文" X="1179" Y="747" WIDTH="70" HEIGHT="1703" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="被掃テ裸ナル者共十廿人許云契タリケレバ。末ニ來リ會タリケルヲ。其人トシテ" />
+  <LINE TYPE="本文" X="1109" Y="746" WIDTH="65" HEIGHT="1699" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="47" STRING="道ニ會ト會フ者ノ水旱袴馬ナドヲ取リ。弓箭兵仗ヲ多ク奪取テ。其ノ裸ナル者共ニ" />
+    <SHAPE><POLYGON POINTS="1109,744,1109,2473,2229,2473,2229,744" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="本文" X="1013" Y="881" WIDTH="57" HEIGHT="1363" CONF="0.647" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="48" STRING="今昔物語卷廿九袴垂於關山盧死殺人語第十九千四百十一" />
+    <SHAPE><POLYGON POINTS="1015,882,1015,2243,1069,2243,1069,882" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1165" Y="1149" WIDTH="24" HEIGHT="671" CONF="0.298" />
+</PAGE>
+
+</OCRDATASET>

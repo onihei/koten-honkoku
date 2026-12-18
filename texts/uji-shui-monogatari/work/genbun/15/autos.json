@@ -1,0 +1,26 @@
+[
+ {
+  "page": "s230L",
+  "j1": 316,
+  "j2": 316,
+  "ndl": "南京-奈良",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s235R",
+  "j1": 91,
+  "j2": 92,
+  "ndl": "",
+  "opus": "〔",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s235R",
+  "j1": 94,
+  "j2": 95,
+  "ndl": "",
+  "opus": "〕",
+  "rule": "opus:warichu-mark"
+ }
+]

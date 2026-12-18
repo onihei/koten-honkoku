@@ -1,0 +1,51 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s745.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.817">
+    <LINE TYPE="キャプション" X="3831" Y="934" WIDTH="64" HEIGHT="1359" CONF="0.548" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷廿九乞食以女課入人穀語第廿八千四百三十" />
+    <SHAPE><POLYGON POINTS="3831,933,3831,2292,3894,2292,3894,933" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3720" Y="790" WIDTH="80" HEIGHT="1699" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="テ二人乍ラ死ナムトス。只殿獨リ命ヲ存シテ我ガ爲ニ必ズ功德ヲ作リ給ヘ。此ヨリ" />
+    <LINE TYPE="本文" X="3651" Y="782" WIDTH="83" HEIGHT="1709" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="後モ何デカ然ノミハ罪ミハ作ラムト云ヘバ。中將其ノ我ニ代ナムラバ何デカ功徳" />
+    <LINE TYPE="本文" X="3583" Y="789" WIDTH="78" HEIGHT="1692" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ作テ其ノ恩ヲバ不報ザラム。然モ何ニシテカ迯ムズルゾト云へバ。女運ノ縞ハ" />
+    <LINE TYPE="本文" X="3514" Y="777" WIDTH="81" HEIGHT="1705" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="渡給テ後即チ引ツラム。然レバ此レヨリ其方ナル過戸ヨリ出テ。漸ノ其方ナル狹キ" />
+    <LINE TYPE="本文" X="3445" Y="777" WIDTH="82" HEIGHT="1710" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="岸ヲ渡テ。築垣ニ狹キ水門有リ。其ヨリ揃ヘテ道出給ヘ。既ニ其ノ時ニ漸ク成ス。鉾" />
+    <LINE TYPE="本文" X="3372" Y="776" WIDTH="84" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ基下サバ。我レ自ヲ胸ニ取迎テ凝テ死ナムズト云フ程ニ。奥ノ方ニ人ノ音ス" />
+    <LINE TYPE="本文" X="3303" Y="786" WIDTH="81" HEIGHT="1697" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="レバ。怖シト云ヘバ愚也ヤ。中將泣〻ク起テ衣一ツ計引折テ。竊ニ其敎ヘツル遣戶" />
+    <LINE TYPE="本文" X="3231" Y="782" WIDTH="81" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ出テ。其ノ岸ヲ渡テ水門ヨリ摘テ這出ス。出タルハ賢ケレドモ可シ行キ方モ不思" />
+    <LINE TYPE="本文" X="3161" Y="786" WIDTH="79" HEIGHT="1697" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニザリケレバ。只向タル方ニ走クル程ニ後ニ人走テ來ル。人ノ追テ來ル也クリト思" />
+    <LINE TYPE="本文" X="3094" Y="779" WIDTH="78" HEIGHT="1692" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="フニ。物モ不思デ見返テ見レバ。此ノ我ガ小舍人童也クリ。喜乍ラ此ハ何ニト問ヘ" />
+    <LINE TYPE="本文" X="3022" Y="779" WIDTH="82" HEIGHT="1694" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="バ。量ノ云ク。入セ給ヒツルマヽニ塗ノ拙ヲ引候ツルヲ恠ト思給ヘテ。搦テ築垣ヲ" />
+    <LINE TYPE="本文" X="2951" Y="771" WIDTH="82" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="掘テ出候スルニ。殘ノ者共ヲ皆殺シ候スト承ツレバ。殿モ何ガ成セ給ヌラムト悲ク" />
+    <LINE TYPE="本文" X="2881" Y="770" WIDTH="87" HEIGHT="1710" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="思給テ。否罷リ不ニ返デ藪ノ中ニ隱居テ此モ彼モ承ラムトテ供ケルニ。人ノ走リ候" />
+    <LINE TYPE="本文" X="2809" Y="769" WIDTH="82" HEIGHT="1711" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ヘバ若シ然ニヤト思給ヘテ走リ參ツル也ト云ヘバ。中將然ミノ事ノ有ケルヲ不知" />
+    <LINE TYPE="本文" X="2742" Y="772" WIDTH="82" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="デ奇異キ事也ト云テ。相具シテ京ノ方へ走クル程ニ。五條ト川源ノ邊ニテ見返テ見" />
+    <LINE TYPE="本文" X="2678" Y="778" WIDTH="73" HEIGHT="1687" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="クレバ。其ノ有ツル家ノ方ニ大ナル火出來タリナリ。早々鉾ヲ差下シテ突破シツヽ" />
+  <SHAPE><POLYGON POINTS="2678,765,2678,2489,3804,2489,3804,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2188" Y="772" WIDTH="62" HEIGHT="1699" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="想ケルニ。例ニモ不似ズ女ノ音モ不爲ザリケレバ。恠ムデ忿下テ見ケルニ。男ハ" />
+    <LINE TYPE="本文" X="2122" Y="772" WIDTH="62" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="无クテ女ヲ免致シタリケレバ。男者ナバ即チ人來テ被搦ナムトスト思クレバ。程" />
+    <LINE TYPE="本文" X="2048" Y="775" WIDTH="63" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ナク屋共ニ火ヲ付テ迯ニケル也ケリ。中將ハ家ニ返テ童ニモ口固メ。我レモ其ノ後" />
+    <LINE TYPE="本文" X="1982" Y="769" WIDTH="61" HEIGHT="1715" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="此ノ事ヲ人ニ不語ズシテ止ニケリ。但シ誰ガ爲ニトモ不云シテ。毎年大キニ佛事" />
+    <LINE TYPE="本文" X="1911" Y="774" WIDTH="61" HEIGHT="1708" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヲ儲テ其ノ日功徳ヲ修ケリ。定メテ彼ノ女ノ爲コソハ有クメ。此ノ事世ニ開ニテ人" />
+    <LINE TYPE="本文" X="1840" Y="763" WIDTH="63" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="有テ彼ノ家ノ跡ニハ寺ヲ起ケリ。「寺トテ于今有リ。此レヲ思フニ女ノ心實ニ" />
+    <LINE TYPE="本文" X="1766" Y="767" WIDTH="65" HEIGHT="1710" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="難有シ。亦童ノ心系賢カリケリ。然レバ美ナラム女ナド見テ。我ガ心ノマヽニ不" />
+    <LINE TYPE="本文" X="1699" Y="766" WIDTH="62" HEIGHT="1705" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="知ラム所ナドニ行カムコトハ。此レヲ聽テ可止キ也トゾ人云ケルトナム語リ傳ヘ" />
+    <LINE TYPE="本文" X="1648" Y="768" WIDTH="41" HEIGHT="204" CONF="0.847" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="タルトヤ。" />
+  <LINE TYPE="本文" X="1567" Y="813" WIDTH="53" HEIGHT="687" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="女被捕乞丐奔子迯語第廿九。" />
+    <LINE TYPE="本文" X="1491" Y="762" WIDTH="65" HEIGHT="1708" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。□ノ國□ノ郡ニ有ル由テ乞馬二人烈ヲ通ケルニ。前ニ子ヲ負タル若キ" />
+    <LINE TYPE="本文" X="1421" Y="762" WIDTH="64" HEIGHT="1718" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="女行クリ。女此ノ乞丐共ノ後ニ近ク來ルヲ見テ。傍ニ立寄ヲ過サムトシクルニ。乞" />
+    <LINE TYPE="本文" X="1349" Y="765" WIDTH="64" HEIGHT="1716" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="丐共立留テ只疾ク行クト云テ不 前立ザリクレバ。女尚前ニ行クヲ。一人ノ乞丐走" />
+    <LINE TYPE="本文" X="1280" Y="760" WIDTH="62" HEIGHT="1710" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="寄テ女ヲ捕ヘツ。女人モ无キ山中ナレバ可レ辭キ樣モ无クテ。此ハ何ニシ給ソゾト" />
+    <LINE TYPE="本文" X="1211" Y="765" WIDTH="61" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="云ケレバ。乞丐去來彼ヘ可云キ事ノ有ル也ト云テ。山中ヘ只引ニ引入レバ。今一人" />
+    <LINE TYPE="本文" X="1142" Y="773" WIDTH="59" HEIGHT="1698" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ノ乞丐ハ傍ニ見立テリ。女ノ云ク。此ク半无クナシ給ソ。云ハムヿハ聞ムト云ヘバ。" />
+    <SHAPE><POLYGON POINTS="1139,760,1139,2485,2249,2485,2249,760" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.845">
+    <LINE TYPE="本文" X="1043" Y="901" WIDTH="50" HEIGHT="1393" CONF="0.785" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷廿九女被捕乞丐弄子邊語第廿九千四百三十一" />
+    <SHAPE><POLYGON POINTS="1043,900,1043,2293,1093,2293,1093,900" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,58 @@
+[
+ {
+  "page": "s303L",
+  "j1": 0,
+  "j2": 8,
+  "ndl": "",
+  "opus": "第九輯巻之五十二",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s306R",
+  "j1": 156,
+  "j2": 157,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s307L",
+  "j1": 55,
+  "j2": 65,
+  "ndl": "",
+  "opus": "、十稔と契り給ひしを",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s309L",
+  "j1": 313,
+  "j2": 314,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s311L",
+  "j1": 10,
+  "j2": 22,
+  "ndl": "",
+  "opus": "這兩箇の照据あるをもて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s311L",
+  "j1": 24,
+  "j2": 33,
+  "ndl": "",
+  "opus": "に徵使れて、功名共",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s316L",
+  "j1": 468,
+  "j2": 469,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

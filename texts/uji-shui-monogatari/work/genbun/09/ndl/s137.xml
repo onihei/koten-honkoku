@@ -1,0 +1,53 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s137.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.913">
+    <LINE TYPE="割注" X="2146" Y="326" WIDTH="27" HEIGHT="190" CONF="0.894" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="しりあつかひ奉" />
+    <LINE TYPE="割注" X="2115" Y="325" WIDTH="27" HEIGHT="190" CONF="0.874" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="るべき―懇待す" />
+    <LINE TYPE="割注" X="2086" Y="327" WIDTH="25" HEIGHT="53" CONF="0.849" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="べき" />
+  <LINE TYPE="割注" X="2047" Y="325" WIDTH="27" HEIGHT="161" CONF="0.883" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="わざと―特に" />
+    <SHAPE><POLYGON POINTS="2047,323,2047,515,2174,515,2174,323" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2206" Y="561" WIDTH="54" HEIGHT="1604" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ざりけり、こゝにも喰はすべき物もなきに、す" />
+    <LINE TYPE="本文" X="2129" Y="564" WIDTH="52" HEIGHT="1600" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="べきやうもなくて居たるなりと言へば、しりあつかひ奉るべき人にやおはしますらんと" />
+    <LINE TYPE="本文" X="2049" Y="564" WIDTH="54" HEIGHT="1602" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="いへば、わざとさは思はねど、こ〻に宿りたらん人の物喰はでゐたらんを、見過さんも" />
+    <LINE TYPE="本文" X="1968" Y="562" WIDTH="55" HEIGHT="1604" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="うたてあるべう、又思ひ放つべきやうもなき人にてあるなりと言へば、さていと易き事" />
+    <LINE TYPE="本文" X="1890" Y="559" WIDTH="55" HEIGHT="1605" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="なり、今日しもかしこく參り候ひにけり、さらば罷りて、さるべきやうにて參らんとて" />
+    <LINE TYPE="本文" X="1812" Y="559" WIDTH="54" HEIGHT="1606" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="立ちていぬ。いとほしかりつる事を、思ひかけぬ人の來て、たのもしげに言ひて往ぬる" />
+    <LINE TYPE="本文" X="1733" Y="559" WIDTH="54" HEIGHT="1607" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="は、とかく唯觀音の導かせ給ふなめりと思ひて、卽" />
+    <LINE TYPE="本文" X="1655" Y="558" WIDTH="53" HEIGHT="1607" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ち物ども持たせて來たりければ、馬の草まで拵へ持ちて來たり、" />
+    <LINE TYPE="本文" X="1577" Y="556" WIDTH="53" HEIGHT="1606" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="言ふ隈なく嬉しとおほゆ。此人々もて饗應し、物喰はせ酒飮ませはてて入り來たれば、こ" />
+    <LINE TYPE="本文" X="1500" Y="557" WIDTH="51" HEIGHT="1605" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="はいかに、我親の生き返りおはしたるなめり、とにかくにあさましくて、すべき方な" />
+    <LINE TYPE="本文" X="1421" Y="557" WIDTH="53" HEIGHT="1600" CONF="0.945" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="く、いとほしかりつる恥を隱し給へる事といひて、喜び泣きければ、女も打泣きていふや" />
+    <LINE TYPE="本文" X="1354" Y="570" WIDTH="47" HEIGHT="1582" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="3、年比もいかでかおはしますらんと思う給へながら、世の中過し候ふ人は、心と違ふ" />
+  <SHAPE><POLYGON POINTS="1359,555,1359,2169,2260,2169,2260,555" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="1253" Y="567" WIDTH="37" HEIGHT="1595" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="やうにて過ぎ候ひつるを、今日か〻る折に參りあひて、いかでか練には思ひ參らせん、" />
+  <LINE TYPE="本文" X="1181" Y="563" WIDTH="40" HEIGHT="1608" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="若狹へ越え給ひにけん人は、何時か歸り著き給はんぞ、御供人はいくらばかり候ふと問" />
+    <LINE TYPE="本文" X="1104" Y="576" WIDTH="39" HEIGHT="1596" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="へば、いざ誠にやあらん、明日の夕さり此所にくべかなる、供にはこのある者ども具" />
+    <LINE TYPE="本文" X="1024" Y="566" WIDTH="40" HEIGHT="1598" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="して、七八十人ばかりぞありしといへば、扨はその御まうけこそ仕るべかなれといへ" />
+    <LINE TYPE="本文" X="947" Y="563" WIDTH="39" HEIGHT="1610" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ば、これだに思ひかけず嬉しきに、さまではいかゞあらんといふ。いかなる事なりとも、" />
+    <LINE TYPE="本文" X="869" Y="564" WIDTH="39" HEIGHT="1609" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今よりはいかでか仕らであらんずるとて、たのもしく言ひ置きていぬ。この人々の、夕さ" />
+    <LINE TYPE="本文" X="789" Y="565" WIDTH="41" HEIGHT="1610" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="りつとめての食物まで沙汰し置きたり。覺えなくあさましきま〻には、唯觀音を念じ奉" />
+    <LINE TYPE="本文" X="710" Y="569" WIDTH="40" HEIGHT="1606" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="る程にその日も暮れぬ。またの日になりて、このある者ども、今日は殿おはしまさんず" />
+    <LINE TYPE="本文" X="632" Y="568" WIDTH="41" HEIGHT="1607" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="らんかしと待ちたるに、申の時ばかりにぞ著きたる。著きたるや遲きと、この女、物ど" />
+    <LINE TYPE="本文" X="553" Y="569" WIDTH="41" HEIGHT="1605" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="も多く持たせて來て申しの〻しれば、ものたのもし。この男いつしか入り來て、覺束な" />
+    <LINE TYPE="本文" X="476" Y="572" WIDTH="40" HEIGHT="1606" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="かりつる事などいひふしたり。あかつきはやがて具して行くべきよしなどいふ。如" />
+    <LINE TYPE="本文" X="396" Y="569" WIDTH="41" HEIGHT="1609" CONF="0.951" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="何なるべき事にかなど思へども、佛の唯まかせられてあれと、夢に見えさせ給ひしを賴" />
+    <SHAPE><POLYGON POINTS="394,563,394,2179,1290,2179,1290,563" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="2321" Y="577" WIDTH="37" HEIGHT="216" CONF="0.922" />
+  <BLOCK TYPE="柱" X="313" Y="587" WIDTH="30" HEIGHT="216" CONF="0.884" />
+  <BLOCK TYPE="ノンブル" X="2307" Y="1765" WIDTH="34" HEIGHT="101" CONF="0.876" />
+  <BLOCK TYPE="ノンブル" X="309" Y="1777" WIDTH="33" HEIGHT="100" CONF="0.701" />
+  <BLOCK TYPE="ルビ" X="1704" Y="1179" WIDTH="17" HEIGHT="84" CONF="0.792" />
+  <BLOCK TYPE="ルビ" X="1401" Y="639" WIDTH="16" HEIGHT="78" CONF="0.764" />
+  <BLOCK TYPE="ルビ" X="1143" Y="1306" WIDTH="16" HEIGHT="58" CONF="0.759" />
+  <BLOCK TYPE="ルビ" X="1222" Y="1103" WIDTH="14" HEIGHT="53" CONF="0.735" />
+  <BLOCK TYPE="ルビ" X="1286" Y="1753" WIDTH="14" HEIGHT="55" CONF="0.671" />
+  <BLOCK TYPE="ルビ" X="673" Y="1024" WIDTH="15" HEIGHT="41" CONF="0.652" />
+  <BLOCK TYPE="ルビ" X="1626" Y="1260" WIDTH="16" HEIGHT="103" CONF="0.411" />
+</PAGE>
+
+</OCRDATASET>

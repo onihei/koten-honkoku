@@ -1,0 +1,69 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s423.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.455">
+    <LINE TYPE="本文" X="3385" Y="454" WIDTH="41" HEIGHT="246" CONF="0.532" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="七、一本押本作" />
+    <SHAPE><POLYGON POINTS="3350,450,3350,701,3426,701,3426,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.660">
+    <LINE TYPE="本文" X="3162" Y="450" WIDTH="51" HEIGHT="247" CONF="0.472" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="樂、一本作曉、押" />
+    <LINE TYPE="本文" X="3103" Y="453" WIDTH="52" HEIGHT="232" CONF="0.507" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="二、一本押本元" />
+    <SHAPE><POLYGON POINTS="3104,450,3104,695,3213,695,3213,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.663">
+    <LINE TYPE="本文" X="3814" Y="922" WIDTH="47" HEIGHT="1329" CONF="0.554" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔物語卷十四轉乘持法花知前世語第十七七百八十" />
+  <SHAPE><POLYGON POINTS="3814,924,3814,2063,3861,2063,3861,924" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.451">
+    <LINE TYPE="タイトル本文" X="3812" Y="2107" WIDTH="37" HEIGHT="142" CONF="0.278" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="七百八十" />
+  <SHAPE><POLYGON POINTS="3812,2107,3812,2249,3849,2249,3849,2107" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3707" Y="780" WIDTH="61" HEIGHT="1691" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="隨テ六時ニ關伽香爐燈ヲ供メ。毎夜ニ三千反ノ禮拜ヲ奉リテ。此ノ二卷ノ經ヲ思エ" />
+    <LINE TYPE="本文" X="3633" Y="789" WIDTH="65" HEIGHT="1695" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ム事ヲ祈請フ。安居ノ畢ノ比ニ成テ。轉乘夢ニ龍ノ冠シタル夜叉形人也。天衣瓔珞" />
+    <LINE TYPE="本文" X="3563" Y="785" WIDTH="64" HEIGHT="1689" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ以テ身ヲ莊テ。手ニ金剛ヲ取リ足ニ花藁ヲ踏テ。眷屬ニ被 圍透レテ來テ轉乘ニ" />
+    <LINE TYPE="本文" X="3494" Y="779" WIDTH="64" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="告テ云ク。汝デ縁无ニ依テ此ノ七八ノ二卷ヲ暗ニ不思ヱズ。汝ヂ前世ニ毒離ノ身" />
+    <LINE TYPE="本文" X="3426" Y="786" WIDTH="62" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ受タリヘ。其ノ形チ長ク大ニソ三尋半也。幡磨ノ國赤穗ノ郡ノ山驛ニ住ミキ。其" />
+    <LINE TYPE="本文" X="3353" Y="786" WIDTH="66" HEIGHT="1692" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ノ時七人ノ聖人有テ其ノ驛ノ中ニ宿ス。毒離棟ノ上ニ有テ思ハク。我レ飢渇ニ會テ" />
+    <LINE TYPE="本文" X="3285" Y="780" WIDTH="64" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="久ク不食ズ。而ルニ希ニ此ノ人此ノ驛ニ來テ宿セリ。今此ノ人ヲ我レ可」食シト。" />
+    <LINE TYPE="本文" X="3214" Y="779" WIDTH="64" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="爰ニ聖人軸ニ被食ナムト爲ル事ヲ知テ。手ヲ洗ヒ口ヲ濯キ法花經ヲ誦ス。毒蛹經" />
+    <LINE TYPE="本文" X="3143" Y="785" WIDTH="67" HEIGHT="1687" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ヲ聞テ忽ニ毒害ノ心ヲ止メテ。目ヲ開テ一心ニ經ヲ聞ク。第六ノ卷ニ至ル時夜曉ス" />
+  <LINE TYPE="本文" X="3076" Y="785" WIDTH="63" HEIGHT="1692" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="レバ。七八ノ二卷ヲ不ヒ而ズシテ聖人其ノ所ヲ出デヽ去ス。其ノ毒蛹ト云フハ今ノ" />
+    <LINE TYPE="本文" X="3004" Y="772" WIDTH="66" HEIGHT="1700" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="汝ガ身也。害ノ心ヲ止メテ法花ヲ開シニ依テ。多劫ヲ轉シテ人身ヲ得テ。僧ト成テ" />
+    <LINE TYPE="本文" X="2936" Y="772" WIDTH="63" HEIGHT="1709" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="法花ノ持者ト有リ。但シ七八ノ二卷ヲ不申聞ザリキ。故ニ今生ニ暗ニ誦スル事ヲ不" />
+    <LINE TYPE="本文" X="2868" Y="771" WIDTH="62" HEIGHT="1703" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ヲ得ズ。亦汝デ心猛クシテ常ニ瞋恚ヲ發ス事ハ審氣也。汝ヂ一心ニ精進シテ" />
+    <LINE TYPE="本文" X="2798" Y="769" WIDTH="65" HEIGHT="1703" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="法花經テ可 讀誦シ。今生ニハ求メム所ヲ皆得テ。後生ニハ生死ヲ離レムト云フト" />
+    <LINE TYPE="本文" X="2725" Y="771" WIDTH="64" HEIGHT="1704" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="見テ夢メ覺ヌ。轉乘深ク道心ヲ發シテ彌ヨ法花ヲ誦ス。遂ニ轉乘嘉祥二年ト云フ" />
+    <LINE TYPE="本文" X="2665" Y="769" WIDTH="55" HEIGHT="1018" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="年。貴クシテ失ニケリトナム。語リ傳ヘタルトヤ。" />
+    <SHAPE><POLYGON POINTS="2666,768,2666,2487,3769,2487,3769,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="本文" X="1054" Y="420" WIDTH="43" HEIGHT="205" CONF="0.634" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="晩、押本作曉" />
+    <SHAPE><POLYGON POINTS="1054,420,1054,625,1097,625,1097,420" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="2094" Y="796" WIDTH="52" HEIGHT="732" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="僧明蓮持法花知前世語第十八。" />
+    <LINE TYPE="本文" X="2018" Y="750" WIDTH="59" HEIGHT="1711" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。明蓮ト云フ僧有クリ。幼クノ祖ノ家ヲ別テ法隆寺ニ住シテ。師ニ随テ法花經" />
+    <LINE TYPE="本文" X="1947" Y="760" WIDTH="57" HEIGHT="1694" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ受ク習テ日夜ニ讀誦ス。後ニハ暗ニ誦シ奉ラムト思テ。第一卷ヨリ第七卷ニ至ル" />
+    <LINE TYPE="本文" X="1877" Y="764" WIDTH="57" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="マデハ暗ニ誦ス。第八卷ニ至ルニ忘レテ暗ニ誦スル事ヲ不得ズ。然レバ年來ヲ經" />
+    <LINE TYPE="本文" X="1806" Y="758" WIDTH="57" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ思エムト誦スルニ。彌ヨ忘レテ第八卷更ニ不思ズ。我ガ根性ノ鈍ナル事ヲ欺テ" />
+    <LINE TYPE="本文" X="1736" Y="755" WIDTH="57" HEIGHT="1695" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="云ク。上ノ七卷ノ經ヲモ我レ更ニ不可可誦ズ。根性聰敏ナラバ第八卷ヲモ可」思キ" />
+    <LINE TYPE="本文" X="1665" Y="768" WIDTH="58" HEIGHT="1681" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ。何ノ故カ上七卷ソバ一年ノ内ニ思エテ。第八卷ニ至テ年比功ヲ運ブト云ヘドモ" />
+    <LINE TYPE="本文" X="1594" Y="752" WIDTH="59" HEIGHT="1696" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="不思ズ。然レバ佛神ニ祈請ノ此ノ事ヲ可知シト云テ。稻荷ニ參テ百目籠テ祈請ス" />
+    <LINE TYPE="本文" X="1527" Y="759" WIDTH="57" HEIGHT="1693" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ルニ其驗无シ。長谷寺金峰山ニ各一夏ノ間罷テ祈請スルニ亦其驗无シ。熊野ニ參テ" />
+    <LINE TYPE="本文" X="1456" Y="752" WIDTH="57" HEIGHT="1707" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="百目籠テ此ノ事ヲ祈請スルニ。夢ニ示シテ宣ハク。我レ此ノ事ニ於テ力不及ズ。速" />
+    <LINE TYPE="本文" X="1385" Y="760" WIDTH="59" HEIGHT="1699" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ニ住吉明神ニ可申シト。明遠夢ノ告ニ依テ忽ニ住吉ニ參テ。百日籠テ此ノ事ヲ祈" />
+    <LINE TYPE="本文" X="1316" Y="751" WIDTH="56" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="請スルニ。夢ニ明神告テ宜ハク。我レ亦此ノ事ヲ不知ズ。速ニ伯耆ノ大山ニ參テ可" />
+    <LINE TYPE="本文" X="1246" Y="755" WIDTH="57" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="」申シト。明遠亦夢ノ告ニ依テ忽ニ伯耆ノ大山ニ參テ。一夏ノ間心ヲ至シテ此ノ事" />
+    <LINE TYPE="本文" X="1174" Y="756" WIDTH="58" HEIGHT="1697" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ヲ祈請スルニ。夢ニ大井告テ宣ハク。我レ汝ガ本縁ヲ説カム。疑フ事无クメ吉ク可」" />
+    <LINE TYPE="本文" X="1104" Y="752" WIDTH="60" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="信シ。美作ノ國ノ人粮米ヲ牛ニ負テ此ノ山ニ參テ。牛ヲ僧房ニ繋ギ置テ主ハ神殿ニ" />
+    <LINE TYPE="本文" X="1031" Y="751" WIDTH="62" HEIGHT="1706" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="參ル。其ノ僧房ニ法花ノ持者有テ初夜ヨリ法花經ヲ讀誦ス。第七卷ニ至ル時夜暁" />
+  <SHAPE><POLYGON POINTS="1024,750,1024,2462,2148,2462,2148,750" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.751">
+    <LINE TYPE="本文" X="937" Y="893" WIDTH="46" HEIGHT="1353" CONF="0.613" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷十門明蓮持法花知前世語第十八七百八十一" />
+    <SHAPE><POLYGON POINTS="937,893,937,2245,983,2245,983,893" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3104" Y="450" WIDTH="109" HEIGHT="245" CONF="0.423" />
+</PAGE>
+
+</OCRDATASET>

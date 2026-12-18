@@ -1,0 +1,74 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s532.jpg" WIDTH="3995" HEIGHT="2661">
+  <LINE TYPE="本文" X="3278" Y="650" WIDTH="39" HEIGHT="1360" CONF="0.300" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語集 卷二十 一〇五六" />
+    <TEXTBLOCK CONF="0.923">
+    <LINE TYPE="本文" X="3278" Y="651" WIDTH="33" HEIGHT="255" CONF="0.291" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷二十" />
+  <LINE TYPE="本文" X="3205" Y="603" WIDTH="51" HEIGHT="1699" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="黑斑犢。自負碑文矣。探之斑文謂。赤麻呂者。擅於己所造寺。而隨恣心借用寺物。未報納之死亡焉。爲償此" />
+    <LINE TYPE="本文" X="3130" Y="604" WIDTH="50" HEIGHT="1695" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="物故。受牛身者也。於玆諸眷屬及同僚。發慚愧心而慓无極。謂作罪可恐。豈應无報矣。此事可報季葉楷模。" />
+    <LINE TYPE="本文" X="3054" Y="601" WIDTH="51" HEIGHT="1703" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="故以同年六月一日傳乎諸人矣。冀无慙愧者。覽乎斯錄改心行善。寧飢苦所迫飮銅湯。而不食寺物。古人諺" />
+    <LINE TYPE="本文" X="2979" Y="605" WIDTH="51" HEIGHT="1698" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="曰。現在甘露未來鐵丸者。其斯謂之矣。誠知非无因果。不怖愼歟。所以大集經云。盜僧物者。罪過於五逆云" />
+    <LINE TYPE="本文" X="2906" Y="606" WIDTH="38" HEIGHT="52" CONF="0.852" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="云。" />
+    <SHAPE><POLYGON POINTS="2905,600,2905,2304,3292,2304,3292,600" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="タイトル本文" X="2786" Y="720" WIDTH="57" HEIGHT="1106" CONF="0.938" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="紀伊國名草郡人造惡業受牛身語第廿二" />
+  <SHAPE><POLYGON POINTS="2786,720,2786,1826,2843,1826,2843,720" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.791">
+    <LINE TYPE="割注" X="2182" Y="367" WIDTH="36" HEIGHT="145" CONF="0.793" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="貸用一本借" />
+    <LINE TYPE="割注" X="2156" Y="366" WIDTH="34" HEIGHT="147" CONF="0.632" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="用ニ作ル下" />
+    <LINE TYPE="割注" X="2131" Y="365" WIDTH="44" HEIGHT="149" CONF="0.259" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="同ジ 同ジ" />
+  <SHAPE><POLYGON POINTS="2130,366,2130,514,2219,514,2219,366" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.947">
+    <LINE TYPE="本文" X="2684" Y="566" WIDTH="48" HEIGHT="1740" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔紀伊國ノ名草ノ郡三上ノ村ニ一ノ寺ヲ造テ名ヲ藥王寺ト云フ其ノ後知識ヲ引テ諸ノ藥ヲ儲テ其ノ寺ニ置テ普ク" />
+    <LINE TYPE="本文" X="2611" Y="567" WIDTH="48" HEIGHT="1739" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="人ニ施シケ而ル間ダ聖武天皇ノ御代ニ其ノ藥ノ料ノ物ヲ岡田ノ村主ト云フ者ノ娘ノ家ニ宿シ置ク而ルニ其ノ家ノ主" />
+    <LINE TYPE="本文" X="2539" Y="566" WIDTH="46" HEIGHT="1740" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="其ノ物ヲ酒ニ造テ其レヲ人ニ與ヘテ員ヲ增シテ得ムト爲ルニ其ノ時ニ斑ナル小牛出來テ藥王寺ノ內ニ入リテ常ニ塔ノ" />
+    <LINE TYPE="本文" X="2465" Y="568" WIDTH="50" HEIGHT="1744" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="本ニ臥ス寺ノ人此レヲ追出スト云猶返來テ臥テ不去ズ人此レテ怪テ此レハ誰ガ家ノ牛ゾト普ク尋シ一人トシ我" />
+    <LINE TYPE="本文" X="2386" Y="570" WIDTH="51" HEIGHT="1740" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ガ牛ト云フ人无シ然レバ寺ノ内ノ人此レヲ捕テ繫テ飼フニ牛年ヲ經テ長大シテ寺ノ雜役ニ 被仕ル而ル間既ニ五年ヲ" />
+    <LINE TYPE="本文" X="2310" Y="568" WIDTH="49" HEIGHT="1745" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="經タリ其ノ時ニ寺ノ檀越岡田ノ石人ト云フ者ノ夢ニ此ノ牛石人ヲ追テ角ヲ以テ突キ倒シテ足ヲ以テ踏ム石人恐レ迷" />
+    <LINE TYPE="本文" X="2236" Y="573" WIDTH="49" HEIGHT="1742" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="テ叫ブニ牛石人ニ問テ云ク汝我 ヲ知ルリ否ト石人不知ト答フ牛放退メ 曲メテ地ニ臥テ淚ヲ流シテ云ク我ハ此" />
+    <LINE TYPE="本文" X="2160" Y="573" WIDTH="48" HEIGHT="1740" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="レ櫻村ノ物部麿也我レ前世ニ此ノ寺ノ藥ノ料ノ酒二斗ヲ貸用シテ未ダ其ノ直ヲ不償シテ死キ其ノ後牛ノ身ト生レテ" />
+  <LINE TYPE="本文" X="2086" Y="573" WIDTH="52" HEIGHT="1736" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="其ノ事ヲ償 爲ニ被仕ル也可被仕コト八年ニ限レリ而ルニ既ニ五年ニ成タ殘リ今三年也寺ノ人哀ビノ心无クシ" />
+    <SHAPE><POLYGON POINTS="2084,564,2084,2315,2732,2315,2732,564" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.887">
+    <LINE TYPE="割注" X="1753" Y="376" WIDTH="31" HEIGHT="142" CONF="0.797" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="淨達一本淨" />
+  <LINE TYPE="割注" X="1724" Y="375" WIDTH="33" HEIGHT="139" CONF="0.800" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="侶達ニ作ル" />
+    <SHAPE><POLYGON POINTS="1725,375,1725,518,1784,518,1784,375" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.939">
+    <LINE TYPE="本文" X="1926" Y="585" WIDTH="45" HEIGHT="1741" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="我ガ背ヲ打テ責仕フ此レ甚痛ム汝檀越ニ非誰ノ人カ此レヲ哀マム此ノ故ニ我レ示ヌ石人問テ云ク此ク示スト云" />
+    <LINE TYPE="本文" X="1852" Y="588" WIDTH="45" HEIGHT="1735" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="實否何ヲ以テカ可知キト牛ノ云ク櫻村ノ大娘ニ問テ此ニ虚實ヲ可知シト其ノ大娘ト云ハ酒造ル主也卽チ石人" />
+    <LINE TYPE="本文" X="1780" Y="584" WIDTH="44" HEIGHT="1744" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ガ妹也如此ク見テ夢覺テ後大キニ驚キ怪テ妹ノ家ニ行テ此ノ夢ノ事ヲ語ル妹此レヲ聞テ云ク此レ實也云フガ如ク其" />
+    <LINE TYPE="本文" X="1704" Y="587" WIDTH="46" HEIGHT="1743" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ノ人酒二斗ヲ貸用シテ未ダ不償シテ死石人此レヲ聞テ普ク人ニ語ルニ寺ノ僧淨達此レヲ聞テ牛ヲ哀ムデ爲ニ誦" />
+    <LINE TYPE="本文" X="1629" Y="584" WIDTH="47" HEIGHT="1745" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="經チ行フ其ノ後牛既ニ八年畢テ失ヌ更ニ行所ヲ不知シテ永ク不見ズシ止ケ實ニ此レ奇異ノ事也此レヲ思フニ人" />
+    <LINE TYPE="本文" X="1549" Y="587" WIDTH="48" HEIGHT="1742" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ノ物ヲ借用シテ必ズ可償キ也況ヤ佛寺ノ物ヲバ大ニ可恐シ後ノ世ニ如此ク畜生ト生レテ償フ也ケリ極テ益无キ事" />
+    <LINE TYPE="本文" X="1469" Y="584" WIDTH="48" HEIGHT="324" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="也トナ語リ傳ヘタトヤ" />
+    <LINE TYPE="本文" X="1399" Y="625" WIDTH="39" HEIGHT="906" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="○日本靈異記卷中貸用寺息利酒不償死作牛役之償債緣" />
+    <LINE TYPE="本文" X="1322" Y="623" WIDTH="45" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="聖武天皇世。紀伊國名草郡三上村人。爲藥王寺率引知識息音藥(課 分 其藥料物。寄乎岡田" />
+    <LINE TYPE="本文" X="1247" Y="623" WIDTH="44" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="村主姑女之家。作酒息利。寺有斑犢。入藥王寺常伏塔基。寺人擯出。又猶還來而伏不避。怪之問他曰。誰家" />
+    <LINE TYPE="本文" X="1170" Y="624" WIDTH="44" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="犢。一人而无言我犢者。寺家捉之着繩繋倭。逕年長大。於寺產業所駈使。歲經之五年。時寺之檀越岡田村主" />
+    <LINE TYPE="本文" X="1092" Y="624" WIDTH="45" HEIGHT="1708" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="石人夢見。其犢牛追於石人。以角棠仆以足踰之。石人愕叫。於是犢牛問言。汝知我也。答不覺也。彼牛放退" />
+    <LINE TYPE="本文" X="1022" Y="626" WIDTH="42" HEIGHT="1708" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="屈膝而伏。流淚白言。我者有櫻村物部麿也宇 吾先是寺藥介之酒貸" />
+  <LINE TYPE="本文" X="940" Y="628" WIDTH="43" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="用二斗。未償以死。所以今受牛身而償酒債。故役使耳。應役之年限於八年。所役五年未役三年。寺人无慈。" />
+    <LINE TYPE="本文" X="863" Y="629" WIDTH="43" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="打於我背而追駈使。斯甚苦痛。自非檀越无愍之人。故申愁狀。石人問曰。何以故知矣。牡答之曰。問櫻大娘" />
+    <LINE TYPE="本文" X="786" Y="630" WIDTH="45" HEIGHT="1705" CONF="0.856" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="而知虚實 獨大怪之。往於妹家具陳上事。答實如言。答實如言。貸用酒二斗未償而死。於玆知寺僧淨達並" />
+    <SHAPE><POLYGON POINTS="747,586,747,2335,1973,2335,1973,586" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="725" Y="668" WIDTH="30" HEIGHT="255" CONF="0.298" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語集 卷二十" />
+  <BLOCK TYPE="柱" X="725" Y="668" WIDTH="30" HEIGHT="255" CONF="0.710" />
+  <BLOCK TYPE="柱" X="3278" Y="651" WIDTH="33" HEIGHT="255" CONF="0.377" />
+  <BLOCK TYPE="ノンブル" X="726" Y="1921" WIDTH="30" HEIGHT="107" CONF="0.729" />
+  <BLOCK TYPE="ノンブル" X="3287" Y="1905" WIDTH="31" HEIGHT="104" CONF="0.481" />
+  <BLOCK TYPE="ルビ" X="2205" Y="1757" WIDTH="23" HEIGHT="110" CONF="0.677" />
+  <BLOCK TYPE="ルビ" X="2281" Y="1573" WIDTH="19" HEIGHT="207" CONF="0.676" />
+  <BLOCK TYPE="ルビ" X="2359" Y="2258" WIDTH="19" HEIGHT="51" CONF="0.585" />
+  <BLOCK TYPE="ルビ" X="1008" Y="1314" WIDTH="23" HEIGHT="629" CONF="0.571" />
+  <BLOCK TYPE="ルビ" X="1316" Y="1672" WIDTH="19" HEIGHT="285" CONF="0.528" />
+  <BLOCK TYPE="ルビ" X="827" Y="799" WIDTH="14" HEIGHT="188" CONF="0.454" />
+  <BLOCK TYPE="ルビ" X="1348" Y="1675" WIDTH="25" HEIGHT="298" CONF="0.370" />
+  <BLOCK TYPE="ルビ" X="780" Y="787" WIDTH="23" HEIGHT="162" CONF="0.318" />
+</PAGE>
+
+</OCRDATASET>

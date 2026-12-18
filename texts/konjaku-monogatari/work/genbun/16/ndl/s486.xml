@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s486.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.882">
+    <LINE TYPE="割注" X="3308" Y="475" WIDTH="40" HEIGHT="205" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、一本作テ" />
+  <SHAPE><POLYGON POINTS="3308,475,3308,680,3348,680,3348,475" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.843">
+    <LINE TYPE="キャプション" X="3802" Y="937" WIDTH="53" HEIGHT="1297" CONF="0.527" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷十六鷹取男依觀音助存命語第六九百四" />
+    <SHAPE><POLYGON POINTS="3803,937,3803,2233,3855,2233,3855,937" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3698" Y="802" WIDTH="66" HEIGHT="1702" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ル也ト。郞等尙奇異ト思テ此ノ事ヲ疾ク主ニ聞セム爲ニ。走ルガ如クニシテ返リ下" />
+    <LINE TYPE="本文" X="3627" Y="802" WIDTH="67" HEIGHT="1691" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ヌ。主ノ許ニ急ギ行テ此ノ事ヲ語ル。郡司モ此レヲ聞テ奇異ト思テ厩ニ行テ見ル" />
+    <LINE TYPE="本文" X="3559" Y="804" WIDTH="65" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ニ。忽ニ其ノ馬不ニ見エレズ。郡司恐ヂ怖レテ觀音ノ御前ニ參テ。此ノ事懺悔セムト思" />
+    <LINE TYPE="本文" X="3488" Y="800" WIDTH="67" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ觀音ヲ見奉レバ。觀音ノ御胸ニ箭ヲ射立奉テ血流レタリ。即チ彼ノ郎等ヲ呼デ此" />
+    <LINE TYPE="本文" X="3417" Y="799" WIDTH="67" HEIGHT="1694" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="レヲ見セテ。共ニ五躰ヲ地ニ投テ音ヲ擧テ泣キ悲ム事无限シ。其後二人乍ラ忽ニ" />
+    <LINE TYPE="本文" X="3348" Y="791" WIDTH="66" HEIGHT="1699" CONF="0.841" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="響ヲ切リテ出家シツ。山寺ニ行テ佛道ヲ修行シケリ。其觀音ノ御當ノ跡于今開テ" />
+    <LINE TYPE="本文" X="3277" Y="792" WIDTH="70" HEIGHT="1707" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="不塞ズ。人皆參テ此レヲ禮ミ奉ツル。佛師ノ慈悲有ルヲ以テ觀音代ニ箭ヲ負ヒ給" />
+    <LINE TYPE="本文" X="3207" Y="797" WIDTH="69" HEIGHT="1692" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="フ事本ノ誓ニ不逆子バ貴ク悲キ事也。心有ラム人ハ必ズ參テ禮ミ可奉キ觀音ニ" />
+    <LINE TYPE="本文" X="3151" Y="793" WIDTH="52" HEIGHT="684" CONF="0.789" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="在ストナム。語リ。傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3079" Y="839" WIDTH="56" HEIGHT="780" CONF="0.794" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="陸奧國鷹取男依觀音助存命語第六。" />
+    <LINE TYPE="本文" X="2998" Y="789" WIDTH="69" HEIGHT="1710" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。陸奧國ニ住ケル男。年來鷹ノ子ヲ下シテ要ニスル人ニ與ヘテ。其ノ直ヲ得テ世" />
+    <LINE TYPE="本文" X="2928" Y="796" WIDTH="67" HEIGHT="1700" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ渡リケリ。鷹ノ櫻ヲ食タル所ヲ見置テ年來下ケルニ。母鷹此ノ事ヲ思ヒ侘ビケル" />
+    <LINE TYPE="本文" X="2856" Y="801" WIDTH="68" HEIGHT="1696" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ニヤ有ケム。本ノ所ニ櫟ヲ不食ズシテ。人ノ可通ベキ樣モ无キ所ヲ求メテ標ヲ食" />
+    <LINE TYPE="本文" X="2787" Y="799" WIDTH="68" HEIGHT="1691" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ヒテ卵ヲ生ミツ。巖ノ屏風ヲ立タル樣ナル崎ニ。下ハ大海ノ底ヒモ不知ス荒磯ニ" />
+    <LINE TYPE="本文" X="2717" Y="791" WIDTH="69" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ有リ。其レニ遙ニ下テ生タル木ノ大海ニ差覆ヒタル末ニ生テケリ。實ニ人可シ寄" />
+    <LINE TYPE="本文" X="2648" Y="787" WIDTH="67" HEIGHT="1707" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="付キ樣旡所ナルベシ。此ノ鷹取ノ男鷹ノ子可下キ時ニ成ニケレバ。例樣食フ所ヲ" />
+    <SHAPE><POLYGON POINTS="2648,790,2648,2507,3770,2507,3770,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.518">
+    <LINE TYPE="割注" X="1964" Y="471" WIDTH="39" HEIGHT="204" CONF="0.872" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ハ、據一本補" />
+    <LINE TYPE="割注" X="1834" Y="470" WIDTH="40" HEIGHT="199" CONF="0.860" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="ヌ、一本作タ" />
+  <SHAPE><POLYGON POINTS="1832,467,1832,674,2005,674,2005,467" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="2149" Y="788" WIDTH="67" HEIGHT="1707" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="行テ見ルニ。何レニカ有ラナズル今年ハ櫻食タル跡モ无シ。男此レヲ見テ歎キ悲" />
+    <LINE TYPE="本文" X="2082" Y="790" WIDTH="65" HEIGHT="1699" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="テ。外ヲ走リ求ルニ更ニ无ケレバ。鷹ノ母ノ死ニケルニヤ。亦外ニ操ヲ食タルニヤ" />
+    <LINE TYPE="本文" X="2012" Y="790" WIDTH="64" HEIGHT="1703" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ト思テ。日來ヲ經テ山〻峯〻ヲ求メ行クニ。遂ニ此ノ標ノ所ヲ幽ニ見付テ。喜ビ乍" />
+  <LINE TYPE="本文" X="1940" Y="793" WIDTH="65" HEIGHT="1700" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ラ寄テ見ルニ更ニ人ノ可通キ所ニ非ズ。上ヨリ可下キニハ手ヲ立タル樣ナル巖" />
+    <LINE TYPE="本文" X="1872" Y="793" WIDTH="68" HEIGHT="1695" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ノ高也。下ヨリ可登キニ底ヒモ不知ヌ大海ノ慈磯也。鷹ノ棟ヲ見付タリト云へド" />
+    <LINE TYPE="本文" X="1802" Y="791" WIDTH="67" HEIGHT="1691" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="モ更ニ力不及ズシテ。家ニ返テ世ヲ渡ラムト事ノ絶スルヲ歎ク。而ルニ隣ニ有ル" />
+    <LINE TYPE="本文" X="1731" Y="782" WIDTH="65" HEIGHT="1702" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="男ニ此ノ事ヲ語ル。我レ常ニ鷹ノ子ヲ取テ國ノ人ニ與ヘテ其ノ直ヲ得テ。年ノ內ノ" />
+    <LINE TYPE="本文" X="1664" Y="781" WIDTH="66" HEIGHT="1703" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="貯ヘトシテ年來ヲ經ツルニ。今年既ニ鷹ノ櫟ヲ然ミノ所ニ生タルニ依テ。鷹ノ子ヲ" />
+    <LINE TYPE="本文" X="1595" Y="783" WIDTH="66" HEIGHT="1704" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="取ル術絕ヌト欺クニ。隣ノ男ノ云ク。人ノ構ヘハ自然ミ取リ得ル事モ有ナムト云テ" />
+    <LINE TYPE="本文" X="1525" Y="779" WIDTH="64" HEIGHT="1710" CONF="0.859" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="彼ノ襖ノ所ニ二人相具シテ行キヌ。其ノ所ヲ見テ教フル樣。巖ノ上ニ大ナル掃ヲ打" />
+    <LINE TYPE="本文" X="1456" Y="780" WIDTH="64" HEIGHT="1700" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ立テヽ。其ノ挿ニ百餘零ノ細ヲ結ビ付テ。其ノ繩ノ末ニ大ナル籠ヲ付テ。其ノ籠ニ" />
+    <LINE TYPE="本文" X="1386" Y="778" WIDTH="68" HEIGHT="1698" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="乘テ櫟ノ所ニ下テ可取キ也ト。鷹取ノ男此レヲ聞テ喜テ。家ニ返テ籠繩掃ヲ調ヘ" />
+    <LINE TYPE="本文" X="1317" Y="776" WIDTH="66" HEIGHT="1706" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="儲テ。二人相ヒ具シテ櫟ノ所ニ行ヌ。支度ノ如ク掃ヲ打立テヽ。繩ヲ付テ籠ヲ結ヒ" />
+    <LINE TYPE="本文" X="1246" Y="776" WIDTH="68" HEIGHT="1728" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="付ラ。應取其ノ籠ニ乘テ隣ノ男細ヲ取テ漸ク下ス。遙ニ操ノ所ニ至ヌ。鷹取籠ヨリ。" />
+    <LINE TYPE="本文" X="1176" Y="777" WIDTH="68" HEIGHT="1706" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="下テ櫟ノ傍ニ居テ。先ヅ鷹ノ子ヲ取テ翼ヲ結テ籠ニ入レテ先ヅ上ゲツ。我レハ留テ" />
+    <LINE TYPE="本文" X="1104" Y="778" WIDTH="71" HEIGHT="1711" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="亦下ム度ビ昇ラムト爲ル間。隣ノ男籠ヲ引上ゲテ鷹ノ子ヲ取テ。亦籠ヲ不下ノ應" />
+    <SHAPE><POLYGON POINTS="1103,771,1103,2501,2219,2501,2219,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.590">
+    <LINE TYPE="本文" X="1013" Y="916" WIDTH="53" HEIGHT="1258" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷十六鷹取男依觀音助存命語第六九百" />
+    <SHAPE><POLYGON POINTS="1014,918,1014,2189,1065,2189,1065,918" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1013" Y="916" WIDTH="53" HEIGHT="1258" CONF="0.343" />
+  <BLOCK TYPE="柱" X="3802" Y="937" WIDTH="53" HEIGHT="1297" CONF="0.308" />
+  <BLOCK TYPE="ノンブル" X="1013" Y="2107" WIDTH="38" HEIGHT="107" CONF="0.479" />
+  <BLOCK TYPE="ルビ" X="2988" Y="1232" WIDTH="23" HEIGHT="50" CONF="0.316" />
+</PAGE>
+
+</OCRDATASET>

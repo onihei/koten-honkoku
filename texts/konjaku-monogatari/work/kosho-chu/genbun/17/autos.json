@@ -1,0 +1,34 @@
+[
+ {
+  "page": "s428L",
+  "j1": 538,
+  "j2": 539,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s428L",
+  "j1": 559,
+  "j2": 560,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s436R",
+  "j1": 284,
+  "j2": 285,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s436R",
+  "j1": 286,
+  "j2": 287,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ }
+]

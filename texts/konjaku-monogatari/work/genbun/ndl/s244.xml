@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s244.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.869">
+    <LINE TYPE="タイトル本文" X="3799" Y="911" WIDTH="47" HEIGHT="1369" CONF="0.617" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷九眞州人子食鷄卵得現報語第廿四四百二十二" />
+  <SHAPE><POLYGON POINTS="3799,911,3799,2280,3845,2280,3845,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="3691" Y="780" WIDTH="59" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ク。汝デ重罪ヲ犯セリ。豈ニ其ヲ感ズルニ非ザラムヤ。速ニ彼ノ羊ノ爲ニ迫テ善根" />
+    <LINE TYPE="本文" X="3621" Y="785" WIDTH="57" HEIGHT="1697" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヲ修セヌト。岳果縣官ノ教ニ依テ。彼ノ羊ノ爲ニ大ニ善根ヲ修ス。亦自ラ五戒ヲ受" />
+    <LINE TYPE="本文" X="3550" Y="779" WIDTH="59" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ヲ專ラ佛法ヲ信ズ。其後一年ヲ經テ滿果ガ舌漸ク生ゼリ。尋デ平復スル事本ノ如" />
+    <LINE TYPE="本文" X="3480" Y="781" WIDTH="58" HEIGHT="1692" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="シ。其時ニ滿果喜ヲ成シテ縣官ニ詣テ。自ラ縣官ニ此吏ヲ語ル。縣官此ヲ聞テ喜ブ" />
+    <LINE TYPE="本文" X="3410" Y="771" WIDTH="58" HEIGHT="1711" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="事無限リシテ里ノ正ト用ル。聞ク人且ハ現報ヲ感ゼム事ヲ怖ル。且ハ善根ノ新" />
+    <LINE TYPE="本文" X="3342" Y="776" WIDTH="56" HEIGHT="1702" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ナル夜ヲ貴ブ。餘慶貞觀十八年ニ監察ノ御史トシテ語ルヲ聞テ。語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="3286" Y="774" WIDTH="43" HEIGHT="83" CONF="0.553" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="ヤ。" />
+  <LINE TYPE="本文" X="3201" Y="781" WIDTH="57" HEIGHT="958" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="震旦冀州人子食鷄卵得現報語第二十四。" />
+    <LINE TYPE="本文" X="3128" Y="769" WIDTH="58" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔。震貝ニ隋ノ開皇ノ始メ比。冀州ノ外邑ニ一人ノ人有リ。其子ニ一ノ小兒有ケ" />
+    <LINE TYPE="本文" X="3058" Y="773" WIDTH="60" HEIGHT="1702" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="リ。年十三也。此小兒常ニ隣家ニ鷄ノ卵ヲ生タルヲ。密ニ行テ盜テ持來テ燒テ此ヲ" />
+    <LINE TYPE="本文" X="2988" Y="770" WIDTH="58" HEIGHT="1711" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="食ヒケリ。而ル間早朝ニ未ダ村ノ人不起ル程ニ。此兒ノ父寢夜ニテ聞ケバ。門ヲ叩" />
+    <LINE TYPE="本文" X="2916" Y="771" WIDTH="60" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ此兒ヲ喚音有リ。又兒ヲ起シテ出シテ令聞カ。兒出テ見レバ一ノ人有テ云ク。官" />
+    <LINE TYPE="本文" X="2848" Y="776" WIDTH="57" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヨリ汝ヲ召ス。速ニ可參シト。兒ノ云ク。官我ヲバ仕ハントテ召スカ。然ラバ我樣" />
+    <LINE TYPE="本文" X="2775" Y="771" WIDTH="60" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="也。還リ入テ衣ヲ着テ來ラムト。便此ヲ不用シテ兒ヲ引キ立テ出ス。既ニ村ノ門ヲ" />
+    <LINE TYPE="本文" X="2705" Y="767" WIDTH="57" HEIGHT="1713" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="出ヌルニ。村ノ南ハ舊キ桑田也。桑田ト云ハ耕畢テ未不可ヲ云也。此ヲ思ニ三月計" />
+    <LINE TYPE="本文" X="2634" Y="775" WIDTH="61" HEIGHT="1706" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ支也。此ノ兒既ニ村ノ門ヲ出テ見レバ。道ノ右ニ當テ一ノ小キ城有リ。四面ニ門" />
+    <SHAPE><POLYGON POINTS="2634,766,2634,2488,3753,2488,3753,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.696">
+    <LINE TYPE="タイトル本文" X="1903" Y="432" WIDTH="44" HEIGHT="239" CONF="0.336" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="火、原作人、據イ" />
+    <LINE TYPE="タイトル本文" X="1870" Y="433" WIDTH="42" HEIGHT="77" CONF="0.257" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="本改" />
+  <SHAPE><POLYGON POINTS="1869,431,1869,671,1947,671,1947,431" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2158" Y="760" WIDTH="66" HEIGHT="1714" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="樓アリ。柱桁梁扉等皆赤ク染テ甚ダ支々シ。氣色例更ニ不見所也。兒此ヲ見テ怪テ" />
+    <LINE TYPE="本文" X="2087" Y="760" WIDTH="68" HEIGHT="1715" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="使ニ問テ云ク。何ノ時ヨリ此ニ此城ハ有ゾト。便此ヲ呵テ答ル支無之。城ノ北ノ門" />
+    <LINE TYPE="本文" X="2016" Y="769" WIDTH="67" HEIGHT="1705" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ニ至テ兒ヲ城ニ令入ム。兒入テ門ヲ越ヌルニ。城奸忽ニ閇テ人一人不見。内ニ屋" />
+    <LINE TYPE="本文" X="1947" Y="771" WIDTH="66" HEIGHT="1702" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="一ツ無シ。只此空シキ城也。使亦入リ不 來ラ。城ノ内ノ地皆熱キ灰ニシテ。燒" />
+    <LINE TYPE="本文" X="1875" Y="764" WIDTH="67" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="テ碎ケル火深シ。足ヲ蹈入ル驟ヲ隱ス程也。兒忽ニ呼ビ可ムデ。走テ南ナル門ニ趣" />
+    <LINE TYPE="本文" X="1804" Y="762" WIDTH="67" HEIGHT="1707" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ出ムト爲ルニ其門閉ヅ。亦東西北ノ門ニ至ルニ皆南ノ門ノ如ク問ヅ。未ダ不行" />
+    <LINE TYPE="本文" X="1734" Y="761" WIDTH="67" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="バ開タリ。至レバ即チ閉ゾ。如此シテ走リ迷テ出ル交ヲ不忍。其時ニ村ノ人男女" />
+    <LINE TYPE="本文" X="1664" Y="754" WIDTH="66" HEIGHT="1715" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="大小田ニ出テ見レバ。此小兒ノ桑田ノ中ニ有テ。只ナキタルニ似テ四方ニ走ル。人" />
+    <LINE TYPE="本文" X="1594" Y="755" WIDTH="65" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="皆此ヲ見テ各相語テ云ク。此ノ兒ハ物ニ狂ヘルカ。田ノ中ニ獨リ走ルト云合ヘリ。" />
+    <LINE TYPE="本文" X="1524" Y="758" WIDTH="65" HEIGHT="1701" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="如此ク走ル直暫ク不止ニ。日既ニ食時ニ至テ鍬ヲ採ル者等皆返リヌ。兒ノ父會テ" />
+    <LINE TYPE="本文" X="1452" Y="756" WIDTH="66" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="問テ云ケ。汝等我ガ子ノ兒フヤ見ツル。今朝疾ク人來テ喚ツルニ依テ出ヌルガ不」" />
+    <LINE TYPE="本文" X="1384" Y="755" WIDTH="65" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="見也ト。鍬ヲ採レル者答テ云ク。其兒ハ村ノ南ノ田ノ中ニ獨リ走リ截テ有リ。喚ベ" />
+    <LINE TYPE="本文" X="1315" Y="760" WIDTH="65" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="敢テ不來ト。父此ヲ開テ村ヲ出テ。遙ニ子ノ走ルヲ見テ。音ヲ高クノ其名ヲ喚" />
+  <LINE TYPE="本文" X="1244" Y="753" WIDTH="66" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ブ。一音ニ即チ來ス。其時ニ兒見ルニ。城ノ内及ビ灰忽ニ無クシテ桑田ノ中ニ有リ。" />
+    <LINE TYPE="本文" X="1175" Y="750" WIDTH="64" HEIGHT="1710" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="兒父ヲ見テ倒レ迷テ泣空無限リ。更ノ有樣ヲ語ル。父驚キ怪テ兒ノ足ヲ見レバ。脛" />
+    <LINE TYPE="本文" X="1104" Y="749" WIDTH="68" HEIGHT="1705" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="半ヨリ上ハ血完ニ熾レ亂レタリ。其膝ヨリ下ハ大キニ爛レテ灸ノ如シ。父此ヲ抱テ" />
+    <SHAPE><POLYGON POINTS="1104,749,1104,2481,2224,2481,2224,749" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.755">
+    <LINE TYPE="本文" X="1005" Y="892" WIDTH="54" HEIGHT="1365" CONF="0.672" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷丸冩州人子食鷄卵得現報即第廿四四百二十三" />
+    <SHAPE><POLYGON POINTS="1006,892,1006,2256,1058,2256,1058,892" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

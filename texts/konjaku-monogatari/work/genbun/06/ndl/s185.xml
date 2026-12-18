@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s185.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.756">
+    <LINE TYPE="本文" X="3649" Y="969" WIDTH="53" HEIGHT="995" CONF="0.606" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷六善無長曼陀羅波震見語第七" />
+    <SHAPE><POLYGON POINTS="3649,970,3649,1964,3701,1964,3701,970" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.581">
+    <LINE TYPE="本文" X="3646" Y="2160" WIDTH="35" HEIGHT="100" CONF="0.402" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="三百四" />
+    <SHAPE><POLYGON POINTS="3646,2160,3646,2260,3681,2260,3681,2160" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3533" Y="824" WIDTH="78" HEIGHT="1711" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="師此レヲ得テ返リ給フ問。信度河ト云ツ河ヲ渡リ給フニ。河中ニテ船傾ク。多ノ法" />
+    <LINE TYPE="本文" X="3463" Y="822" WIDTH="81" HEIGHT="1705" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="文皆流レスベシ。其時ニ法師大願ヲ立テ祈リ給フト云ヘトモ其益シ。法師ノ宣ハ" />
+    <LINE TYPE="本文" X="3393" Y="830" WIDTH="79" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ク。此船傾ク定テ機有ラム。若シ此船ニ龍王ノ要スル物ノ有ルカ。然レバ其驗ヲ可" />
+    <LINE TYPE="本文" X="3321" Y="823" WIDTH="80" HEIGHT="1711" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="見ト宣フ。時ニ河ノ中ヨリ翁差出テ此鍋ヲ乞フ。法師多クノ法文ヲ沈ムヨリハ此" />
+    <LINE TYPE="本文" X="3255" Y="818" WIDTH="77" HEIGHT="1711" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="鋼ヲ與ヘテムト思給ヒテ。河ニ鍋ヲ投入レ給ヒヲレバ。平安ニ渡リ給ヒヌ。然シテ" />
+    <LINE TYPE="本文" X="3182" Y="824" WIDTH="79" HEIGHT="1710" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ウクスル法文ヲ歸依シ給支ハ無限。所謂玄弉三藏ト申ス此也。法相大乘宗ノ法未" />
+    <LINE TYPE="本文" X="3128" Y="818" WIDTH="60" HEIGHT="969" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="不絶シテ盛リナリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3054" Y="857" WIDTH="65" HEIGHT="880" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="善無畏三藏胎藏界曼陀羅渡雲旦語第七。" />
+    <LINE TYPE="本文" X="2968" Y="813" WIDTH="80" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="今昔。大日如來一切衆生ヲ救ヒ護リ給ハムガ爲ニ。胎藏界ノ曼陀羅ノ大法ヲ說給テ" />
+    <LINE TYPE="本文" X="2898" Y="815" WIDTH="80" HEIGHT="1713" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="金剛手菩薩ニ傳ヘ給フ。其ノ後數百歳ヲ經テ。金剛手中天竺ノ世無厭寺ノ達磨損多" />
+    <LINE TYPE="本文" X="2827" Y="821" WIDTH="80" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="に傅へ給フ。遂感此れを傳へ弘めテ。斛飯王ノ五十二代ノ玄孫善無長ニ傳フ。其後" />
+    <LINE TYPE="本文" X="2754" Y="814" WIDTH="85" HEIGHT="1715" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="對旦ノ明元七年ト云フ年〻皆無畏天竺ヨリ胎獵界ノ曼陀羅ノ圖ヲ爲旦ニ持來リ。震" />
+    <LINE TYPE="本文" X="2691" Y="812" WIDTH="80" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="旦ニ弘メ給フ。其時ノ王密ノ玄宗皇帝。善無畏ヲ以テ國ノ師トシテ大敎ヲ令ニ翻譯」" />
+    <LINE TYPE="本文" X="2618" Y="816" WIDTH="83" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ。再ビ大曼陀羅ヲ圖シテ大壇塲ヲ儲ク。其時ニ曼陀羅ノ諸尊光ヲ放テ。天ヨリ細" />
+    <LINE TYPE="本文" X="2546" Y="809" WIDTH="86" HEIGHT="1713" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ナル花降ヲ供養ス。然レバ國王及ビ大臣百官皆此レヲ見テ。禮拜恭敬シテ貴ヅ哀無" />
+    <LINE TYPE="本文" X="2480" Y="807" WIDTH="79" HEIGHT="1687" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="限。其後國擧テ此ノ善無畏ヲ皈依シ奉ル。胎藏界ノ曼陀羅ノ靈驗一ニ非ズ" />
+  <SHAPE><POLYGON POINTS="2484,809,2484,2537,3618,2537,3618,809" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="2015" Y="849" WIDTH="73" HEIGHT="875" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="金剛智三藏金剛界曼陀羅渡雲旦語第八。" />
+    <LINE TYPE="本文" X="1930" Y="798" WIDTH="89" HEIGHT="1711" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="今昔。大日如來一切衆生ヲ利益シ給ハムコトノ爲ニ。金剛界ノ曼陋紐ノ大法ヲ說給" />
+    <LINE TYPE="本文" X="1860" Y="804" WIDTH="89" HEIGHT="1709" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="テ金剛藏雄ニ授給フ。全間繼垂此ヲ受ク。數百歳ノ後世猛菩薩ニ傳フ。龍縁菩薩亦" />
+    <LINE TYPE="本文" X="1790" Y="796" WIDTH="91" HEIGHT="1711" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="數百歳ノ後浦智菩薩ニ傳フ。龍智謹テ此ヲ受テ持ツ支瓶ノ水ノ器移ガ如クシテ。金金" />
+    <LINE TYPE="本文" X="1722" Y="796" WIDTH="88" HEIGHT="1708" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="剛智ニ傳フ。金剛智ハ此南天竺ノ摩顧那國ノ人也。此ノ人慈悲深クシテ。縁ニ隨テ" />
+    <LINE TYPE="本文" X="1649" Y="794" WIDTH="92" HEIGHT="1713" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="遂行シテ。所ニ隨テ衆生ヲ利益ス。然バ國擧テ歸依スル間。雲旦ニ佛法盛ニシテ大" />
+    <LINE TYPE="本文" X="1580" Y="794" WIDTH="88" HEIGHT="1712" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="敎ヲ崇シト聞給テ。遂ニ船ニ乘テ海ヲ渡リテ。雲旦ノ開元八年ト云年雲旦ニ渡ス。" />
+    <LINE TYPE="本文" X="1508" Y="790" WIDTH="92" HEIGHT="1716" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="其時ノ國王玄宗皇帝此レテ歸依シ給フ克無限。廣ク敎法ヲ弘メ曼陀羅ヲ建ルニ其" />
+    <LINE TYPE="本文" X="1474" Y="791" WIDTH="56" HEIGHT="351" CONF="0.839" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="靈驗掲焉也ケリ。" />
+  <LINE TYPE="本文" X="1390" Y="788" WIDTH="71" HEIGHT="760" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="不空三藏誦仁王咒現驗語第九。" />
+    <LINE TYPE="本文" X="1303" Y="787" WIDTH="90" HEIGHT="1708" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。不空三藏ハ南天竺國ノ人也。幼少ノ時金剛智ニ隨テ。天竺ヨリ雲旦ニ渡リテ。" />
+    <LINE TYPE="本文" X="1228" Y="786" WIDTH="91" HEIGHT="1711" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="雲目ニシテ出家シテ。金剛智ニ瑜伽無上秘密ノ教ヲ受テ。世ニ弘メ衆生ヲ利益ス。" />
+    <LINE TYPE="本文" X="1163" Y="783" WIDTH="89" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="其時ノ靈旦ノ國王玄宗皇帝ハ不空ヲ敬テ國ノ師トス。而ル閏天寳元年ト云フ壬子" />
+    <LINE TYPE="本文" X="1095" Y="792" WIDTH="87" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ノ年。西蕃ノ大石康ノ五國ノ軍來テ安西城ヲ責ム。其年ノ二月十一日ニ彼城ヨリ告" />
+    <LINE TYPE="本文" X="1026" Y="792" WIDTH="84" HEIGHT="1703" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="テ云。大石康ノ五國ノ軍責來ル。然バ軍ヲ給ハリテ彼ヲ可禦ト。玄宗此レヲ聞キ驚" />
+    <SHAPE><POLYGON POINTS="1009,783,1009,2514,2095,2514,2095,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.725">
+    <LINE TYPE="本文" X="930" Y="916" WIDTH="71" HEIGHT="1301" CONF="0.504" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷六金剛智三藏曼陀羅渡震且語第八三百五" />
+    <SHAPE><POLYGON POINTS="931,917,931,2218,1001,2218,1001,917" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3646" Y="2160" WIDTH="35" HEIGHT="100" CONF="0.397" />
+</PAGE>
+
+</OCRDATASET>

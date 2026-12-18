@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s192.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.787">
+    <LINE TYPE="本文" X="2976" Y="460" WIDTH="44" HEIGHT="236" CONF="0.432" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="溪、原作漢、據下" />
+    <LINE TYPE="本文" X="2950" Y="458" WIDTH="34" HEIGHT="69" CONF="0.347" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="文改" />
+    <SHAPE><POLYGON POINTS="2948,455,2948,697,3021,697,3021,455" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.745">
+    <LINE TYPE="本文" X="3687" Y="881" WIDTH="59" HEIGHT="994" CONF="0.711" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="、今昔物語卷六 江陵僧亮鍛彌陀像語第廿" />
+    <SHAPE><POLYGON POINTS="3688,880,3688,1881,3746,1881,3746,880" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.540">
+    <LINE TYPE="本文" X="3680" Y="2114" WIDTH="46" HEIGHT="143" ORDER="9" STRING="三百十八" />
+  <SHAPE><POLYGON POINTS="3680,2114,3680,2257,3726,2257,3726,2114" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="3570" Y="790" WIDTH="82" HEIGHT="1703" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="苦ヲ離テ樂ヲ得タリト云ヘリ。夢覺ヲ彌ヨ其志深シテ。禮拜恭敬シ奉ル間。此佛御" />
+    <LINE TYPE="本文" X="3502" Y="785" WIDTH="85" HEIGHT="1706" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="胸ヨリ正シク光デ放給フ。但シ此光ヲ見度拾人ノ中ニ五六人有。見者ハ希有ノ思ヲ" />
+    <LINE TYPE="本文" X="3435" Y="786" WIDTH="82" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="成ス。而ル間亦有人ノ夢ニ。遺如金色ノ身ヲ現ジテ。法ヲ説テ教化スト見クリ。如" />
+    <LINE TYPE="本文" X="3361" Y="791" WIDTH="87" HEIGHT="1701" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="此ノ靈驗甚多シト云ヘアモ一々ニ不注。此偏ニ頗ヘル所ノ不空ト云支ヲ知ス。然" />
+    <LINE TYPE="本文" X="3290" Y="791" WIDTH="84" HEIGHT="1702" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="レバ誠ノ心ヲ發セル人ハ。我出離ノ計ヲバ暫ク止メテ。先他ヲ利益スル支如此。此" />
+    <LINE TYPE="本文" X="3238" Y="791" WIDTH="70" HEIGHT="1172" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ佛ハ菩薩ノ行ト說給ヘル也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3177" Y="828" WIDTH="59" HEIGHT="635" CONF="0.847" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="江陵僧亮鑄彌陀像語第二十。" />
+  <LINE TYPE="本文" X="3081" Y="778" WIDTH="86" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。篤旦ノ隋ノ代ニ江陵ニ僧有タリ。名アバ僧亮ト云。此人深極樂ヲ願フ心有テ。" />
+    <LINE TYPE="本文" X="3011" Y="780" WIDTH="84" HEIGHT="1702" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="阿彌陀佛ノ丈六ノ他ヲ顯シ奉ラムト思フ。雖然其功極テ高クソ。年ヲ積ト云ヘ" />
+    <LINE TYPE="本文" X="2942" Y="778" WIDTH="82" HEIGHT="1706" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="此度ヲ雜し送ヒ而るニ僧妄思ハク。傳へ開べ。幽州ノ銅溪山ノ廟ニコソ燒鋼ノ器甚多" />
+    <LINE TYPE="本文" X="2873" Y="786" WIDTH="81" HEIGHT="1699" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="アリ。皆鬼神其ヲ似シテ惜ムナリ。而ルニ我彼所ニ行テ銅器ヲ取テ。阿彌陀佛ノ像" />
+    <LINE TYPE="本文" X="2799" Y="783" WIDTH="86" HEIGHT="1696" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="テ搆奉テ我即チモ遂。亦彼鬼神ヲモ導カムト思フ。彼州ノ刺史張部ト云人ニ此山ヲ" />
+    <LINE TYPE="本文" X="2731" Y="776" WIDTH="83" HEIGHT="1706" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="而ヒテ。多ノ船有テ人百人ヲ乞。此海ヲ渡テ行道也。張那ノ云。此廟ハ靈驗新ニテ犯" />
+    <LINE TYPE="本文" X="2658" Y="779" WIDTH="84" HEIGHT="1704" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ル者有バ輙ク死ヌ。亦蜑ノ人此レニ守護シテ人難告。然レバ此難專ニ可恐ト。僧" />
+    <LINE TYPE="本文" X="2595" Y="769" WIDTH="81" HEIGHT="1713" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="亮ノ云。君ノ言輩モ可然。但シ我此願ヲ遂テ。其繭ヲ以テ君ニ讓テ共死セムト。眼" />
+    <LINE TYPE="本文" X="2524" Y="769" WIDTH="81" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="鄙此支ヲ信シテ。船并ニ人ヲ云ニ隨テ與フ。僧亮此ヲ得テ喜テ船ニ乘。數人ヲ卒シ" />
+    <SHAPE><POLYGON POINTS="2528,768,2528,2495,3656,2495,3656,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.952">
+    <LINE TYPE="本文" X="2097" Y="781" WIDTH="66" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ彼銅溪山ニ至ル。未一宿ニ不至ニ神既ニ此支ヲ悟テ。風大キニ吹雲覆テ暗シ。鳥" />
+    <LINE TYPE="本文" X="2026" Y="776" WIDTH="71" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="獸多ク鳴騷グ。未圍屋ニ不行者 支二十餘步ノ程ニ二ノ銅ノ鑵有リ。各大キニ數" />
+    <LINE TYPE="本文" X="1957" Y="775" WIDTH="69" HEIGHT="1709" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="百石納也。見レバ長サ十余丈ノ蛇鑵ノ中ヨリ這出テ。道橫ザマニ這渡テ有。此百人" />
+    <LINE TYPE="本文" X="1887" Y="775" WIDTH="71" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="從者此ヲ見テ皆恐テ迯散ス。其時ニ僧高衣服ヲ着テ進ミ寄テ。錫杖ヲ振テ大軸ニ向" />
+    <LINE TYPE="本文" X="1816" Y="783" WIDTH="70" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="テ云。汝前世ノ罪業重キ故ニ。今大軸ノ身ヲ受テ三寳ノ名ヲ不キ聞カ。我丈六ノ阿彌" />
+    <LINE TYPE="本文" X="1751" Y="776" WIDTH="70" HEIGHT="1707" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="隨佛ノ像ヲ鑄原サムト思テ。此所ニ饒銅ノ器有由ヲ聞テ遠クコリ來レリ。願クハ道" />
+    <LINE TYPE="本文" X="1675" Y="748" WIDTH="72" HEIGHT="1731" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヽヲ可申開。且ハ此願ヲ遂て汝等ヲ導カムト思フト。蛹此旨ヲ聞テ。頭ヲ持上テ僧亮ヲ" />
+    <LINE TYPE="本文" X="1610" Y="771" WIDTH="68" HEIGHT="1699" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="見テ身テ引テ去ヌ。其時ニ僧亮迯散スル人數ヲ呼集卒シテ銅器ヲ取ニ。亦林ノ邊ニ" />
+    <LINE TYPE="本文" X="1539" Y="783" WIDTH="71" HEIGHT="1690" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="一ノ壺有。四舛納計也。其内ニ蟬蠟有。長サ二尺餘計也。躍テ出入ヌ。僧亮此ヲ見テ" />
+    <LINE TYPE="本文" X="1470" Y="771" WIDTH="72" HEIGHT="1710" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="恐怖支無限。亦如此ノ銅器其數多シト云ヘ。大キナルニ於テハ重ク一ヲモ不" />
+    <LINE TYPE="本文" X="1399" Y="775" WIDTH="71" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="取シテ。寧ろとれヲ取テ船ニ積涵テ返リヌルニ。亦廟ヲ護ル人敢テ拒ミ不＿護。然" />
+    <LINE TYPE="本文" X="1327" Y="777" WIDTH="72" HEIGHT="1700" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="バ僧亮都ニ還テ願ノ如ク丈六ノ阿彌陀佛ノ像ヲ鑄奉テ。元壽九年ト云フ年造畢ス。" />
+    <LINE TYPE="本文" X="1256" Y="768" WIDTH="74" HEIGHT="1616" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="神モ此ヲ過ト不爲シテ。端嚴威光ヲ現ジ給ヒケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1200" Y="813" WIDTH="57" HEIGHT="851" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="震旦溜州司馬造、藥師像得活語第廿一。" />
+  <LINE TYPE="本文" X="1119" Y="766" WIDTH="71" HEIGHT="1711" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="今昔。雲旦ノ隋ノ代ニ溜州ノ司馬有ナ。重キ病ヲ身ニ受テ。愈ル妄無シテ久ク有。然" />
+    <LINE TYPE="本文" X="1049" Y="776" WIDTH="73" HEIGHT="1703" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="バ今ハ偏ニ死ナムズル吏ヲ歎キ思フ。而ルニ親キ族從者等皆家ニ集リ奉テ。泣キ悲" />
+    <SHAPE><POLYGON POINTS="1038,759,1038,2487,2164,2487,2164,759" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.651">
+    <LINE TYPE="本文" X="964" Y="907" WIDTH="48" HEIGHT="883" CONF="0.770" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷六 溜州司馬得活語第廿一" />
+  <SHAPE><POLYGON POINTS="964,908,964,1789,1011,1789,1011,908" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.578">
+    <LINE TYPE="本文" X="958" Y="2088" WIDTH="39" HEIGHT="144" CONF="0.477" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="43" STRING="三百十九" />
+    <SHAPE><POLYGON POINTS="958,2089,958,2232,997,2232,997,2089" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="3680" Y="2114" WIDTH="46" HEIGHT="143" CONF="0.696" />
+</PAGE>
+
+</OCRDATASET>

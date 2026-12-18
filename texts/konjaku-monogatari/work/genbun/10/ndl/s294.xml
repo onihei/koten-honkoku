@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s294.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.692">
+    <LINE TYPE="本文" X="2758" Y="456" WIDTH="40" HEIGHT="195" CONF="0.656" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="有シ、或有誤" />
+    <SHAPE><POLYGON POINTS="2758,456,2758,651,2798,651,2798,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.597">
+    <LINE TYPE="本文" X="3811" Y="930" WIDTH="52" HEIGHT="1362" CONF="0.492" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷十國王道卒堵婆擬殺工語第卅六万百二十二" />
+  <SHAPE><POLYGON POINTS="3815,926,3815,2001,3863,2001,3863,926" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.534">
+    <LINE TYPE="本文" X="3811" Y="2123" WIDTH="39" HEIGHT="170" ORDER="3" STRING="五百二十二" />
+  <SHAPE><POLYGON POINTS="3811,2123,3811,2293,3850,2293,3850,2123" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="3716" Y="794" WIDTH="50" HEIGHT="1158" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヲ引將テ。他國ニ渡リニナリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3642" Y="793" WIDTH="56" HEIGHT="962" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="國王造百丈石卒堵婆擬殺工語第三十六。" />
+    <LINE TYPE="本文" X="3567" Y="785" WIDTH="61" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔。鱗貝ノ□代ニ百丈ノ石卒堵婆ヲ造ル工者アリ。其ノ時ノ國王。其ノ工ヲ以" />
+    <LINE TYPE="本文" X="3495" Y="788" WIDTH="61" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ百丈ノ石卒堵婆ヲ造リ給ヒケル間ニ。既ニ造リ畢テ。國王思ヒ給ヒケル樣。我レ" />
+    <LINE TYPE="本文" X="3424" Y="784" WIDTH="62" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="此ノ石卒堵婆ヲ思ヒノ如ク造リ畢ス。極テ喜ブ所也。而ルニ此ノ工他ノ國ニモ行テ" />
+    <LINE TYPE="本文" X="3354" Y="782" WIDTH="63" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="此ノ卒都婆ヲヤ起テムト爲ム。然レバ此ノ工ヲ速ニ殺シテムト思ヒ海給ヒテ。此ノ" />
+    <LINE TYPE="本文" X="3287" Y="785" WIDTH="62" HEIGHT="1705" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="工ノ未ダ卒堵婆ノ工ニ有ル時ニ。不 可下シテ。麻桂ヲ一度ニハラ々ト令 壞メツ。" />
+    <LINE TYPE="本文" X="3216" Y="782" WIDTH="64" HEIGHT="1709" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="工可」下キ樣モ無クテ奇異也ト思テ。卒堵婆ノ工ニ徒ニ居テ爲方無シ。我ガ妻子共" />
+    <LINE TYPE="本文" X="3147" Y="778" WIDTH="63" HEIGHT="1708" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="然リトモ此ノ夏ヲ聞キツラム。聞ナバ必ズ來テ見ツラム。故無クシテ我レ死ナムズ" />
+    <LINE TYPE="本文" X="3076" Y="783" WIDTH="61" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ラムトハ思ハデ物子ト思ツト云ヘドモ。音ヲ通ス程ナラバニソハ呼メ。目モ不及" />
+    <LINE TYPE="本文" X="3006" Y="779" WIDTH="62" HEIGHT="1710" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="昔モ不通程ナレバ。力モ不及デ居タリ。而ル間此ノ工ノ妻子共此ノ事ヲ開。卒堵" />
+    <LINE TYPE="本文" X="2938" Y="776" WIDTH="60" HEIGHT="1718" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="婆ノ本ニ行テ通テ行テ見レドモ。更ニ可」爲キ方無シ。妻ノ思ハク。然リトモ我ガ夫" />
+    <LINE TYPE="本文" X="2869" Y="787" WIDTH="60" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ハ可爲方無クテハ不」死者ヲ。搆ヘテモフ事有ラム者ヲト憑ミ思テ。通リ行テ見ル" />
+    <LINE TYPE="本文" X="2799" Y="786" WIDTH="61" HEIGHT="1700" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ニ。工上ニ有テ着タル衣ヲ皆解テ。亦斫テ糸ニ成シツ。其ノ糸ヲ結ヒ繼ギツ。而ルヲ" />
+    <LINE TYPE="本文" X="2727" Y="775" WIDTH="61" HEIGHT="1709" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="有シ降スガ極テ細クテ。風ニ被吹テ飄リ下ルニ。妻下ニテ此ヲ見テ。此レコソ我ガ" />
+    <LINE TYPE="本文" X="2659" Y="772" WIDTH="61" HEIGHT="1705" CONF="0.784" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="夫ノ驗シニ下シタル物ナレト思テ。更テ動セバ。上ニ夫此レヲ見テ。心得テ□" />
+  <SHAPE><POLYGON POINTS="2664,774,2664,2496,3768,2496,3768,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="2104" Y="787" WIDTH="53" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="動カス。妻此レテ見テ然レバコソト思テ。家ニ走リ行テ續ニ置タル取リ持來テ" />
+    <LINE TYPE="本文" X="2036" Y="786" WIDTH="52" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="前ノ糸ニ結ビ付ケツ。上ニ動カスニ隨テ下ニモ動カスニ。漸ク上此ノ度ハ切タル糸" />
+    <LINE TYPE="本文" X="1965" Y="789" WIDTH="55" HEIGHT="1705" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヲ結ビ付ケツ。其レヲ給リ取レバ亦糸ノ程ナル細キ□結ビ付ケツ。亦其レヲ給" />
+    <LINE TYPE="本文" X="1896" Y="790" WIDTH="52" HEIGHT="1698" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="リ取ツレバ亦□□繩ヲ結ビ付ゲツ。亦其「取レバ其ノ度ハ三給四洛ノ" />
+    <LINE TYPE="本文" X="1826" Y="785" WIDTH="54" HEIGHT="1711" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="繩ヲ上ゲツ。亦其レヲ給リ上ゲ取リツ。其ノ時ニ其繩ニ付テ搆テ傳ヒ下リヌレバ迯" />
+    <LINE TYPE="本文" X="1755" Y="790" WIDTH="53" HEIGHT="1701" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ去ニケリ。彼ノ卒堵華造リ給ヒクム國王功徳得給ヒクムヤ。世擧テ此ノ事ヲ謗ケ" />
+    <LINE TYPE="本文" X="1689" Y="783" WIDTH="48" HEIGHT="624" CONF="0.874" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="リトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1614" Y="832" WIDTH="53" HEIGHT="762" CONF="0.867" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="媼毎日見卒堵婆付血語第三十七。" />
+  <LINE TYPE="本文" X="1542" Y="783" WIDTH="54" HEIGHT="1712" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。雲且ノ□代ニ□州ト云フ所ニ大ナル山有リ。其ノ山ノ頂ニ卒堵婆有" />
+    <LINE TYPE="本文" X="1472" Y="790" WIDTH="54" HEIGHT="1705" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="リ。其ノ山ノ麓ニ里有リ。其里ニ一人ノ嫗住ム。年八十計也。其ノ嫗日ニ一度必ズ其" />
+    <LINE TYPE="本文" X="1403" Y="790" WIDTH="52" HEIGHT="1696" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ山ノ頂ニ有ル卒堵婆ヲ上テ拜ケリ。大キニ高キ山ナレバ。麓ヨリ峯へ昇ル程險ク" />
+    <LINE TYPE="本文" X="1334" Y="784" WIDTH="52" HEIGHT="1703" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="氣惡クシテ道遠シ。然レドモ雨降ルトテモ不障。風吹クトテモ不止。雷電ストテ" />
+    <LINE TYPE="本文" X="1265" Y="791" WIDTH="51" HEIGHT="1696" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="モ不恐。冬ノ寒ク凍レルニモ。夏ノ熱ク難堪キニモ。一日ヲ不關必ズ上テ。此ノ" />
+    <LINE TYPE="本文" X="1194" Y="785" WIDTH="54" HEIGHT="1703" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="卒堵婆ヲ禮シタリ。如此ク爲ル事年來ニ成ス。人此レヲ見テ強ニ其ノ本縁ヲ不」" />
+    <LINE TYPE="本文" X="1124" Y="784" WIDTH="54" HEIGHT="1700" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="知。只卒堵婆ヲ禮ムナメリト思フ程ニ。夏極テ熱キ頃。若キ男童子等此ノ山ノ峯ニ" />
+    <LINE TYPE="本文" X="1056" Y="786" WIDTH="51" HEIGHT="1696" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="上テ。卒堵婆ノ本ニ居テ冷ム間。此ノ嫗腰ハ二重ナル者ノ。杖ニ係カリテ汗ヲ巾ヒ" />
+    <SHAPE><POLYGON POINTS="1052,780,1052,2497,2157,2497,2157,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="タイトル本文" X="959" Y="922" WIDTH="43" HEIGHT="1370" CONF="0.589" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷十 廼毎日見幸婆付血語第卅七五百二十三" />
+  <SHAPE><POLYGON POINTS="960,923,960,2291,1002,2291,1002,923" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="88" Y="2881" WIDTH="51" HEIGHT="23" CONF="0.315" />
+</PAGE>
+
+</OCRDATASET>

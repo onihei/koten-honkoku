@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s553.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.833">
+    <LINE TYPE="本文" X="3434" Y="425" WIDTH="39" HEIGHT="212" CONF="0.332" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="門、或當作間" />
+    <SHAPE><POLYGON POINTS="3434,425,3434,637,3473,637,3473,425" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="本文" X="2733" Y="435" WIDTH="39" HEIGHT="204" CONF="0.432" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="テ、一本作ラ" />
+    <SHAPE><POLYGON POINTS="2733,435,2733,639,2772,639,2772,435" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.804">
+    <LINE TYPE="本文" X="3814" Y="886" WIDTH="44" HEIGHT="994" CONF="0.581" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿四 女行醫師家治瘡語第八" />
+    <SHAPE><POLYGON POINTS="3814,885,3814,1880,3857,1880,3857,885" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.589">
+    <LINE TYPE="本文" X="3830" Y="2071" WIDTH="32" HEIGHT="142" CONF="0.401" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="千三十六" />
+  <SHAPE><POLYGON POINTS="3830,2071,3830,2213,3862,2213,3862,2071" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.964">
+    <LINE TYPE="本文" X="3711" Y="746" WIDTH="55" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="見テ何クノ車ゾト問ヌレドモ。答ヘモ不爲シテ只遣ニ遣入レテ。車ヲ掻下シテ車" />
+    <LINE TYPE="本文" X="3638" Y="755" WIDTH="59" HEIGHT="1696" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ頸木ヲ部ノ木ニ打懸テ。雜色共ハ門ノ下ニ寄テ居ス。其時ニ頭車ノ許ニ寄テ。此" />
+    <LINE TYPE="本文" X="3571" Y="760" WIDTH="56" HEIGHT="1696" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ハ誰ガ御マシタルニカ。何事ヲ被仰ニ御座タルゾト問バ。車ノ内ニ其人トハ不容" />
+    <LINE TYPE="本文" X="3498" Y="754" WIDTH="59" HEIGHT="1704" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="シテ。可然ラム所ニ局シテ下シ給ヘト。愛敬付キ可咲キ氣ハヒニテ云ヘバ。此ノ典" />
+    <LINE TYPE="本文" X="3427" Y="748" WIDTH="58" HEIGHT="1709" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="藥頭ハ本ヨリスマヽシク物目出シクル翁ニテ。内ニ角ノ門ノ人離レタル所ヲ俄" />
+    <LINE TYPE="本文" X="3359" Y="757" WIDTH="58" HEIGHT="1696" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ掃淨メテ。屏風立テ疊敷ナドシテ。車ノ許ニ寄テ□タル由ヲ云ヘバ。女然ラ" />
+    <LINE TYPE="本文" X="3287" Y="756" WIDTH="56" HEIGHT="1697" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="バ去給ヘト云ヘバ。頭去ヲ立ルニ。女屋ヲ差隱シテ居リ下ス。車ニ其ノ人乘タラムト" />
+    <LINE TYPE="本文" X="3216" Y="751" WIDTH="58" HEIGHT="1710" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="思フニ。亦人不」乘ヲ。女下ルヽマヽニ十五六歳許ナル□ノ女ノ量ゾ重ゾ車ノ許ニ寄" />
+    <LINE TYPE="本文" X="3145" Y="749" WIDTH="58" HEIGHT="1702" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="來テ。車ノ內ナル蒔繪櫛ノ筥取テ持來スレバ。車ハ雜色共寄テ牛懸テ飛ブガ如クニ" />
+    <LINE TYPE="本文" X="3077" Y="748" WIDTH="57" HEIGHT="1713" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="□ノ去ス。女房ノル□所ニ居ス。女童ハ櫛ノ筥ヲ髮テ隱メ屏風ノ後ニ届居ス其" />
+    <LINE TYPE="本文" X="3005" Y="751" WIDTH="60" HEIGHT="1708" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="時頭寄テ。此ハ何ナル人ノ□何事被仰ムズルゾ。疾ク被仰ヨト云ヘバ。女房此人給" />
+    <LINE TYPE="本文" X="2936" Y="762" WIDTH="59" HEIGHT="1698" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヘ。耻不」聞マシト云へバ。頭簾ノ内ニ入ヌ。女房差向タルヲ見レバ。年卅許ナル女" />
+    <LINE TYPE="本文" X="2863" Y="760" WIDTH="59" HEIGHT="1692" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ノ頭付ヨリ始テ目鼻口此ハ殘シト見ユル所无ク端正ナルガ。髪極ク長シ。香馥シク" />
+  <LINE TYPE="本文" X="2793" Y="758" WIDTH="57" HEIGHT="1689" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="テ艶ヌ衣共ヲ着タリ。耻カシク思タル氣色モ旡クテ。年來ノ妹ナドノ樣ニ安ラカニ" />
+    <LINE TYPE="本文" X="2726" Y="753" WIDTH="58" HEIGHT="1707" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="向ヒタリ。頭此ヲ見ルニ希有ニ恠ト思フ。何樣ニテモ此ハ我ガ進退ニ懸テムズル者" />
+    <LINE TYPE="本文" X="2652" Y="757" WIDTH="59" HEIGHT="1704" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ナメリト思フニ。齒モ无ク極テ萎ル顏ヲ極ク咲テ近ク寄テ問フ。况ヤ頭年來ノ嫗共" />
+    <SHAPE><POLYGON POINTS="2653,748,2653,2463,3772,2463,3772,748" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2148" Y="760" WIDTH="55" HEIGHT="1702" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="失セテ三四年ニ成ニクレバ。妻モ无クテ有クル程ニテ喜ト思フニ。女ノ云ク。人ノ" />
+    <LINE TYPE="本文" X="2078" Y="761" WIDTH="55" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="心ノ疎カリタル事ハ。命ノ惜サニハ万ノ身ノ耻モ不思リケレバ。只何ナラム態ヲ" />
+    <LINE TYPE="本文" X="2006" Y="768" WIDTH="55" HEIGHT="1703" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="メモ命ヲダニ生ナバト思エテ參リ來ツル也。今ハ生ケムモ殺サムモ其ノ御心也。身" />
+    <LINE TYPE="本文" X="1936" Y="767" WIDTH="54" HEIGHT="1706" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ任セ聞エツレバトテ泣事无ニ限リ」。頭極ク此ヲ哀ト思テ。何ナル事ノ候ノゾト問" />
+    <LINE TYPE="本文" X="1866" Y="766" WIDTH="57" HEIGHT="1702" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ヘバ。女袴ノ股立ヲ引開テ見スレバ。股ノ雪ノ樣ニ白キニ少シ而腫タリ。其ノ腫頗" />
+    <LINE TYPE="本文" X="1797" Y="757" WIDTH="55" HEIGHT="1698" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="心不得見ナレバ。袴ノ腰ヲ令解テ前ノ方ヲ見レバ。毛ノ中ニテ不見エ。然レバ" />
+    <LINE TYPE="本文" X="1724" Y="755" WIDTH="59" HEIGHT="1699" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="頭手ヲ以テ其ヲ搜レバ。邊ニ糸近ク癒タル物有リ。左右ノ手ヲ以テ毛ヲ掻別テ見レ" />
+    <LINE TYPE="本文" X="1654" Y="758" WIDTH="60" HEIGHT="1695" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="バ專ニ可 愼キ物也。□ニコソ有クレバ極ク糸惜ク思テ。年來ノ醫師只此ノ功ニ" />
+    <LINE TYPE="本文" X="1581" Y="754" WIDTH="61" HEIGHT="1706" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="无キ手ヲ可取出キ也ト思テ。其日ヨリ始メテ只人モ不寄。自ラ襟上ヲメ夜ル晝" />
+    <LINE TYPE="本文" X="1512" Y="753" WIDTH="60" HEIGHT="1707" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="疏フ。七日許疏テ見ルニ吉ク唸ヌ。頭極ク喜ク思テ今暫クハ此テ置タラム。其ノ人" />
+  <LINE TYPE="本文" X="1442" Y="754" WIDTH="58" HEIGHT="1698" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ト聞テコソ返サメナド思テ。今ハ氷ス事ヲバ止メテ。茶院ノ器ニ何藥ニテカ有ラム" />
+    <LINE TYPE="本文" X="1373" Y="748" WIDTH="57" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="摺入タル物ヲ。烏ノ羽ヲ以テ日ニ五六度付ク許也。今ハ事ニモ非ズト頭ノ氣ハヒモ" />
+    <LINE TYPE="本文" X="1300" Y="749" WIDTH="63" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="喜シ氣ニ思タリ。女房ノ云ク。今奇異キ有樣テモ見セ奉リツ。「偏ニ祖ト可レ奉」。" />
+    <LINE TYPE="本文" X="1231" Y="748" WIDTH="63" HEIGHT="1699" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="然レバ返ラムニモ御車ニテ送リ給ヘ。其時ニ其トハ聞エム。亦此ニモ常ニ詣來ムナ" />
+    <LINE TYPE="本文" X="1164" Y="754" WIDTH="61" HEIGHT="1693" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ド云ヘバ。頭今四五日許ハ此テ居ラムト思テ緩デ有ル程ニ。夕暮方ニ女房宿直物ノ" />
+    <LINE TYPE="本文" X="1091" Y="748" WIDTH="63" HEIGHT="1705" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="薄綿衣一ツ許ヲ着テ。此女ノ童ヲ具シテ迯ニケルヲ。頭此トモ不知デ。夕ノ食物參" />
+    <SHAPE><POLYGON POINTS="1093,749,1093,2478,2206,2478,2206,749" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.740">
+    <LINE TYPE="本文" X="996" Y="882" WIDTH="50" HEIGHT="1336" CONF="0.483" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷廿四女行醫師家治瘡迯語第八千三十七" />
+    <SHAPE><POLYGON POINTS="996,883,996,2214,1046,2214,1046,883" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="996" Y="882" WIDTH="50" HEIGHT="1336" CONF="0.402" />
+  <BLOCK TYPE="柱" X="3814" Y="886" WIDTH="44" HEIGHT="994" CONF="0.256" />
+  <BLOCK TYPE="ノンブル" X="3830" Y="2071" WIDTH="32" HEIGHT="142" CONF="0.547" />
+  <BLOCK TYPE="ルビ" X="2918" Y="2004" WIDTH="23" HEIGHT="85" CONF="0.610" />
+  <BLOCK TYPE="ルビ" X="2916" Y="1323" WIDTH="24" HEIGHT="76" CONF="0.562" />
+  <BLOCK TYPE="ルビ" X="2706" Y="2208" WIDTH="21" HEIGHT="56" CONF="0.401" />
+  <BLOCK TYPE="ルビ" X="1571" Y="752" WIDTH="24" HEIGHT="60" CONF="0.396" />
+</PAGE>
+
+</OCRDATASET>

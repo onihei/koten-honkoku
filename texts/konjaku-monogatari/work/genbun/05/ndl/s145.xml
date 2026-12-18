@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s145.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="タイトル本文" X="3694" Y="935" WIDTH="47" HEIGHT="1363" CONF="0.656" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷四戀子至圓魔王宮人語第四十一二百二十四" />
+  <SHAPE><POLYGON POINTS="3694,935,3694,2297,3741,2297,3741,935" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="3586" Y="794" WIDTH="64" HEIGHT="1701" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="所ニ詣デヽ。此子ヲ見ン支ヲ申シ請ント思フニ。閻魔王ノ在マス所ヲ不知シテ尋" />
+    <LINE TYPE="本文" X="3517" Y="800" WIDTH="62" HEIGHT="1695" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ヌルニ。人有テ云ク。此ヨリ其方ニ幾ク行テ閻魔王ノ宮有リ。大川有。其川上ニ七寳" />
+    <LINE TYPE="本文" X="3445" Y="799" WIDTH="66" HEIGHT="1696" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ノ宮殿有。其中ニ閻魔王在マス也ト。父此ヲ聞テ其教ノ如クニ尋テ行程ニ。遙ニ遠" />
+    <LINE TYPE="本文" X="3379" Y="798" WIDTH="64" HEIGHT="1698" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ク行々テ見レバ實ニ大川有。其川ノ中ニ七寳ノ宮殿有。父此ヲ見テ乍喜恐々近付" />
+    <LINE TYPE="本文" X="3306" Y="789" WIDTH="68" HEIGHT="1704" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="キ寄タルニ。氣高ク止哀無キ人有テ問テ云ク。汝ハ此誰人ゾト。答テ云。我ハ然々ノ" />
+    <LINE TYPE="本文" X="3238" Y="792" WIDTH="67" HEIGHT="1703" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="人也。我子七歳ニシテ亡セリ。此ヲ戀ヒ悲ム心難ニ堪クシテ。其ヲ見ン支ヲ王ニ申請" />
+    <LINE TYPE="本文" X="3166" Y="798" WIDTH="67" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ンガ爲ニ參シメ。願ハ王慈悲ヲ以テノ故ニ我ニ子ヲ見セ給ヘト。此人王ニ此哀ヲ申" />
+    <LINE TYPE="本文" X="3097" Y="800" WIDTH="68" HEIGHT="1698" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="スニ。王ノ宣ハク。速ニ可令見。其子後國ニ有。行テ可見ト。父喜ノ心深クシテ。教" />
+    <LINE TYPE="本文" X="3029" Y="801" WIDTH="65" HEIGHT="1696" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ隨テ其所ニ行テ見ニ我子有リ。同ジ樣ナル童子共ノ中ニ遊戯シ有。父此ヲ見テ子" />
+    <LINE TYPE="本文" X="2958" Y="797" WIDTH="66" HEIGHT="1704" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ呼ビ取テ泣々ク云ク。我日來汝ヲ戀ヒ悲ム心深クシテ。王ニ申シ請テ見ル吏ヲ得" />
+    <LINE TYPE="本文" X="2889" Y="794" WIDTH="67" HEIGHT="1708" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="タリ。汝ハ同心ニハ思ハザルカト涙弱シテ云フニ。敢テ歎ク氣色無クシテ。父トモ思" />
+    <LINE TYPE="本文" X="2817" Y="794" WIDTH="67" HEIGHT="1706" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ヒタラズ遊ビ行。父此ヲ恨ミテ泣支無限。然而モ子何トモ思ヒタラズシテ云フ吏" />
+    <LINE TYPE="本文" X="2746" Y="789" WIDTH="68" HEIGHT="1709" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="無シ。父歎キ悲ムト云ヘドモ甲斐ナクシテ返ニケリ。此ハ生ヲ隔ツレバ木ノ心ハ無" />
+    <LINE TYPE="本文" X="2677" Y="799" WIDTH="67" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニヤ有ラン。父ハ未ダ生ヲ不メ替シテカク戀ヒ悲ビクルニヤ有ケントナン。語リ傳" />
+    <LINE TYPE="本文" X="2631" Y="803" WIDTH="40" HEIGHT="240" CONF="0.742" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="2630,790,2630,2502,3653,2502,3653,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.270">
+    <LINE TYPE="タイトル本文" X="2128" Y="772" WIDTH="70" HEIGHT="492" CONF="0.716" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="今昔物語集卷第五" />
+  <SHAPE><POLYGON POINTS="2053,773,2053,1604,2199,1604,2199,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.942">
+    <LINE TYPE="本文" X="2051" Y="817" WIDTH="66" HEIGHT="787" CONF="0.837" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="僧迦羅五百商人共至羅刹國語第一。" />
+  <LINE TYPE="本文" X="1970" Y="767" WIDTH="81" HEIGHT="1702" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。天竺ニ僧迦羅ト云人有ケリ。五百ノ商人ヲ相具シテ一船ニ乘ツテ。財ヲ求ム" />
+    <LINE TYPE="本文" X="1899" Y="773" WIDTH="82" HEIGHT="1702" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ガタメニ南海ニ出テ行クニ。俄ニ逆風出來テ船ヲ南ヲ指シテ吹行ク夏矢ヲ射如シ。" />
+    <LINE TYPE="本文" X="1832" Y="768" WIDTH="87" HEIGHT="1710" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="而ル程ニ大ナル島ニ船ヲ吹寄ヲ。不ニ知ラ」世界ナレドモ。陸ニ寄リタルヲ賢キ支" />
+    <LINE TYPE="本文" X="1758" Y="776" WIDTH="83" HEIGHT="1696" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニテ。是非ヲ不云ハ」皆迷ヒ下リス。暫ク有ル樣ニ端嚴美麗ナル女千人出來テ歌ヲ" />
+    <LINE TYPE="本文" X="1689" Y="768" WIDTH="86" HEIGHT="1704" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="敢テ渡ル。商人等此ヲ見テ。不ノ知ラ」世界ニ來テ歎キ悲ム程ニ。カク美麗ノ女多ク" />
+    <LINE TYPE="本文" X="1616" Y="764" WIDTH="84" HEIGHT="1696" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="有ヲ見テ。忽ニ愛欲ノ心ヲ發シテ呼ビ寄ス。女ラ皆遂ニ寄來ヌ。近増シテ覗キ哀無" />
+    <LINE TYPE="本文" X="1550" Y="761" WIDTH="85" HEIGHT="1707" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="限リ。五百之商人等僧迦羅ヲ始テ皆目出テ。女ニ問テ云ク。我等財ヲ求メムガ爲ニ" />
+    <LINE TYPE="本文" X="1476" Y="761" WIDTH="86" HEIGHT="1710" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="遙ニ南海ニ出テ。忽ニ逆風ニ依テ不ニ知ラ世界ニ來タリ。難ニ堪へ」歎キ思フ則。汝遽" />
+    <LINE TYPE="本文" X="1411" Y="767" WIDTH="85" HEIGHT="1691" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ御有樣ヲ見ルニ愁ノ心皆忘タリ。今ハ速ニ我等ヲ將行テ養ヘ。舟ハ皆損ジタレ" />
+    <LINE TYPE="本文" X="1343" Y="770" WIDTH="81" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="バ忽ニ可還ル」樣モ無シト。女共モ只何ニテモ命ニ可レ隨シト云テ信ヘバ商人等行" />
+    <LINE TYPE="本文" X="1270" Y="767" WIDTH="85" HEIGHT="1699" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ク。女共商人等ノ前ニ立テ導テ將行ク。家ニ行テ見レバ。廣ク高ク築垣遙ニ築キ廻" />
+    <LINE TYPE="本文" X="1203" Y="760" WIDTH="81" HEIGHT="1705" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ門器量ヲ立タリ。其内ニ將入マ。即チ門ニ鎖ヲ差ツ。内ニ入テ見レバ樣々ノ星共" />
+    <LINE TYPE="本文" X="1132" Y="756" WIDTH="84" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="有リ。隔々細々造タリ。男一人モ無シ。只女ノ限有リ。カクテ商人等皆取々ニ妻ニシ" />
+    <LINE TYPE="本文" X="1062" Y="758" WIDTH="81" HEIGHT="1703" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ棲ムニ。良ニ相思ヘル支無限リ。片時モ可ニ立離ル」モ無シ。此シテ日來ヲ經" />
+    <SHAPE><POLYGON POINTS="1055,757,1055,2481,2139,2481,2139,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.761">
+    <LINE TYPE="本文" X="971" Y="897" WIDTH="65" HEIGHT="1365" CONF="0.565" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷五僧迦羅五百商人共至羅刹國語第一一百二十五" />
+    <SHAPE><POLYGON POINTS="971,898,971,2263,1035,2263,1035,898" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="971" Y="897" WIDTH="65" HEIGHT="1365" CONF="0.273" />
+  <BLOCK TYPE="ルビ" X="1265" Y="1680" WIDTH="21" HEIGHT="127" CONF="0.575" />
+  <BLOCK TYPE="ルビ" X="1399" Y="2111" WIDTH="25" HEIGHT="76" CONF="0.520" />
+  <BLOCK TYPE="ルビ" X="1670" Y="1786" WIDTH="33" HEIGHT="557" CONF="0.430" />
+  <BLOCK TYPE="ルビ" X="1908" Y="988" WIDTH="21" HEIGHT="46" CONF="0.345" />
+  <BLOCK TYPE="ルビ" X="1877" Y="2339" WIDTH="26" HEIGHT="53" CONF="0.279" />
+</PAGE>
+
+</OCRDATASET>

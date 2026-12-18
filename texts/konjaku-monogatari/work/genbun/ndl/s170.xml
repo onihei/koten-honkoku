@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s170.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.826">
+    <LINE TYPE="タイトル本文" X="2921" Y="479" WIDTH="60" HEIGHT="235" CONF="0.394" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="チ、恐當作ヌ○" />
+  <LINE TYPE="割注" X="2892" Y="478" WIDTH="37" HEIGHT="46" CONF="0.323" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="巳" />
+    <LINE TYPE="割注" X="2874" Y="477" WIDTH="38" HEIGHT="43" CONF="0.588" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="衍" />
+    <SHAPE><POLYGON POINTS="2874,476,2874,715,2982,715,2982,476" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="本文" X="3660" Y="946" WIDTH="42" HEIGHT="1369" CONF="0.706" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷五舍衞齒鼻缺猿供養帝釋語第廿三二百七十四" />
+    <SHAPE><POLYGON POINTS="3660,946,3660,2315,3702,2315,3702,946" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3554" Y="816" WIDTH="54" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ノ子ハ藪ノ下ヨリ出デヽ一合ノ米ヲ乞得テ返リテ。我ガ父ヨヤ母コヤト呼テ哭ク。" />
+    <LINE TYPE="本文" X="3484" Y="806" WIDTH="58" HEIGHT="1710" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="善生人問テ云ク。汝等ハ誰人ノ子ゾト。子共ハ答テ云ク。我ガ母ハ西城國ノ王ノ娘" />
+    <LINE TYPE="本文" X="3414" Y="807" WIDTH="59" HEIGHT="1703" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="阿就頭女也。我ガ父ハ東城國ノ王ノ子善生人也ト。其時ニ養生人ハ子供ヲ抱ヘ取テ" />
+    <LINE TYPE="本文" X="3346" Y="805" WIDTH="56" HEIGHT="1697" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="云ク。汝等ハ我ガ子也タリ。我レハ汝等ガ父也。母ハ何コニ在マスゾト云ヘバ。此ノ" />
+    <LINE TYPE="本文" X="3274" Y="802" WIDTH="56" HEIGHT="1703" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="東ノ方ニ樹ノ本ニテ死シ給ヒキト云フ。善生人子ヲ前ニ立テヽ行テ見レバ。死骸ハ" />
+    <LINE TYPE="本文" X="3203" Y="800" WIDTH="57" HEIGHT="1715" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="散リ滿テ靑キ草生タリ。善生人悶絶跡地シテ骸ヲ抱テ云ク。我ガ無量ノ財テ貯ヘ持" />
+    <LINE TYPE="本文" X="3135" Y="801" WIDTH="54" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="來リツル事ハ君ノ爲也。何カ死シ給ヒナムヤト云テ哭キ悲テ。忽ニ其ノ所ニ十柱ノ" />
+    <LINE TYPE="本文" X="3062" Y="800" WIDTH="56" HEIGHT="1705" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="賢者ヲ請シテ。一日ニ二十卷ノ毘盧遮那經ヲ書寫供養シ奉リテ。サテ養生人モ其ノ" />
+    <LINE TYPE="本文" X="2990" Y="801" WIDTH="57" HEIGHT="1715" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="所ニシテ命ヲ捨ツ。二人ノ子亦同ジ所ニノ命ヲ捨テケリ。今釋迦佛其所ヲ法界三昧" />
+    <LINE TYPE="本文" X="2920" Y="807" WIDTH="55" HEIGHT="1703" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ト名付テ。「其所ニシテ」音ノ善生人ハ今ノ善見菩薩也。昔ノ阿就類女ハ今ノ大吉祥" />
+    <LINE TYPE="本文" X="2850" Y="802" WIDTH="55" HEIGHT="1707" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="菩薩也。昔ノ兄ノ終尤ハ今ノ多門天王此也。弟ノ明光ハ今ノ持國天此也ト説キ給ケ" />
+    <LINE TYPE="本文" X="2782" Y="804" WIDTH="53" HEIGHT="1538" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="リ。各ノ佛法ヲ護リ持テ一切衆生ヲ利益シ給フトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2715" Y="849" WIDTH="51" HEIGHT="777" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="舍衞國鼻缺猿供養帝釋語第二十三。" />
+    <LINE TYPE="本文" X="2640" Y="797" WIDTH="57" HEIGHT="1717" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。天竺ノ舍衞國ニ一ノ山有リ。其ノ山ニ一ノ大ナル樹有リ。其ノ樹ニ千ノ猿住" />
+    <LINE TYPE="本文" X="2569" Y="807" WIDTH="58" HEIGHT="1694" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヌ。皆心ヲ一ツニシテ天帝釋ヲ供養シ奉ケリ。其ノ猿九百九十九ハ鼻無シ。今一ツ" />
+  <LINE TYPE="本文" X="2498" Y="809" WIDTH="58" HEIGHT="1703" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ノ猿ハ鼻有リ。此ノ諸ノ鼻無キ猿集ナ。一ツノ鼻有ル猿ヲ咲ヒ蔑ヅル支無限リ。汝" />
+    <SHAPE><POLYGON POINTS="2497,800,2497,2522,3611,2522,3611,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.838">
+    <LINE TYPE="本文" X="1690" Y="466" WIDTH="75" HEIGHT="232" CONF="0.429" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="八、此下或有脫" />
+    <SHAPE><POLYGON POINTS="1689,465,1689,699,1765,699,1765,465" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.904">
+    <LINE TYPE="タイトル本文" X="1415" Y="466" WIDTH="42" HEIGHT="192" CONF="0.343" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="余、或當作世" />
+  <SHAPE><POLYGON POINTS="1415,466,1415,658,1457,658,1457,466" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.888">
+    <LINE TYPE="本文" X="2090" Y="805" WIDTH="68" HEIGHT="1689" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ハ此レ片輪者也。我等ガ中ニ不可交ト云テ。同所ニモ不令居。然レバ此ノ一ツ" />
+    <LINE TYPE="本文" X="2021" Y="798" WIDTH="71" HEIGHT="1703" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ猿歎キ佗ル程ニ。九百九十九ノ猿ハ種々ノ珍菓ヲ備ヘテ帝釋ニ供養シ奉ルニ。帝" />
+    <LINE TYPE="本文" X="1948" Y="792" WIDTH="73" HEIGHT="1707" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="釋此ヲ不受給シテ。此ノ一ノ鼻有ル猿ノ供養ノ物ヲ受給ヒツ。其ノ時ニ九百九十" />
+    <LINE TYPE="本文" X="1878" Y="792" WIDTH="72" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="九ノ狡帝釋ニ向テ申サク。何ノ故有テカ我等ガ供養ヲ不ニ受給シテ。片輪者ノ供養" />
+    <LINE TYPE="本文" X="1810" Y="799" WIDTH="69" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ受給フゾヤ。帝釋答テ云ク。汝等九百九十九ハ前世ニ法ヲ誘タル罪ニ依テ。六根" />
+    <LINE TYPE="本文" X="1743" Y="796" WIDTH="67" HEIGHT="1693" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ全ク不具シテ鼻無キ果報ヲ得タリ。一ノ猿ハ前世ノ功德ニ依テ六根ヲ全ク具セ" />
+    <LINE TYPE="本文" X="1671" Y="792" WIDTH="72" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="リ。只愚鏃ニシテ師ヲ疑ヒシニ依テ暫ク畜生ノ中ニ生シタル也。速ニ佛道ニ入。汝" />
+    <LINE TYPE="本文" X="1601" Y="787" WIDTH="70" HEIGHT="1700" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="等九百九十九ハ片輪者トシテ麗シキ者ヲ咲ヒ蔑ル也。此ニ依テ汝等ガ供養ノ物ハ" />
+    <LINE TYPE="本文" X="1532" Y="788" WIDTH="71" HEIGHT="1700" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="不受ト。此事ヲ聞テ後ヨリ。凡百九十九ノ猿我ガ身ノ根ノ缺タル支ヲ觀ジテ。一ノ" />
+    <LINE TYPE="本文" X="1460" Y="788" WIDTH="67" HEIGHT="1708" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="猫ヲ啖ヒ荒ル支絶ニタリ。此ノ醫ヲ以テ。懈怠放逸ナル衆生ノ精進持戒ノ人ヲ誹謗" />
+    <LINE TYPE="本文" X="1394" Y="790" WIDTH="65" HEIGHT="1704" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="スルニ准ヘテ佛ノ説キ給フ也タリ。亦余ノ人ノ鼻缺猿ト云ハ此ノ支ヲ云ゾトナム。" />
+    <LINE TYPE="本文" X="1342" Y="790" WIDTH="47" HEIGHT="394" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="41" STRING="語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1263" Y="832" WIDTH="56" HEIGHT="802" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="42" STRING="龜不信鶴教落地破甲語第二十四。" />
+    <LINE TYPE="本文" X="1182" Y="787" WIDTH="69" HEIGHT="1696" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="今昔。天竺ニ世間旱魃シテ天下ニ水絶テ。青キ草葉モ無キ時有リケリ。其時ニ一ノ" />
+    <LINE TYPE="本文" X="1113" Y="785" WIDTH="67" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="池有リ。其池ニ一ツノ龜住ヌ。池ノ水早テ其龜可死ニ。其時ニ一ノ鶴ノ此ノ池ニ來" />
+    <LINE TYPE="本文" X="1044" Y="791" WIDTH="66" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="テ喰。龜出テ鶴ニ會テ相語テ云ク。汝ト我レト前世ノ契有テ。鶴龜一雙ニ名ヲ得タ" />
+    <SHAPE><POLYGON POINTS="1044,786,1044,2502,2159,2502,2159,786" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.825">
+    <LINE TYPE="本文" X="953" Y="924" WIDTH="52" HEIGHT="1367" CONF="0.753" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷五絶不信鶴教落地破甲語第二十四二百七十五" />
+    <SHAPE><POLYGON POINTS="953,924,953,2290,1005,2290,1005,924" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

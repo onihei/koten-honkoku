@@ -1,0 +1,71 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s596.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.865">
+    <LINE TYPE="本文" X="3737" Y="434" WIDTH="41" HEIGHT="245" CONF="0.334" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="足、原作是、今" />
+    <SHAPE><POLYGON POINTS="3701,432,3701,678,3778,678,3778,432" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.853">
+    <LINE TYPE="本文" X="2949" Y="437" WIDTH="47" HEIGHT="213" CONF="0.639" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="流、一本作浮" />
+    <SHAPE><POLYGON POINTS="2949,436,2949,650,3003,650,3003,436" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.498">
+    <LINE TYPE="本文" X="3808" Y="888" WIDTH="37" HEIGHT="1015" CONF="0.590" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿五平茂罰藤原諸任語第五" />
+    <LINE TYPE="本文" X="3808" Y="2086" WIDTH="33" HEIGHT="180" CONF="0.461" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="千百二十二" />
+    <SHAPE><POLYGON POINTS="3808,888,3808,2265,3845,2265,3845,888" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3701" Y="758" WIDTH="51" HEIGHT="1710" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="奉ラム只疾ク御子ト足可廻クモ非ズ云クレバ。澤股哀レ賢ク坐スル翁共カナト。" />
+  <LINE TYPE="本文" X="3632" Y="758" WIDTH="53" HEIGHT="1700" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="蜜ニ咲テ馬ニ乘テ皆行ス。五六十町計行テ野岳ノ有彼ノ方西ニ。小河ノ流タル傍ニ" />
+    <LINE TYPE="本文" X="3562" Y="759" WIDTH="54" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="打寄テ馬ヨリ下テ。此ニ息マムト云テ調度ナムド皆解テ居タル程ニ。大君ノ許ヨリ" />
+    <LINE TYPE="本文" X="3493" Y="759" WIDTH="54" HEIGHT="1703" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="酒大樽ニ入テ十樽許。魚ノ鮨五六桶許。鯉鳥酢鹽ニ至マデ多ク荷ヒ次ケテ持來レ" />
+    <LINE TYPE="本文" X="3424" Y="765" WIDTH="53" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="リ。先ヅ酒ヲ涌シテ手毎ニ取テ飮ム。宵ヨリ儀式シ立テ巳時マデ戰ヒタレバ。極メ" />
+    <LINE TYPE="本文" X="3353" Y="767" WIDTH="54" HEIGHT="1705" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="テ極クニタリ喉ノ乾クマヽニ空腹ニ酒ヲ四五坏飮テケレバ。皆死シタル樣ニ醉臥" />
+    <LINE TYPE="本文" X="3283" Y="769" WIDTH="53" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニケリ。馬ノ菊林大豆ナム多ク遣タレバ。鞍モ下シ轡モ放クレバ。指繩計ヲ付テ飼" />
+    <LINE TYPE="本文" X="3213" Y="767" WIDTH="54" HEIGHT="1709" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="フ馬モ其クルシクレバ。皆若シ反テ臥タリ。然テ餘五ハ彼ノ家ノ內マデ走" />
+    <LINE TYPE="本文" X="3141" Y="761" WIDTH="54" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="リ廻ツヽ行フ程ニ。歒ノ方ノ人ヲモ多ク射サセ。今ハ箭モ盡ニタリ。人ノ員モ極テ" />
+    <LINE TYPE="本文" X="3069" Y="760" WIDTH="55" HEIGHT="1714" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="少ナクレバ戰フトモ益不有ト思テ。餘五着タル衣ヲ脫キ奔テ。女人ノ着タル襖ト云" />
+    <LINE TYPE="本文" X="3000" Y="758" WIDTH="54" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="有衣ヲ引剃ゾ。其レヲ打着テ髮ヲ亂テ下女ノ樣ヲ造テ。太刀計ヲ懷ニ持テ煙ノ薫リ" />
+    <LINE TYPE="本文" X="2929" Y="759" WIDTH="55" HEIGHT="1709" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="合タル中ヨリ掻交レテ。飛ガ如クニ出テ西ノ流ノ深ニ落入テ。澳中ニ葦ナドノ生滋" />
+    <LINE TYPE="本文" X="2862" Y="767" WIDTH="54" HEIGHT="1702" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="タル所ニ搆テ掻寄ス。臥楊ノ有ル根ヲ拘ヘテ有。家燃畢テ澤膀ガ軍共家ノ跡ニ打寄" />
+    <LINE TYPE="本文" X="2795" Y="764" WIDTH="52" HEIGHT="1697" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ。燒々被射タル者共ノ員計ヘ。亦餘五ガ頭ハ何レゾナド問ヘバ。此レヲ其レナド" />
+    <LINE TYPE="本文" X="2724" Y="762" WIDTH="55" HEIGHT="1702" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="云奴原モ有ナリ。然テ皆返ス。今ハ四五十町許モ行スラムト思程ニ。我ガ郎等共ノ" />
+    <LINE TYPE="本文" X="2657" Y="760" WIDTH="53" HEIGHT="1711" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="外ニ有ル三四十許走ラセテ來タリ。此ノ燒頭ヲ見テ音ヲ合セテ泣事无限リ。馬兵" />
+    <SHAPE><POLYGON POINTS="2655,756,2655,2478,3756,2478,3756,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.883">
+    <LINE TYPE="タイトル本文" X="1618" Y="433" WIDTH="40" HEIGHT="238" CONF="0.297" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="ハ、原作ニ、今" />
+  <SHAPE><POLYGON POINTS="1583,429,1583,671,1658,671,1658,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2146" Y="755" WIDTH="58" HEIGHT="1703" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="五六十人許ハ來タリト思フ程ニ。餘五音ヲ聞デ。我レハ此レニゾ有ルト。兵共此レヲ" />
+    <LINE TYPE="本文" X="2076" Y="753" WIDTH="56" HEIGHT="1710" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="聞テ馬ヨリ丸ビ落テ。喜ビ泣キ爲ル事初ノ叫メキニ不劣。餘五陸ニ上タレバ郎等" />
+    <LINE TYPE="本文" X="2003" Y="753" WIDTH="60" HEIGHT="1711" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="共各家ニ人テ遺テ。或ハ衣ヲ持來リ。或ハ食物ヲ持來リ。或ハ弓箭兵伏ヲ持來リ。或" />
+    <LINE TYPE="本文" X="1935" Y="764" WIDTH="59" HEIGHT="1700" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ハ馬鞍ヲ持來レバ。餘五皆衣ヲ着物ヲ食テ後ニ云ク。我レ今夜被壓ツル初メニ遊" />
+    <LINE TYPE="本文" X="1865" Y="756" WIDTH="58" HEIGHT="1699" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="テ。山ニ入テ命ヲ可存シト云ドモ。迯ヌト云名ヲ世ニ不留ト思テ此ル目ヲ見ル" />
+    <LINE TYPE="本文" X="1796" Y="748" WIDTH="57" HEIGHT="1709" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="也。此ヲ何ガセムト爲ルト。邱等共ノ云ク。彼レハ勢多クシテ軍四五百人許有ケリ。" />
+    <LINE TYPE="本文" X="1726" Y="755" WIDTH="58" HEIGHT="1702" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="此方ニハ僅カニ五六十人許ニコソ侍メレ。其レヲ以テハ忽ニ何ガセサセ給ハムト" />
+    <LINE TYPE="本文" X="1655" Y="752" WIDTH="60" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="爲ル。然レバ後ノ目ヲ以テ軍ヲ集メテ。何ニモ戰ヒ可メ給キ也ト。餘五此レヲ聞テ云" />
+    <LINE TYPE="本文" X="1584" Y="760" WIDTH="60" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ク。尊遠ノ云フ所取モ可然シ。但シ我ガ思フ樣ハ。今夜ヒ家ノ内ニシテ燒キ被＿キ彼" />
+  <LINE TYPE="本文" X="1517" Y="758" WIDTH="57" HEIGHT="1691" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ナマシカバ。只今マデ命存セムカ。搆テ此ク遁レタレバ生タルニハ非ズ。一日ニテ" />
+    <LINE TYPE="本文" X="1442" Y="759" WIDTH="62" HEIGHT="1685" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="モ尊達ニ目ヲ見セムズレバ極タル恥也 然レバ我レ露蒼命ヲ不 惜マ。尊達ハ後ニ" />
+    <LINE TYPE="本文" X="1372" Y="752" WIDTH="59" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="軍ヲ儲テ可」戰也。我ニ於テハ只一人彼ガ家ニ向テ燒散スト思ハムニ。此クモ有ケ" />
+    <LINE TYPE="本文" X="1301" Y="755" WIDTH="59" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="リト見エテ一度ノ箭ヲ射懸テ死ト思也乃至子孫マデ此レハ極テ恥ニハ非ズヤ。後" />
+    <LINE TYPE="本文" X="1229" Y="762" WIDTH="61" HEIGHT="1686" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ニ軍ヲ發メ罸タラムハ極テ弊カリナム。命惜カラム尊達不可來。我レ一人ハ行ナ" />
+    <LINE TYPE="本文" X="1161" Y="759" WIDTH="59" HEIGHT="1687" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ムト云テ貝出立ニ出立ツ。然レバ鄭等共ノ後ノ日戰ハムト定ツルモ。此ヲ聞テ極タ" />
+    <LINE TYPE="本文" X="1092" Y="757" WIDTH="56" HEIGHT="1687" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="ル理リニ侍リ。亦可申樣无シ。只疾ク出立セ給ヘト云ヘバ。餘五出立トテ云ク。我レ" />
+    <SHAPE><POLYGON POINTS="1093,750,1093,2468,2206,2468,2206,750" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.670">
+    <LINE TYPE="本文" X="999" Y="883" WIDTH="44" HEIGHT="1380" CONF="0.339" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷廿五平維茂調藤原諸任議第五千百二十三" />
+  <SHAPE><POLYGON POINTS="1003,887,1003,1888,1043,1888,1043,887" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.660">
+    <LINE TYPE="本文" X="997" Y="2071" WIDTH="38" HEIGHT="181" ORDER="46" STRING="千百二十三" />
+  <SHAPE><POLYGON POINTS="997,2071,997,2252,1035,2252,1035,2071" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1003" Y="885" WIDTH="40" HEIGHT="1002" CONF="0.267" />
+  <BLOCK TYPE="ノンブル" X="3808" Y="2086" WIDTH="33" HEIGHT="180" CONF="0.435" />
+  <BLOCK TYPE="ルビ" X="3270" Y="859" WIDTH="17" HEIGHT="64" CONF="0.454" />
+</PAGE>
+
+</OCRDATASET>

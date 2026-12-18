@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s056.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.834">
+    <LINE TYPE="割注" X="3065" Y="480" WIDTH="43" HEIGHT="214" CONF="0.872" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="補、『恐當作鋪" />
+    <LINE TYPE="割注" X="2971" Y="477" WIDTH="40" HEIGHT="40" CONF="0.529" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="行" />
+  <LINE TYPE="割注" X="3008" Y="477" WIDTH="43" HEIGHT="248" CONF="0.841" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="次ニ可盡ノ、恐" />
+    <LINE TYPE="割注" X="2915" Y="480" WIDTH="43" HEIGHT="177" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="王、イ本元" />
+    <SHAPE><POLYGON POINTS="2914,477,2914,727,3108,727,3108,477" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.755">
+    <LINE TYPE="本文" X="3711" Y="949" WIDTH="47" HEIGHT="1314" CONF="0.743" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷一仙道王詣佛所出家語第廿三四十六" />
+  <SHAPE><POLYGON POINTS="3711,950,3711,2247,3758,2247,3758,950" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="3607" Y="806" WIDTH="59" HEIGHT="1713" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="立。三ニハ箭ヲ以テ射ルニ不ニ通ラ。四ニハ着ルニ善ク光有リ。王此甲ニ書ヲ副テ送" />
+    <LINE TYPE="本文" X="3537" Y="815" WIDTH="61" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ツ。使者是ヲ以テ影勝王ニ奉ル。王書ヲ披キ甲ヲ見テ希有也ト思フ。此甲ノ直ヲ量" />
+  <LINE TYPE="本文" X="3467" Y="814" WIDTH="61" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ルニ金ノ錢十億也。然レバ我國ニ此ニ可酬事ナクレバ。王慾給フ夏無限リ。其時" />
+    <LINE TYPE="本文" X="3396" Y="815" WIDTH="62" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ニ行雨大臣王ノ愁ヘ歎キ給ヘル氣色ヲ見テ申サク。此レ何度ニ依テゾト。王具ニ此" />
+    <LINE TYPE="本文" X="3329" Y="804" WIDTH="61" HEIGHT="1713" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="由ヲ答給フ。大臣ノ云ク。彼仙道王寳ノ甲一領ヲ送レリ。王ノ國ニハ佛在マス。此人" />
+    <LINE TYPE="本文" X="3257" Y="802" WIDTH="62" HEIGHT="1708" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="中ノ妙ナル資也。何者カ勝ム。十方世界ニ並ブ者無シ。王ノ宣ハク。此レ實也。然レ" />
+    <LINE TYPE="本文" X="3189" Y="806" WIDTH="62" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="バ其テバ何カ可爲ト。大臣ノ申サク。疊ノ上ニ佛ノ形像ヲ畫テ使ヲ馳テ可遣ト。" />
+    <LINE TYPE="本文" X="3118" Y="803" WIDTH="63" HEIGHT="1705" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="王ノ宣ハク。然レバ我佛ニ可申トテ佛ニ此由ヲ申給フ。佛宣ハク。善哉。妙ナル" />
+    <LINE TYPE="本文" X="3047" Y="801" WIDTH="62" HEIGHT="1713" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="心ヲ以テ一補ノ佛像ヲ畫シテ彼國ニ可ニ送ル。其畫像法ハ畫テ其像ノ下ニ三皈ヲ畫" />
+    <LINE TYPE="本文" X="2979" Y="803" WIDTH="62" HEIGHT="1715" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="クベシ。「次ニ可」畫ノ」次ニ十二縁生ノ流轉還滅ヲ書ベシ。其上ニ二行ニ顯テ可レ書・" />
+    <LINE TYPE="本文" X="2907" Y="795" WIDTH="65" HEIGHT="1712" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="其文ニ云。汝當求出離於佛敎勸補能降王生死軍如象推草合於此法律中常修不放抛" />
+    <LINE TYPE="本文" X="2839" Y="795" WIDTH="60" HEIGHT="1714" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="能竭煩惱海當盡苦邊際云云。王佛ノ教ニ隨テ皆書畢テ使ニ授テ云ク。汝此畫像ヲ彼" />
+    <LINE TYPE="本文" X="2771" Y="797" WIDTH="61" HEIGHT="1706" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="國ニ持至テ。廣ク明ナラム所ニテ幡蓋ヲ懸ケ。莊嚴微妙ニシテ香ヲ燒キ華ヲ散シテ" />
+    <LINE TYPE="本文" X="2701" Y="794" WIDTH="60" HEIGHT="1710" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="此像ヲ可ニ開ク。若シ問フ事有テ此ハ何物ゾト問バ。汝答テ云ベシ。此ハ佛形像也。" />
+    <LINE TYPE="本文" X="2631" Y="796" WIDTH="60" HEIGHT="1698" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="王位ヲ捨テ正覺ヲ成給ヘリキト。上下ノ字次第ニ可答ト教テ。畫像ヲ金銀ノ箱ニ" />
+    <LINE TYPE="本文" X="2562" Y="794" WIDTH="59" HEIGHT="1709" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="納テ書ヲ副テ。仙道王ノ所ニ送リ遣ス。使彼國ニ持至テ先ヅ書ヲ王ニ與フ。王書ヲ" />
+    <SHAPE><POLYGON POINTS="2562,795,2562,2525,3669,2525,3669,795" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.898">
+    <LINE TYPE="本文" X="1198" Y="479" WIDTH="62" HEIGHT="253" CONF="0.503" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="○君、當作仙道" />
+    <LINE TYPE="本文" X="1152" Y="482" WIDTH="57" HEIGHT="245" CONF="0.403" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="意改民作者令" />
+    <SHAPE><POLYGON POINTS="1152,480,1152,731,1259,731,1259,480" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2162" Y="808" WIDTH="63" HEIGHT="1710" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="得テ披キ讀テ。忽ニ忿ノ心ヲ發シテ大臣ニ告テ云ク。我未ダ我國ノ善惡ノ有樣ヲ" />
+    <LINE TYPE="本文" X="2096" Y="808" WIDTH="64" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="不知ラ。何ゾ奇異ナル勝妙ノ者ヲ遣スルゾト。大臣答テ云。昔聞キ。彼王ヲ量ラバ" />
+    <LINE TYPE="本文" X="2025" Y="808" WIDTH="64" HEIGHT="1717" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="大王ヲ更ニ輕ムル事非シ。然レバ其言ハ可ニ隨給」ト。使道路ニシテ幡蓋ヲ懸ケ。莊" />
+    <LINE TYPE="本文" X="1952" Y="807" WIDTH="66" HEIGHT="1716" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="嚴微妙ニシテ香ヲ燒キ華ヲ散シテ諸ノ人ヲ集テ遣ス。仙道王自四兵ヲ引將テ行向" />
+    <LINE TYPE="本文" X="1885" Y="811" WIDTH="61" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="テ。此微妙ノ莊嚴ヲ見テ。心ニ此ヲ不信シテ輕メムト思テ。大臣ニ告テ云ク。汝等" />
+    <LINE TYPE="本文" X="1813" Y="805" WIDTH="62" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="速ニ四兵ヲ可集ム。我行テ彼ノ摩竭提國ヲ罸ムト思フト。大臣答テ云。此事善ク" />
+    <LINE TYPE="本文" X="1743" Y="805" WIDTH="64" HEIGHT="1716" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="可令 思惟 ト 王書ノ如ク城ニ送リ至テ畵像ヲ開テ見ル。其ノ時ニ中國ノ商人" />
+    <LINE TYPE="本文" X="1672" Y="803" WIDTH="65" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="來テ。此佛像ヲ見テ異口同音ニ南無佛陀ト稱ス。仙道王此ヲ聞テ身毛堅テ恐ヂ怖ル" />
+    <LINE TYPE="本文" X="1604" Y="813" WIDTH="62" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ルコト無限リ。次第ニ其義ヲ問ニ。商人具ニ其旨ヲ答フ。王其文ヲ誦シテ宮ニ返" />
+    <LINE TYPE="本文" X="1533" Y="814" WIDTH="62" HEIGHT="1699" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ス。此文ヲ思惟シテ天曉ニ至テ座ヲ不起シテ。須陀垣果ヲ得タリ。其後仙道王書ヲ" />
+    <LINE TYPE="本文" X="1463" Y="800" WIDTH="62" HEIGHT="1714" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="以テ影勝王ノ許ニ送テ云ク。我君ノ恩ニ依ルガ故ニ。今眞諦ヲ見ル事ヲ得タリ。願" />
+    <LINE TYPE="本文" X="1396" Y="806" WIDTH="63" HEIGHT="1710" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ハ比丘ヲ見ト思フ。此所ニ可令來ト。影勝王書ヲ讀テ即佛ノ御許へ詣テ白テ言" />
+    <LINE TYPE="本文" X="1325" Y="808" WIDTH="66" HEIGHT="1706" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ク。仙道王初果ヲ證スル吏既ニ如此シ。亦比丘ヲ見ムト云。我思フニ迦多演那比丘" />
+    <LINE TYPE="本文" X="1255" Y="802" WIDTH="62" HEIGHT="1716" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="彼所ニ緣有リ。速ニ可遣。佛ノ敎ニ隨テ迦多演那五百ノ比丘ヲ半シテ勝音城ニ行" />
+    <LINE TYPE="本文" X="1182" Y="811" WIDTH="64" HEIGHT="1706" CONF="0.850" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="ヌ。影勝王ニ云ク。君緣生ヲ悟テ初果ヲ得タリト云。隨テ佛五百ノ比丘ヲ遣ス。君自" />
+  <LINE TYPE="本文" X="1117" Y="801" WIDTH="60" HEIGHT="1704" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="來テ可迎。亦一ノ寺ヲ造テ五百ノ房可遣。福ヲ得ム事量リ可無ルト。比丘機ニ" />
+    <SHAPE><POLYGON POINTS="1111,800,1111,2530,2226,2530,2226,800" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.742">
+    <LINE TYPE="本文" X="1028" Y="942" WIDTH="44" HEIGHT="1003" CONF="0.690" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷一仙道王詣佛所出家語第廿三" />
+    <SHAPE><POLYGON POINTS="1029,942,1029,1936,1071,1936,1071,942" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1028" Y="942" WIDTH="44" HEIGHT="1003" CONF="0.408" />
+  <BLOCK TYPE="柱" X="3711" Y="949" WIDTH="47" HEIGHT="1314" CONF="0.282" />
+  <BLOCK TYPE="ノンブル" X="1024" Y="2133" WIDTH="40" HEIGHT="110" CONF="0.762" />
+  <BLOCK TYPE="ルビ" X="1160" Y="2423" WIDTH="23" HEIGHT="30" CONF="0.274" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s153.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="キャプション" X="3673" Y="964" WIDTH="65" HEIGHT="1332" CONF="0.575" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷五國王狩鹿兒鹿母夫人爲后語第五二百四十" />
+    <SHAPE><POLYGON POINTS="3674,964,3674,2297,3738,2297,3738,964" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3560" Y="826" WIDTH="84" HEIGHT="1699" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="衣洗タル所ニ行フ。其汁ヲ飮ミ亦小便ノ所ヲ尋テ舐ル。其ノ後其ノ鹿ハ懷姙ヲシ" />
+    <LINE TYPE="本文" X="3487" Y="830" WIDTH="89" HEIGHT="1703" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="テケリ。月能テ一ノ女ノ子ヲ産セリ。既ニ此レ人ト有リ。南ノ岳ノ仙人鹿ノ悲ミ異" />
+    <LINE TYPE="本文" X="3418" Y="827" WIDTH="86" HEIGHT="1707" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ク聲ヲ聞テ。哀ミノ心ヲ發シテ出テ見レバ。鹿ノ母一人ノ女ノ子ヲ舐ル。仙人ノ來" />
+    <LINE TYPE="本文" X="3348" Y="829" WIDTH="87" HEIGHT="1703" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ルヲ見テ女子ヲ捨テ去ヌ。其ノ時ニ仙人此ノ女子ヲ見ニ。未ダ兄モ不習ハス心地" />
+    <LINE TYPE="本文" X="3279" Y="828" WIDTH="85" HEIGHT="1694" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニ。端正美麗ニシテ嚴シキ疫無限リ。仙人此ヲ哀ビテ。我ガ草ノ衣ニ此ノ兒ヲ羨ミ" />
+    <LINE TYPE="本文" X="3210" Y="821" WIDTH="85" HEIGHT="1706" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ極ニ將行ヌ。時々ノ草ノ頭ヲ捨テ此ヲ養フ。而ル程ニ自然ニ年月ヲ經テ。此ノ患" />
+    <LINE TYPE="本文" X="3138" Y="825" WIDTH="88" HEIGHT="1701" CONF="0.844" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ娘既ニ年十四ニ成ヌ。此ノ女ヲ以テ火ヲ令埋テ不令溶。然レバ仙人ノ栖ニ火" />
+    <LINE TYPE="本文" X="3075" Y="797" WIDTH="93" HEIGHT="1726" CONF="0.845" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="絶ル変無シ。而ル間或ル朝ニ火既ニ消ス。仙人女子ニ云ク。我レ年來此ノ極ニ未ダ" />
+    <LINE TYPE="本文" X="3000" Y="813" WIDTH="89" HEIGHT="1704" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="火ヲ絶ツ吏無カリツ。而ルニ汝ヂ今朝何ゾ火ヲ消セル。汝速ニ此ノ北ノ岳ノ仙人ノ" />
+    <LINE TYPE="本文" X="2933" Y="810" WIDTH="93" HEIGHT="1710" CONF="0.826" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="許ニ行テ。火ヲ取テ可ク持來」シト。處ノ女仙人ノ敎ニ隨ヒテ。北ノ岳ノ仙人ノ許ニ" />
+  <LINE TYPE="本文" X="2860" Y="810" WIDTH="93" HEIGHT="1715" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="行ニ。足テ持上ル毎ニ蓮花生ゼリ。既ニ行キ至テ火ヲ取ニ。北ノ北ノ岳ノ仙人此ノ女" />
+    <LINE TYPE="本文" X="2789" Y="814" WIDTH="93" HEIGHT="1714" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ノ見毎跡ニ蓮華ノ生ゼルヲ見テ。奇異ノ思ヲ處テ云ク。汝デ火ヲ浮ムト思ハヾ。先" />
+    <LINE TYPE="本文" X="2717" Y="808" WIDTH="93" HEIGHT="1717" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="デ我ガ室ヲ七通可ニ廻ル。其後ニ火ヲ與ヘムト。云フニ隨テ七通ヲ廻リ畢テ。火ヲ得" />
+    <LINE TYPE="本文" X="2649" Y="808" WIDTH="92" HEIGHT="1711" CONF="0.845" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ本ノ所ニ還リヌ。其ノ後ニ其ノ國ノ大王詣ノ大臣百官ヲ引將テ。此山ニ入テ諸ノ" />
+    <LINE TYPE="本文" X="2582" Y="802" WIDTH="84" HEIGHT="1718" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="鹿ヲ狩ラシムル程ニ。此ノ北ノ岳ノ仙ノ室ニ行キ至テ。室ノ廻リニ蓮華生ゼルヲ見" />
+    <LINE TYPE="本文" X="2510" Y="806" WIDTH="86" HEIGHT="1713" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ大キニ驚テ宣ハク。今日我レ此ニ來テ奇異ノ哀ヲ見ル。善哉々々。我レ大キニ歡" />
+    <SHAPE><POLYGON POINTS="2506,804,2506,2535,3642,2535,3642,804" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.734">
+    <LINE TYPE="本文" X="1089" Y="469" WIDTH="43" HEIGHT="185" CONF="0.601" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="亦、恐當作ヌ" />
+    <SHAPE><POLYGON POINTS="1088,469,1088,655,1132,655,1132,469" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2082" Y="810" WIDTH="88" HEIGHT="1698" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="喜ス。仙人王ニ申シテ云ク。此レ我ガ徳ニ非ズ。此ノ南ノ岳ニ仙人有リ。一人ノ女子" />
+    <LINE TYPE="本文" X="2019" Y="814" WIDTH="87" HEIGHT="1687" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="テ生育セリ。其ノ女子端正美麗ナル事並ビ無シ。其ノ女今朝仙人ノ使トノ火ヲ収ム" />
+    <LINE TYPE="本文" X="1941" Y="809" WIDTH="92" HEIGHT="1699" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ガ爲ニ此室ニ至ル間。足ツ持上ルニ隨テ。其ノ毎跡ニ生ぜル所ノ蓮華也ト。大王此" />
+    <LINE TYPE="本文" X="1874" Y="811" WIDTH="96" HEIGHT="1696" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ叟ヲ聞テ。其ノ所ヲ去テ南ノ岳ノ仙人ノ極ニ行キ給テ。仙人ニ語テ宜ハク。汝ガ" />
+    <LINE TYPE="本文" X="1804" Y="803" WIDTH="94" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="許ニ女人有ト聞ク。我ニ可」令」得シト。仙人ノ云ク。我レ貧シキ身ニ一人ノ女ヲ具" />
+    <LINE TYPE="本文" X="1735" Y="802" WIDTH="92" HEIGHT="1707" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="セリ。不申可ニ惜ム。但シ未ダ稚クメ人ヲ見ル事無シ。幼ヨリ深キ山ニ住テ世テ世ヲ知" />
+    <LINE TYPE="本文" X="1662" Y="803" WIDTH="95" HEIGHT="1704" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ラ。草ヲ以テ服トシ菓ヲ捨テ食トセリ。亦此ノ女ハ畜生ノ生ゼリシ者也ト云テ。生" />
+    <LINE TYPE="本文" X="1593" Y="807" WIDTH="94" HEIGHT="1697" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="シシ鞍ノ叟ヲ具ニ申ス。王此ノ由ヲ聞テ宜ハク。畜生ノ生ゼル者也トモ我レ更ニ苦" />
+    <LINE TYPE="本文" X="1522" Y="800" WIDTH="91" HEIGHT="1705" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ミ有クト。仙人王ノ仰ニ依テ女ヲ將出テ奉ル。王女ヲ喚取テ見給フニ。實ニ端正美" />
+    <LINE TYPE="本文" X="1455" Y="794" WIDTH="93" HEIGHT="1700" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="麗ナル事良者ト不見。然レバ忽ニ香湯ヲ以テ令沐浴しテ。百室ノ瓔珞ヲ以テ其ノ" />
+    <LINE TYPE="本文" X="1385" Y="794" WIDTH="92" HEIGHT="1694" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="身ヲ症嚴シテ。大象ニ合乘テ百千万ノ人前後ニ顕殺シ。微妙ノ妓樂ヲ測ヘテ宮ニ" />
+  <LINE TYPE="本文" X="1316" Y="791" WIDTH="93" HEIGHT="1700" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="通リ給フ。其ノ程父ノ仙人ハ高キ山ノ頂ニ昇テ。遙ニ此ノ女ノ行ヲ見テ。日暫クモ" />
+    <LINE TYPE="本文" X="1250" Y="792" WIDTH="98" HEIGHT="1704" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="不留メ見送テ。女ノ遙ニ近ク行フ不見ヘ成スル時ニナム本ノ栖ニ還テ。涙ヲ流" />
+    <LINE TYPE="本文" X="1177" Y="801" WIDTH="92" HEIGHT="1691" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="メ慈ヒ悲ム夏無限リ。大王ハ既ニ宮ニ還リ着キ給ヒヌ。女ヲ宮殿ニ居テ拜シテ第" />
+    <LINE TYPE="本文" X="1112" Y="803" WIDTH="91" HEIGHT="1684" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="一ノ后ト立テ。名テバ鹿母夫人ト云フ。其ノ時ニ諸ノ小國ノ王大臣百官皆來テ此ヲ" />
+    <LINE TYPE="本文" X="1042" Y="789" WIDTH="91" HEIGHT="1702" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="喜ブ。王此ヲ見給フニ心嘉シケメ更ニ他ノ思ヒナシ。而ル程ニ此ノ后懐妊シヌ。王" />
+    <SHAPE><POLYGON POINTS="1045,792,1045,2518,2171,2518,2171,792" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.844">
+    <LINE TYPE="タイトル本文" X="951" Y="925" WIDTH="69" HEIGHT="1347" CONF="0.524" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷五國王狩鹿見鹿母、夫人爲后暗第五二百四十一" />
+  <SHAPE><POLYGON POINTS="951,926,951,2272,1020,2272,1020,926" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="951" Y="925" WIDTH="69" HEIGHT="1347" CONF="0.275" />
+  <BLOCK TYPE="柱" X="1089" Y="469" WIDTH="43" HEIGHT="185" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

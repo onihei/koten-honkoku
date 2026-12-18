@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s271.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="本文" X="2789" Y="437" WIDTH="41" HEIGHT="161" CONF="0.623" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="也、今意補" />
+    <SHAPE><POLYGON POINTS="2789,437,2789,598,2830,598,2830,437" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.405">
+    <LINE TYPE="本文" X="3734" Y="901" WIDTH="51" HEIGHT="1363" CONF="0.353" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十楊貴妃依皇・寵被穀語第七四百七十六" />
+    <SHAPE><POLYGON POINTS="3734,901,3734,2264,3785,2264,3785,901" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.960">
+    <LINE TYPE="本文" X="3621" Y="763" WIDTH="69" HEIGHT="1704" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="リ給ニケリ。其ノ時ニ天皇然ル吏有シゾカシト思シ出テ。悔ヒ給フ支無限カリケ" />
+    <LINE TYPE="本文" X="3552" Y="765" WIDTH="70" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="リ。然レバ何デカ不足テハ止マムトテ召ケレドモ。耻テ參リ不給ハ」シテ止ニケ" />
+    <LINE TYPE="本文" X="3482" Y="761" WIDTH="69" HEIGHT="1702" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ。此ヲ上陽人ト云フ。物ノ心知タラム人ハ此ヲ見テ心モ付カツトテ。此ナン語リ" />
+    <LINE TYPE="本文" X="3432" Y="757" WIDTH="47" HEIGHT="308" CONF="0.833" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3353" Y="798" WIDTH="57" HEIGHT="816" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="唐玄宗后楊貴妃依皇寵被殺語第七。" />
+    <LINE TYPE="本文" X="3271" Y="755" WIDTH="68" HEIGHT="1720" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。震旦ノ唐ノ代ニ立宗ト申ス帝王御クリ。性本ヨリ色ヲ好ミ女ヲ愛シ給フ心" />
+    <LINE TYPE="本文" X="3200" Y="754" WIDTH="69" HEIGHT="1720" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="有ケリ。而ルニ寵思シケル后女御有ケリ。后宮ト云ヒ。女御ヲバ武濟妃 云ク" />
+    <LINE TYPE="本文" X="3133" Y="764" WIDTH="65" HEIGHT="1707" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ル。天皇此ノ人々ヲ朝暮ニ愛博キ給ケル程ニ。其ノ二人ノ后女御次ギテ失ニケレバ。" />
+    <LINE TYPE="本文" X="3061" Y="760" WIDTH="66" HEIGHT="1716" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="天皇無限ク思ヒ歎キ給ケレドモ甲斐無テ。只彼ノ人々ニ似タラム女ヲ見ント。强" />
+    <LINE TYPE="本文" X="2990" Y="766" WIDTH="65" HEIGHT="1710" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニ願ヒ求メ給ケルニ。人ヲ以テ求給ハムニ心モト無クヤ思シクム。天皇自ラ宮ヲ出" />
+    <LINE TYPE="本文" X="2919" Y="762" WIDTH="66" HEIGHT="1712" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="テ遊ビ行キ所々ヲ見給ケルニ。弘農ト云フ所ニ至リ給クリ。其所ニ一ノ楊ノ庵有リ。" />
+    <LINE TYPE="本文" X="2850" Y="757" WIDTH="65" HEIGHT="1718" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="其ノ庵ニ一人ノ翁居タリ。楊玄珠ト云フ。帝人ヲ其庵ニ入レテ令見給フニ。楊玄瑛" />
+    <LINE TYPE="本文" X="2780" Y="761" WIDTH="66" HEIGHT="1706" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ガ一人ノ娘有リ。形チ端正ニシ有樣ノ微妙キ夏世ニ並ビ無シ。光ヲ放ツガ如キ也也。" />
+    <LINE TYPE="本文" X="2710" Y="756" WIDTH="67" HEIGHT="1721" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="使此ヲ見テ天皇ニ此ノ由ヲ奏スルニ。天皇喜ムデ速ニ將參レトテ。楊玄瑛ニ命メ其" />
+    <LINE TYPE="本文" X="2640" Y="755" WIDTH="67" HEIGHT="1719" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="娘ヲ將返リ玉フニ。三千人ノ中ニ只此人ナム勝レタリケリ。名ヲバ楊貴妃ト云。然" />
+    <LINE TYPE="本文" X="2571" Y="762" WIDTH="63" HEIGHT="1699" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="レバ他ノ事無ク夜ル晝翫ビ給ケル程ニ。世ノ中ノ政モ不知給テ。只春ハ花ヲ共ニ" />
+    <SHAPE><POLYGON POINTS="2573,752,2573,2484,3689,2484,3689,752" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.762">
+    <LINE TYPE="本文" X="1630" Y="424" WIDTH="45" HEIGHT="249" CONF="0.316" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="揚テ、此上恐脫" />
+    <LINE TYPE="本文" X="1598" Y="423" WIDTH="33" HEIGHT="148" CONF="0.368" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="餅ヲ二字" />
+    <SHAPE><POLYGON POINTS="1595,421,1595,674,1676,674,1676,421" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="2124" Y="751" WIDTH="55" HEIGHT="1711" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="興シ。夏ハ泉ニ並テ冷ミ。秋ハ月ヲ相見テ長ス。冬ハ雪ヲ二人見給ケリ。此樣ニテ天" />
+    <LINE TYPE="本文" X="2052" Y="751" WIDTH="57" HEIGHT="1707" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="皇聊ノ御暇モ無クテ。此女御ノ兄ニ楊國忠ト云ケル人ニナム。世ノ政ヲバ任セ給" />
+    <LINE TYPE="本文" X="1982" Y="754" WIDTH="56" HEIGHT="1701" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="タリケル。此レニ依テ世ノ極リ歎キニテナム有ケル。然レバ世ノ人ノ云合ヘリケル" />
+    <LINE TYPE="本文" X="1912" Y="750" WIDTH="57" HEIGHT="1707" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="樣ハ。世ニ有ラム人ハ男子ヲバ不儲シテ女子ヲ可儲キ也ケリト潦ケル。此ク世ノ" />
+    <LINE TYPE="本文" X="1842" Y="749" WIDTH="57" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="騷ギニテ有ケルヲ。其ノ時ノ大臣ニテ安祿山ト云人有ケリ。心賢ク思是有ケル人ニ" />
+    <LINE TYPE="本文" X="1769" Y="752" WIDTH="59" HEIGHT="1712" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="テ。此ノ女御ノ寵ニ依テ世ノ中ノ失ヌル支ヲ歎キ。何デ此ノ女御ヲ失ナヒテ世ヲ直" />
+    <LINE TYPE="本文" X="1701" Y="753" WIDTH="55" HEIGHT="1713" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="サムト思フ心有テ。安祿山密ニ軍ヲ調ヘテ王宮ニ押入ル。時ニ天皇恐怖シ給テ。楊" />
+    <LINE TYPE="本文" X="1628" Y="747" WIDTH="58" HEIGHT="1717" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="貴妃ヲ相具ノ王宮ヲ迯給フニ。楊國忠モ共ニ迯ル間。天皇ノ御共ニ有ル陳立禮ト云" />
+    <LINE TYPE="本文" X="1560" Y="754" WIDTH="56" HEIGHT="1700" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="フ人。揚テ楊國忠ヲ殺シツ。其後陳立禮鉾ヲ腰ニ遂テ御輿ノ前ニ跪テ天皇ヲ禮メ" />
+    <LINE TYPE="本文" X="1487" Y="747" WIDTH="59" HEIGHT="1715" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="申メ申サク。楊貴妃ヲ哀ビ給フニ依テ世ノ政ヲ不知給ハ。此ニ依テ世既□何支" />
+    <LINE TYPE="本文" X="1421" Y="751" WIDTH="56" HEIGHT="1701" CONF="0.810" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="カ此ニ過ム。願クハ其ノ楊貴妃ヲ給ハリテ天下ノ 天皇悲ビノ" />
+  <LINE TYPE="本文" X="1348" Y="750" WIDTH="60" HEIGHT="1712" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="心深クノ愛ニ不堪レバノ給フ支無シ。而ル間楊貴妃迯テ堂内ニ入テ。佛ノ光ニ立" />
+    <LINE TYPE="本文" X="1278" Y="748" WIDTH="60" HEIGHT="1708" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="副テ隱ルト云ヘドモ。陳玄禮此ヲ見付テ。捕テ練絹ヲ以テ楊貴妃ノ頸ヲ結テ殺シ" />
+    <LINE TYPE="本文" X="1208" Y="779" WIDTH="59" HEIGHT="1678" CONF="0.866" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ツ。天皇此レヲ見給ニ。肝碎ケ心迷テ泪ヲ流ス支雨ノ如シ。見給フニ難堪カリケ" />
+    <LINE TYPE="本文" X="1137" Y="756" WIDTH="61" HEIGHT="1705" CONF="0.854" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="ム。然レドモ道理ノ至レルニ依テ虞ノ心ハ無シ。然テ安祿山ハ天皇ヲ追出シテ。王" />
+    <LINE TYPE="本文" X="1065" Y="748" WIDTH="61" HEIGHT="1700" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="宮ニ在テ世ヲ政ツ間即チ死ニケリ。然レバ玄宗御子ニ位ヲ讓テ。我レ者大上天皇ニ" />
+    <SHAPE><POLYGON POINTS="1061,746,1061,2467,2183,2467,2183,746" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.424">
+    <LINE TYPE="本文" X="978" Y="885" WIDTH="41" HEIGHT="944" CONF="0.346" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷十 楊貴妃依皇寵被殺語第七" />
+    <LINE TYPE="本文" X="973" Y="2078" WIDTH="38" HEIGHT="180" CONF="0.570" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="44" STRING="四百七十七" />
+    <SHAPE><POLYGON POINTS="974,884,974,2263,1019,2263,1019,884" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="978" Y="885" WIDTH="41" HEIGHT="944" CONF="0.363" />
+  <BLOCK TYPE="ルビ" X="2178" Y="1111" WIDTH="24" HEIGHT="75" CONF="0.266" />
+</PAGE>
+
+</OCRDATASET>

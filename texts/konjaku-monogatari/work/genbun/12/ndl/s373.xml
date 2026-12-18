@@ -1,0 +1,68 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s373.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.659">
+    <LINE TYPE="本文" X="3461" Y="470" WIDTH="46" HEIGHT="212" CONF="0.253" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="椙、一本作榲" />
+    <LINE TYPE="割注" X="3388" Y="468" WIDTH="50" HEIGHT="245" CONF="0.377" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="宿リ、一本押本" />
+    <LINE TYPE="割注" X="3359" Y="467" WIDTH="41" HEIGHT="179" CONF="0.708" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="此下有ツ字" />
+    <LINE TYPE="本文" X="3233" Y="462" WIDTH="70" HEIGHT="250" CONF="0.395" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="也、一本押本作" />
+    <SHAPE><POLYGON POINTS="3228,462,3228,714,3503,714,3503,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.770">
+    <LINE TYPE="本文" X="3731" Y="940" WIDTH="67" HEIGHT="1324" CONF="0.772" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="今昔物語卷十二愛宕叢山好延持運者語第卅九六百八十" />
+    <SHAPE><POLYGON POINTS="3731,940,3731,2264,3797,2264,3797,940" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.925">
+    <LINE TYPE="本文" X="3615" Y="798" WIDTH="90" HEIGHT="1707" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="无ク成ヌ。其ノ後道心ヲ發シテ偏ヘニ世ノ榮花ヲ弃テ。愛宕護ノ山ニ入テ南星ノ谷" />
+    <LINE TYPE="本文" X="3547" Y="799" WIDTH="104" HEIGHT="1705" CONF="0.716" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ト云フ所ニ寵居テ。无緣三昧ヲ行テ十二時ニ寳ノ螺ヲ吹テ。六時ノ懺法ヲ行テ法花" />
+    <LINE TYPE="本文" X="3474" Y="791" WIDTH="95" HEIGHT="1703" CONF="0.841" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="經ヲ讀誦ス。而ル團結縁ノ爲ニ葛本ノ山ニ入テ修行セルト思テ十月時ニ入ヌ。峯ヲ" />
+    <LINE TYPE="本文" X="3407" Y="789" WIDTH="95" HEIGHT="1707" CONF="0.809" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="通テ修行スル間。心ヲ至シテ法花經ヲ語ス。而ルニ極テ高ク大ナル居ノ木有リ。其" />
+    <LINE TYPE="本文" X="3338" Y="795" WIDTH="89" HEIGHT="1696" CONF="0.822" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ本ニ宿リ。本尊ヲ歴奉テ。其ノ前ニシテ法花經ヲ誦ス。月極テ明シ。子時許ニ此ノ" />
+    <LINE TYPE="本文" X="3271" Y="782" WIDTH="92" HEIGHT="1709" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="本ノ末ニ飛ビ居ル者房ニ見ユ。本極テ高クシテ何者ト云フ事ヲ不知ズ。此レ定メ" />
+    <LINE TYPE="本文" X="3199" Y="787" WIDTH="94" HEIGHT="1696" CONF="0.804" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ持經者ヲ燒亂セムガ爲ニ惡兒ノ來レルカト深ク恐レヲ成スト云ヘドモ。偏ヘニ" />
+    <LINE TYPE="本文" X="3129" Y="780" WIDTH="95" HEIGHT="1705" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="經ノ威力ヲ凍テ音ヲ果テ讀誦ス。既ニ曉ニ成スラムト思フ程ニ。此ノ木ノ末ニ居ル" />
+    <LINE TYPE="本文" X="3062" Y="784" WIDTH="94" HEIGHT="1706" CONF="0.764" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ト見クル者細ク幽ナル音ニテ極テ貴ク。是人之功徳。元迫无有窮。如十方虚空。不可" />
+    <LINE TYPE="本文" X="2992" Y="776" WIDTH="93" HEIGHT="1705" CONF="0.823" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="沸遍際ト誦シテ立テ飛ビ去ス。持經者何者ゾト見ルト思テ。見上グト云ヘドモ其ノ" />
+    <LINE TYPE="本文" X="2921" Y="774" WIDTH="91" HEIGHT="1712" CONF="0.738" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="躰ヲ見得ル事无シ。只景ノ如クシテ飛ビ去ヌ。其後持經者思フニ。此レハ我女法花" />
+    <LINE TYPE="本文" X="2845" Y="773" WIDTH="100" HEIGHT="1712" CONF="0.810" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="綱ヲ誦スルヲ聞テ仙人ノ貴シト思テ。木ノ末ニ留テ終夜聞テ立テ飛去ルトテ。如此" />
+    <LINE TYPE="本文" X="2782" Y="778" WIDTH="93" HEIGHT="1702" CONF="0.696" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ク誦シテ去ル也ケリト心得テ禮拜シ貴ビタリ。返テ後橫川ノ源信僧都ニ此ノ事ヲ" />
+  <LINE TYPE="本文" X="2707" Y="772" WIDTH="93" HEIGHT="1714" CONF="0.816" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="語ケレバ。僧都此レヲ聞テ泣ミク貴ビ悲ビ給ヒタリ。圓久遂ニ命終ル時。彼ノ南星" />
+    <LINE TYPE="本文" X="2649" Y="778" WIDTH="80" HEIGHT="1463" CONF="0.716" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ノ峯ニシテ法花經ヲ誦シテ貴クテ失ニケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2593" Y="816" WIDTH="66" HEIGHT="636" CONF="0.752" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="愛宕護山好延持經者語第卅九。" />
+    <SHAPE><POLYGON POINTS="2590,772,2590,2507,3719,2507,3719,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="本文" X="2148" Y="442" WIDTH="40" HEIGHT="249" CONF="0.262" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="持經、此下恐脫" />
+    <SHAPE><POLYGON POINTS="2112,441,2112,691,2188,691,2188,441" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.902">
+    <LINE TYPE="割注" X="1711" Y="442" WIDTH="41" HEIGHT="249" CONF="0.838" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="故、一本押本元" />
+    <LINE TYPE="割注" X="1641" Y="441" WIDTH="40" HEIGHT="248" CONF="0.835" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="□一、押本作某" />
+  <SHAPE><POLYGON POINTS="1641,440,1641,691,1753,691,1753,440" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="2113" Y="761" WIDTH="58" HEIGHT="1714" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。愛宕誰ノ山ニ好延持經ト云フ聖人有ケリ。年來彼ノ山ニ住ミテ。師ニ随テ法" />
+    <LINE TYPE="本文" X="2045" Y="768" WIDTH="59" HEIGHT="1707" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="花經ヲ受ク持テ。毎日ニ卅部ヲ讀誦シテ。此ノ山ニシテ卅四年ヲ過ス。而ル間金峯" />
+    <LINE TYPE="本文" X="1972" Y="765" WIDTH="61" HEIGHT="1708" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="山ニ詣ヅ。返ル間奈良坂ニシテ盗人ニ値ヌ。盜人ニ寄來テ忽持經者ノ衣ノ頭ヲ取テ" />
+    <LINE TYPE="本文" X="1903" Y="767" WIDTH="60" HEIGHT="1707" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="引キ伏レバ。持經者遙ニ音ヲ擧テ。法花經我レヲ助ケ給ヘト三度間ブ。其ノ時ニ盜" />
+    <LINE TYPE="本文" X="1833" Y="767" WIDTH="58" HEIGHT="1707" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="人心ニ何ニ思エケルニカ有ケム。人ノ來テ捕ヘムトセム如クニ。持經者ヲ弃テヽ皆" />
+    <LINE TYPE="本文" X="1761" Y="767" WIDTH="59" HEIGHT="1707" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="迯テ去ヌ。其後偏ニ持經者。此レ法花經ノ靈驗ノ至セル所。金峯山ノ藏王ノ守リ給" />
+    <LINE TYPE="本文" X="1689" Y="775" WIDTH="60" HEIGHT="1701" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="フ故也ト知テ。愛宕護ノ山ニ返テ彌ヨ法花經ヲ讀誦シテ。房ノ外ニ出ル事无シ。而" />
+    <LINE TYPE="本文" X="1619" Y="771" WIDTH="60" HEIGHT="1705" CONF="0.847" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ル間德大寺ト云フ所ニ 阿闍梨ト云フ人有リ。其ノ人ノ夢ニ。愛宕護ノ山ニ行" />
+  <LINE TYPE="本文" X="1551" Y="768" WIDTH="57" HEIGHT="1704" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ク大ナル池有。池ノ束ノ方ニ西ニ向テ僧居タリ。手ニ香爐ヲ取テ法花經ヲ讀誦ス。" />
+    <LINE TYPE="本文" X="1480" Y="764" WIDTH="58" HEIGHT="1703" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="西ノ方ヨリ紫ノ雲聳テ來ル。其ノ上ニ大ナル金蓮花有。此ノ池ノ中ニ留ス。僧口ニ" />
+    <LINE TYPE="本文" X="1413" Y="765" WIDTH="55" HEIGHT="1706" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="法花經ヲ讀テ手ニ香爐ヲ取テ。土ヲ踏ムガ如ク池ノ水ノ上ヲ踏テ。蓮華ニ乘テ西ヲ" />
+    <LINE TYPE="本文" X="1342" Y="766" WIDTH="56" HEIGHT="1712" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="指テ去ヌ。阿闍梨此レヲ見テ。此レハ誰ト云フ人ノ極樂ニ參リ給フゾト問ヘバ。僧" />
+    <LINE TYPE="本文" X="1273" Y="763" WIDTH="55" HEIGHT="1713" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="愛宕護ノ山ノ峯ニ住ム好延也ト云フト見テ夢覺ス。阿闍梨驚テ此ヲ試ムガ爲ニ。忽" />
+    <LINE TYPE="本文" X="1201" Y="762" WIDTH="58" HEIGHT="1709" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="ニ下僧一人ヲ愛宕護ニ遣ル。教ヘテ云ク。愛宕護ノ峰ニ好延ト云フ聖人ヤ有ルト" />
+    <LINE TYPE="本文" X="1132" Y="761" WIDTH="57" HEIGHT="1708" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="問テ返來レト云テ遣リツ。即チ返來テ云ク。好延持經者ト云フ人有ケリ。日來惱テ" />
+    <LINE TYPE="本文" X="1067" Y="761" WIDTH="54" HEIGHT="1710" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="此ノ曉ニ死ニケリ。房ニ弟子共泣キ悲ムデナム有ツルト語ル。阿闍梨其ノ時ニナ" />
+    <SHAPE><POLYGON POINTS="1065,760,1065,2484,2171,2484,2171,760" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.705">
+    <LINE TYPE="本文" X="971" Y="903" WIDTH="45" HEIGHT="1354" CONF="0.625" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷十二愛宕護山好延持經者語第卅九六百八十一" />
+    <SHAPE><POLYGON POINTS="971,904,971,2257,1015,2257,1015,904" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="971" Y="903" WIDTH="45" HEIGHT="1354" CONF="0.412" />
+</PAGE>
+
+</OCRDATASET>

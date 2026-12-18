@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s383.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.849">
+    <LINE TYPE="本文" X="3130" Y="451" WIDTH="36" HEIGHT="194" CONF="0.344" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="所、押本作衆" />
+    <SHAPE><POLYGON POINTS="3130,450,3130,645,3166,645,3166,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="本文" X="2777" Y="447" WIDTH="40" HEIGHT="192" CONF="0.384" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="病、一本作キ" />
+    <SHAPE><POLYGON POINTS="2777,447,2777,639,2817,639,2817,447" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.776">
+    <LINE TYPE="本文" X="3775" Y="915" WIDTH="44" HEIGHT="996" CONF="0.630" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷十三 理滿持經者顯經驗語第九" />
+    <SHAPE><POLYGON POINTS="3775,915,3775,1911,3819,1911,3819,915" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="3779" Y="2102" WIDTH="33" HEIGHT="66" CONF="0.269" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="七百" />
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3671" Y="771" WIDTH="54" HEIGHT="1709" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="許踊リ上ガリテ。軸本ヨリ縹紙ニ卷キ返シテ机ノ上ニ置ク。家主此レヲ見テ奇異也" />
+    <LINE TYPE="本文" X="3599" Y="777" WIDTH="56" HEIGHT="1703" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ト思テ。聖人ノ御前ニ至テ向テ申ク。忝ク聖人ハ只人ニモ不在ザリケリ。此ノ經師" />
+    <LINE TYPE="本文" X="3528" Y="777" WIDTH="55" HEIGHT="1700" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="リ上テ卷キ返メ机ニ置ク事此希有ノ事也ト。聖人此レヲ聞テ驚テ家主ニ答テ云ク。" />
+    <LINE TYPE="本文" X="3459" Y="772" WIDTH="56" HEIGHT="1711" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="此ノ事不慮ル外ニ有ル事也。更ニ實ノ事ニ非ズ。努ミ他人ニ此ノ事不可令ニ語" />
+    <LINE TYPE="本文" X="3388" Y="770" WIDTH="57" HEIGHT="1712" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="聞ズ。若シ此ノ事他人ニ令開バ永ク汝ヲ可恨シト。家主此レヲ聞テ恐レテ。聖人" />
+    <LINE TYPE="本文" X="3318" Y="768" WIDTH="56" HEIGHT="1704" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="在生ノ間此ノ事ヲ口ノ外ニ不申出ズ「理滿聖人事ニ。我ガ死タルヲ野ニ弃置タレバ。" />
+    <LINE TYPE="本文" X="3248" Y="767" WIDTH="55" HEIGHT="1715" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="百千万ノ狗集リ來テ我死骸ヲ吸フ。理滿聖人其ノ傍ニ有テ。我ガ骸ヲ狗ノ嗽フヲ見" />
+    <LINE TYPE="本文" X="3178" Y="774" WIDTH="55" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ思ハシ。何ノ故有テカ百千万ノ殉有テ我ガ骸ヲ瞰フゾト。其ノ時ニ空ニ音有テ告" />
+    <LINE TYPE="本文" X="3104" Y="773" WIDTH="58" HEIGHT="1706" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ云ク。理滿當ニ可知シ。此レハ實ノ狗ニハ非ズ。此レ皆權ニ化セル所也。昔天笠" />
+    <LINE TYPE="本文" X="3040" Y="770" WIDTH="55" HEIGHT="1712" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ祇園精舍ニシテ佛ノ説法ヲ聞シ鞏也。今汝ニ結縁セムガ爲ニ狗ト化セル也ト告" />
+    <LINE TYPE="本文" X="2968" Y="774" WIDTH="56" HEIGHT="1707" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="グト見テ夢覺テ。其ノ後彌ニ心ヲ至シテ法花經ヲ讀誦シテ聲ヲ發シテ云ク。我レ若" />
+    <LINE TYPE="本文" X="2899" Y="776" WIDTH="57" HEIGHT="1703" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="シ極樂ニ可」生クバ。二月十五日ハ此レ尺尊ノ入滅ノ日也。我レ其ノ日此ノ界ヲ別" />
+    <LINE TYPE="本文" X="2830" Y="776" WIDTH="57" HEIGHT="1696" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="レムト。聖人一生ノ間法花經ヲ讀誦スル事二万餘部也。悲田ノ病人ニ藥リヲ與フル" />
+    <LINE TYPE="本文" X="2761" Y="769" WIDTH="58" HEIGHT="1705" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="事十六度也。遂ニ最後ニ臨テ聊ニ病ノ氣有リト云ヘドモ重病ニ非ズシテ年來ノ願" />
+  <LINE TYPE="本文" X="2693" Y="775" WIDTH="58" HEIGHT="1704" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヒニ叶ヒテ。二月十五日ノ夜半ニ臨テ。口ニハ實塔品ノ是名持戒行頭砲者速爲疾得" />
+    <LINE TYPE="本文" X="2623" Y="769" WIDTH="59" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="无上佛道ト云フ文ヲ誦シテ入滅シニケリ。實ニ入滅ノ時ヲ思フニ後世ノ事疑ヒ无" />
+    <SHAPE><POLYGON POINTS="2625,767,2625,2484,3727,2484,3727,767" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2077" Y="757" WIDTH="58" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="シ。彼ノ經ノ踊リ給タル事ハ。聖人ノ誠ニ依テ家主ノ聖人ノ在生ノ時ニハ他人ニ不" />
+    <LINE TYPE="本文" X="2011" Y="750" WIDTH="57" HEIGHT="1281" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="語ズ。入滅ノ後ニ語リ傳フルヲ聞テ。廣ク語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1941" Y="791" WIDTH="52" HEIGHT="590" CONF="0.885" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="春朝持經者顯經驗語第十。" />
+    <LINE TYPE="本文" X="1864" Y="746" WIDTH="61" HEIGHT="1712" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="今昔。春朝ト云フ持經者有タリ。日夜ニ法花經ヲ讀誦シテ。接フ不定ズメ所〻ニ流" />
+    <LINE TYPE="本文" X="1797" Y="745" WIDTH="56" HEIGHT="1713" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="浪シテ。只法花經ヲ讀誦ス。心ニ人ヲ哀ムデ。人ノ苦ブ事ヲ見テハ我ガ苦ト思ヒ。人" />
+    <LINE TYPE="本文" X="1724" Y="757" WIDTH="58" HEIGHT="1692" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ喜ブ事ヲ見テハ我ガ樂ビト思フ。而ル間春朝東西ノ獄ヲ見テ心ニ悲ビ歎テ思ハ" />
+    <LINE TYPE="本文" X="1655" Y="755" WIDTH="58" HEIGHT="1693" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ク「此ノ獄人等犯シテ成シテ罪ヲ蒙ルト云ヘドモ。我レ何ニシテカ此等ガ爲ニ佛ノ" />
+    <LINE TYPE="本文" X="1581" Y="748" WIDTH="60" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="種ヲ令殖テ苦ヲ拔カム。獄ニシテ死ナバ後生亦三惡道ニ堕セム事疑ヒ不有シ。然" />
+    <LINE TYPE="本文" X="1514" Y="756" WIDTH="57" HEIGHT="1702" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="レバ我レ故ニ犯テ成シテ被捕レテ獄ニ居ナム。然テ懃ニ我レ法花經ヲ誦シテ獄人" />
+    <LINE TYPE="本文" X="1443" Y="758" WIDTH="59" HEIGHT="1696" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ令聞メムト思テ。或ル貴所ニ入テ金銀ノ器一具ヲ盗テ。忽ニ博全ニ行テ双六ヲ" />
+    <LINE TYPE="本文" X="1372" Y="750" WIDTH="59" HEIGHT="1707" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="打テ。此ノ金銀ノ器ヲ令見ム。集レル人此レヲ見テ怪ムデ。此レハ某ノ殿ニ近來失" />
+    <LINE TYPE="本文" X="1305" Y="752" WIDTH="58" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="タル物也ト云ヒ騷グ問ニ。其ノ聞エ自然ラ風聞シテ。春朝ヲ捕ヘテ勘ヘ問フニ。事" />
+    <LINE TYPE="本文" X="1232" Y="748" WIDTH="62" HEIGHT="1703" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="顯レテ獄ニ居ユツ。春朝聖人獄ニ入テ奏テ本意ヲ遂ムガ爲ニ。心ヲ至シテ法花經ヲ" />
+    <LINE TYPE="本文" X="1165" Y="749" WIDTH="59" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="誦シテ罪人ニ令聞ム。其ノ音ヲ聞ク多ノ獄人。皆涙ヲ流シテ首ヲ恆テ貴ブ事无限" />
+    <LINE TYPE="本文" X="1096" Y="755" WIDTH="59" HEIGHT="1693" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="シ。春朝心ニ喜テ日夜ニ誦ス。而ル間院〻宮〻ヨリ非違ノ別當ノ許ニ消息ヲ遺シテ" />
+    <LINE TYPE="本文" X="1025" Y="747" WIDTH="58" HEIGHT="1708" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="云ク。春朝ハ此レ年來ノ法花ノ持者也。專ニ不可陵礫ズト。亦非違ノ別當ノ夢" />
+  <SHAPE><POLYGON POINTS="1023,744,1023,2461,2136,2461,2136,744" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.739">
+    <LINE TYPE="本文" X="933" Y="886" WIDTH="44" HEIGHT="995" CONF="0.690" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語を十三春朝持經者顯經驗語第十" />
+    <SHAPE><POLYGON POINTS="933,887,933,1880,976,1880,976,887" /></SHAPE>
+    </TEXTBLOCK>
+    <BLOCK TYPE="ノンブル" X="932" Y="2074" WIDTH="34" HEIGHT="96" CONF="0.614" />
+  <BLOCK TYPE="ルビ" X="3085" Y="2216" WIDTH="21" HEIGHT="44" CONF="0.316" />
+  <BLOCK TYPE="ルビ" X="2740" Y="2007" WIDTH="25" HEIGHT="72" CONF="0.311" />
+</PAGE>
+
+</OCRDATASET>

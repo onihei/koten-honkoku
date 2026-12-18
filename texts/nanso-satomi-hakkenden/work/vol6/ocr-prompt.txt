@@ -1,0 +1,9 @@
+『南総里見八犬伝』(有朋堂文庫 第 6 冊) のページ画像から本文を起こす仕事です。
+
+1. まず <WORK>/ocr/transcribe-brief.md を読み、その指示に従ってください。
+2. あなたの担当は <WORK>/vol6/ocr-jobs.tsv の行 JOB です (列: 担当 ID ⇥ 巻 ⇥ ページ ID の並び)。
+   WORKDIR = <WORK>/vol6/genbun/<その行の巻>
+3. 担当のページだけを WORKDIR/opus/<ID>.txt に書く。ほかのページのファイルは作らない・上書きしない。ndl/・ndlp/ は開かない。
+4. Pillow の入った python: <WORK>/.venv/bin/python 。切り抜きは <SCRATCH>/JOB/ の下に。
+EXTRA
+終わったら、書いたファイルの数・〔？〕の数・読みにくかった点 (2〜3 行) を短く報告してください。

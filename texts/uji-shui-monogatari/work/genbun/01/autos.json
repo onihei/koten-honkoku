@@ -1,0 +1,74 @@
+[
+ {
+  "page": "s016L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "とばかり―暫時",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s021R",
+  "j1": 139,
+  "j2": 139,
+  "ndl": "やはら―徐々と我て〻―我父",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s022R",
+  "j1": 12,
+  "j2": 12,
+  "ndl": "提―酒器",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s022R",
+  "j1": 400,
+  "j2": 401,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s024L",
+  "j1": 269,
+  "j2": 269,
+  "ndl": "不動の咒―不動",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s026L",
+  "j1": 67,
+  "j2": 68,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s026L",
+  "j1": 387,
+  "j2": 388,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s028L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "練色-薄黄色をいふ",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s029L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "御德に―御蔭で",
+  "opus": "",
+  "rule": "opus:tochu"
+ }
+]

@@ -1,0 +1,622 @@
+[
+ {
+  "id": 757,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 758,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 759,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 760,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 761,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 762,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 763,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 764,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 765,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 766,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 769,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 770,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 771,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 774,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 775,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 778,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 780,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 781,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 785,
+  "pick": "A",
+  "text": "",
+  "note": "printed 潘 (water radical), not 播"
+ },
+ {
+  "id": 786,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 787,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 788,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 790,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 791,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 792,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 793,
+  "pick": "B",
+  "text": "",
+  "note": "A's inserted annotation not printed"
+ },
+ {
+  "id": 797,
+  "pick": "B",
+  "text": "",
+  "note": "A's inserted annotation not printed"
+ },
+ {
+  "id": 798,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 799,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 800,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 801,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 802,
+  "pick": "B",
+  "text": "",
+  "note": "printed 丙戌; head note gives 寅 variant"
+ },
+ {
+  "id": 803,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 804,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 805,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 806,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 807,
+  "pick": "A",
+  "text": "",
+  "note": "glyph is this font's 密 (same as 密通 s075L, 密斷 s077R)"
+ },
+ {
+  "id": 808,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 809,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 810,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 811,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 812,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 813,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 814,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 815,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 816,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 818,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 819,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 820,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 821,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 822,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 823,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 824,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 826,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 827,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 828,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 830,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 831,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 832,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 833,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 838,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 840,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 841,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 842,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 843,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 844,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 845,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 846,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 847,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 848,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 849,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 853,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 854,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 855,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 856,
+  "pick": "A",
+  "text": "",
+  "note": "glyph is this font's 密 (same as 密通 s075L)"
+ },
+ {
+  "id": 857,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 858,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 859,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 860,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 861,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 862,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 863,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 865,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 866,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 868,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 869,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 870,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 871,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 872,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 873,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 875,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 876,
+  "pick": "A",
+  "text": "",
+  "note": "printed 抂 (扌 radical with hook)"
+ },
+ {
+  "id": 877,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 878,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 879,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 881,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 882,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 883,
+  "pick": "B",
+  "text": "",
+  "note": "glyph read as 氐 (A unrepresentable)"
+ },
+ {
+  "id": 884,
+  "pick": "B",
+  "text": "",
+  "note": "glyph read as 氐"
+ },
+ {
+  "id": 885,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 886,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 888,
+  "pick": "A",
+  "text": "",
+  "note": "printed 鑒 (金 at bottom)"
+ },
+ {
+  "id": 889,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 891,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 892,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 893,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 894,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 895,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 896,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 897,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 898,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 899,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 900,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 901,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 902,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 903,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 904,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 905,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 906,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 908,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 909,
+  "pick": "B",
+  "text": ""
+ },
+ {
+  "id": 910,
+  "pick": "B",
+  "text": ""
+ }
+]

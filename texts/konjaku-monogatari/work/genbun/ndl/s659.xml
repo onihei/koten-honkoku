@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s659.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.441">
+    <LINE TYPE="本文" X="2859" Y="455" WIDTH="77" HEIGHT="250" CONF="0.553" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="故、一本作吸、或" />
+    <LINE TYPE="本文" X="2653" Y="457" WIDTH="71" HEIGHT="246" CONF="0.728" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="知ル、一本作問" />
+    <SHAPE><POLYGON POINTS="2653,453,2653,703,2936,703,2936,453" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.668">
+    <LINE TYPE="本文" X="3825" Y="922" WIDTH="42" HEIGHT="1396" CONF="0.829" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿七美濃紀遠助値女靈選死語第廿一千二百四十八" />
+  <SHAPE><POLYGON POINTS="3825,923,3825,2320,3866,2320,3866,923" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3718" Y="791" WIDTH="51" HEIGHT="1688" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ニ。然ハ生靈ト云ハ只魂ノ入テ爲ル事カト思ツルニ。早ウ現ニ我レモ思ユル事ニテ" />
+    <LINE TYPE="本文" X="3647" Y="780" WIDTH="53" HEIGHT="1694" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="有ニコソ。此ハ彼ノ民部ノ大夫ガ妻ニシタリタルガ去ニケレバ。恨ヲ成シテ生靈ニ" />
+    <LINE TYPE="本文" X="3578" Y="779" WIDTH="51" HEIGHT="1467" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="成テ致テクル也。然レバ女ノ心ハ怖シキ者也トナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3509" Y="823" WIDTH="48" HEIGHT="784" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="美濃國紀遠助値女靈遂死語第廿一。" />
+    <LINE TYPE="本文" X="3439" Y="778" WIDTH="52" HEIGHT="1708" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今世。長門ノ前司藤原ノ孝範ト云フ者有キ。其レガ下總ノ權ノ守ト云ヒシ時ニ。關" />
+    <LINE TYPE="本文" X="3370" Y="780" WIDTH="51" HEIGHT="1707" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="白殿ニ候ヒシ者ニテ。美濃ノ國ニ有ル生津ノ御生ト云フ所ヲ預カリテ知ケルニ。其" />
+    <LINE TYPE="本文" X="3298" Y="778" WIDTH="53" HEIGHT="1712" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="御庄ニ紀ノ遺助ト云フ者有キ。人數有クル中ニ孝範此ノ遠助ヲ仕ヒ付テ。東三條殿" />
+    <LINE TYPE="本文" X="3228" Y="786" WIDTH="51" HEIGHT="1700" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ノ長宿直ニ召上タリクルガ。其宿直畢ニケレバ暇取セテ返シ遣ケレバ。美濃ヘ下ケ" />
+    <LINE TYPE="本文" X="3156" Y="788" WIDTH="53" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ルニ勢田ノ橋ヲ渡ルニ。橋ノ上ニ女ノ攝取タルガ立テリケレバ。遠助恠シト見テ過" />
+    <LINE TYPE="本文" X="3090" Y="787" WIDTH="52" HEIGHT="1702" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ル程ニ。女ノ云ク。彼レハ何チ御スル人ゾト。然レバ遠助馬ヨリ下テ美濃ヘ罷ル人" />
+    <LINE TYPE="本文" X="3019" Y="776" WIDTH="51" HEIGHT="1712" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="也ト答フ。女事付申サムト思フハ聞給ヒテムヤト云クレバ。遠助申シ侍リナムト答" />
+    <LINE TYPE="本文" X="2951" Y="789" WIDTH="50" HEIGHT="1695" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="フ。女糸喜ク宣ヒタリト云テ。懐ヨリ小サキ箱ノ絹ヲ以テ奏タルヲ引出シテ。此箱" />
+    <LINE TYPE="本文" X="2880" Y="777" WIDTH="52" HEIGHT="1710" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="方縣ノ郡ノ層ノ鄕ノ腹ノ橋ノ許ニ持御シタラバ。橋ノ西ノ爪ニ女房御セムトスラ" />
+    <LINE TYPE="本文" X="2810" Y="789" WIDTH="52" HEIGHT="1695" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ム。其ノ女房ニ此レ奉リ給ヘト云ヘバ。遠助氣六借ク思エテ。山无キ事請ヲシテク" />
+    <LINE TYPE="本文" X="2741" Y="788" WIDTH="53" HEIGHT="1697" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ルト思ヘドモ。女ノ樣ノ氣怖シク思ヱケレバ。辭クテ箱ヲ受取テ。遠助ガ云ク。" />
+    <LINE TYPE="本文" X="2667" Y="779" WIDTH="55" HEIGHT="1701" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="其ノ橋ノ許ニ御スラム女房ヲバ誰トカ聞ル。何クニ御スル人ゾ。若シ不御會ズハ" />
+  <SHAPE><POLYGON POINTS="2664,773,2664,2491,3773,2491,3773,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2163" Y="786" WIDTH="79" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="何クヲカ可尋挙キ。亦此レテバ誰カ奉給フトカ可申キト。女ノ云ク。只其ノ橋ノ" />
+    <LINE TYPE="本文" X="2095" Y="786" WIDTH="79" HEIGHT="1695" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="許ニ御タラバ此レテ受取リニ其ノ女房出來ナム。ヨニ述フ事不侍シ。待給フラム" />
+    <LINE TYPE="本文" X="2024" Y="789" WIDTH="85" HEIGHT="1695" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ゾ。但シ穴賢努ミ此箱開テ不見給ナト。此樣ニ云立リクルヲ。此ノ流助ガ共ナル" />
+    <LINE TYPE="本文" X="1956" Y="785" WIDTH="82" HEIGHT="1701" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="從者共ハ女有トモ不見ズ。只我ガ主ハ馬ヨリ下テ由无クテ立ケルヲト見テ恠シビ" />
+    <LINE TYPE="本文" X="1882" Y="784" WIDTH="85" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="思ケルニ。遺助君ヲ受取ツレバ女ハ返ス。其ノ後馬ニ乘テ行クニ。美濃ニ下着テ此" />
+    <LINE TYPE="本文" X="1821" Y="789" WIDTH="78" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ノ橋ノ許ヲ忘レテ遇ニケレバ。此ノ箱ヲ不取セザリケレバ。家ニ行着テ思出シテ糸" />
+    <LINE TYPE="本文" X="1747" Y="778" WIDTH="85" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="不便也クル。此ノ箱ヲ不レ取リクルト思テ。今故ニ持行テ(答テ取セムトテ。壺屋立タ" />
+    <LINE TYPE="本文" X="1678" Y="783" WIDTH="83" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ル所ノ物ノ上ニ答テ置タリケルヲ。遠助ガ妻ハ嫉妬ノ心極ク深カリケル者ニテ。此" />
+    <LINE TYPE="本文" X="1607" Y="784" WIDTH="83" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ箱ヲ遠助ガ置ケルヲ泰然氣无クテ見テ。此ノ箱ヲバ女ニ取セムトテ。東ヨリ熊ト" />
+    <LINE TYPE="本文" X="1539" Y="777" WIDTH="85" HEIGHT="1707" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="買持來テ。我レニ隱シテ置クルナメリト心得テ。運助ガ出タル間ニ堤密ニ箱ヲ取下" />
+    <LINE TYPE="本文" X="1468" Y="782" WIDTH="83" HEIGHT="1703" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="シテ開テ見ケレバ。人ノ目ヲ抉テ數入レタリ。亦男ノ閘ヲ毛少シ付ケツ多ク切入" />
+    <LINE TYPE="本文" X="1399" Y="781" WIDTH="80" HEIGHT="1692" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="レタリ。妻此レヲ見テ奇異ク怖シク成テ。遠助ガ返リ來タルニ迷ヒ呼寄セテ見スレ" />
+    <LINE TYPE="本文" X="1327" Y="780" WIDTH="82" HEIGHT="1688" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="バ。逆助哀レ不見マシト云テシ物ヲ。不便ナル態カナト云テ迷ヒ覆ヒテ。水ノ樣ニ" />
+    <LINE TYPE="本文" X="1257" Y="767" WIDTH="84" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="詰テヤガデ即チ彼ノ女ノ教ヘシ橋ノ許ニ持行テ立テリケレバ。實ニ女房出來タリ。" />
+    <LINE TYPE="本文" X="1182" Y="771" WIDTH="88" HEIGHT="1707" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="遠助此ノ箱ヲ渡シテ女ノ云シ事ヲ語レバ。女房箱ヲ受取テ云ク。此ノ箱ハ開テ被" />
+    <LINE TYPE="本文" X="1121" Y="773" WIDTH="78" HEIGHT="1698" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="見ニタリト。遠助更ニ然ル事不候ズト云ヘドモ。女房ノ氣色糸惡氣ニテ糸悪シク" />
+  <SHAPE><POLYGON POINTS="1108,768,1108,2489,2240,2489,2240,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.695">
+    <LINE TYPE="本文" X="1024" Y="902" WIDTH="68" HEIGHT="1409" CONF="0.709" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷廿七紀遠助値女靈遂死語第廿一千二百四十九" />
+    <SHAPE><POLYGON POINTS="1025,903,1025,2310,1092,2310,1092,903" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1024" Y="902" WIDTH="68" HEIGHT="1409" CONF="0.263" />
+  <BLOCK TYPE="ルビ" X="2647" Y="1596" WIDTH="28" HEIGHT="76" CONF="0.331" />
+</PAGE>
+
+</OCRDATASET>

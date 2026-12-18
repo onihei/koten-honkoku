@@ -1,0 +1,69 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s593.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.857">
+    <LINE TYPE="本文" X="3562" Y="447" WIDTH="38" HEIGHT="170" CONF="0.447" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ラ、一本元" />
+    <SHAPE><POLYGON POINTS="3562,446,3562,617,3600,617,3600,446" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.839">
+    <LINE TYPE="本文" X="3296" Y="444" WIDTH="37" HEIGHT="242" CONF="0.369" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ト云、據一本補" />
+    <SHAPE><POLYGON POINTS="3295,444,3295,686,3333,686,3333,444" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.551">
+    <LINE TYPE="本文" X="3802" Y="902" WIDTH="48" HEIGHT="1355" CONF="0.561" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿五平維荒耶等被殺語第四千百十六" />
+    <SHAPE><POLYGON POINTS="3801,903,3801,2241,3849,2241,3849,903" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.962">
+    <LINE TYPE="本文" X="3700" Y="761" WIDTH="53" HEIGHT="1698" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="樣ニ見セテ。幕引タル壁ノ迫ニ入リ立ス。心ニ思ハク。祖ノ敵ヲ醫事ハ天道皆許シ" />
+    <LINE TYPE="本文" X="3630" Y="760" WIDTH="53" HEIGHT="1702" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="給フ事也。我レ今夜孝養ノ爲ニ思企ツルヲ。心ニ不違ヘ令爲得給ヘト。祈念シ" />
+    <LINE TYPE="本文" X="3561" Y="767" WIDTH="54" HEIGHT="1700" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ届リ居タルヲ露知ル人无シ。漸ク夜深更ヲ介ラ□ヲシテ臥タルヲ。男知テ和ラ寄" />
+    <LINE TYPE="本文" X="3491" Y="770" WIDTH="54" HEIGHT="1691" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ喉笛ヲ搔切テ。搔交レテ踊出デ行クヲ露知ル人先シ。夜明スレバ介朝遲ク起クレ" />
+  <LINE TYPE="本文" X="3423" Y="769" WIDTH="54" HEIGHT="1699" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="バ。郎等粥ヲ食セムトテ其ノ由ヲ」告ゲニ寄テ見レバ。血肉ニテ死テ臥タリ。郞等此" />
+    <LINE TYPE="本文" X="3352" Y="770" WIDTH="54" HEIGHT="1691" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ見テ此ハ何ニト云テ唾レバ。郎等其或ハ箭ヲ番ヒ。或ハ太刀ヲ拔テ走リ騷グ" />
+    <LINE TYPE="本文" X="3280" Y="762" WIDTH="55" HEIGHT="1706" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ト云何ノ盆カハ有ラム。何ニマレ誰カ殺タルト云事ヲ不知バ。郎等ヨリ外ニ親" />
+    <LINE TYPE="本文" X="3210" Y="767" WIDTH="53" HEIGHT="1692" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ク寄タル者无ケレバ。郎等ノ中ニ知タル者ヤ有ラムト互ニ疑ヒ思ヘドモ。更ニ云ヒ" />
+    <LINE TYPE="本文" X="3141" Y="764" WIDTH="52" HEIGHT="1704" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="甲斐无シ。奇異キ死ニシ給スル主カナ。何トカ音ヲダニシ不給デ。此ク口惜ク可ニ" />
+    <LINE TYPE="本文" X="3070" Y="765" WIDTH="52" HEIGHT="1706" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="死給シトハ不思デコソ。年來後前ニ立テ叶ヒ進ツレ。運ノ盡給タルトハ云ヒ乍" />
+    <LINE TYPE="本文" X="3000" Y="768" WIDTH="53" HEIGHT="1704" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ラ。弊キ死ニシ給ヌルカナト横ナハリタル音其ヲ以テ。カリメキ合テ喚ル事无ニ限" />
+    <LINE TYPE="本文" X="2929" Y="768" WIDTH="55" HEIGHT="1704" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="リ。而ル間雜茂此ヲ聞テ極ク驚キ騷キ。此ハ我ガ恥也。我ニ憚ヲ成サム者ハ此ハ殺" />
+    <LINE TYPE="本文" X="2859" Y="767" WIDTH="55" HEIGHT="1688" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テムヤ。露憚ノ心ヲ不置バコソ此ハ爲レ。其ノ中ニ折節ノ糸便无キ事也。木ノ栖ニ" />
+    <LINE TYPE="本文" X="2790" Y="766" WIDTH="54" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ然モ有ナム。此ク不知國ニ來テ此ク被爲レタルハ。奇異ク如キ事也。抑モ此ノ介" />
+    <LINE TYPE="本文" X="2719" Y="770" WIDTH="55" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ハ一トセ人殺チシ者ゾカシ。其ノ被殺ニシ者ノ子ナム小侍ニテ守殿ニ有ナル。然" />
+    <LINE TYPE="本文" X="2650" Y="757" WIDTH="53" HEIGHT="1710" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="樣ノ者ノ殺シタルニコソ有メレナド云テ舘ニ行ス。守前ニソ維茂云ク。己ガ共ニ侍" />
+    <SHAPE><POLYGON POINTS="2650,758,2650,2475,3756,2475,3756,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.410">
+    <LINE TYPE="本文" X="2102" Y="455" WIDTH="42" HEIGHT="241" CONF="0.408" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="馬、一木此下右" />
+    <LINE TYPE="本文" X="2069" Y="457" WIDTH="34" HEIGHT="63" CONF="0.341" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="二字" />
+    <SHAPE><POLYGON POINTS="2067,453,2067,697,2146,697,2146,453" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2148" Y="785" WIDTH="60" HEIGHT="1701" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ツル某ヲ今夜人ノ殺テ候也。此ル旅行ニ參テ此ク被 爲テ候ヘバ。維茂ガ極タル恥" />
+    <LINE TYPE="本文" X="2081" Y="779" WIDTH="58" HEIGHT="1707" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="也。此レハ異人ノ爲態ニハ不レ候ジ。一トセノ慮外馬・咎メニ。射殺シ候ヒシ男ノ子" />
+    <LINE TYPE="本文" X="2010" Y="786" WIDTH="58" HEIGHT="1693" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ小男コソ殿ニ從フナレ。定メテ其レガ爲態ニコソ候フメレ。彼レ召テ問ハムトナ" />
+    <LINE TYPE="本文" X="1938" Y="783" WIDTH="59" HEIGHT="1694" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ム思ヒ給ウルト。守此レヲ聞テ云ク。左右无ク其ノ男ノシタル事ナラム。昨日其ノ" />
+    <LINE TYPE="本文" X="1869" Y="776" WIDTH="58" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="御共ニ彼ノ男庭ニ居タリシテ。腰ノ痛カリシ折ニテ其ノ小男ヲ以テ腰ヲ叩カスト" />
+    <LINE TYPE="本文" X="1801" Y="778" WIDTH="57" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ。彼ラバ知タリヤト問シカバ。不」知由ヲ答ヘシニ。汝ガ父ハ彼ニ被 殺ニシゾカ" />
+    <LINE TYPE="本文" X="1729" Y="783" WIDTH="58" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="シ。然樣ノ者ヲバ顏ヲ見知タルコソ吉クレ。彼ハ汝ヲバ何トモ不」思ジクレドモ。" />
+    <LINE TYPE="本文" X="1658" Y="777" WIDTH="60" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="旡端キ事也ト云シカバ。臥目ニ成テ和ラ立シガ。其後今ニ不見エ。立去ル事モ不」" />
+    <LINE TYPE="本文" X="1589" Y="777" WIDTH="60" HEIGHT="1707" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="爲夜ル盡ル被仕ツル奴ノ。昨日ノ夕暮ヨリ不見。怪キ事也。亦疑ハシキ事ハ夜前" />
+    <LINE TYPE="本文" X="1521" Y="777" WIDTH="59" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="膳所ニテ刀ヲナム極ク鋭クル。其レモ今朝男共ノ疑ヒノ事共云ツルヲ聞ツル也。抑" />
+  <LINE TYPE="本文" X="1451" Y="778" WIDTH="58" HEIGHT="1703" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="召テ問ハムト有ルハ。實ニ其ノ男ノ爲態ナラバ其ノ男ヲ殺シ給ハムズルカ。其ノ由" />
+    <LINE TYPE="本文" X="1381" Y="783" WIDTH="60" HEIGHT="1699" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ヲ聞テナム召テ可」奉キ。兼患ハ賤クレドモ。賢コク坐スル其ノ御父也。其レニ兼思" />
+    <LINE TYPE="本文" X="1315" Y="783" WIDTH="56" HEIGHT="1695" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ヲ殺シタル人ヲ。其ノ御眷屬共ノ此樣ニ殺タラムワィ人ノ此ク咎メ瞋カラムヲバ。" />
+    <LINE TYPE="本文" X="1242" Y="777" WIDTH="58" HEIGHT="1706" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="我ハ吉シトヤ被思ムズル。祖ノ敵ヲ罸テバ天道許シ給フ事ニハ非ズヤ。其ノ止事" />
+    <LINE TYPE="本文" X="1171" Y="777" WIDTH="60" HEIGHT="1704" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="无キ兵ニテ坐スレバコソ。兼忠ヲ殺シタラム人ハ安クハ不有マツトハ思ツレ。此" />
+    <LINE TYPE="本文" X="1102" Y="783" WIDTH="56" HEIGHT="1691" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ク祖ノ敵ヲ罸タル者ヲ兼忠ニ付テ責メ給ハ。兼思ガ服ヲバ不被爲マジキナメリ" />
+    <SHAPE><POLYGON POINTS="1102,774,1102,2488,2209,2488,2209,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.699">
+    <LINE TYPE="本文" X="1006" Y="2099" WIDTH="38" HEIGHT="143" CONF="0.544" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="43" STRING="千百十七" />
+    <SHAPE><POLYGON POINTS="1006,2099,1006,2242,1044,2242,1044,2099" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.708">
+    <LINE TYPE="本文" X="1008" Y="912" WIDTH="46" HEIGHT="943" CONF="0.694" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷廿五平維茂郎等被殺語第四" />
+  <SHAPE><POLYGON POINTS="1009,913,1009,1855,1053,1855,1053,913" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="856" Y="256" WIDTH="59" HEIGHT="2439" CONF="0.305" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="Comment the the the the the the the the the the the the the the the the the the ing the the" />
+</PAGE>
+
+</OCRDATASET>

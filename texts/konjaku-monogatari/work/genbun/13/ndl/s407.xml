@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s407.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="本文" X="3521" Y="467" WIDTH="37" HEIGHT="195" CONF="0.632" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="彼、掠一木補" />
+    <SHAPE><POLYGON POINTS="3520,467,3520,662,3558,662,3558,467" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="2707" Y="462" WIDTH="69" HEIGHT="241" CONF="0.516" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="タ、據一本押本" />
+    <SHAPE><POLYGON POINTS="2702,457,2702,702,2775,702,2775,457" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.837">
+    <LINE TYPE="本文" X="3798" Y="932" WIDTH="55" HEIGHT="1360" CONF="0.635" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔物語卷十三別當聞説法花得盆語第卅四七百四十八" />
+    <SHAPE><POLYGON POINTS="3798,931,3798,2292,3853,2292,3853,931" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3694" Y="794" WIDTH="66" HEIGHT="1695" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="スル僧ノ同樣ナル有リ。十八日ニ云ク。我レ今日清水へ參ル。君ヲ相ヒ具シテ參ラ" />
+    <LINE TYPE="本文" X="3623" Y="795" WIDTH="69" HEIGHT="1692" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ムト思フ何ニト。別當心ニ非ズト云ヘドモ。僧ノ心ニ不違シト思フ故ニ。慈ニ可」" />
+    <LINE TYPE="本文" X="3552" Y="786" WIDTH="69" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="參キ由ヲ請テ相ヒ具シテ參ス。還向スル時僧ノ云ク。今日六波羅ノ寺ニ講有リ。去來" />
+    <LINE TYPE="本文" X="3485" Y="785" WIDTH="67" HEIGHT="1704" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="給ヘ參テ聽聞セムト。然レバ別當藝僧ノ云ニ隨テ。寺ニ入テ法花經ヲ講ズルヲ聽" />
+    <LINE TYPE="本文" X="3416" Y="784" WIDTH="66" HEIGHT="1704" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="聞ス。別當法ヲ説クヲ聞テ。一念貴シト思テ返ス。別當一生ノ間此ノ外ノ善根无シ。" />
+    <LINE TYPE="本文" X="3346" Y="782" WIDTH="64" HEIGHT="1707" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="而ル間年月漸ク積テ別當身ニ病ヲ受テ死ス。其ノ後程ヲ經テ別當ガ妻ニ惡處託テ。" />
+    <LINE TYPE="本文" X="3278" Y="784" WIDTH="62" HEIGHT="1700" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="涙ヲ流シテ泣キ愁テ云ク。我ハ此レ汝ガ夫也。前生ニ惡業ヲノミ好テ善根ヲ修スル" />
+    <LINE TYPE="本文" X="3205" Y="780" WIDTH="68" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="事无カリキ。此ニ依テ我レ大毒蛇ノ身ヲ受テ苦ヲ受ル事量光シ。身ノ熱ヽ事火ニ當" />
+    <LINE TYPE="本文" X="3133" Y="790" WIDTH="69" HEIGHT="1698" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ルガ如シ。亦多ノ毒ノ小虫我ガ身ノ鱗ノ中ヲ棲トシテ。皮肉ヲ唆スヒ瞳ノニ難堪" />
+    <LINE TYPE="本文" X="3063" Y="789" WIDTH="68" HEIGHT="1695" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="シ。亦水食ヲ求ムト云ヘドモ極テ難シ得クシテ常ニ乏シ。如此クノ苦不可云盡" />
+    <LINE TYPE="本文" X="2992" Y="785" WIDTH="65" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ズ。但シ一ノ善根ニ依テ只一時ノ樂ヲ受ク。生タリシ時人ニ伴ナヒテ清水ニ參テ。" />
+    <LINE TYPE="本文" X="2921" Y="779" WIDTH="70" HEIGHT="1708" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="還向ノ次ニ六波羅ノ寺ニ入テ。法花經ヲ講ゼシヲ聞テ一念貴シト思ヒキ。其ノ功德" />
+    <LINE TYPE="本文" X="2852" Y="780" WIDTH="64" HEIGHT="1694" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="我ガ身ノ中ニ有テ。每日ノ未時ニ六波羅ノ方ヨリ凉シキ風吹來テ。我ガ身ヲ扇グニ" />
+    <LINE TYPE="本文" X="2785" Y="775" WIDTH="65" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="熱キ苦ミ忽ニ止テ。毒ノ小虫身ヲ不嗽ズン一時ヲ經テ。我レ頭ヲ上ゲ尾ヲ叩テ血" />
+    <LINE TYPE="本文" X="2713" Y="784" WIDTH="67" HEIGHT="1701" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ノ淚ヲ流シテ。生タリシ時ノ事ヲ悔ヒ恨ム。功德不修ズト云ヘドモ一度法花ヲ講" />
+    <LINE TYPE="本文" X="2643" Y="774" WIDTH="68" HEIGHT="1711" CONF="0.833" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ビシヲ聞テ。貴シト思ヒシニ依テ年來ノ間ダ此ノ利盆ニ預ル。何况ヤ我レ一生ノ間" />
+  <SHAPE><POLYGON POINTS="2645,772,2645,2493,3761,2493,3761,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.305">
+    <LINE TYPE="本文" X="2111" Y="777" WIDTH="57" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="功徳ヲ修シタラマシカバ。如此クノ苦ニ預カラマシヤハ。亦極樂ニモ不參ザラム" />
+    <LINE TYPE="本文" X="2040" Y="780" WIDTH="59" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ヤ。但シ我レ願フ所ハ法花經ノ功徳量无シ。汝等我ガ此ノ。苦ヲ救ハムガ爲ニ。法花" />
+    <LINE TYPE="本文" X="1971" Y="773" WIDTH="59" HEIGHT="1708" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="經ヲ書寫供養シ奉テ我ヲ助クヨ。我レ此ノ事ヲ示サムガ爲ニ汝ニ託テ告グル也ト" />
+    <LINE TYPE="本文" X="1898" Y="776" WIDTH="60" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="云フ。妻子此レヲ聞テ泣キ悲ムデ。随分ノ貯テ投芽テヽ。心ヲ至シテ法花經一部ヲ" />
+    <LINE TYPE="本文" X="1828" Y="776" WIDTH="60" HEIGHT="1708" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="書寫供養シ奉リツ。其ノ後亦惡靈妻ニ託テ云ク。我レ汝等ガ法花經ヲ書寫供養シ奉" />
+    <LINE TYPE="本文" X="1758" Y="780" WIDTH="59" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レル力ニ依テ。苦ヲ受ル事多ク助カリニケリ。我レ喜ブ所也。更ニ此ノ恩難忘シト" />
+    <LINE TYPE="本文" X="1689" Y="777" WIDTH="61" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ゾ云ヒケル。此レテ思フニ。實ニ佛物ヲ恣ニ欺用シテ。功徳ヲ不リ修ズシテ此レテ不" />
+    <LINE TYPE="本文" X="1620" Y="776" WIDTH="60" HEIGHT="1709" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="償ザル事極テ愚也。如此ク三惡道ニ堕テ悔ヒ悲マムヤハ。心有ラム人ハ此レヲ知" />
+    <LINE TYPE="本文" X="1553" Y="777" WIDTH="57" HEIGHT="1391" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="テ專ニ功徳ヲ修シテ永ク罪障ヲ可止シトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1347" Y="771" WIDTH="61" HEIGHT="550" CONF="0.630" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語集卷第十四" />
+    <LINE TYPE="本文" X="1269" Y="818" WIDTH="57" HEIGHT="908" CONF="0.871" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="41" STRING="爲救旡空律師枇杷大臣寫法花語第一。" />
+    <LINE TYPE="本文" X="1194" Y="771" WIDTH="63" HEIGHT="1712" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔。比叡ノ由ニ无空律師ト云フ人有クリ。幼クシテ山ニ登テ。出家シテ後身ニ犯" />
+    <LINE TYPE="本文" X="1125" Y="781" WIDTH="60" HEIGHT="1701" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="43" STRING="ス所无シ。亦心正直ニシテ道心深カリケリ。然レバ僧綱ノ位マデ成ニクレドモ。遂" />
+    <LINE TYPE="本文" X="1053" Y="784" WIDTH="59" HEIGHT="1688" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="ニ現世ノ榮花・名聞ヲ永ク弃テヽ。後世ノ菩提ヲ偏ニ願フ。此ニ依テ本山ニ籠居テ。" />
+    <SHAPE><POLYGON POINTS="1040,765,1040,2490,2178,2490,2178,765" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.798">
+    <LINE TYPE="本文" X="1081" Y="454" WIDTH="41" HEIGHT="243" CONF="0.477" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="名聞、一本此上" />
+    <LINE TYPE="本文" X="1043" Y="452" WIDTH="39" HEIGHT="176" CONF="0.404" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="有名利二字" />
+    <SHAPE><POLYGON POINTS="1044,450,1044,696,1121,696,1121,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.725">
+    <LINE TYPE="本文" X="954" Y="911" WIDTH="52" HEIGHT="1372" CONF="0.597" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷十四批把大臣寫法花語第一七百四十九" />
+    <SHAPE><POLYGON POINTS="955,910,955,2286,1006,2286,1006,910" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

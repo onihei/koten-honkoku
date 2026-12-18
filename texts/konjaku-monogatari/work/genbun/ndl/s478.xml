@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s478.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="タイトル本文" X="3797" Y="919" WIDTH="44" HEIGHT="1365" CONF="0.556" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷十五 藤原佐世妻徃生語第卅九八百八十八" />
+  <SHAPE><POLYGON POINTS="3797,918,3797,2283,3841,2283,3841,918" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3690" Y="776" WIDTH="58" HEIGHT="1708" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="眞妻ノ云ニ隨テ其ノ事ヲ受ツ。妻亦云ク。我レ年來彌陀ノ念佛ヲ唱ヘテ。懃ニ極樂" />
+    <LINE TYPE="本文" X="3620" Y="788" WIDTH="57" HEIGHT="1695" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ニ往生セムト爲ルニ聊ノ滯リ有リ。是レヲ量ラフニ先年ニ人有テ我ニ鮒ヲ數令ヲ得" />
+    <LINE TYPE="本文" X="3553" Y="782" WIDTH="58" HEIGHT="1696" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="タリキ。其ノ中ニ生タル鮒二ヲ有リキ。我其レヲ哀レムデ取テ井ノ中ニ入レテキ。" />
+    <LINE TYPE="本文" X="3481" Y="775" WIDTH="60" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="而ルニ彼ノ鮒定メテ狹キ所ニ久ク有テ。廣キ所ニ有ラムト悲ラム。若シ其ノ罪ノ故" />
+    <LINE TYPE="本文" X="3411" Y="783" WIDTH="59" HEIGHT="1693" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニ滯ルカト。彦眞此レヲ聞テ忽ニ井ニ人ヲ下シテ底ヲ捜リ令ヲ求テ。二ノ鮒ヲ取テ" />
+    <LINE TYPE="本文" X="3343" Y="772" WIDTH="56" HEIGHT="1708" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="廣キ江ニ持行テ令放ツ。其ノ後女命終ル時ニ臨テ。蓮ノ香家内ニ滿テ。紫雲釋キ下" />
+    <LINE TYPE="本文" X="3275" Y="778" WIDTH="55" HEIGHT="1694" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テ簾ノ内ニ入タリクリ。遂ニ女身ニ苦シブ所无クシテ西ニ向テ念佛ヲ唱ヘテ失ニ" />
+    <LINE TYPE="本文" X="3201" Y="779" WIDTH="59" HEIGHT="1704" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ケリ。此ヲ見聞ク人皆不貴ズト云フ事无シ。此ヲ思フニ。然許ノ罪ニ依テ徃生ノ滯" />
+    <LINE TYPE="本文" X="3131" Y="778" WIDTH="58" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="リト成ル。况ヤ心ニ任セテ罪ヲ造レラム人ハ。徃生極テ難有キ事ナレドモ。只寧後" />
+    <LINE TYPE="本文" X="3064" Y="782" WIDTH="54" HEIGHT="1292" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ實ノ心ヲ至シテ念佛ヲ可唱キ也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2998" Y="818" WIDTH="51" HEIGHT="685" CONF="0.890" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="右大弁藤原佐世妻往生語第卅九。" />
+    <LINE TYPE="本文" X="2921" Y="772" WIDTH="60" HEIGHT="1713" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。右大弁藤原ノ佐世ト云フ人有クリ。其妻ハ山城守小野喬木ト云ケル人ノ娘也。" />
+    <LINE TYPE="本文" X="2854" Y="768" WIDTH="58" HEIGHT="1714" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="其女幼キ時ヨリ因果ヲ知テ。佛法ヲ信ジテ道心有タリ。而ル間彼ノ佐世ニ嫁テ年來" />
+    <LINE TYPE="本文" X="2784" Y="777" WIDTH="58" HEIGHT="1697" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ經ルニ。道心不退ズシテ念佛讀經不怠ズ。面ルニ此ノ女ノ兄ニ一人ノ僧有リ。" />
+  <LINE TYPE="本文" X="2714" Y="768" WIDTH="58" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="名ヲ延教ト云フ。□ノ僧トシテ智リ明ケシ。女兄ノ延教ヲ呼テ語メ云ク。我レ" />
+    <LINE TYPE="本文" X="2646" Y="770" WIDTH="56" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="佛ノ道ヲ學ビ知ラムト思フ 願クハ此レヲ敎ヘ給ヘト。延敎此レヲ聞テ哀テ。觀光" />
+    <SHAPE><POLYGON POINTS="2646,769,2646,2486,3752,2486,3752,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="割注" X="1725" Y="464" WIDTH="34" HEIGHT="198" CONF="0.867" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="ノ、恐常作ニ" />
+  <SHAPE><POLYGON POINTS="1725,464,1725,662,1759,662,1759,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="本文" X="1292" Y="468" WIDTH="36" HEIGHT="198" CONF="0.251" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ツ、一本作フ" />
+    <SHAPE><POLYGON POINTS="1292,468,1292,666,1328,666,1328,468" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2131" Y="776" WIDTH="52" HEIGHT="1708" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="最壽經及ビ諸經ノ中ニ極樂ノ要文ヲ書キ出シテ女ニ教フ。女此レヲ習ヒ悟テ。日夜" />
+    <LINE TYPE="本文" X="2060" Y="775" WIDTH="53" HEIGHT="1710" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="寤寐ニ念テテ忘ルヽ事旡カリケリ。亦每月ノ十五日ノ黃婚ノ時ニ至テハ。必ズ五躰" />
+    <LINE TYPE="本文" X="1989" Y="785" WIDTH="52" HEIGHT="1693" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ヲ地ニ投テ西ニ向テ禮拜シテ。南旡西方日想安養淨土彌陀佛ト唱フ。此レ常ノ事ナ" />
+    <LINE TYPE="本文" X="1919" Y="786" WIDTH="53" HEIGHT="1699" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ルヲ。父母ノ此事ヲ聞テ制止ノ云ク。若キ時必ズ如此クノ勤メヲ不 爲ズ。此レ身" />
+    <LINE TYPE="本文" X="1849" Y="785" WIDTH="52" HEIGHT="1693" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ノ衰フル根元也ト強ニ止ムト云ヘドモ。女此ノ勤メ止ル事无シ。而ル間女年廿五ト" />
+    <LINE TYPE="本文" X="1776" Y="779" WIDTH="54" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="云フニ始テ一人ノ女子ヲ産セリ。後惱ミ煩フ事一月餘有テ遂ニ死ス。其時ニ微妙ノ" />
+    <LINE TYPE="本文" X="1706" Y="778" WIDTH="55" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="音樂ノ音空ニ聞ユ。此ヲ聞ク隣リ里ノ人。皆此ノ女ノ極樂ノ徃生セル相ゾト知テ。" />
+    <LINE TYPE="本文" X="1636" Y="782" WIDTH="53" HEIGHT="1706" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="不悲貴ズト云フ事无カリケリ。不出家ズシテ女也ト云ヘド。此ク徃生スル也" />
+    <LINE TYPE="本文" X="1570" Y="786" WIDTH="48" HEIGHT="460" CONF="0.870" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="ト。語リ傳ヘタル。トヤ。" />
+  <LINE TYPE="本文" X="1498" Y="824" WIDTH="51" HEIGHT="495" CONF="0.881" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="女藤原氏往生語第五十。" />
+    <LINE TYPE="本文" X="1424" Y="778" WIDTH="54" HEIGHT="1709" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="今昔。一人ノ女有タリ。姓ハ藤原ノ氏也。此ノ女本ヨリ心柔軟ニシテ慈悲有クリ「堂" />
+    <LINE TYPE="本文" X="1355" Y="788" WIDTH="54" HEIGHT="1691" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ極樂ニ心ヲ懸テ日夜ニ念佛ヲ唱ヘテ怠ル事先カリケリ。而ル間漸ク年積テ老ニ" />
+    <LINE TYPE="本文" X="1284" Y="779" WIDTH="54" HEIGHT="1701" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="臨テ。女人ニ語テ云ク。我年來極樂ニ生レムト願テ晝夜ニ念佛ヲ唱ツルニ。今遙ニ" />
+    <LINE TYPE="本文" X="1214" Y="779" WIDTH="54" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="微妙キ音樂ノ音ヲ聞ク。此レ可也往生キ相カト。人此ノ事ヲ聞テ貴ビ思間。其ノ明" />
+    <LINE TYPE="本文" X="1145" Y="788" WIDTH="53" HEIGHT="1690" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ル年亦云ク。去年聞キシ音樂ノ音今少シ近付ケリ。此レ往生ノ期ノ近付ク故カト。" />
+    <LINE TYPE="本文" X="1075" Y="783" WIDTH="53" HEIGHT="1707" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="亦其明ル年シ云ク。前ノ音樂ノ音年ヲ追テ近付ク。就中ニ近日寢屋ノ上ニ聞ユ。今" />
+    <SHAPE><POLYGON POINTS="1071,773,1071,2492,2185,2492,2185,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.437">
+    <LINE TYPE="本文" X="985" Y="2117" WIDTH="33" HEIGHT="176" ORDER="38" STRING="八百八十九" />
+  <SHAPE><POLYGON POINTS="985,2117,985,2293,1018,2293,1018,2117" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.497">
+    <LINE TYPE="タイトル本文" X="982" Y="927" WIDTH="42" HEIGHT="949" CONF="0.325" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷十五女藤原氏徃生語第五十" />
+  <SHAPE><POLYGON POINTS="982,926,982,1940,1024,1940,1024,926" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="985" Y="2117" WIDTH="33" HEIGHT="176" CONF="0.250" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s064.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.766">
+    <LINE TYPE="タイトル本文" X="3255" Y="490" WIDTH="47" HEIGHT="249" CONF="0.347" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="瑞、原作瑞、今意" />
+  <SHAPE><POLYGON POINTS="3223,490,3223,740,3303,740,3303,490" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="3687" Y="958" WIDTH="52" HEIGHT="1287" CONF="0.720" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷一貧女以絲供養佛得記別語第卅三六十二" />
+    <SHAPE><POLYGON POINTS="3687,958,3687,2240,3739,2240,3739,958" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="タイトル本文" X="2545" Y="485" WIDTH="40" HEIGHT="128" CONF="0.471" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="佛、或衍" />
+  <SHAPE><POLYGON POINTS="2545,485,2545,613,2585,613,2585,485" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3579" Y="816" WIDTH="65" HEIGHT="1697" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="申テ云ク。尊者目ヲ暫ク塞ギ給ヘ。我赤裡ニ成ナムトス。極テ耻カシ見給フ事無レ" />
+    <LINE TYPE="本文" X="3510" Y="818" WIDTH="63" HEIGHT="1712" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ト。然レバ尊者目ヲ塞テ不見給ハ。其時女近ク寄テ此衣ヲ與ヘツ。尊者衣ヲ鉢ニ受" />
+    <LINE TYPE="本文" X="3435" Y="821" WIDTH="68" HEIGHT="1707" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ咒願シテ返ス。即チ佛ノ御許ニ詣テ白シテ言ク。勝義ガ安ノ供養ヲ得ル事如此" />
+    <LINE TYPE="本文" X="3370" Y="818" WIDTH="62" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="シト。其時ニ佛光明ヲ放テ。東方ヨリ始テ南西北方ノ佛ヲ請ジ給テ。共ニ咒願シテ" />
+    <LINE TYPE="本文" X="3300" Y="817" WIDTH="63" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="勝義ガ妻ヲ讃歎シ給フ。其時ニ波斯匿王光ヲ見テ驚キ怪テ。佛ノ御許ニ詣テ。先目" />
+    <LINE TYPE="本文" X="3232" Y="814" WIDTH="64" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="遺尊者ニ値テ光ノ瑞相ヲ問フ。目蓮答ヲ云ク。勝義ガ家貧クシテ一塵ノ貯へ無シ。" />
+    <LINE TYPE="本文" X="3159" Y="816" WIDTH="63" HEIGHT="1713" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="城ノ九億ノ每家ニ行テ物ヲ乞テ世ヲ過ス。今日迦葉尊者勝義ガ家ニ行テ物ヲ乞ニ。" />
+    <LINE TYPE="本文" X="3088" Y="815" WIDTH="64" HEIGHT="1714" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="夫貯ヘ無キニ供養セズ。妻有テ夫妻ノ中ニ麻ノ衣一領有ヲ不惜シテ供養セリ。佛" />
+    <LINE TYPE="本文" X="3019" Y="818" WIDTH="63" HEIGHT="1705" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="此レヲ見テ讃歎シテ放給ヘル所ノ光也ト。大王此ヲ聞テ涙ヲ流シテ。先ヅ我衣服ヲ" />
+    <LINE TYPE="本文" X="2952" Y="815" WIDTH="63" HEIGHT="1713" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="脫テ勝義ガ家ニ送ル。又我ガ國ノ官物ヲ悉ク勝義ガ許ニ可 納ト宣旨ヲ下シツ。然" />
+    <LINE TYPE="本文" X="2881" Y="820" WIDTH="65" HEIGHT="1701" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="バ勝義既ニ富貴ト成テ財資無量也。此レニ依テ人財寶不惜シテ佛ニ供養シ奉リ" />
+    <LINE TYPE="本文" X="2820" Y="815" WIDTH="55" HEIGHT="875" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="比丘僧ニ可與トナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2750" Y="856" WIDTH="54" HEIGHT="809" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="貧女以糸供養佛得記別語第卅三。" />
+    <LINE TYPE="本文" X="2671" Y="811" WIDTH="64" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。天竺ニ一人ノ貧女有リ。日々ニ家ヲ出テ人斷ルヽヲ以テ役トス。朝ニハ出テ" />
+    <LINE TYPE="本文" X="2600" Y="810" WIDTH="64" HEIGHT="1715" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="暮ニハ返ル定ル哀也。而ルニ佛其側ニ在ス。女佛ヲ見來テ暮ニ家ニ返ル每度ニ。" />
+    <LINE TYPE="本文" X="2528" Y="813" WIDTH="63" HEIGHT="1716" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="絲ヲ一ノ枝ニ懸テ佛ニ供養シ奉ル。其時ニ佛此女ニ佛問テ宜ク。汝何ノ故有テ此" />
+    <SHAPE><POLYGON POINTS="2526,810,2526,2534,3645,2534,3645,810" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2137" Y="810" WIDTH="66" HEIGHT="1710" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="糸ヲ以テ我ヲ供養スルゾ。若思願フ事有ラバ速ニ可申ト。女答テ申サク。願クハ我" />
+    <LINE TYPE="本文" X="2068" Y="808" WIDTH="67" HEIGHT="1713" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="此糸ヲ以テ十方三世ノ諸佛ノ說キ緣ツ所ノ法門ヲ。皆來テ我所ニ持シ奉ラム。其ヲ" />
+    <LINE TYPE="本文" X="1995" Y="807" WIDTH="71" HEIGHT="1709" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="皆讀誦シ奉テ其功德ヲ以テ。我遂ニ佛ニ成テ一切ノ衆生ヲ利益セムト思ト。佛此ヲ" />
+    <LINE TYPE="本文" X="1927" Y="808" WIDTH="68" HEIGHT="1703" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="聞給テ讃歎シテ。善哉々々ト宣フ。授記シ給フ。汝如此キ思テ我ヲ供養セル功德ニ" />
+    <LINE TYPE="本文" X="1857" Y="806" WIDTH="68" HEIGHT="1712" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="依テ未來世ニ佛ト可成。名ラバ善事如來ト可申。願ノ如ク一切衆生ヲ利益セムト" />
+    <LINE TYPE="本文" X="1790" Y="809" WIDTH="64" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="説キ給ヒケリ。女當來ノ記別ヲ聞テ歡喜シテ家ニ返リニケリトナム。語リ傳ヘタル" />
+    <LINE TYPE="本文" X="1755" Y="811" WIDTH="28" HEIGHT="115" CONF="0.620" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="トン。" />
+  <LINE TYPE="本文" X="1658" Y="855" WIDTH="61" HEIGHT="634" CONF="0.846" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="長者家牛乳供養佛語第卅四。" />
+    <LINE TYPE="本文" X="1576" Y="803" WIDTH="69" HEIGHT="1720" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="今昔。天竺ニ一人ノ長者有リ。貪欲邪見ニシテ敢テ人ニ物ヲ物ヲ施ス心無シ。年九" />
+    <LINE TYPE="本文" X="1508" Y="806" WIDTH="70" HEIGHT="1711" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="十有餘ニシテ。既ニ死ナムトスル時近付ニケリ。佛慈悲ヲ以テ彼レヲ敎化セムガ爲" />
+    <LINE TYPE="本文" X="1439" Y="817" WIDTH="69" HEIGHT="1696" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ。其門ニ三年立給ヘリ。而ルニ長者邪見飜ス疫無シテ。人ヲ以テ或ハ杖木ヲ取ラ" />
+    <LINE TYPE="本文" X="1369" Y="812" WIDTH="68" HEIGHT="1695" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="シメ。或ハ瓦石ヲ捨シメテ。佛ヲ打チ追シメ奉ル。如此キ日々打追ヒ奉ト云ヘド" />
+    <LINE TYPE="本文" X="1297" Y="814" WIDTH="69" HEIGHT="1701" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="モ。佛尙門ニ立給ヘリ。長者彌コ雕恚ヲ發シテ遙ニ遠ク追ヒ造リ奉リツ。然而尙門" />
+    <LINE TYPE="本文" X="1228" Y="815" WIDTH="70" HEIGHT="1692" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ立給ヘリ。如此シテ三年ヲ經タリ。然間長者ノ家ニ五百頭ノ牛有リ。朝ニ追出シ" />
+    <LINE TYPE="本文" X="1160" Y="803" WIDTH="68" HEIGHT="1707" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="暮ニ廻入ル。其母牛ノ思ハク。我主邪見放逸ニシテ佛ヲ供養シ奉ラズ。我腹ニ子ヲ" />
+    <LINE TYPE="本文" X="1089" Y="799" WIDTH="68" HEIGHT="1716" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="懷妊セリ。逐生シテ後乳ヲ供養シ奉ラムト思テ。既ニ子ヲ生リ。其後乳ヲ供養シ奉" />
+    <SHAPE><POLYGON POINTS="1095,802,1095,2529,2204,2529,2204,802" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.440">
+    <LINE TYPE="本文" X="1003" Y="940" WIDTH="45" HEIGHT="856" CONF="0.363" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷一 長者家牛乳供養語第卅四" />
+  <SHAPE><POLYGON POINTS="1003,939,1003,1797,1048,1797,1048,939" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1003" Y="940" WIDTH="45" HEIGHT="856" CONF="0.736" />
+  <BLOCK TYPE="ノンブル" X="998" Y="2117" WIDTH="40" HEIGHT="110" CONF="0.816" />
+  <BLOCK TYPE="ルビ" X="2724" Y="1827" WIDTH="22" HEIGHT="36" CONF="0.414" />
+  <BLOCK TYPE="ルビ" X="2510" Y="1910" WIDTH="22" HEIGHT="27" CONF="0.378" />
+  <BLOCK TYPE="ルビ" X="3223" Y="1207" WIDTH="20" HEIGHT="35" CONF="0.293" />
+</PAGE>
+
+</OCRDATASET>

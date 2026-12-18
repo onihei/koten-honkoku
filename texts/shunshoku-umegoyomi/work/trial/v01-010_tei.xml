@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Title</title>
+        <respStmt>
+          <resp>Automated Transcription</resp>
+          <name ref="https://github.com/ndl-lab/ndlkotenocr-lite">NDL古典籍OCR-Liteアプリケーション</name>
+        </respStmt>
+        <respStmt>
+          <resp>Conversion to TEI encoding</resp>
+          <name>Kiyonori Nagasaki</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <p>Publication Information</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Information about the source</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <facsimile>
+    <surface>
+      <graphic url="../../../spreads/v01-010.jpg" width="4456px" height="4177px" />
+      <zone xml:id="L0000_000" ulx="3675" uly="621" lrx="3775" lry="789" />
+      <zone xml:id="L0000_001" ulx="3727" uly="777" lrx="3808" lry="1508" />
+      <zone xml:id="L0000_002" ulx="3673" uly="1479" lrx="3790" lry="3048" />
+      <zone xml:id="L0000_003" ulx="3646" uly="773" lrx="3718" lry="1496" />
+      <zone xml:id="L0000_004" ulx="3458" uly="588" lrx="3595" lry="3074" />
+      <zone xml:id="L0000_005" ulx="3255" uly="589" lrx="3409" lry="3077" />
+      <zone xml:id="L0000_006" ulx="3051" uly="589" lrx="3199" lry="3077" />
+      <zone xml:id="L0000_007" ulx="2839" uly="594" lrx="2990" lry="3071" />
+      <zone xml:id="L0000_008" ulx="2652" uly="600" lrx="2795" lry="3062" />
+      <zone xml:id="L0000_009" ulx="2442" uly="598" lrx="2599" lry="3069" />
+      <zone xml:id="L0000_010" ulx="2239" uly="603" lrx="2377" lry="3071" />
+      <zone xml:id="L0000_011" ulx="1990" uly="626" lrx="2126" lry="3064" />
+      <zone xml:id="L0000_012" ulx="1789" uly="625" lrx="1936" lry="3088" />
+      <zone xml:id="L0000_013" ulx="1567" uly="626" lrx="1730" lry="3087" />
+      <zone xml:id="L0000_014" ulx="1390" uly="626" lrx="1546" lry="3091" />
+      <zone xml:id="L0000_015" ulx="1194" uly="628" lrx="1328" lry="3089" />
+      <zone xml:id="L0000_016" ulx="986" uly="624" lrx="1132" lry="3093" />
+      <zone xml:id="L0000_017" ulx="767" uly="622" lrx="925" lry="3097" />
+      <zone xml:id="L0000_018" ulx="568" uly="618" lrx="730" lry="3084" />
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <p>
+        <pb n="v01-010.jpg" facs="#v01-010.jpg" />
+        <lb n="0" facs="#L0000_000" />子が<lb n="1" facs="#L0000_001" />これげいしやしたじの子と<lb n="2" facs="#L0000_002" />ありまはアなその子の宅を聞た<lb n="3" facs="#L0000_003" />いふりやくしことばなり<lb n="4" facs="#L0000_004" />れば。本所の方だといひましたが。それから皆々と種々<lb n="5" facs="#L0000_005" />なことを図て遊んで居るとき。其子が宅の近所の咄を<lb n="6" facs="#L0000_006" />する中で。どふもはなしの様子がおまへはんの噂のよふ<lb n="7" facs="#L0000_007" />だから。其晩一所に寝かしてよく〳〵図たら。宅に意<lb n="8" facs="#L0000_008" />気な美しいお内室が居ると言ましたから夫じやア<lb n="9" facs="#L0000_009" />違ったかと思つて。猶くわしく聞たれば。おまはんの主<lb n="10" facs="#L0000_010" />よりおかみさんの方が年うへのやうだといひますし。また<lb n="11" facs="#L0000_011" />おかみさんは。とふして家には居ないといふし。聞ばきく<lb n="12" facs="#L0000_012" />ほどなんだかおまはんのよふな心持で。モウ〳〵どふも気<lb n="13" facs="#L0000_013" />が済ねへから其子によく〳〵私の円たことを口留して<lb n="14" facs="#L0000_014" />置て今日の朝参りには。なんでも尋ねよふと思つて。<lb n="15" facs="#L0000_015" />十五日を楽しみにして出て来たんでありまさかな日<lb n="16" facs="#L0000_016" />頃の念力とはいふものゝ。風としたことからおまはんの立<lb n="17" facs="#L0000_017" />家が知れるといふは。妙見ざまのおかげだと。嬉しいに付て<lb n="18" facs="#L0000_018" />気がゝりなは。おかみさんがあるとの噂今日はどこぞへ</p>
+    </body>
+  </text>
+</TEI>

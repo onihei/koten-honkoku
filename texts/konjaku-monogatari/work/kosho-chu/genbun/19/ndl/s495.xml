@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s495.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.941">
+    <LINE TYPE="本文" X="3250" Y="628" WIDTH="36" HEIGHT="252" CONF="0.269" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷十九" />
+  <LINE TYPE="本文" X="3167" Y="547" WIDTH="76" HEIGHT="1354" CONF="0.830" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="ザレニ思ユル此ノ山陰ノ中納言ハ攝津ノ國ニ総持寺ト云フ寺造タル人也トナ語リ傳ルヲトヤ" />
+    <LINE TYPE="本文" X="3099" Y="576" WIDTH="41" HEIGHT="268" CONF="0.874" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="◎搜神後記卷上" />
+    <LINE TYPE="本文" X="3021" Y="583" WIDTH="75" HEIGHT="1698" CONF="0.948" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="晋咸康中。豫州刺史毛寶戌郡城。有一軍人。於武昌市買得一白龜。長五寸。置瓮中養之。漸大放江中。後邦" />
+    <LINE TYPE="本文" X="2946" Y="584" WIDTH="71" HEIGHT="1695" CONF="0.947" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="城遭石氏敗。赴江者莫不況溺。所養龜人。被甲投水中。覺如墮一石上。須臾視之。乃是先放白龜。既約岸廻" />
+    <LINE TYPE="本文" X="2878" Y="584" WIDTH="38" HEIGHT="129" CONF="0.910" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="顧而去。" />
+    <LINE TYPE="本文" X="2805" Y="585" WIDTH="50" HEIGHT="602" CONF="0.882" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="寶物集卷五山陰中納言ノ若君ノ事" />
+    <LINE TYPE="本文" X="2728" Y="589" WIDTH="66" HEIGHT="1692" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="天竺ニ、龜ヲ生タリシ人ニ、龜ノ恩ヲシリテ、寶ヲアタヘ侍リキ。日本ニモ、龜ノ恩ヲ知テ侍ル事アリケ" />
+    <LINE TYPE="本文" X="2653" Y="594" WIDTH="66" HEIGHT="1687" CONF="0.943" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="リ。山陰中納言ト申ケル人ノ若カリケル時、桂川ニテ遊ビケルニ、鵜飼龜ヲ殺シケル乞ヒ請ケテ、衣ニカ" />
+    <LINE TYPE="本文" X="2580" Y="601" WIDTH="62" HEIGHT="1680" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ヘテ助ケタリケルヲ思ヒ知リテ、太宰大貳ニナリテ下リケル時、三歲ニナル若君ヲ、繼母ノアヤマチノ" />
+    <LINE TYPE="本文" X="2502" Y="588" WIDTH="66" HEIGHT="1699" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="樣ニテ海ニ落シ入テ、虛泣シケルヲ、此龜船ニソフテアリケルガ、背ニ乘セテ命ヲ生ケテ、父ニ取ラセテ" />
+    <LINE TYPE="本文" X="2425" Y="590" WIDTH="61" HEIGHT="1266" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="侍ル事アリ。其若君オヒタチテ法師ニナリテ、名ヲ如無僧都ト申スハ是ナリ。" />
+    <LINE TYPE="本文" X="2352" Y="591" WIDTH="49" HEIGHT="680" CONF="0.936" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="源平盛衰記卷二十六如無僧都母放龜事" />
+    <LINE TYPE="本文" X="2276" Y="592" WIDTH="69" HEIGHT="1699" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="彼ノ如無僧都ト申ハ、卽チ此邦綱卿ノ先祖ニ、山陰中納言ト申人御座ケリ。太宰大貳ニテ下リ給ケルガ、" />
+    <LINE TYPE="本文" X="2199" Y="599" WIDTH="65" HEIGHT="1685" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="二歳ニナル子息ヲモ相具シテ下リ給フ。河尻ヨリ船ニ乘テ、海ニ浮テ漕ギ下リ給ケルニ、乳母イカヾハ" />
+    <LINE TYPE="本文" X="2131" Y="602" WIDTH="57" HEIGHT="1688" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="シタリケン、取弛テ海中へ落シ入ル。中納言ヲ始テ、周章騷ギ給ヒケレ共、茫々タル水底、如何ニスベキ" />
+    <LINE TYPE="本文" X="2061" Y="601" WIDTH="57" HEIGHT="1690" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="樣モナカリケルニ、二歲ノ子、遙ノ沖ノ波ニ浮テ不流ケレバ、船ヲ漕ギ寄テ是ヲ見ルニ、大ナル龜ノ甲" />
+    <SHAPE><POLYGON POINTS="2066,563,2066,2297,3245,2297,3245,563" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.938">
+    <LINE TYPE="本文" X="1921" Y="634" WIDTH="57" HEIGHT="1685" CONF="0.945" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ニゾ乘セタリケル。船中ニ取上タレバ、龜ハ船ニ向テ淚ヲ流ス。中納言不思議ニオボシテ、龜ニ向テ、汝" />
+    <LINE TYPE="本文" X="1846" Y="632" WIDTH="56" HEIGHT="1684" CONF="0.943" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="モ云ベキニアラネ共、此難有志、言ニ餘リアリト宣ケレバ、龜ハ海ニ入ニケリ。其夜夢ニ龜來テ申ケル" />
+    <LINE TYPE="本文" X="1766" Y="634" WIDTH="63" HEIGHT="1684" CONF="0.948" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ハ、此若公ノ御母御前、當初御宿願アリテ、天王寺詣ノ時、渡邊ノ橋ノ邊ニテ、鵜飼龜ヲ取ツヽ既ニ殺サ" />
+    <LINE TYPE="本文" X="1691" Y="632" WIDTH="58" HEIGHT="1693" CONF="0.943" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ントセシ時、哀ヲ發テ御小袖ヲ以テ買取リ給ヒ、己レ畜生ナレ共、此志ヲ思知レ、遠キ守トナレトテ、河" />
+    <LINE TYPE="本文" X="1621" Y="630" WIDTH="50" HEIGHT="1689" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ノ中ニ放シ入サセ給ヒニキ。其龜ト申スハ卽チ我也。生々世々ニ忘レ難ク思ヒ奉リ、折々守リ奉リシカ" />
+    <LINE TYPE="本文" X="1546" Y="629" WIDTH="58" HEIGHT="1692" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="共、生死ノ習ノ悲サハ、此若公ヲ儲ケ御座シテ、去年隱レサセ給ヒシカバ、今ハ此少キ人ヲ守リ進セテ、" />
+    <LINE TYPE="本文" X="1473" Y="628" WIDTH="55" HEIGHT="1693" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="夜モ晝モ御身近ク侍リツル程ニ、筑紫へ御下向ナレバ、其マデモト思ヒテ、御船ニ添テ下リ候ツル程ニ、" />
+    <LINE TYPE="本文" X="1397" Y="628" WIDTH="57" HEIGHT="1699" CONF="0.942" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="繼母乳人ノ女房ニ心ヲ入テ、海ニ沈メ奉ル間、甲ノ上ニ負ヒ助ケ奉テ、昔ノ母御前ノ御恩ヲ報ジ奉ル也" />
+    <LINE TYPE="本文" X="1321" Y="634" WIDTH="56" HEIGHT="1693" CONF="0.941" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ト申シテ、夢ハ覺メニケリ。彼ノ二歲ノ少キ人ト云ハ、此如無僧都ノ事也。無キガ如クシテ生タレバ、如" />
+    <LINE TYPE="本文" X="1242" Y="629" WIDTH="43" HEIGHT="396" CONF="0.930" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="無僧都トゾ名ヅケタル。" />
+    <LINE TYPE="本文" X="1173" Y="630" WIDTH="39" HEIGHT="490" CONF="0.924" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="十訓抄上卷可定心操振舞事" />
+    <LINE TYPE="本文" X="1099" Y="631" WIDTH="54" HEIGHT="1698" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="山蔭中納言、筑紫へくだり給ひける道に、鵜飼のころさんとしける龜を買ひて放ちてけり。そののち、若" />
+    <LINE TYPE="本文" X="1026" Y="631" WIDTH="53" HEIGHT="1699" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="君の二つばかりなるを具し給へるを、繼母めのとに心を合せて、取りはづしたるあやまちのやうにて、" />
+    <LINE TYPE="本文" X="949" Y="631" WIDTH="55" HEIGHT="1697" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="海におとし入れつ。中納言あさましと思ふ程に、放ちつる龜、その兒を甲の上にせて、船のはたに置きた" />
+    <LINE TYPE="本文" X="873" Y="633" WIDTH="57" HEIGHT="1696" CONF="0.943" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="りければ、とりあげてけり。此の事、如無僧都の物がたりとて、人ごとに知りたれば、こまかにしるさず。" />
+    <LINE TYPE="本文" X="791" Y="630" WIDTH="45" HEIGHT="682" CONF="0.455" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="三國傳記卷七山蔭中納言惣持寺建立事" />
+    <SHAPE><POLYGON POINTS="793,627,793,2334,1976,2334,1976,627" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="724" Y="678" WIDTH="34" HEIGHT="255" CONF="0.866" />
+  <BLOCK TYPE="柱" X="3250" Y="628" WIDTH="36" HEIGHT="252" CONF="0.613" />
+  <BLOCK TYPE="柱" X="791" Y="630" WIDTH="45" HEIGHT="682" CONF="0.567" />
+  <BLOCK TYPE="ノンブル" X="737" Y="1947" WIDTH="32" HEIGHT="84" CONF="0.870" />
+  <BLOCK TYPE="ノンブル" X="3279" Y="1894" WIDTH="28" HEIGHT="81" CONF="0.764" />
+  <BLOCK TYPE="ルビ" X="1602" Y="1949" WIDTH="19" HEIGHT="278" CONF="0.716" />
+  <BLOCK TYPE="ルビ" X="2548" Y="938" WIDTH="21" HEIGHT="84" CONF="0.653" />
+  <BLOCK TYPE="ルビ" X="1002" Y="1704" WIDTH="19" HEIGHT="39" CONF="0.615" />
+  <BLOCK TYPE="ルビ" X="1815" Y="1003" WIDTH="20" HEIGHT="68" CONF="0.589" />
+  <BLOCK TYPE="ルビ" X="2771" Y="793" WIDTH="21" HEIGHT="37" CONF="0.556" />
+  <BLOCK TYPE="ルビ" X="2171" Y="810" WIDTH="17" HEIGHT="75" CONF="0.408" />
+  <BLOCK TYPE="ルビ" X="3250" Y="625" WIDTH="55" HEIGHT="1353" CONF="0.359" />
+  <BLOCK TYPE="ルビ" X="2173" Y="811" WIDTH="25" HEIGHT="740" CONF="0.300" />
+  <BLOCK TYPE="ルビ" X="3233" Y="1635" WIDTH="14" HEIGHT="168" CONF="0.269" />
+</PAGE>
+
+</OCRDATASET>

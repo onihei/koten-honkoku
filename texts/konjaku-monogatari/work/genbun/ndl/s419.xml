@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s419.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.811">
+    <LINE TYPE="タイトル本文" X="2956" Y="437" WIDTH="56" HEIGHT="249" CONF="0.343" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="ノ、一本押本元、" />
+    <LINE TYPE="タイトル本文" X="2935" Y="438" WIDTH="34" HEIGHT="114" CONF="0.319" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="或行ひ" />
+  <SHAPE><POLYGON POINTS="2933,436,2933,686,3012,686,3012,436" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.806">
+    <LINE TYPE="本文" X="3812" Y="904" WIDTH="58" HEIGHT="1368" CONF="0.754" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷十四天王寺爲八講寫太子疏語第十一七百七十二" />
+    <SHAPE><POLYGON POINTS="3813,905,3813,2272,3870,2272,3870,905" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3708" Y="770" WIDTH="69" HEIGHT="1704" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="致生放逸ヲ弃テヽ慈悲忍辱ニ趣キ給ヘ。速ニ財ヲ投テ功徳ヲ營メ。財ハ永ク我ガ身" />
+    <LINE TYPE="本文" X="3638" Y="780" WIDTH="71" HEIGHT="1697" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ副フ物ニ非ズト。良門此レヲ聞テ宿業ノ催ス所ニヤ有クム。忽ニ逆心ヲ發シテ惡" />
+    <LINE TYPE="本文" X="3564" Y="769" WIDTH="73" HEIGHT="1702" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="心ヲ弃テヽ善心ニ趣ス。弓箭ヲ燒キ失ヒ。致生ノ具ヲ切リ碎テ。永ク致生ヲ禁斷シ" />
+    <LINE TYPE="本文" X="3494" Y="771" WIDTH="73" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テ佛法ヲ信仰ス。此ニ依テ忽ニ金泥ノ法花經ヲ書寫シ。資金ノ佛像ヲ造立シテ。心" />
+    <LINE TYPE="本文" X="3426" Y="774" WIDTH="72" HEIGHT="1701" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ至シテ供養ス。亦道心彌コ盛ニシテ願ヲ發シテ云ク。我レ今生ニ金泥ノ法花經千" />
+    <LINE TYPE="本文" X="3355" Y="767" WIDTH="73" HEIGHT="1709" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="部ヲ書奉ラムト誓テ。年來ノ貯ヲ弃テヽ金ヲ買ヒ求テ。十餘年ノ間ニ金泥ノ法花經" />
+    <LINE TYPE="本文" X="3284" Y="767" WIDTH="74" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="千部ヲ書寫シ畢テ供養シツ。其ノ供養ノ遂ニ 奇異ノ瑞相有ケリ。或ハ白キ蓮花降" />
+    <LINE TYPE="本文" X="3215" Y="767" WIDTH="72" HEIGHT="1706" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="リ。或ハ音樂ノ言堂内ノ内ニ聞ニ。或ハ端正ノ童子花ヲ捧テ來ル。或ハ不見知一ヲ" />
+    <LINE TYPE="本文" X="3144" Y="763" WIDTH="74" HEIGHT="1712" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="鳥來テ鳴ク。亦夢ノ中ニ天人ノ下テ掌ヲ合テ敬禮ス。如此ク奇異ノ有クリ。良門遂" />
+    <LINE TYPE="本文" X="3076" Y="777" WIDTH="71" HEIGHT="1697" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ最後ノ時ニ臨テ。沐浴精進シテ傍ノ人ニ告テ云ク。多ノ天女樂ヲ調ヘテ空ヨリ降" />
+    <LINE TYPE="本文" X="3008" Y="769" WIDTH="70" HEIGHT="1703" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ル。我レ彼ノ天女ニ具シテ兜率天ニ昇ラムトスト云テ。端坐シテ掌ヲ合セテ失ニケ" />
+    <LINE TYPE="本文" X="2936" Y="769" WIDTH="70" HEIGHT="1703" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="リ。定メテ兜率ニ生レタル人也。然レバ惡人也ト云ヘドモ。智ノ者ノ勸メニ依テ心" />
+    <LINE TYPE="本文" X="2867" Y="771" WIDTH="70" HEIGHT="1694" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ヲ改メラ。道ヲ得ル事既ニ如此シ。此レ偏ニ法花經ノ威力也トゾ。聞ク人貴ビケル" />
+    <LINE TYPE="本文" X="2817" Y="770" WIDTH="49" HEIGHT="555" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="トナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2735" Y="807" WIDTH="63" HEIGHT="1011" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="天王寺爲八講於法隆寺寫太子疏語第十一。" />
+    <LINE TYPE="本文" X="2658" Y="753" WIDTH="70" HEIGHT="1709" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="今昔。天王寺ノ別當定基僧都ニ成テ。御堂ノ御爲ニ其ノ寺ニシテ八講ヲ始メ行フ。" />
+    <SHAPE><POLYGON POINTS="2660,752,2660,2481,3776,2481,3776,752" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2065" Y="770" WIDTH="61" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="法花經ヲ講ゼムトス。其ノ時ニ藤原ノ公則ト云フ者。河内ノ守トシテ殿ニ親ク仕ル" />
+    <LINE TYPE="本文" X="1993" Y="771" WIDTH="61" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="者ニテ。此ノ八濤ノ新ニ彼ノ國ノ田ヲ寄セツ。然レバ其ノ地子ヲ以テ此ノ八講ノ新" />
+    <LINE TYPE="本文" X="1922" Y="778" WIDTH="62" HEIGHT="1689" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ニ宛ツレバ。後〻ノ別當モ不 絕サズ此レヲ行フ。而ルニ齊祇僧都ト云フ人ノ別當ニ" />
+    <LINE TYPE="本文" X="1853" Y="773" WIDTH="61" HEIGHT="1687" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="テ有クル時ニ。僧都ノ云ク。此ノ寺ニシテ行ナム八講ニハ。同クハ太子ノ作リ給ヘ" />
+    <LINE TYPE="本文" X="1781" Y="775" WIDTH="64" HEIGHT="1696" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ル一卷ノ疏有リ。其レヲ以テ可講キ也。其ノ疏ハ外ニハ旡シ。法隆寺ノ東ノ院ハ昔" />
+    <LINE TYPE="本文" X="1707" Y="776" WIDTH="68" HEIGHT="1699" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シ太子ノ住給ヒケル所也。其ノ所ニ太子ノ御物ノ具其賢給ヘル中ニ其ノ疏有リ。其" />
+    <LINE TYPE="本文" X="1642" Y="774" WIDTH="63" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レハ太子ノ自ラノ御手ナレバ外ニ取出ス事无シ。然レバ此ノ寺ノ上座ノ僧ニ手書" />
+    <LINE TYPE="本文" X="1570" Y="769" WIDTH="65" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="カム僧共ヲ謂ヘテ。法隆寺ニ遣テ可令書寫キ也ト定メテ遣ツ。然レバ上座ノ僧" />
+    <LINE TYPE="本文" X="1500" Y="762" WIDTH="63" HEIGHT="1698" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="手書ノ僧共ヲ引具シテ法隆寺ニ行テ。南ノ大門ニ立テ人ヲ以テ令云入ム。然ミノ" />
+    <LINE TYPE="本文" X="1430" Y="760" WIDTH="61" HEIGHT="1701" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="事ニ依テ天王寺コリ參レリト。暫ク有テ甲ノ袈裟ヲ着セル僧共十人許香爐ヲ捧テ" />
+    <LINE TYPE="本文" X="1361" Y="760" WIDTH="64" HEIGHT="1708" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="來テ。天王寺ノ僧共ヲ迎ヘ入ル。天王寺ノ僧共此レヲ恠ビ思フト云ヘドモ。此ノ寺" />
+    <LINE TYPE="本文" X="1291" Y="769" WIDTH="64" HEIGHT="1691" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ僧共ニ随テ入ス。夢殿ノ北ニ有ル屋ヲ兼テ□ヒ儲テ居ニツ。其後彼ノ疏ヲ取出シ" />
+  <LINE TYPE="本文" X="1219" Y="762" WIDTH="62" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="テ令ニ書寫「メテ語テ云ク、今夜此ノ寺ノ老僧ノ夢ニ。天王寺ヨリ僧共來テ太子ノ作" />
+    <LINE TYPE="本文" X="1147" Y="763" WIDTH="61" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="リ給ヘル所ノ一卷ノ疏有リ。上宮王ノ疏ト云フ。其レヲ天王寺ニ行フ八講ニ講ゼム" />
+    <LINE TYPE="本文" X="1078" Y="763" WIDTH="62" HEIGHT="1696" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ガ爲ニ。書寫セムトシテ今日僧共可」來シ。速ニ迎ベ入レテ疏ヲ不 惜ズシテ取出シ" />
+    <LINE TYPE="本文" X="1005" Y="761" WIDTH="66" HEIGHT="1701" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="テ可令書寫シト見タレバ。若シ來ラバト云テ僧共法服ヲ調ヘテ待チ試ムト云" />
+    <SHAPE><POLYGON POINTS="1008,758,1008,2480,2125,2480,2125,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.829">
+    <LINE TYPE="本文" X="913" Y="895" WIDTH="48" HEIGHT="1351" CONF="0.602" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷十四天王寺爲八請寫太子疏語第十一七百七十三" />
+    <SHAPE><POLYGON POINTS="914,896,914,2246,961,2246,961,896" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

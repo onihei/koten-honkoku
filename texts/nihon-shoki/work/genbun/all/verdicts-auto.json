@@ -1,0 +1,2827 @@
+[
+{
+"id": 14,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 24,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 37,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 38,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 39,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 48,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 52,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 58,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 59,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 63,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 69,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 70,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 71,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 75,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 76,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 80,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 92,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 107,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 108,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 109,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 110,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 120,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 121,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 122,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 123,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 124,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 125,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 126,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 128,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 130,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 132,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 134,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 138,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 139,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 140,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 141,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 142,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 144,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 145,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 146,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 148,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 149,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 152,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 153,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 154,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 155,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 156,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 157,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 164,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 167,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 173,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 174,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 175,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 176,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 177,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 178,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 179,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 180,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 181,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 182,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 184,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 185,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 186,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 187,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 189,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 190,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 191,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 192,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 194,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 195,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 196,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 198,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 199,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 202,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 210,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 212,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 216,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 217,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 219,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 221,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 222,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 225,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 228,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 229,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 231,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 240,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 246,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 248,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 249,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 252,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 254,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 255,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 257,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 259,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 261,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 263,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 267,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 272,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 274,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 275,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 276,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 277,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 278,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 279,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 280,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 281,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 282,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 283,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 284,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 285,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 286,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 287,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 288,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 289,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 291,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 292,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 296,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 297,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 298,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 301,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 302,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 303,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 304,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 305,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 307,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 309,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 310,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 311,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 312,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 313,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 315,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 316,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 317,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 318,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 319,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 320,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 321,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 322,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 324,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 325,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 327,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 328,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 329,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 330,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 333,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 335,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 337,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 339,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 341,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 342,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 343,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 344,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 345,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 346,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 347,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 348,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 350,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 351,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 352,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 354,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 355,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 356,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 357,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 358,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 359,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 363,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 364,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 365,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 366,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 367,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 368,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 369,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 370,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 371,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 374,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 377,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 379,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 381,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 383,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 388,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 392,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 394,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 397,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 398,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 399,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 400,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 401,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 402,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 403,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 404,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 405,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 406,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 407,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 409,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 410,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 411,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 412,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 439,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 455,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 458,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 460,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 461,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 468,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 475,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 476,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 479,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 484,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 485,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 486,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 487,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 496,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 500,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 516,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 517,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 524,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 535,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 539,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 541,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 542,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 550,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 556,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 560,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 562,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 564,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 565,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 566,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 567,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 570,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 571,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 573,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 575,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 577,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 578,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 579,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 581,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 586,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 589,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 590,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 591,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 592,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 593,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 594,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 595,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 596,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 597,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 606,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 607,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 608,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 611,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 614,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 618,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 625,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 626,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 649,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 660,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 661,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 689,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 694,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 712,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 713,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 714,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 717,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 719,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 732,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 735,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 749,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 750,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 754,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 767,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 768,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 772,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 773,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 776,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 777,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 779,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 782,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 783,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 784,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 789,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 794,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 795,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 796,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 817,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 825,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 829,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 834,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 835,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 836,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 837,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 839,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 850,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 851,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 852,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 864,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 867,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 874,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 880,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 887,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 890,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 907,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 917,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 920,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 922,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 924,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 932,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 934,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 946,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 950,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 955,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 960,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 975,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 976,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 977,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 982,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1012,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1038,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1042,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1044,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1045,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1046,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1048,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1049,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1053,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1066,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1076,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1093,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1098,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1100,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1102,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1105,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1106,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1111,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1122,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1125,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1126,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1131,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1132,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1133,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1140,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1145,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1147,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1148,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1154,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1156,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1173,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1174,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1175,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1177,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1178,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1180,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1189,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1190,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1194,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1226,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1228,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1229,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1233,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1234,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1252,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1257,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1273,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1283,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1284,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1287,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1289,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1296,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1297,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1301,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1302,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1303,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1305,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1306,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1307,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1310,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1331,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1335,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1344,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1346,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1355,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1366,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1376,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1377,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1378,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1395,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1397,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1398,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1399,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1400,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1405,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1407,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1417,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1419,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1421,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1440,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1446,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1455,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1456,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1460,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1478,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1482,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1483,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1492,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1501,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1506,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1512,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1530,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1542,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1545,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1547,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1553,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1562,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1566,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1571,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1590,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1596,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1649,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1658,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1660,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1677,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1729,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1731,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1767,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1769,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1772,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1778,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1781,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1798,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1810,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1819,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1822,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1848,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1872,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1899,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1945,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 1987,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2030,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2054,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2055,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2056,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2073,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2149,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2158,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2161,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2180,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2181,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2184,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2185,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2222,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2228,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2233,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2234,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2239,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2264,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2271,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2274,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2290,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2304,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2336,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2404,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2416,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2427,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2438,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2441,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2466,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2477,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2480,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2483,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2484,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2488,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2512,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2526,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2528,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2529,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2532,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2541,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2547,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2548,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2549,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2579,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2586,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2602,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2604,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2608,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2626,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2637,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2665,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2666,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2673,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2690,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2691,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2693,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2694,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2697,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2700,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2701,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2768,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2769,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2774,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2775,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2780,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2797,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2798,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2809,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2832,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2834,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2835,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2839,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2843,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2845,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2846,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2848,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2851,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2852,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2855,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2856,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2858,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2867,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2879,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2888,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2890,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2892,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2894,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2900,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2935,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 2956,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3010,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3036,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3054,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3102,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3104,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3106,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3147,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3240,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3317,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3318,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3354,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3355,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3368,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3370,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3389,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3390,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3391,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3400,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3401,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3402,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3494,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3495,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3536,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3592,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3616,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3633,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3635,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3745,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3758,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3759,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3775,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3780,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3858,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3879,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3902,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3910,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3950,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3970,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 3998,
+"pick": "B",
+"note": "auto"
+},
+{
+"id": 4060,
+"pick": "B",
+"note": "auto"
+}
+]

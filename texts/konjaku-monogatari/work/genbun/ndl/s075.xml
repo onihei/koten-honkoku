@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s075.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.656">
+    <LINE TYPE="本文" X="3731" Y="921" WIDTH="43" HEIGHT="1301" CONF="0.402" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二佛説耶翰多羅音業語八十四" />
+  <SHAPE><POLYGON POINTS="3732,919,3732,1755,3774,1755,3774,919" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.963">
+    <LINE TYPE="本文" X="3666" Y="781" WIDTH="36" HEIGHT="99" CONF="0.265" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="ヲンヅカ" />
+  <LINE TYPE="本文" X="3624" Y="775" WIDTH="60" HEIGHT="1705" CONF="0.843" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="自然ラ大ナル龜ノ這ヒ行ヲ見付ツ。此ヲ殺シテ甲ヲ放テ鍋ニ入テ煑ルニ。太子妻ニ" />
+    <LINE TYPE="本文" X="3555" Y="778" WIDTH="57" HEIGHT="1702" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="云ク。汝行テ水ヲ汲テ來シ。此ヲ善ク煑テ共ニ食セムト。妻夫ノ云隨テ水ヲ汲ナム" />
+    <LINE TYPE="本文" X="3484" Y="781" WIDTH="58" HEIGHT="1699" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ガ爲ニ。桶ヲ戴テ遠キ所ニ行ス。其間太子飢餓ノ難堪サ無限リ。故ニ未煑ル龜ノ" />
+    <LINE TYPE="本文" X="3416" Y="777" WIDTH="56" HEIGHT="1706" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="肉ヲ一切ヅヽ取テ食フ程ニ。龜ノ肉村ヲ皆失セヌ。太子ノ思ハク。妻ニ水ヲ汲セテ" />
+    <LINE TYPE="本文" X="3344" Y="776" WIDTH="56" HEIGHT="1708" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="返リ來リ問ハムニ。我何ニ答ヘムト歎キ思フ程ニ。妻水ヲ戴テ無力ノ氣色ニテ返リ" />
+    <LINE TYPE="本文" X="3275" Y="776" WIDTH="56" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="來レリ。鍋ノ中ヲ見ルニ龜ノ肉村無シ。此龜ハ何所へ去スルゾト云ヘバ。夫可答フ" />
+    <LINE TYPE="本文" X="3203" Y="775" WIDTH="58" HEIGHT="1714" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="方不思テ。眠リ入タル程生養ナリツレバ。龜ハ命長キ者ナレバ海ニ走入ケルゾト" />
+    <LINE TYPE="本文" X="3134" Y="777" WIDTH="57" HEIGHT="1712" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="答フ。妻ノ云ク。不知ヤ汝是虛言也。甲放テ鍋ニ切入テ善ク煑タラム龜ハ。何デカ" />
+    <LINE TYPE="本文" X="3060" Y="779" WIDTH="58" HEIGHT="1713" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="逃テ海ニ入ラム。只餓ノ難堪サニ食ケル也ト可云也。我ガ俄テ無力ナルヲ遙ニ遠" />
+    <LINE TYPE="本文" X="2991" Y="784" WIDTH="55" HEIGHT="1707" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="キ所ニ計リ遣テ汝獨食セリ。我レ有ト云ドモ食セズシテ不可止ト云テ。恨ル克無" />
+    <LINE TYPE="本文" X="2918" Y="780" WIDTH="58" HEIGHT="1716" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="限リ。而ル間父ノ王重病ヲ受テ俄ニ死タレバ。此太子ヲ迎ヘテ國ノ王ト成シツ。后" />
+    <LINE TYPE="本文" X="2850" Y="779" WIDTH="55" HEIGHT="1714" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="妻モ后トセリ。其後王國ヲ治ノテ財寳ヲ后ニ任セ與フ。然リト云ヘドモ后更ニ不" />
+    <LINE TYPE="本文" X="2778" Y="781" WIDTH="57" HEIGHT="1716" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="喜ビ。王后ニ云ク。如此万支ヲ汝ニ任セタルニ不喜ビゾト。后ノ云。命万ヅヲ心" />
+    <LINE TYPE="本文" X="2707" Y="789" WIDTH="57" HEIGHT="1706" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ニ任セタル喜ニ非ズ。昔我餓死セバ財寳ヲ万支ヲ知ラス事非シ。此ハ只國ヲ知リ" />
+    <LINE TYPE="本文" X="2640" Y="782" WIDTH="56" HEIGHT="1714" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="財ノ多カレバ等閑ニ爲ル吏也。難堪シ時ハ龜ノ肉獨リコソハ食シカ。我ニハ一切" />
+    <LINE TYPE="本文" X="2570" Y="781" WIDTH="58" HEIGHT="1714" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="殘シテヤハ食セシト云テ不喜ビリキ。其時ノ太子ノ龜ノ肉ヲ獨リ食シハ今我ガ" />
+    <SHAPE><POLYGON POINTS="2570,768,2570,2496,3698,2496,3698,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2076" Y="791" WIDTH="70" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="身此也。水ヲ汲ミ行シ妻ハ今ノ耶翰多羅也。此妄ニ依テ世々ニ夫妻ニ成ルト云ヘド" />
+    <LINE TYPE="本文" X="2011" Y="793" WIDTH="70" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="如此不怪ル也。墓無カリシ龜ノ肉村ニ依テ。虚言ヲモシ瞋恚ヲモ發サシメテキト" />
+    <LINE TYPE="本文" X="1950" Y="790" WIDTH="60" HEIGHT="806" CONF="0.886" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="説キ給ケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1881" Y="837" WIDTH="57" HEIGHT="498" CONF="0.848" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="波斯匿王金剛醜女語第。" />
+  <LINE TYPE="本文" X="1795" Y="785" WIDTH="75" HEIGHT="1719" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="今昔。天竺ノ舎衛國ニ王有リ。波斯匿王ト云。后ヲバ未利夫人ト云フ。其ノ后形貌端" />
+    <LINE TYPE="本文" X="1723" Y="790" WIDTH="75" HEIGHT="1706" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="正美麗ナル事。十六ノ大國ニ並ブ女無シ。一人ノ女子ヲ生メリ。其女子ノ有樣崩ハ" />
+    <LINE TYPE="本文" X="1651" Y="785" WIDTH="76" HEIGHT="1718" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="毒雌ノ如ク。其長キ香人不可近付。太キ髪左ニ卷テ鬼ノ如也。惣テ形有樣人ニ不" />
+    <LINE TYPE="本文" X="1579" Y="788" WIDTH="77" HEIGHT="1713" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="似。此ニ依テ此女子ノ樣ヲ大王后乳母三人許知テ。餘ノ人ニ全ク不令知ラ。大王" />
+    <LINE TYPE="本文" X="1511" Y="786" WIDTH="75" HEIGHT="1716" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="后ニ云ク。君ガ子ハ此レ金剛醜女也。甚ダ可怖畏シ。速ニ別所ニ可居ト宣テ。宮" />
+    <LINE TYPE="本文" X="1442" Y="793" WIDTH="72" HEIGHT="1712" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ノ北ニ二里ヲ去テ方丈ノ室ヲ造テ。乳母并女房一人ヲ具シテ。室ノ内ニ籠メ居テ更" />
+    <LINE TYPE="本文" X="1371" Y="792" WIDTH="74" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ニ不令出入。金剛醜女十二三歳ニ成ル程ニ。母末利夫人ノ端正美麗ナルヲ推量テ" />
+    <LINE TYPE="本文" X="1303" Y="784" WIDTH="71" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="十六ノ大國ノ王各后ニ爲ムト乞フ。然レドモ父ノ大王不」用シテ。一人ノ人ヲ以テ" />
+    <LINE TYPE="本文" X="1231" Y="782" WIDTH="71" HEIGHT="1707" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="忽ニ大臣ニ成シテ此ヲ無ト云テ。此金剛醜女ニ副へ置タリ。此大臣ノ心ニ非ズシテ" />
+    <LINE TYPE="本文" X="1162" Y="786" WIDTH="72" HEIGHT="1709" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="カヽル怖シキ事ニ會テ。晝夜歎キ侘ル事無限リ。然レドモ大王ノ仰セ難背キ彼室" />
+    <LINE TYPE="本文" X="1092" Y="788" WIDTH="73" HEIGHT="1704" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="ニ有リ。然ル間大王一生ノ大願トシテ法會ヲ懇修シ給フ。金剛醜女第一ノ女子也ト" />
+    <LINE TYPE="本文" X="1024" Y="783" WIDTH="75" HEIGHT="1711" CONF="0.860" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="云ヘドモ。其形醜ガ故ニ此ノ法會ニ不ニ來ラ。諸ノ大臣金剛醜女有樣ヲ不知ニ依" />
+    <SHAPE><POLYGON POINTS="1024,778,1024,2505,2145,2505,2145,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.700">
+    <LINE TYPE="本文" X="943" Y="919" WIDTH="49" HEIGHT="840" CONF="0.537" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷二波斯歴王金剛醜女語" />
+    <SHAPE><POLYGON POINTS="943,919,943,1759,991,1759,991,919" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="943" Y="919" WIDTH="49" HEIGHT="840" CONF="0.532" />
+  <BLOCK TYPE="ノンブル" X="933" Y="2124" WIDTH="39" HEIGHT="101" CONF="0.741" />
+  <BLOCK TYPE="ノンブル" X="3734" Y="2110" WIDTH="40" HEIGHT="108" CONF="0.672" />
+  <BLOCK TYPE="ルビ" X="1851" Y="1863" WIDTH="20" HEIGHT="73" CONF="0.597" />
+  <BLOCK TYPE="ルビ" X="3469" Y="1474" WIDTH="20" HEIGHT="87" CONF="0.493" />
+  <BLOCK TYPE="ルビ" X="3666" Y="781" WIDTH="36" HEIGHT="99" CONF="0.392" />
+  <BLOCK TYPE="ルビ" X="3613" Y="2128" WIDTH="20" HEIGHT="63" CONF="0.286" />
+</PAGE>
+
+</OCRDATASET>

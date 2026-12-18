@@ -1,0 +1,146 @@
+[
+ {
+  "page": "s108L",
+  "j1": 145,
+  "j2": 155,
+  "ndl": "",
+  "opus": "婚姻の望稱ざりしを、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s110R",
+  "j1": 157,
+  "j2": 165,
+  "ndl": "",
+  "opus": "幵が中に淸澄は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s112R",
+  "j1": 215,
+  "j2": 219,
+  "ndl": "",
+  "opus": "、素藤を",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s112R",
+  "j1": 237,
+  "j2": 243,
+  "ndl": "",
+  "opus": "正可に听け。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s112R",
+  "j1": 363,
+  "j2": 364,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s116R",
+  "j1": 258,
+  "j2": 263,
+  "ndl": "",
+  "opus": "と喚りて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s117R",
+  "j1": 459,
+  "j2": 460,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s121L",
+  "j1": 280,
+  "j2": 290,
+  "ndl": "",
+  "opus": "、五百個許の兵を領て",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s121L",
+  "j1": 367,
+  "j2": 377,
+  "ndl": "",
+  "opus": "適愛たく計りにけり。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s122L",
+  "j1": 340,
+  "j2": 345,
+  "ndl": "",
+  "opus": "第百十三囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s123R",
+  "j1": 20,
+  "j2": 24,
+  "ndl": "",
+  "opus": "汝們は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s123R",
+  "j1": 35,
+  "j2": 41,
+  "ndl": "",
+  "opus": "獸也、狼は惡",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s123L",
+  "j1": 408,
+  "j2": 417,
+  "ndl": "",
+  "opus": "姑且して義成主は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s125L",
+  "j1": 19,
+  "j2": 28,
+  "ndl": "",
+  "opus": "、浅からず交りたる",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s126L",
+  "j1": 342,
+  "j2": 343,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s126L",
+  "j1": 573,
+  "j2": 584,
+  "ndl": "",
+  "opus": "左なる、頤の黒子まで、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s128L",
+  "j1": 21,
+  "j2": 39,
+  "ndl": "",
+  "opus": "觔斗りつ二三間、後ざまにぞ倒れける。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s132R",
+  "j1": 160,
+  "j2": 161,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

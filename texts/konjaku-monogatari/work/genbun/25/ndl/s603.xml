@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s603.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.899">
+    <LINE TYPE="タイトル本文" X="2926" Y="441" WIDTH="40" HEIGHT="179" CONF="0.342" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="□、一本元" />
+  <SHAPE><POLYGON POINTS="2926,441,2926,620,2966,620,2966,441" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.885">
+    <LINE TYPE="本文" X="3793" Y="900" WIDTH="45" HEIGHT="1373" CONF="0.655" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿五 藤原親孝爲盜人被捕賞語第十一 千百三十六" />
+    <SHAPE><POLYGON POINTS="3793,900,3793,2273,3837,2273,3837,900" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3692" Y="807" WIDTH="48" HEIGHT="927" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="藤原親孝爲盜人被捕質依頼信言免語第十一。" />
+    <LINE TYPE="本文" X="3619" Y="761" WIDTH="52" HEIGHT="1715" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔。河内守源頼信朝臣上野守ニテ其國ニ有ケル時。其ノ乳母子ニテ兵衞尉藤原親" />
+    <LINE TYPE="本文" X="3548" Y="767" WIDTH="52" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="孝ト云者有ケリ。其レモ極タル兵ニテ。頼信ト共ニ其ノ國ニ有クル間。其ノ親孝ガ" />
+    <LINE TYPE="本文" X="3476" Y="766" WIDTH="53" HEIGHT="1698" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="居タリクル家ニ。盜人ヲ捕ヘテ打付テ置タリケルガ。何ガシケム枷螺ヲ拔テ迯ナム" />
+    <LINE TYPE="本文" X="3406" Y="769" WIDTH="52" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="トシケルニ。可迯得キ樣ヤ旡カリケム。此ノ親孝ガ子ノ五ツ六ツ計ナル有ケル。" />
+    <LINE TYPE="本文" X="3335" Y="766" WIDTH="54" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="男子ノ形子嚴カリケルガ走リ行ケルヲ。此ノ盜人質ニ取テ壺屋ノ有クル内ニ入テ。" />
+    <LINE TYPE="本文" X="3265" Y="763" WIDTH="54" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="膝ノ下ニ此兒ヲ掻臥セテ。刀ヲ拔テ兒ノ腹ニ差宛テヽ居メ。其時ニ親孝ハ舘ニ有ケ" />
+    <LINE TYPE="本文" X="3196" Y="772" WIDTH="53" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="レバ。人走リ行テ若君ヲバ盜人質ニ取リ奉リツト告ケレバ。親孝驚キ騷テ走リ來テ" />
+    <LINE TYPE="本文" X="3126" Y="767" WIDTH="54" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="見レバ。實ニ盜人壺尿ノ内ニ兒ノ腹ニ刀ヲ羞宛テ居タリ。見ルニ目モ暗レテ爲ム方" />
+    <LINE TYPE="本文" X="3056" Y="768" WIDTH="53" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="无ク思ユ。只寄テヤ奪テマシト思ヘ。大キナル刀ノ濶メキタルヲ現ニ兒ノ腹ニ差" />
+    <LINE TYPE="本文" X="2988" Y="764" WIDTH="52" HEIGHT="1709" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="宛テ。近クナ寄リ不御座ソ。近クダニ寄御座ハ突キ殺シ奉ラムトスト云ヘバ。現ニ" />
+    <LINE TYPE="本文" X="2915" Y="766" WIDTH="53" HEIGHT="1715" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="云マヽニ突キ殺テハ。百千ニ此奴ヲ切リ刻タリトモ。何ノ益カハ可」有キト思テ「□" />
+  <LINE TYPE="本文" X="2849" Y="767" WIDTH="51" HEIGHT="1705" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="郎等共ニモ穴賢近クナ不寄ツ。只遠外ニテ守リテ有レト云テ。御舘ニ參テ申サムト" />
+    <LINE TYPE="本文" X="2779" Y="770" WIDTH="52" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ走リテ行ヌ。近キ程ナレバ守ノ居タル所ニ。周章迷タル氣色ニテ走リ出タレバ。" />
+    <LINE TYPE="本文" X="2707" Y="769" WIDTH="55" HEIGHT="1695" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="守驚テ此ハ何事ノ有ゾト問ヘバ。親孝ガ云ク。只獨リ持テ候フ子ノ童ヲ。盜人ニ賢" />
+    <LINE TYPE="本文" X="2635" Y="780" WIDTH="52" HEIGHT="1703" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ニ被取テ候フ也トテ泣ケバ。守咲テ理ニハ有レ。此ニテ可泣キ事カハ。鬼ニモ神" />
+    <SHAPE><POLYGON POINTS="2633,762,2633,2483,3740,2483,3740,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="本文" X="1350" Y="429" WIDTH="39" HEIGHT="209" CONF="0.319" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ラ、一本作テ" />
+    <SHAPE><POLYGON POINTS="1350,429,1350,638,1389,638,1389,429" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2135" Y="780" WIDTH="90" HEIGHT="1692" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ニモ取合ナシコン可ニ恐クレ。量泣ニ泣事ハ糸鳴呼ナル事ニハ非ズヤ。然許ノ小童" />
+    <LINE TYPE="本文" X="2065" Y="781" WIDTH="99" HEIGHT="1697" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="一人ハ突放サセコカン。終後ノ心有テコソ兵ハ立ツレ。身ヲ思ヒ妻子ヲ思テハ停弊" />
+    <LINE TYPE="本文" X="1998" Y="770" WIDTH="92" HEIGHT="1695" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="カリナム。物恐デ不＿ト云ハ。身ヲ不思ハ妻子ヲ不思ヲ以テ云也。然ニテモ我レ" />
+    <LINE TYPE="本文" X="1927" Y="763" WIDTH="98" HEIGHT="1697" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="行テ見ムト云テ。太刀許ヲ提テ守親孝ガ栖へ行ス。盜人ノ有ル金屋ノ口ニ立テ見レ" />
+    <LINE TYPE="本文" X="1854" Y="766" WIDTH="100" HEIGHT="1695" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="バ。盜人。守ノ御座也ケリト見テ。親孝ヲ云ツル樣ニハ否見卷スヌシ。風目ニ成テ刀ヲ" />
+    <LINE TYPE="本文" X="1779" Y="760" WIDTH="105" HEIGHT="1706" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="細ヨ慶苑ヲ。少シモ寄來ハ突キ貫クベキ氣色也。其ノ間見泣事極デ。守盜人ニ仰テ云" />
+    <LINE TYPE="本文" X="1714" Y="767" WIDTH="95" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ク「汝ハ其ノ童ヲ質ニ取タルハ。我ガ命ヲ生カムト思フ故カ。亦只童テ致サムト思" />
+    <LINE TYPE="本文" X="1640" Y="767" WIDTH="102" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="フガ。慥ニ其ノ思フラム所ヲ申セ彼奴ト。盜人佗シ氣ナル音ヲ以テ云ク。何デカ兒" />
+    <LINE TYPE="本文" X="1569" Y="767" WIDTH="97" HEIGHT="1693" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="テ致シ奉ラムトハ思給ヘム。只命ノ惜ク候ヘバ生カムトコゾ思ヒ候ヘバ。若キトテ" />
+    <LINE TYPE="本文" X="1498" Y="757" WIDTH="102" HEIGHT="1705" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="取事タル也ト。守ライ然ルニトハ其ノ刀ヲ投ゲヨ。頼信ガ此許仰セ懸ケムニハ。吾" />
+    <LINE TYPE="本文" X="1429" Y="757" WIDTH="98" HEIGHT="1705" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="不投デハ不有シ。汝ニ盡テ突セテナム我レ否不見マシキ。我心バヘハ自然ラ音" />
+    <LINE TYPE="本文" X="1357" Y="763" WIDTH="96" HEIGHT="1692" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニモ開クラム。些ニ投ゲヨ彼奴ト云ヘバ。盜人暫ク思ヒ見テ。忝ク何デカ仰セ事ヲバ" />
+    <LINE TYPE="本文" X="1285" Y="753" WIDTH="98" HEIGHT="1705" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="不ニ承ラ」候ハン。刀投ケ候フト云フ。遠ク遣ツ。見テバ押起シテ免シタレバ。此" />
+  <LINE TYPE="本文" X="1213" Y="757" WIDTH="102" HEIGHT="1693" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="キ走テ過テ去ス。其ノ時ニ守少シ立去テ。師等ヲ召テ彼ノ男此方ニ召シ出セト云ヘ" />
+    <LINE TYPE="本文" X="1158" Y="756" WIDTH="92" HEIGHT="1689" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="バル部等寄テ男ノ衣ノ類ヲ取テ。前ノ庭ニ引キ將出テ居ベツ。親孝ハ盜人ヲ斫テモ" />
+    <LINE TYPE="本文" X="1085" Y="747" WIDTH="93" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="弃テムト思ヒタレドモ。守ノ云ク。此奴糸哀レニ此ノ質ヲ免シタリ。身ノ侘シケレ" />
+    <SHAPE><POLYGON POINTS="1084,755,1084,2481,2228,2481,2228,755" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.763">
+    <LINE TYPE="本文" X="995" Y="884" WIDTH="72" HEIGHT="1369" CONF="0.560" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷廿五藤原親孝爲盜人被捕貧略第十一千百三十七" />
+    <SHAPE><POLYGON POINTS="994,885,994,2255,1067,2255,1067,885" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="995" Y="884" WIDTH="72" HEIGHT="1369" CONF="0.363" />
+  <BLOCK TYPE="ルビ" X="2895" Y="1434" WIDTH="21" HEIGHT="108" CONF="0.586" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,146 @@
+[
+ {
+  "page": "s283L",
+  "j1": 58,
+  "j2": 65,
+  "ndl": "",
+  "opus": "、膳臣巴提便が",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s283L",
+  "j1": 155,
+  "j2": 164,
+  "ndl": "",
+  "opus": "、高瀨の如き方桴に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s283L",
+  "j1": 258,
+  "j2": 259,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s285R",
+  "j1": 475,
+  "j2": 495,
+  "ndl": "",
+  "opus": "習得ずといふことなし。その次は女子にて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s286L",
+  "j1": 112,
+  "j2": 113,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s286L",
+  "j1": 117,
+  "j2": 118,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s286L",
+  "j1": 243,
+  "j2": 244,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s286L",
+  "j1": 530,
+  "j2": 537,
+  "ndl": "",
+  "opus": "、村雨の名刀は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s287R",
+  "j1": 9,
+  "j2": 10,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s289L",
+  "j1": 357,
+  "j2": 358,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s290R",
+  "j1": 62,
+  "j2": 72,
+  "ndl": "",
+  "opus": "、刀を借りて自殺せば",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s291R",
+  "j1": 92,
+  "j2": 93,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s291L",
+  "j1": 115,
+  "j2": 116,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s292R",
+  "j1": 496,
+  "j2": 497,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s293L",
+  "j1": 486,
+  "j2": 491,
+  "ndl": "",
+  "opus": "誓を立て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s294L",
+  "j1": 266,
+  "j2": 273,
+  "ndl": "",
+  "opus": "志も世の人に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s296R",
+  "j1": 442,
+  "j2": 447,
+  "ndl": "",
+  "opus": "是により、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s299R",
+  "j1": 30,
+  "j2": 38,
+  "ndl": "",
+  "opus": "忽地に聲を被て、",
+  "rule": "opus:ndl-drop"
+ }
+]

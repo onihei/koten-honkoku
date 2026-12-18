@@ -1,0 +1,178 @@
+[
+ {
+  "page": "s084R",
+  "j1": 3,
+  "j2": 15,
+  "ndl": "",
+  "opus": "。かゝればその功第一なり",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s084R",
+  "j1": 246,
+  "j2": 247,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s084L",
+  "j1": 92,
+  "j2": 93,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s086R",
+  "j1": 61,
+  "j2": 62,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s087R",
+  "j1": 71,
+  "j2": 72,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s088L",
+  "j1": 182,
+  "j2": 183,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s089R",
+  "j1": 202,
+  "j2": 203,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s089R",
+  "j1": 245,
+  "j2": 254,
+  "ndl": "",
+  "opus": "なほ求る事頻り也。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s089L",
+  "j1": 335,
+  "j2": 336,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s090R",
+  "j1": 31,
+  "j2": 35,
+  "ndl": "",
+  "opus": "得犬戎寇",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s090R",
+  "j1": 44,
+  "j2": 44,
+  "ndl": "〔頭注・省略〕",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s090R",
+  "j1": 78,
+  "j2": 78,
+  "ndl": "〔頭注・省略〕",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s091L",
+  "j1": 17,
+  "j2": 18,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s091L",
+  "j1": 94,
+  "j2": 95,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s091L",
+  "j1": 175,
+  "j2": 181,
+  "ndl": "",
+  "opus": "、棄させ給ふ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s091L",
+  "j1": 584,
+  "j2": 585,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s093L",
+  "j1": 44,
+  "j2": 57,
+  "ndl": "",
+  "opus": "腹を裂て伏姫八犬子を走らす",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s093L",
+  "j1": 423,
+  "j2": 434,
+  "ndl": "",
+  "opus": "名を汚し、身を捨給ふ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s095R",
+  "j1": 383,
+  "j2": 384,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s095R",
+  "j1": 530,
+  "j2": 531,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s097L",
+  "j1": 409,
+  "j2": 410,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s101R",
+  "j1": 19,
+  "j2": 20,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

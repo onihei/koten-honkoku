@@ -1,0 +1,64 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s151.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.877">
+    <LINE TYPE="キャプション" X="3673" Y="979" WIDTH="72" HEIGHT="1364" CONF="0.793" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷五一角仙人被負女人來王城無第四二百三十六" />
+  <SHAPE><POLYGON POINTS="3673,979,3673,2343,3745,2343,3745,979" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3564" Y="850" WIDTH="89" HEIGHT="1684" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="レヌ。年ハ老テカク倒レヌルヲイミジク腹立テ思ハク。世ノ中ニ雨ノ降レルニコ" />
+    <LINE TYPE="本文" X="3490" Y="847" WIDTH="89" HEIGHT="1691" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ツカク雖モ惡クナリテ倒ルヽ也。苔ノ衣モ濕ヒタルハ糸肴惡クシ。然レバ雨ヲ降ス" />
+    <LINE TYPE="本文" X="3418" Y="839" WIDTH="100" HEIGHT="1704" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="或ハ龍王ヲ爲ル事也トテ。忽ニ詣ノ龍王ヲ捕ヘテ水瓶一ツニ入ツレバ。前ノ龍王歌" />
+    <LINE TYPE="本文" X="3351" Y="841" WIDTH="95" HEIGHT="1704" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="キ悲ム事無限リ。カヽル狹キ物ニ諸ノ龍王ノ大キナルヲ取リ入レタレバ。狹ク膿" />
+    <LINE TYPE="本文" X="3273" Y="832" WIDTH="100" HEIGHT="1711" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="無クテ動キモ爲セスニ極テ侘シクレドモ。聖人ノ極テ貴キ威力ニ依テスベキ方無" />
+    <LINE TYPE="本文" X="3210" Y="836" WIDTH="119" HEIGHT="1707" CONF="0.776" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="シ。而ル間面不降シテ既ニ十二年ニ成ス。此ニ依テ世ノ中皆早墾シテ、五天生計論" />
+  <LINE TYPE="本文" X="3142" Y="837" WIDTH="92" HEIGHT="1701" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="キ合ヘル咳無限リ。十六ノ大國ノ王權々ノ祈祷ヲ致シテ。雨ノ降ラム蔓ヲ願フト" />
+    <LINE TYPE="本文" X="3074" Y="831" WIDTH="97" HEIGHT="1696" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="云ヘドモ。更ニ力不及バ。何ナレバカク有ト云妄ヲ不知ラ。而ル毎ニ或ハ占肺ノ" />
+    <LINE TYPE="本文" X="3006" Y="830" WIDTH="94" HEIGHT="1703" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="云ク。此レヨリ丑寅ノ方ニ深山アリ。其山ニ一人ノ仙人有リ。雨ヲ降ス諸ノ龍王ヲ" />
+    <LINE TYPE="本文" X="2939" Y="824" WIDTH="92" HEIGHT="1712" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="取籠タレバ。世ノ中ニ雨ハ不降也。止哀無キ聖人達ヲ以テ祈ラシメ給ト云ヘドモ。" />
+    <LINE TYPE="本文" X="2868" Y="825" WIDTH="95" HEIGHT="1714" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="彼聖人ノ驗ニバ不可及ト。此レヲ聞テ諸ノ國ノ人何ガ可爲キト思ヒ廻スニ。更" />
+    <LINE TYPE="本文" X="2791" Y="839" WIDTH="98" HEIGHT="1696" CONF="0.815" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ニ難思潜シ。一人ノ大臣有テ云ク。止事無キ聖人也ト云トモ。色ニメデズ聲ニ不" />
+    <LINE TYPE="本文" X="2728" Y="824" WIDTH="90" HEIGHT="1700" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="就者ハ有ラジ。昔国頭藍ト云ケル仙人ハ謬者カハ。此ニハ增リテコソハ有リケメ。" />
+    <LINE TYPE="本文" X="2654" Y="823" WIDTH="91" HEIGHT="1704" CONF="0.834" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="然而モ色ニ耽テ忽ニ神變モ失ニケリ。然レバ試ミニ十六ノ大國ノ中ニ端正美麗ナ" />
+    <LINE TYPE="本文" X="2588" Y="826" WIDTH="92" HEIGHT="1707" CONF="0.828" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ラム女人ヲ聲美ナラムヲ召シ集テ。彼山ノ中ニ遣テ。峰高ク谷深クシテ仙人ノ樓聖" />
+    <LINE TYPE="本文" X="2519" Y="822" WIDTH="90" HEIGHT="1703" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="人居所ト見ヘム所々ニテ。哀レニ譫ク歌ヲ詠バ。聖人也トモ其レヲ聞テ解ケ給ヒナ" />
+    <SHAPE><POLYGON POINTS="2519,822,2519,2545,3654,2545,3654,822" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.628">
+    <LINE TYPE="本文" X="1101" Y="490" WIDTH="41" HEIGHT="163" CONF="0.350" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ス、當作ニ" />
+    <SHAPE><POLYGON POINTS="1102,490,1102,653,1141,653,1141,490" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2109" Y="828" WIDTH="77" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="カシト申セバ。速ニ然カ可有シト被定テ。世ニ端正美麗ニシテ辟美ナル女ヲ撰" />
+    <LINE TYPE="本文" X="2039" Y="827" WIDTH="83" HEIGHT="1691" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="テ。五百人ヲ召テ微妙ノ衣服ヲ令着メ。旃檀ヲ塗リ泥水香ヲ浴シテ。微妙ニ觸レ" />
+    <LINE TYPE="本文" X="1972" Y="828" WIDTH="81" HEIGHT="1693" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ル五百ノ車ニ乘テ遣シツ。女人等山ニ入テ車ヨリ下リテ。五百人打群テ歩ミ寄タル" />
+    <LINE TYPE="本文" X="1901" Y="818" WIDTH="82" HEIGHT="1712" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="權云ハム方無ク目出タシ。十二十人ヅヽ歩ミ別レテ。可然窟ノ廻リ木ノ下略ノ間" />
+    <LINE TYPE="本文" X="1834" Y="823" WIDTH="82" HEIGHT="1707" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ナドニテ哀レニ歌ヲ詠フ。山モ響キ谷モ騷キ。天人モ下リ龍神モ趣クベシ。而ル間" />
+    <LINE TYPE="本文" X="1759" Y="827" WIDTH="83" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ニ幽カナル窟ノ側ニ苔ノ衣着タル一人ノ聖人有リ。痩セ呈シテ身ニ肉無シ。骨ト皮" />
+    <LINE TYPE="本文" X="1691" Y="823" WIDTH="81" HEIGHT="1700" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="オノ限リニテ何コニカ魂ハ隱レタルラムト見ユ。額ニ角一ツ生ヒタリ。怖シ氣ナル" />
+    <LINE TYPE="本文" X="1621" Y="817" WIDTH="86" HEIGHT="1711" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="更無限リ。影ノ如クシテ杖ニ懸リテ。水瓶ヲ持テ咲ミ枉テ遂ビ出タリ。云フ樣。此" />
+    <LINE TYPE="本文" X="1555" Y="822" WIDTH="84" HEIGHT="1698" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="レハ何ナル人々ノカク御シテイミジキ歌ラバ詠ヒ給フゾ。我レハ此ノ山ニ住シテ" />
+    <LINE TYPE="本文" X="1486" Y="810" WIDTH="81" HEIGHT="1714" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="千年ニ成リ侍リヌレ共。未ダカヽル空ヲナム不明侍)ス。天人ノ下リ給ヘルカ。魔" />
+    <LINE TYPE="本文" X="1416" Y="809" WIDTH="82" HEIGHT="1712" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="緣ノ來リ近付クカト。女人答テ云ク。我等ハ天人ニモ非ズ魔緣ニモ非ズ。五百ノチ" />
+    <LINE TYPE="本文" X="1346" Y="816" WIDTH="82" HEIGHT="1708" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="カラ女ト云テ。天竺ニ一當トシテカク樣ニ罷リ行ク者也。其レガ此ノ山并ビ無ク離" />
+    <LINE TYPE="本文" X="1275" Y="814" WIDTH="83" HEIGHT="1698" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="クモテ万ノ花榮キ水ノ流レ目出タクテ。其中ニ止衰無キ聖人御坐スト聞テ。歌詠メ" />
+    <LINE TYPE="本文" X="1204" Y="806" WIDTH="84" HEIGHT="1705" CONF="0.826" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="聞セ奉ラム。カヽル由中ニ御坐バ未ダ如此キノ事ヲモ聞セ給ハズバ。亦緣モ申サ" />
+  <LINE TYPE="本文" X="1134" Y="816" WIDTH="80" HEIGHT="1694" CONF="0.838" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="ムト思ヒテ態ト參タル也ト云。頌ヲ詠ヲ聖人聞テ。實ニ古モ今モ未ダ不見姿ドモ" />
+    <LINE TYPE="本文" X="1065" Y="811" WIDTH="81" HEIGHT="1707" CONF="0.845" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="シテ。艷ズ哀レニ詠ヒ居タレバ。目モ耀ク心地シテ心モ動キ魂モ迷ヒヌ。聖人ノ云" />
+    <SHAPE><POLYGON POINTS="1057,809,1057,2534,2188,2534,2188,809" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.798">
+    <LINE TYPE="キャプション" X="974" Y="940" WIDTH="68" HEIGHT="1373" CONF="0.509" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷五一角仙人被負女人從山來王城語第四二百三十七" />
+    <SHAPE><POLYGON POINTS="974,940,974,2313,1041,2313,1041,940" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="974" Y="940" WIDTH="68" HEIGHT="1373" CONF="0.307" />
+  <BLOCK TYPE="柱" X="1101" Y="490" WIDTH="41" HEIGHT="163" CONF="0.280" />
+  <BLOCK TYPE="ノンブル" X="1101" Y="490" WIDTH="41" HEIGHT="163" CONF="0.332" />
+  <BLOCK TYPE="ルビ" X="2588" Y="1496" WIDTH="28" HEIGHT="92" CONF="0.469" />
+  <BLOCK TYPE="ルビ" X="1678" Y="2023" WIDTH="25" HEIGHT="81" CONF="0.426" />
+  <BLOCK TYPE="ルビ" X="2737" Y="824" WIDTH="23" HEIGHT="66" CONF="0.409" />
+  <BLOCK TYPE="ルビ" X="2794" Y="1173" WIDTH="35" HEIGHT="555" CONF="0.393" />
+  <BLOCK TYPE="ルビ" X="1139" Y="908" WIDTH="27" HEIGHT="76" CONF="0.316" />
+  <BLOCK TYPE="ルビ" X="3395" Y="2497" WIDTH="26" HEIGHT="44" CONF="0.274" />
+</PAGE>
+
+</OCRDATASET>

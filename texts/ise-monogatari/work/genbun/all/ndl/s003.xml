@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s003.jpg" WIDTH="3789" HEIGHT="2695">
+  <TEXTBLOCK CONF="0.683">
+    <LINE TYPE="本文" X="3274" Y="663" WIDTH="37" HEIGHT="142" CONF="0.632" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="伊勢物語" />
+    <SHAPE><POLYGON POINTS="3274,664,3274,805,3311,805,3311,664" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3159" Y="524" WIDTH="46" HEIGHT="536" CONF="0.906" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="浪のいと白くたつを見て、" />
+    <LINE TYPE="本文" X="3086" Y="591" WIDTH="50" HEIGHT="1410" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="「いとゞしく過ぎにしかたの戀しきにうらやましくもかへる浪かな」" />
+    <LINE TYPE="本文" X="3014" Y="516" WIDTH="48" HEIGHT="440" CONF="0.785" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="となむよめりける。" />
+  <LINE TYPE="本文" X="2943" Y="530" WIDTH="53" HEIGHT="1870" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="むかし、男ありけり。京や住みうかりけむ、あづまのかたにゆきてすみ所もとむとて、友とす" />
+    <LINE TYPE="本文" X="2875" Y="530" WIDTH="51" HEIGHT="1559" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="る人ひとりふたりしてゆきけり。信濃の國、淺間の岳にけぶりの立つを見て、" />
+    <LINE TYPE="本文" X="2803" Y="597" WIDTH="52" HEIGHT="1361" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="「信濃なる淺間のたけに立つけぶりをちかた人の見やはとがめぬ」" />
+    <LINE TYPE="本文" X="2736" Y="525" WIDTH="52" HEIGHT="1875" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="昔、男ありけり。その男、身をようなきものに思ひなして、京にはあらじ、あづまの方にすむ" />
+    <LINE TYPE="本文" X="2668" Y="533" WIDTH="51" HEIGHT="1868" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="べき國のもとめにとてゆきけり。もとより友とする人、一人二人してもろともにいきけり。道" />
+    <LINE TYPE="本文" X="2596" Y="525" WIDTH="53" HEIGHT="1874" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="知れる人もなくて惑ひいきけり。三河の國やつはしといふ所にいたりぬ。そこを八橋といひ" />
+    <LINE TYPE="本文" X="2528" Y="529" WIDTH="51" HEIGHT="1873" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="けるは水ゆく河のくもてなれば橋を八つわたせるによりてなむ八橋とはいひける。その澤" />
+    <LINE TYPE="本文" X="2457" Y="531" WIDTH="53" HEIGHT="1870" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="のほとりの木の蔭におり居てかれいひくひけり。その澤にかきつぱたいとおもしろく咲き" />
+    <LINE TYPE="本文" X="2388" Y="530" WIDTH="54" HEIGHT="1870" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="たり。それを見てある人のいはく、「かきつぱたといふいつ文字を句のかみにすゑて、旅のこ" />
+    <LINE TYPE="本文" X="2320" Y="499" WIDTH="50" HEIGHT="752" CONF="0.841" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="人ろをよめ」といひければ、よめる、" />
+    <LINE TYPE="本文" X="2250" Y="595" WIDTH="52" HEIGHT="1411" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="「唐衣きつゝなれにしつましあればはるばる來ぬる旅をしぞおもふ」" />
+    <LINE TYPE="本文" X="2181" Y="530" WIDTH="53" HEIGHT="1876" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="とよめりければ、みな人かれいひのうへになみだ落してほとびにけり。ゆきゆきて駿河の國" />
+    <LINE TYPE="本文" X="2110" Y="533" WIDTH="52" HEIGHT="1874" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="にいたりぬ。宇津の山にいたりて、我がいらむとする道はいとくらうほそきに、つたかづら" />
+    <LINE TYPE="本文" X="2041" Y="530" WIDTH="52" HEIGHT="1871" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="はしげりて物心ばそく、すヾろなるめを見ることゞ思ふに、すぎやうじやあひたり。「かヽる" />
+    <SHAPE><POLYGON POINTS="2038,516,2038,2416,3205,2416,3205,516" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="1693" Y="516" WIDTH="59" HEIGHT="1871" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="道野はいかでかおはする」といふを見れば見し人なりけり。京にその人の御もとにとて、文" />
+    <LINE TYPE="本文" X="1635" Y="515" WIDTH="49" HEIGHT="256" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="書きてつく。" />
+    <LINE TYPE="本文" X="1555" Y="581" WIDTH="58" HEIGHT="1337" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="「駿河なるうつの山邊のうつゝにも夢にも人にあはぬなりけり」。" />
+    <LINE TYPE="本文" X="1489" Y="513" WIDTH="56" HEIGHT="1225" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="富士の山を見れば、さつきのつごもりに雪いと白うふれり。" />
+    <LINE TYPE="本文" X="1415" Y="581" WIDTH="61" HEIGHT="1380" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="「時しらぬ山はふじのねいつとてかかのこまだらに雪のふるらむ」。" />
+    <LINE TYPE="本文" X="1342" Y="515" WIDTH="62" HEIGHT="1869" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="その山はこゝにたとへば、比叡の山をはたちばかり重ねあげたらむほどして、なりは鹽尻の" />
+    <LINE TYPE="本文" X="1271" Y="513" WIDTH="62" HEIGHT="1875" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="やうになむありける。なほゆきゆきて、武藏の國としもつふさの國との中にいと大きなる川" />
+    <LINE TYPE="本文" X="1200" Y="515" WIDTH="64" HEIGHT="1869" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="あり、それを隅田川といふ。その河のほとりにむれ居て「思ひやればかぎりなく遠くも來に" />
+    <LINE TYPE="本文" X="1131" Y="512" WIDTH="62" HEIGHT="1872" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="けるかな」とわびあへるに、わたしもり「はや船に乘れ。日もくれぬ」といふに、乘りて渡らむ" />
+    <LINE TYPE="本文" X="1061" Y="512" WIDTH="63" HEIGHT="1872" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="とするに、皆人ものわびしくて、京に思ふ人なきにしもあらず。さるをりしも、白き鳥のはし" />
+    <LINE TYPE="本文" X="993" Y="512" WIDTH="61" HEIGHT="1873" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="と足と赤き嶋の大きさなる、水のうへに遊びつゝいををくふ。京には見えぬ烏なれば皆人見" />
+    <LINE TYPE="本文" X="932" Y="514" WIDTH="58" HEIGHT="1235" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="しらず。渡守に問ひければ、「これなむ都鳥」といふを聞きて、" />
+    <LINE TYPE="本文" X="858" Y="581" WIDTH="59" HEIGHT="1500" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="「名にしおはゞいざことヽはむみやこ烏我がおもふ人はありやなしやと」" />
+    <LINE TYPE="本文" X="795" Y="482" WIDTH="50" HEIGHT="874" CONF="0.818" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="とよめりければ、船こぞりてなきにけり。" />
+  <LINE TYPE="本文" X="714" Y="518" WIDTH="70" HEIGHT="1867" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="むかし、男、武藏の國までまどひありきけり。さてその國にある女をよばひけり。父はこと人" />
+    <LINE TYPE="本文" X="645" Y="515" WIDTH="66" HEIGHT="1872" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="にあはせむといひけるを、母なむあてなる人に心づけたりける。父はな役人にて、母なむ藤" />
+    <LINE TYPE="本文" X="577" Y="512" WIDTH="66" HEIGHT="1872" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="原なりける。さてなむあてなる人にと思ひける。この婿がねによみておこせたりける、住む" />
+    <SHAPE><POLYGON POINTS="576,501,576,2391,1750,2391,1750,501" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.653">
+    <LINE TYPE="本文" X="483" Y="645" WIDTH="40" HEIGHT="142" CONF="0.526" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="伊勢物語" />
+    <SHAPE><POLYGON POINTS="483,645,483,788,523,788,523,645" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="483" Y="645" WIDTH="40" HEIGHT="142" CONF="0.579" />
+  <BLOCK TYPE="柱" X="3274" Y="663" WIDTH="37" HEIGHT="142" CONF="0.370" />
+  <BLOCK TYPE="ノンブル" X="1951" Y="2264" WIDTH="26" HEIGHT="48" CONF="0.563" />
+  <BLOCK TYPE="ノンブル" X="1806" Y="2248" WIDTH="26" HEIGHT="49" CONF="0.279" />
+</PAGE>
+
+</OCRDATASET>

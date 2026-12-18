@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s689.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.802">
+    <LINE TYPE="タイトル本文" X="3533" Y="411" WIDTH="49" HEIGHT="242" CONF="0.375" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="盡、原作遣、據" />
+  <LINE TYPE="タイトル本文" X="3506" Y="420" WIDTH="36" HEIGHT="94" CONF="0.487" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="一本改" />
+    <SHAPE><POLYGON POINTS="3506,411,3506,654,3582,654,3582,411" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.856">
+    <LINE TYPE="本文" X="3850" Y="871" WIDTH="49" HEIGHT="1327" CONF="0.764" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿八矢馳郡司堂供養田樂語第七千三百八" />
+    <SHAPE><POLYGON POINTS="3850,872,3850,2198,3898,2198,3898,872" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3746" Y="741" WIDTH="60" HEIGHT="1688" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニテ結ブル物ニ非ズ。髮ヲ以テ吉ク掻入タルニ被捕ル也。其レニ髪ハ失ニタレバ" />
+    <LINE TYPE="本文" X="3673" Y="734" WIDTH="63" HEIGHT="1704" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="露光シ。然レバ落ニ冠ヲ可恨キ樣无シ。亦其ノ例无キニ非ズ。□ノ大臣ハ大甞會" />
+    <LINE TYPE="本文" X="3603" Y="741" WIDTH="60" HEIGHT="1698" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ御禊ノ日落シ給フ。亦□ノ中納言ハ其ノ年ノ野ノ行幸ニ落シ給フ。□ノ中" />
+    <LINE TYPE="本文" X="3536" Y="735" WIDTH="59" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="將ハ祭ノ返サノ日紫野ニテ落シ給フ。如此ノ例計ハ不可盡ズ。然レバ案内モ不ニ" />
+    <LINE TYPE="本文" X="3462" Y="737" WIDTH="61" HEIGHT="1704" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="知給ス近來ノ若君達。此レヲ可ニ咲給キニ非ズ。咲給ハム君達返テ鳴呼ナルベシ。" />
+    <LINE TYPE="本文" X="3395" Y="737" WIDTH="62" HEIGHT="1706" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="此ク云ツヽ車毎ニ向テ手ヲ折ツヽ計ヘテ云聞カス。如此ク云畢テ遠ク立去テ。大" />
+    <LINE TYPE="本文" X="3326" Y="739" WIDTH="61" HEIGHT="1705" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="路ニ空立テ。糸高ク冠持蕭來ト云テナム。冠ハ取テ指入レクル。其ノ時ニ此ヲ見ル人" />
+    <LINE TYPE="本文" X="3256" Y="737" WIDTH="63" HEIGHT="1707" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="諸心ニ咲ヒ啌クリ。亦冠取テ取ストテ。寄タル馬副ノ云ク。馬ヨリ落サセ給ツル。即" />
+    <LINE TYPE="本文" X="3184" Y="745" WIDTH="62" HEIGHT="1698" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ御冠ヲ不奉シテ旡期ニ由无シ事ヲバ被仰ツルゾト問クレバ。元輔白事ナセソ。" />
+    <LINE TYPE="本文" X="3113" Y="741" WIDTH="63" HEIGHT="1708" CONF="0.936" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="尊此ク道理ヲ云聞セタラバコソ。後〻ニハ此ノ君達ハ不映ザラメ。不然ズハ口賢" />
+    <LINE TYPE="本文" X="3043" Y="744" WIDTH="61" HEIGHT="1703" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="キ君達ハ永ク咲ハム者ゾト云テヾ渡ニタル。此ノ元輔ハ馴者ノ物可咲ク云フ。人咲" />
+    <LINE TYPE="本文" X="2973" Y="755" WIDTH="59" HEIGHT="1686" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ハスルヲ俊ト爲ル翁ニテナム有クレバ。此モ面无ク云也ケリトナム。語リ傳ヘタル" />
+    <LINE TYPE="本文" X="2909" Y="754" WIDTH="31" HEIGHT="104" CONF="0.738" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="トヤ。" />
+  <LINE TYPE="本文" X="2830" Y="797" WIDTH="53" HEIGHT="773" CONF="0.921" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="近江國矢馳郡司堂供養田樂語第七。" />
+    <LINE TYPE="本文" X="2761" Y="749" WIDTH="61" HEIGHT="1697" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。比叡ノ由ノ西塔ニ住クル教圓座主ト云フ學生有ケリ。物可咲ク云テ人咲ハス" />
+    <LINE TYPE="本文" X="2688" Y="758" WIDTH="64" HEIGHT="1693" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ル説經教化ヲナムシクル。其レガ未ダ若クシテ供奉ト云フ西塔ニ有クル時ニ。近江" />
+    <SHAPE><POLYGON POINTS="2689,734,2689,2448,3805,2448,3805,734" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2169" Y="760" WIDTH="49" HEIGHT="1702" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="國ノ郡ニ矢馳ト云フ所ニ有ケル郡司ノ男。年來極ク此ノ人ニ志有テ。山ノ不" />
+    <LINE TYPE="本文" X="2098" Y="760" WIDTH="52" HEIGHT="1702" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="合ノ事共ナド常ニ訪クレバ。教聞若キ程ニテ貧キ身ナレバ。惡ク思テ過ケル程ニ彼" />
+    <LINE TYPE="本文" X="2027" Y="768" WIDTH="52" HEIGHT="1697" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ郡司ノ男態ト來タリ。何事ニ來ツルゾト間。郡司ノ男ノ云ク。年來ノ願ニ依テ佛" />
+    <LINE TYPE="本文" X="1953" Y="760" WIDTH="52" HEIGHT="1697" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="堂ヲナム造リ奉リテ候フヲ。此レ懃ニ吉ク供養シ奉ラムトナム思ヒ給ウル。年來ノ" />
+    <LINE TYPE="本文" X="1885" Y="759" WIDTH="50" HEIGHT="1702" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="睦ニ御マシナムヤ。何ニ亦懃ニ可仕カラム事共ヲモ。被仰レムニ随テ搆可候キ也。" />
+    <LINE TYPE="本文" X="1815" Y="762" WIDTH="52" HEIGHT="1692" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="年罷老テ候ヘバ偏ニ後世ノ爲ニト思テナム候フト云ヘバ。教圓詣デム事ハ糸安キ" />
+    <LINE TYPE="本文" X="1746" Y="758" WIDTH="52" HEIGHT="1704" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="事也。其ノ日ノ未ダ朝メテ三津ノ邊ニ迎ヘノ船ヲ遣セ給ヘ。亦矢馳ノ津ニ馬二三疋" />
+    <LINE TYPE="本文" X="1676" Y="765" WIDTH="51" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ鞍置テ遣セ可給キ也。然ラバ功徳懃ニ爲ルニハ舞樂ヲ以テコソハ供養スレ。此" />
+    <LINE TYPE="本文" X="1606" Y="767" WIDTH="51" HEIGHT="1686" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ハ皆極樂天上ノ樣也。但シ其レハ樂人ナド呼ビ下スハ大事ナレバ。否呼ビ不給テ" />
+    <LINE TYPE="本文" X="1536" Y="767" WIDTH="50" HEIGHT="1693" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ナド云ヘバ。郡司ガ云ク。樂人ハ己ガ住候ヲ津ニ皆候ヘバ。樂仕ラム事ハ事ニモ不" />
+    <LINE TYPE="本文" X="1462" Y="765" WIDTH="53" HEIGHT="1695" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="候ズ。安キ事ニ候フ。然レバ樂テ可仕キニコソ候フナレト云ヘバ。教間供奉ノ云" />
+    <LINE TYPE="本文" X="1392" Y="766" WIDTH="51" HEIGHT="1689" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ク。然ダニ有ラバ極タル功徳ニ成ナム。疾々ク返テ。其ノ日ノ曉ニ三津ノ邊ニ行テ" />
+    <LINE TYPE="本文" X="1321" Y="759" WIDTH="50" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="船ヲ可待キ也ト云ヘバ。郡司喜デ承ハリテ御船ヲ疾ク參セムト云テ去ス。其ノ日" />
+    <LINE TYPE="本文" X="1252" Y="770" WIDTH="51" HEIGHT="1685" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ成テ曉ニ未ダ暗キニ西塔ヨリ急ギ下テ。三津ノ邊ニ白ミラト明ル程ニ行タレバ。" />
+    <LINE TYPE="本文" X="1182" Y="760" WIDTH="51" HEIGHT="1699" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="船ハ兼テヨリ儲タリケレバ乘テ行クルニ。矢馳ニ渡ル程一時許ノ渡リナクレバ。" />
+    <LINE TYPE="本文" X="1110" Y="759" WIDTH="52" HEIGHT="1703" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="巳時許ニゾ津ニ渡リ着タリクル。見レバ前ニハ鞍置タル馬三疋ト云ヒシカド。十餘" />
+  <SHAPE><POLYGON POINTS="1109,758,1109,2466,2217,2466,2217,758" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.796">
+    <LINE TYPE="本文" X="1018" Y="900" WIDTH="39" HEIGHT="1328" CONF="0.814" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿八矢馳郡司堂供養田樂語第七千三百九" />
+  <SHAPE><POLYGON POINTS="1018,899,1018,2221,1056,2221,1056,899" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="1018" Y="2084" WIDTH="32" HEIGHT="138" CONF="0.281" />
+</PAGE>
+
+</OCRDATASET>

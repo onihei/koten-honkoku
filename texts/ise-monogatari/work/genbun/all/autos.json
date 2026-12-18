@@ -1,0 +1,394 @@
+[
+ {
+  "page": "s001L",
+  "j1": 492,
+  "j2": 492,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s002L",
+  "j1": 576,
+  "j2": 576,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s003R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s003L",
+  "j1": 588,
+  "j2": 588,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s004R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s004L",
+  "j1": 548,
+  "j2": 548,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s005R",
+  "j1": 497,
+  "j2": 497,
+  "ndl": "三六",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s005L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "三七",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s005L",
+  "j1": 498,
+  "j2": 498,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s006L",
+  "j1": 509,
+  "j2": 509,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s007R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s007R",
+  "j1": 591,
+  "j2": 591,
+  "ndl": "四〇",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s008L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "四三",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s009R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s009L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "四五",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s010R",
+  "j1": 512,
+  "j2": 513,
+  "ndl": "",
+  "opus": "〔",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s010R",
+  "j1": 521,
+  "j2": 521,
+  "ndl": "四六",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s010L",
+  "j1": 577,
+  "j2": 577,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s011R",
+  "j1": 363,
+  "j2": 364,
+  "ndl": "",
+  "opus": "〔",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s011R",
+  "j1": 405,
+  "j2": 405,
+  "ndl": "四八",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s011L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "四九",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s012R",
+  "j1": 549,
+  "j2": 549,
+  "ndl": "五〇",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s012L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "五一",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s013R",
+  "j1": 529,
+  "j2": 529,
+  "ndl": "五二",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s014R",
+  "j1": 562,
+  "j2": 562,
+  "ndl": "五四",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s014L",
+  "j1": 638,
+  "j2": 638,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s015R",
+  "j1": 176,
+  "j2": 177,
+  "ndl": "",
+  "opus": "〕",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s015R",
+  "j1": 362,
+  "j2": 363,
+  "ndl": "",
+  "opus": "〔",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s015R",
+  "j1": 524,
+  "j2": 524,
+  "ndl": "五六",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s015L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "五七",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s016R",
+  "j1": 535,
+  "j2": 535,
+  "ndl": "五八",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s017R",
+  "j1": 593,
+  "j2": 593,
+  "ndl": "六〇",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s017L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "六一",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s017L",
+  "j1": 558,
+  "j2": 558,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s018L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "六三",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s018L",
+  "j1": 545,
+  "j2": 545,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s019R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s019R",
+  "j1": 570,
+  "j2": 570,
+  "ndl": "六四",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s019L",
+  "j1": 144,
+  "j2": 145,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s019L",
+  "j1": 507,
+  "j2": 507,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s020R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s020R",
+  "j1": 165,
+  "j2": 166,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s020R",
+  "j1": 581,
+  "j2": 581,
+  "ndl": "六六",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s020L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "六七",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s020L",
+  "j1": 566,
+  "j2": 566,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s021L",
+  "j1": 328,
+  "j2": 329,
+  "ndl": "",
+  "opus": "〔",
+  "rule": "opus:warichu-mark"
+ },
+ {
+  "page": "s022R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s022L",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "七一",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s024R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "伊勢物語",
+  "opus": "",
+  "rule": "opus:pillar"
+ }
+]

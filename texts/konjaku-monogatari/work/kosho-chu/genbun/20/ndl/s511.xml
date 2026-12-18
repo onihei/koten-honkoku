@@ -1,0 +1,85 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s511.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.724">
+    <LINE TYPE="割注" X="3119" Y="361" WIDTH="34" HEIGHT="143" CONF="0.805" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="人ヲ一本ヲ" />
+    <LINE TYPE="割注" X="3093" Y="363" WIDTH="30" HEIGHT="83" CONF="0.800" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="字ナシ" />
+    <LINE TYPE="割注" X="3048" Y="361" WIDTH="32" HEIGHT="132" CONF="0.731" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="思一本忍ニ" />
+    <LINE TYPE="割注" X="3023" Y="361" WIDTH="26" HEIGHT="49" CONF="0.719" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="作ル" />
+  <SHAPE><POLYGON POINTS="3023,359,3023,511,3154,511,3154,359" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.882">
+    <LINE TYPE="割注" X="2445" Y="363" WIDTH="32" HEIGHT="138" CONF="0.849" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="過グル一本" />
+    <LINE TYPE="割注" X="2420" Y="364" WIDTH="30" HEIGHT="135" CONF="0.765" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="通ルニ作ル" />
+  <SHAPE><POLYGON POINTS="2420,362,2420,502,2477,502,2477,362" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3187" Y="568" WIDTH="54" HEIGHT="1738" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="來サム女吉キ折節 參リ會ヒ候ニハ可申キ事ノ候ヘバ此ク度々參リ候ツル人ノ不絕ズ候不申ザリケ大" />
+    <LINE TYPE="本文" X="3115" Y="569" WIDTH="45" HEIGHT="1731" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="切ニ可申キ事候フ也ト云テ人ヲ離タル所ニ呼ビ放テバ阿闍梨何事ニカ有ララム思テ寄テ聞ケバ此ノ女阿闍梨ヲ捕ヘテ" />
+    <LINE TYPE="本文" X="3040" Y="565" WIDTH="48" HEIGHT="1743" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="年來思給本意有リ助ケサ給ヘト云テ只近付キニ近付バ阿闍梨驚テ此ハ何ニ何ニト云テ去ムト爲ル 女助ケ給ヘト" />
+    <LINE TYPE="本文" X="2968" Y="567" WIDTH="48" HEIGHT="1744" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="云テ只接ジニ接ズレ阿闍梨侘テ此 セ吉カナ云ハム事ハ聞カム安キ事也但シ佛ニ不申スシテ後" />
+    <LINE TYPE="本文" X="2896" Y="573" WIDTH="45" HEIGHT="1735" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ニト云テ立テ行ケバ女迯ヲ爲メ思テ阿闍梨ヲ捕テ持佛堂ノ方ヘ具シテ行ヌ阿闍梨佛ノ御前ニ行テ申シテ云ク不" />
+    <LINE TYPE="本文" X="2817" Y="572" WIDTH="47" HEIGHT="1737" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="量ザル外ニ我レ魔緣ニ取リ籠ラレ不動尊我ヲ助ケ給ヘト云テ念珠ノ碎ク許ニ攤テ額ヲ板敷ニ宛テ破許ニ額ヲ突ク其" />
+    <LINE TYPE="本文" X="2740" Y="570" WIDTH="47" HEIGHT="1741" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ノ時ニ女二間許ニ投ゲ被去テ打チ被伏レメ二ノ肱ヲ捧テ天縛ニ懸テ轉ベク事獨樂ヲ廻スガ如トシ暫許有テ音ヲ雲" />
+    <LINE TYPE="本文" X="2662" Y="568" WIDTH="48" HEIGHT="1737" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="井ノ如ク高 叫ブ其ノ間阿闍梨念珠ヲ攤入テ佛ノ御前ニ尚但シ臥タリ女四五度許叫テ頭ヲ柱ニ宛テ破レヌ許打ツ" />
+    <LINE TYPE="本文" X="2590" Y="568" WIDTH="47" HEIGHT="1741" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="事四五十度許也其ノ後助ケ給ヘ〳〵ト叫ブ其ノ時ニ阿闍梨頭ヲ持上ヲ起上テ女ニ向テ云ク此レ心不得ヌ事也此" />
+    <LINE TYPE="本文" X="2515" Y="573" WIDTH="46" HEIGHT="1730" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="レハ何ナル事ソト女ノ云ク今ハ隱シ可申キ事ニモ非ズ我ハ東山ノ大白河ニ罷通ヲ天狗也其レニ此ノ御房ノ上ヲ常ニ" />
+    <LINE TYPE="本文" X="2439" Y="569" WIDTH="49" HEIGHT="1738" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="飛テ罷リ過グル間ニ御行ヒ緩ミ无ラシ鈴ノ音ノ極テ貴ク聞シ此レ構テ落シ申サム思テ此ノ一兩年此ノ女ニ詫テ謀ル" />
+    <LINE TYPE="本文" X="2366" Y="568" WIDTH="47" HEIGHT="1744" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="事也其レニ聖人ノ靈驗貴ク 此ク被搦レ年來ハ妬ク思給シ今ハ懲申シヌ速ニ免シ給テヨ惣テ翼打ヲ被" />
+    <LINE TYPE="本文" X="2288" Y="578" WIDTH="48" HEIGHT="1732" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="レ折テ難堪ク術无ク候フ助ケ給ヘト泣々ク云ケシ阿闍梨佛ニ向ヒ奉テ泣々ク禮拜シテ女ヲバ免ラサ其ノ時ニ女心醒" />
+    <LINE TYPE="本文" X="2210" Y="575" WIDTH="48" HEIGHT="1736" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="テ本ノ心ニ成 髪搔キ馴シヲ云フ事无シ腰打ヲ引テ出テ去ニケ其ヨリ後女永ク見ニ不來ヨリ後" />
+    <LINE TYPE="本文" X="2135" Y="581" WIDTH="51" HEIGHT="835" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ハ殊ニ愼テ彌ヨ行ヒ緩ム事无 語リ傳￣タトヤ" />
+  <SHAPE><POLYGON POINTS="2137,565,2137,2314,3240,2314,3240,565" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.544">
+    <LINE TYPE="割注" X="1622" Y="371" WIDTH="32" HEIGHT="139" CONF="0.807" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="大和葛木一" />
+    <LINE TYPE="割注" X="1597" Y="370" WIDTH="29" HEIGHT="150" CONF="0.740" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="本大和國葛" />
+  <LINE TYPE="割注" X="1567" Y="370" WIDTH="34" HEIGHT="110" CONF="0.803" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="城ニ作ル" />
+    <LINE TYPE="割注" X="1474" Y="372" WIDTH="30" HEIGHT="148" CONF="0.811" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="御病一本御" />
+    <LINE TYPE="割注" X="1445" Y="371" WIDTH="30" HEIGHT="109" CONF="0.784" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="惱ニ作ル" />
+    <SHAPE><POLYGON POINTS="1445,370,1445,519,1661,519,1661,370" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="タイトル本文" X="1875" Y="731" WIDTH="51" HEIGHT="794" CONF="0.941" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="染殿后爲天狗被燒亂語 第七" />
+  <SHAPE><POLYGON POINTS="1875,731,1875,1525,1926,1525,1926,731" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="1762" Y="578" WIDTH="57" HEIGHT="1735" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="今昔染殿ノ后ト申スハ文德天皇ノ御母也良房太政大臣ト申ケル關白ノ御娘也形チ美麗ナル事殊ニ微妙ナリ而ルニ" />
+    <LINE TYPE="本文" X="1686" Y="580" WIDTH="54" HEIGHT="1738" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="此ノ后常ニ物ノ氣ニ煩ヒ給ケシ樣々ノ御祈共有ケリ其ノ中ニ世ニ驗シ有ル僧ヲバ召シ集テ驗者修法有ドモ露ノ驗シ" />
+    <LINE TYPE="本文" X="1611" Y="580" WIDTH="53" HEIGHT="1742" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="无シ而ル間大和葛木ノ山ノ頂ニ金剛山ト云フ所有リ其ノ山ニ一人ノ貴キ聖人住ケリ年來此ノ所ニ行テ鉢ヲ飛シテ食" />
+    <LINE TYPE="本文" X="1535" Y="580" WIDTH="55" HEIGHT="1742" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ヲ繼ギ瓶ヲ遣テ水ヲ汲ム如此ク行ヒ居タル程ニ驗元並シ然レバ其ノ聞ニ高ク成 天皇并ニ父ノ大臣此ノ由ヲ聞" />
+    <LINE TYPE="本文" X="1460" Y="581" WIDTH="55" HEIGHT="1743" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="食シテ彼レヲ召シテ此ノ御病ヲ令 祈ム思食シテ可召キ由被仰下ス使聖人ノ許ニ行キ此ノ由ヲ仰スル聖人度" />
+    <LINE TYPE="本文" X="1386" Y="582" WIDTH="53" HEIGHT="1739" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="度辭ビ申スト云宣旨難背キニ依テ遂ニ參ヌ御前ニ召テ加持ヲ參ル其ノ驗シ新シ新タニ后ノ一人ノ侍女忽ニ狂テ哭" />
+    <LINE TYPE="本文" X="1308" Y="583" WIDTH="60" HEIGHT="1740" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="キ嘲ル侍女神詫テ走リ叫ブ聖人彌ヨ此レヲ加持スル女被縛テ打チ彼間女ノ懷ノ中ヨリ一ノ老狐出テ轉テ轉テ倒" />
+    <LINE TYPE="本文" X="1231" Y="584" WIDTH="57" HEIGHT="1739" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="レ臥テ走リ行事能 其ノ時ニ聖人ヲ以テ狐ヲ令 繫テ此レヲ敎フ父ノ大臣此レヲ見テ喜給フ事无限シ后ノ病一兩" />
+    <LINE TYPE="本文" X="1157" Y="584" WIDTH="58" HEIGHT="1736" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="日ノ間ニ止給ヒヌ大臣此レヲ喜給テ聖人暫ク可シ候キ由ヲ仰セ給ヘバ仰ニ隨テ暫ク候フ間夏ノ事ニテ后御單衣許ヲ" />
+    <LINE TYPE="本文" X="1081" Y="583" WIDTH="56" HEIGHT="1736" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="着給テ御 風御几帳ノ帷ヲ吹キ返シタ迫ヨリ聖人髴ニ后ヲ見奉ケリ見モ不習ヌ心地ニ此ノ端正美麗ノ姿ヲ見サ" />
+    <LINE TYPE="本文" X="1009" Y="584" WIDTH="57" HEIGHT="1733" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="聖人忽ニ心迷ヒ肝碎テ深ク后ニ愛欲ノ心ヲ發シツ然シド可レ爲キ方无キ事サシ思ヒ煩テ有ルニ胸ニ火ヲ燒クガ如シ" />
+  <LINE TYPE="本文" X="936" Y="584" WIDTH="58" HEIGHT="1741" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="片時ヲ思ヒ過不思想ヲザリ遂ニ心澆ヲ狂テ人間ヲ量テ御帳ノ内ニ入テ后ノ臥セ給ヘル御腰ニ抱付ヌ后驚キ迷テ汗" />
+    <LINE TYPE="本文" X="860" Y="586" WIDTH="55" HEIGHT="1745" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="水ニ成テ恐デ給フト云 后ノ力ニ辭ビ難得シ然レバ聖人力ヲ盡シテ接ジ奉ルニカ房達此レヲ見テ騷ギ噪ル時ニ侍" />
+    <LINE TYPE="本文" X="782" Y="588" WIDTH="57" HEIGHT="1742" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="醫當麻ノ鴨繼ト云フ者有リ宣旨ヲ奉テ后ノ御病ヲ療セム爲ニ宮ノ內ニ候ル殿上ノ方ニ俄ニ騷ギ 座ル音シ 鴨繼驚" />
+    <SHAPE><POLYGON POINTS="776,577,776,2328,1818,2328,1818,577" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="717" Y="681" WIDTH="34" HEIGHT="253" CONF="0.833" />
+  <BLOCK TYPE="柱" X="3268" Y="652" WIDTH="33" HEIGHT="257" CONF="0.777" />
+  <BLOCK TYPE="ノンブル" X="3270" Y="1905" WIDTH="34" HEIGHT="106" CONF="0.836" />
+  <BLOCK TYPE="ノンブル" X="728" Y="1936" WIDTH="33" HEIGHT="101" CONF="0.748" />
+  <BLOCK TYPE="ルビ" X="2787" Y="1617" WIDTH="18" HEIGHT="228" CONF="0.676" />
+  <BLOCK TYPE="ルビ" X="1129" Y="1193" WIDTH="18" HEIGHT="223" CONF="0.629" />
+  <BLOCK TYPE="ルビ" X="3084" Y="1681" WIDTH="21" HEIGHT="268" CONF="0.616" />
+  <BLOCK TYPE="ルビ" X="1360" Y="784" WIDTH="29" HEIGHT="1481" CONF="0.615" />
+  <BLOCK TYPE="ルビ" X="1275" Y="831" WIDTH="19" HEIGHT="264" CONF="0.580" />
+  <BLOCK TYPE="ルビ" X="2486" Y="972" WIDTH="21" HEIGHT="1219" CONF="0.545" />
+  <BLOCK TYPE="ルビ" X="825" Y="1089" WIDTH="28" HEIGHT="1122" CONF="0.431" />
+  <BLOCK TYPE="ルビ" X="912" Y="946" WIDTH="33" HEIGHT="1257" CONF="0.430" />
+  <BLOCK TYPE="ルビ" X="2864" Y="1717" WIDTH="18" HEIGHT="35" CONF="0.368" />
+  <BLOCK TYPE="ルビ" X="984" Y="1039" WIDTH="20" HEIGHT="737" CONF="0.363" />
+  <BLOCK TYPE="ルビ" X="1368" Y="2222" WIDTH="22" HEIGHT="51" CONF="0.346" />
+  <BLOCK TYPE="ルビ" X="2789" Y="1618" WIDTH="18" HEIGHT="30" CONF="0.338" />
+  <BLOCK TYPE="ルビ" X="2708" Y="950" WIDTH="22" HEIGHT="598" CONF="0.333" />
+  <BLOCK TYPE="ルビ" X="2482" Y="969" WIDTH="19" HEIGHT="28" CONF="0.303" />
+  <BLOCK TYPE="ルビ" X="1356" Y="793" WIDTH="20" HEIGHT="28" CONF="0.290" />
+  <BLOCK TYPE="ルビ" X="3013" Y="1043" WIDTH="18" HEIGHT="42" CONF="0.287" />
+  <BLOCK TYPE="ルビ" X="1277" Y="1040" WIDTH="19" HEIGHT="53" CONF="0.264" />
+</PAGE>
+
+</OCRDATASET>

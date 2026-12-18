@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s259.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.861">
+    <LINE TYPE="割注" X="1988" Y="313" WIDTH="29" HEIGHT="194" CONF="0.913" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="等の生の―誤脫" />
+    <LINE TYPE="割注" X="1958" Y="315" WIDTH="26" HEIGHT="109" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="あるにや" />
+  <SHAPE><POLYGON POINTS="1958,312,1958,507,2017,507,2017,312" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2204" Y="550" WIDTH="44" HEIGHT="1607" CONF="0.962" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="道に達し給へり。蟬丸が琵琶は是を聞き取りて彈きける也。それよりして盲目の琵琶引" />
+    <LINE TYPE="本文" X="2132" Y="552" WIDTH="38" HEIGHT="307" CONF="0.947" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="くことは始れり。" />
+    <LINE TYPE="本文" X="2048" Y="552" WIDTH="44" HEIGHT="1599" CONF="0.962" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="博雅三位の筆譜の奧書に云ふ、古樂萬歳樂自序始て六帖に畢る迄無不落涙、予誓世々" />
+    <LINE TYPE="本文" X="1970" Y="555" WIDTH="44" HEIGHT="1607" CONF="0.960" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="生々在々所々等の生の彈 萬秋樂を 身凡調の中には盤渉調殊勝、樂の中には萬秋樂" />
+    <LINE TYPE="本文" X="1891" Y="553" WIDTH="46" HEIGHT="1604" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="神妙也、博雅は此調子竝に此樂を好むによて、都率外院に生ずるよし經信卿記に見えた" />
+    <LINE TYPE="本文" X="1828" Y="553" WIDTH="28" HEIGHT="58" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="り。" />
+  <LINE TYPE="本文" X="1736" Y="552" WIDTH="44" HEIGHT="1608" CONF="0.961" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="博雅三位月のあか〻りける夜、直衣にて朱雀門の前に遊びて、終夜笛を吹きけるに、同" />
+    <LINE TYPE="本文" X="1657" Y="552" WIDTH="44" HEIGHT="1610" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="じさまに直衣著たる男の、笛を吹くありければ、誰ならんと思ふほどに、其笛の音此世" />
+    <LINE TYPE="本文" X="1577" Y="553" WIDTH="43" HEIGHT="1609" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="にたぐひなくめでたく聞えければ、あやしくて近く寄りて見ければ、いまだ見ぬ人也。" />
+    <LINE TYPE="本文" X="1499" Y="552" WIDTH="44" HEIGHT="1610" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="我も物をいはず、彼もとふ事なし。かくのごとく月の夜ごとに行き合ひて、吹くこと夜" />
+    <LINE TYPE="本文" X="1420" Y="552" WIDTH="44" HEIGHT="1609" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="頃に成りにけり。彼の人の笛の音殊にめでたかりければ、試みにかれを取りかへて吹き" />
+    <LINE TYPE="本文" X="1346" Y="552" WIDTH="40" HEIGHT="1609" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="けるに、世になき程の笛也。其後猶々月の頃になれば、行き合ひて吹きけれど、本の笛" />
+    <SHAPE><POLYGON POINTS="1346,550,1346,2165,2249,2165,2249,550" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.878">
+    <LINE TYPE="割注" X="732" Y="328" WIDTH="29" HEIGHT="191" CONF="0.928" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="御堂入道―道長" />
+    <LINE TYPE="割注" X="663" Y="328" WIDTH="28" HEIGHT="167" CONF="0.926" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="宇治殿―賴通" />
+  <SHAPE><POLYGON POINTS="664,327,664,519,761,519,761,327" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.908">
+    <LINE TYPE="割注" X="506" Y="329" WIDTH="29" HEIGHT="194" CONF="0.924" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="富家入道-忠實" />
+  <SHAPE><POLYGON POINTS="506,329,506,523,535,523,535,329" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="1202" Y="565" WIDTH="41" HEIGHT="1608" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="を返し取らんとも言はざりければ、やがて永くかへてやみにけり。三位うせて後、御門" />
+  <LINE TYPE="本文" X="1125" Y="562" WIDTH="42" HEIGHT="1612" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="此笛を召して、時々笛吹どもに吹かせらるれども、其聲を吹きあらはす人なかりけり。" />
+    <LINE TYPE="本文" X="1046" Y="560" WIDTH="42" HEIGHT="1613" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="其後淨藏と云ふめでたき笛吹ありけり、召して吹かせらる〻に、三位に劣らざりければ、" />
+    <LINE TYPE="本文" X="966" Y="561" WIDTH="44" HEIGHT="1611" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="御門感じ給ひて、此笛の主朱雀門のほどにて得たりけるとこそ聞け、淨藏彼所に行きて" />
+    <LINE TYPE="本文" X="889" Y="564" WIDTH="43" HEIGHT="1612" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="吹けと仰せられければ、月の夜仰せの如く、かしこに行きて此笛を吹きけるに、彼の門" />
+    <LINE TYPE="本文" X="809" Y="566" WIDTH="43" HEIGHT="1606" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="の樓の上に高く大きなる聲にて、猶逸物かなと褒めてけるを、かくと奏しければ、始め" />
+    <LINE TYPE="本文" X="730" Y="564" WIDTH="45" HEIGHT="1612" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="て鬼の笛と知食してけり。葉二つと名付けて天下第一の笛也。其後傳へて御堂入道殿御" />
+    <LINE TYPE="本文" X="652" Y="565" WIDTH="43" HEIGHT="1615" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="物になりにけるを、宇治殿平等院をつくらせ給ひける時、御經藏に納められけり。此笛" />
+    <LINE TYPE="本文" X="573" Y="569" WIDTH="44" HEIGHT="1610" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="には葉二つあり、一つは赤く、一つは靑し、朝ごとに露おくと云ひ傳へたれば、京極殿" />
+    <LINE TYPE="本文" X="494" Y="566" WIDTH="45" HEIGHT="1612" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="御覽じける時は、あか葉落ちて露おかざりけりと、富家入道殿かたらせ給ひけるとぞ。" />
+    <LINE TYPE="本文" X="415" Y="566" WIDTH="44" HEIGHT="1617" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="笛には皇帝、團亂、旋師子、荒序是を四つの祕曲と云ふ。それに劣らず祕するは、萬秋樂" />
+    <LINE TYPE="本文" X="337" Y="571" WIDTH="43" HEIGHT="1611" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="の五六帖也。笛の寶物には青葉二、大水龍、小水龍、頭燒、雲太丸是なり。名によて各" />
+    <SHAPE><POLYGON POINTS="337,561,337,2179,1243,2179,1243,561" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="253" Y="584" WIDTH="36" HEIGHT="222" CONF="0.896" />
+  <BLOCK TYPE="柱" X="2310" Y="565" WIDTH="33" HEIGHT="223" CONF="0.885" />
+  <BLOCK TYPE="ノンブル" X="249" Y="1772" WIDTH="33" HEIGHT="102" CONF="0.837" />
+  <BLOCK TYPE="ノンブル" X="2306" Y="1751" WIDTH="31" HEIGHT="103" CONF="0.837" />
+  <BLOCK TYPE="ルビ" X="1167" Y="934" WIDTH="19" HEIGHT="81" CONF="0.824" />
+  <BLOCK TYPE="ルビ" X="775" Y="773" WIDTH="18" HEIGHT="79" CONF="0.802" />
+  <BLOCK TYPE="ルビ" X="535" Y="1519" WIDTH="18" HEIGHT="58" CONF="0.792" />
+</PAGE>
+
+</OCRDATASET>

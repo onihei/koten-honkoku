@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s791.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.843">
+    <LINE TYPE="本文" X="3222" Y="468" WIDTH="37" HEIGHT="202" CONF="0.416" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ラ、一本作ケ" />
+    <SHAPE><POLYGON POINTS="3221,468,3221,670,3259,670,3259,468" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="本文" X="3861" Y="924" WIDTH="48" HEIGHT="1399" CONF="0.768" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷卅一常陸國□郡寄大死人話第十七千五百二十二" />
+    <SHAPE><POLYGON POINTS="3861,924,3861,2323,3909,2323,3909,924" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="3756" Y="798" WIDTH="58" HEIGHT="1687" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ノ人ノ云ク。努ミ此ノ地ニ下ル事无カレ。此ノ地ニ登ナバ惡キ事有ラム。食物ナリ" />
+    <LINE TYPE="本文" X="3689" Y="795" WIDTH="59" HEIGHT="1689" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ遣セシト云テ罷入ヌ。暫計有レバ同樣ナル人十餘人許出來タリ。船ノ人我等ヲバ" />
+    <LINE TYPE="本文" X="3622" Y="785" WIDTH="54" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="兼テムズル也ケリ。此等ガ長程ヲ見ルニ其ノ力思ヒ被遣テ怖シキ事无限シ。島ノ" />
+    <LINE TYPE="本文" X="3549" Y="784" WIDTH="61" HEIGHT="1703" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="者寄リ來テ云ク。此ノ島ヘ呼ビ可上ケレドモ。上ナバ其ニ達ノ爲ニ惡キ事ノ有ヌ" />
+    <LINE TYPE="本文" X="3477" Y="792" WIDTH="62" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ベケレバ也。此ヲ食ヒテ暫ク有ラバ自然ラ風直リナム。其ノ時ニ本國ニ返リ可行" />
+    <LINE TYPE="本文" X="3408" Y="789" WIDTH="61" HEIGHT="1705" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="キ也ト云テ。不動ト云フ物ト芋頭ト云フ物トヲ持來テ食スレバ糸吉ク食テクリ。不" />
+    <LINE TYPE="本文" X="3336" Y="785" WIDTH="60" HEIGHT="1708" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="動ト云フ物モ極テ大キ也。芋頭モ例ノヨリモ事ノ外ニ大キニテナム有クル。此ノ島" />
+    <LINE TYPE="本文" X="3265" Y="793" WIDTH="60" HEIGHT="1702" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニハ此ヲ食物トシテ過ル也トゾ云ケル。其後風直リニケレバ船ヲ出シテ本國ニ歸" />
+    <LINE TYPE="本文" X="3199" Y="793" WIDTH="58" HEIGHT="1697" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ニクリ。然レバ鬼ニハ非ザリクリ。神ナドニヤ有ラムトゾ疑クル。此ル奇異キ事ナ" />
+    <LINE TYPE="本文" X="3131" Y="790" WIDTH="58" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ム有クル。彼ノ船者共ノ佐渡ノ國ニ返テ語クレバ。聞人モ極ク恐ケリ。其ノ島ハ他" />
+    <LINE TYPE="本文" X="3060" Y="784" WIDTH="59" HEIGHT="1710" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="國ニハ非ザリケルニヤ。此ノ國ノ言ニテゾ有クル。只人ノ大キニ器量ク有樣ノ不似" />
+    <LINE TYPE="本文" X="2989" Y="786" WIDTH="59" HEIGHT="1699" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ザリケル也。此ノ事ハ糸ト近キ事也。佐渡ノ國ニ此ル事ナム右ケルトナム語リ傳ヘ" />
+    <LINE TYPE="本文" X="2938" Y="790" WIDTH="40" HEIGHT="205" CONF="0.745" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="タルトヤ。" />
+  <LINE TYPE="本文" X="2856" Y="833" WIDTH="53" HEIGHT="688" CONF="0.831" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="常陸國□郡寄大死人語第十七。" />
+    <LINE TYPE="本文" X="2777" Y="783" WIDTH="62" HEIGHT="1716" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔藤原ノ信通ノ朝臣ト云クル人常陸ノ守ニテ其ノ國ニ有クルニ。任畢ノ年四月" />
+    <LINE TYPE="本文" X="2706" Y="783" WIDTH="61" HEIGHT="1715" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="許ノ比。風糸オドロ〴〵シク吹テ極ク荒クル夜。□ノ郡ノ東西ノ濱ト云フ所ニ死" />
+    <SHAPE><POLYGON POINTS="2704,780,2704,2500,3817,2500,3817,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2179" Y="793" WIDTH="59" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="人被打寄タリクリ。其ノ死人ノ長ケ五丈餘也ケリ。臥長砂ニ半バ被埋タリケル" />
+    <LINE TYPE="本文" X="2110" Y="802" WIDTH="60" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ニ。人高キ馬ニ乘テ打寄タリケルニ。弓ヲ持タル末許ゾ此方ニ見ヱケル。然テハ其" />
+    <LINE TYPE="本文" X="2040" Y="798" WIDTH="58" HEIGHT="1696" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ程ニ可ニ押量シ。其ノ死人頭ヨリ切テ頭光カリタリ。亦右ノ手左ノ足モ无カリタ" />
+    <LINE TYPE="本文" X="1970" Y="793" WIDTH="60" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="リ。此レハ鰐ナドノ咋切タルニコソハ。本ノ如クニシテ有マシカバ極シカラマシ。" />
+    <LINE TYPE="本文" X="1899" Y="787" WIDTH="60" HEIGHT="1704" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="亦侵シニテ砂ニ隱タリケレバ男女何レト云事ヲ不知ズ。但シ身成リ秦ツヽハ女ニ" />
+    <LINE TYPE="本文" X="1825" Y="793" WIDTH="60" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テナム見エケル。國ノ者共此ヲ見テ奇異ガリツ。合テ見喚クル事无限シ。亦陸奧ノ" />
+    <LINE TYPE="本文" X="1757" Y="788" WIDTH="61" HEIGHT="1711" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="國ニ海道ト云フ所ニテ。國司□ノ□ト云クル人モ。此ル大人寄タリト聞テ人ヲ遺" />
+    <LINE TYPE="本文" X="1690" Y="788" WIDTH="58" HEIGHT="1712" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="見セケリ。砂ニ被埋タリクレバ男女ヲバ難知シ。女ニコソ有メレトゾ見タルヲ。智" />
+    <LINE TYPE="本文" X="1618" Y="791" WIDTH="61" HEIGHT="1706" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="リ有ル僧ナムドノ云ケルハ。此ノ一世界ニ此ル大人有ル所有ト佛ノ不説給ハズ。" />
+    <LINE TYPE="本文" X="1550" Y="789" WIDTH="59" HEIGHT="1696" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="此ヲ思フニ阿修羅女ナドニヤ有ラム。身成ナドノ糸清氣ナルハ若然ニヤトゾ疑ヒ" />
+    <LINE TYPE="本文" X="1479" Y="792" WIDTH="60" HEIGHT="1691" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="クル。然テ國ノ司。此ル希有ノ事ナレバ。何デカ國解不」申デハ有ラムトテ申上ム" />
+    <LINE TYPE="本文" X="1410" Y="792" WIDTH="59" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ト。既ニシクルテ國ノ者共。申シ被上ナバ必ズ官使下テ見ムトス。其ノ官便ノ下ラ" />
+    <LINE TYPE="本文" X="1337" Y="793" WIDTH="59" HEIGHT="1699" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ムニ緣大事也ナム。只隱シテ此ノ事ハ可有キ也ト云クレバ。守不申上デ隱シテ" />
+    <LINE TYPE="本文" X="1268" Y="788" WIDTH="57" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="止ニケリ。而ル間其ノ國ニ□ノ□ト云フ兵有リケリ。此ノ大人ヲ見テ若シ此ル" />
+    <LINE TYPE="本文" X="1200" Y="785" WIDTH="58" HEIGHT="1710" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="大人寄來タラバ何ガセムト爲ル。若シ箭ハ立ナムヤ試ムト云テ射タリクレバ。箭糸" />
+    <LINE TYPE="本文" X="1126" Y="791" WIDTH="57" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="ト深ク立ニケリ。然レバ此レヲ聞ク人微妙ク試タリトゾ讃メ感ジケル。然テ其ノ死" />
+  <SHAPE><POLYGON POINTS="1118,786,1118,2502,2237,2502,2237,786" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.824">
+    <LINE TYPE="本文" X="1035" Y="923" WIDTH="46" HEIGHT="1407" CONF="0.573" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷卅一常陸國□郡寄大死人語第十七千五百二十三" />
+    <SHAPE><POLYGON POINTS="1035,922,1035,2331,1081,2331,1081,922" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

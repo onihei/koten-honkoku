@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s437.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="本文" X="2981" Y="466" WIDTH="38" HEIGHT="199" CONF="0.342" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ム、一本作ヌ" />
+    <SHAPE><POLYGON POINTS="2980,466,2980,666,3019,666,3019,466" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.852">
+    <LINE TYPE="キャプション" X="3836" Y="930" WIDTH="47" HEIGHT="1288" CONF="0.589" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十四源信於横川供養涅槃經語第卅九八百八" />
+    <SHAPE><POLYGON POINTS="3836,930,3836,2218,3883,2218,3883,930" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.984">
+    <LINE TYPE="本文" X="3732" Y="785" WIDTH="56" HEIGHT="1696" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="フ。當リニ不寄ズシテ僧方廣經ヲ誦ス。二日二夜ヲ經ルニ船ニ乘タル人此ノ所ヲ" />
+    <LINE TYPE="本文" X="3663" Y="777" WIDTH="58" HEIGHT="1710" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="過ケルニ。船人ノ見ルニ海ノ中ニ波ニ隨テ浮テ漂ツ者有リ。此レヲ引上テ見レバ被" />
+    <LINE TYPE="本文" X="3592" Y="779" WIDTH="58" HEIGHT="1704" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="縛タル僧也。貞ノ色不替ズシテ衰ヘタル氣色无シ。船人大ニ寄テ。何人ゾ此ハ被" />
+    <LINE TYPE="本文" X="3522" Y="775" WIDTH="57" HEIGHT="1708" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="縛タルハト問ヘバ。我ハ然〻ノ者也。盜人ニ値テ被」縛レテ被落入タル也ト答フ。" />
+    <LINE TYPE="本文" X="3450" Y="777" WIDTH="58" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="亦問テ云ク。汝ヂ何ナル勤有テカ海ニ入ルト云ヘドモ不死ザルト。僧ノ云ク。我レ" />
+    <LINE TYPE="本文" X="3383" Y="777" WIDTH="56" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="指ル動光シ。只日夜ニ方廣大乘經ヲ誦シ持ツ。定メテ其力ナルベシ。但シ前ノ事ヲ" />
+    <LINE TYPE="本文" X="3312" Y="782" WIDTH="59" HEIGHT="1699" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="バ不ノ語ズシテ本ノ里ニ返ラム事ヲ願フ。船人此レヲ聞テ哀ムデ家ニ送リツ。而ル" />
+    <LINE TYPE="本文" X="3240" Y="778" WIDTH="60" HEIGHT="1707" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="間聟其ノ家ニシテ舅ノ僧ノ後世ヲ訪ハムガ爲ニ。僧供ヲ儲テ自ラ捧テ僧ニ分ツ。然" />
+    <LINE TYPE="本文" X="3169" Y="786" WIDTH="58" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ル間ダ里家ニ至テ面ヲ隱シテ。僧ノ中ニ交テ僧供ヲ暗ク。聟驛ニ其ノ貝ヲ見付テ驚" />
+    <LINE TYPE="本文" X="3098" Y="785" WIDTH="58" HEIGHT="1703" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="キ怖テ隱ニケリ。舅此ヲ不怨ズシテ遂ニ不顯ザリケリ。命ヲ生ク事偏ニ方廣大乘" />
+    <LINE TYPE="本文" X="3029" Y="790" WIDTH="57" HEIGHT="1698" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ力也ト知テ。彌ヨ誦スル事不怠ズ。此ヲ思フニ。聟ノ致スモ邪見ナルベシ。又舅" />
+    <LINE TYPE="本文" X="2959" Y="792" WIDTH="58" HEIGHT="1675" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ノ錢ヲ責ムルモ不善ノ事也トゾ。聞人云ヒ誘シリケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2894" Y="825" WIDTH="52" HEIGHT="876" CONF="0.873" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="源信內供於橫川供養涅槃經語第卅九。" />
+  <LINE TYPE="本文" X="2816" Y="778" WIDTH="58" HEIGHT="1703" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。此容ノ山ノ横川ノ源信僧都ノ内供ニテ有クル時ニ。横川ニ路ノ道心ヲ發セル" />
+    <LINE TYPE="本文" X="2750" Y="782" WIDTH="55" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="聖人達ト同心ニシテ涅槃經ヲ書寫シ奉ル。各一卷ヅヽ此レヲ書ク。而ルニ西塔ノ實" />
+    <LINE TYPE="本文" X="2682" Y="782" WIDTH="54" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="因僧都此ノ事ヲ聞テ。此レ貴キ功徳也。結縁ノ爲ニ我レモ書奉ラムト云テ書ヲ。西" />
+    <SHAPE><POLYGON POINTS="2678,772,2678,2489,3788,2489,3788,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.820">
+    <LINE TYPE="割注" X="1215" Y="459" WIDTH="37" HEIGHT="236" CONF="0.756" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="チ、原作テ、據" />
+  <LINE TYPE="割注" X="1178" Y="458" WIDTH="39" HEIGHT="165" CONF="0.821" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="一本押本改" />
+    <SHAPE><POLYGON POINTS="1177,454,1177,694,1249,694,1249,454" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="2088" Y="779" WIDTH="65" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="塔ノ人皆聞繼テ書クリ。而ルニ東塔ノ四ノ谷并ニ旡動寺マデ聞繼テ書レバ。既ニ十" />
+    <LINE TYPE="本文" X="2018" Y="778" WIDTH="67" HEIGHT="1704" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="五部ニ成給ヒヌ。不劣シ不負ツト競ヒ書ケル程ニ。各目モ曜ク許微妙ク貴ク書奉" />
+    <LINE TYPE="本文" X="1947" Y="780" WIDTH="66" HEIGHT="1704" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="リケル。既ニ供養ノ日ニ成テ各横川ニ持チ集タル員ズ極テ多シ。經ヲバ經机共居並" />
+    <LINE TYPE="本文" X="1878" Y="782" WIDTH="63" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ベ奉テ僧其ノ前ニ皆置タリ。時モ吉キ程ニ成ヌルニ。西塔ノ實因僧都經共ヲ具シ奉" />
+    <LINE TYPE="本文" X="1808" Y="779" WIDTH="65" HEIGHT="1696" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ。同院ノ人共七八十人計引將テ渡レリ。然レバ諸ノ人思ハク。今日ノ講師ハ此ノ" />
+    <LINE TYPE="本文" X="1738" Y="774" WIDTH="65" HEIGHT="1711" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="僧都ノ勤メ可給キ也クリト思合ルニ。何ニモ无クテ居固マリテ時モ移ル程ニ。實" />
+    <LINE TYPE="本文" X="1669" Y="775" WIDTH="63" HEIGHT="1706" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="因僧都源信内供ニ云ク。今ハ疾コソ始メ給ヒテメ。何ゾ遲ク成ルゾト。内供ノ云ク。" />
+    <LINE TYPE="本文" X="1599" Y="771" WIDTH="62" HEIGHT="1711" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="實ニ久ク罷リ成ス。疾ク禮拜ニ令登メ可給キ也ト。僧都ノ云ク。己レ今日ノ講師" />
+    <LINE TYPE="本文" X="1528" Y="773" WIDTH="61" HEIGHT="1706" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="仕ラム事更ニ可有事ニ非ズ。御房ノ可勤給」キ也ト。丙供ノ云ク。己レ何デカ仕ラ" />
+    <LINE TYPE="本文" X="1458" Y="781" WIDTH="61" HEIGHT="1695" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ム。極テ見苦キ事ナルベシ。只御房ゾ疾ク令登メ可給キ也ト。僧都ノ云ク。然ラバ" />
+    <LINE TYPE="本文" X="1387" Y="769" WIDTH="61" HEIGHT="1712" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="今日ノ供養ハ不可候ス事也。何ニ被仰ルト云フトモ更ニ可爲キ事ニ非ズ。尚被" />
+    <LINE TYPE="本文" X="1317" Y="773" WIDTH="62" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="仰レバ西塔ニ罷返ナムト。如此ク互ニ讓ル間ニ目モ漸ク傾キスレバ。内供此ク被" />
+    <LINE TYPE="本文" X="1246" Y="776" WIDTH="62" HEIGHT="1698" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="仰レム事ヲ強ニ申シ返サムモ極テ忝ク思ユ。亦人〻ノ无限キ道心ヲ發シ給ヘル" />
+  <LINE TYPE="本文" X="1175" Y="780" WIDTH="63" HEIGHT="1690" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ。今日ヲ延ベムモ不便ナルベシ。然レバ只形ノ如ク申シ上ムト云テ。立チ寄ルヲ" />
+    <LINE TYPE="本文" X="1104" Y="772" WIDTH="63" HEIGHT="1696" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="見レバ。布衣ノ太ツカナルヲ着テ。下ニハ紙衣ヲ着タリ。裳袈裟ナドニモ布ノ太ツ" />
+    <LINE TYPE="本文" X="1035" Y="776" WIDTH="59" HEIGHT="1693" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="カナルヲ着タリ。見ルニ極テ貴シ。昔ノ大迦葉モ此ク樣ノ姿ニヤ在ケムト押シ量ラ" />
+    <SHAPE><POLYGON POINTS="1033,766,1033,2487,2153,2487,2153,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="キャプション" X="940" Y="908" WIDTH="50" HEIGHT="1296" CONF="0.546" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷十四源心於横川供養涅槃經語第卅九八百九" />
+    <SHAPE><POLYGON POINTS="941,909,941,2204,990,2204,990,909" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="940" Y="908" WIDTH="50" HEIGHT="1296" CONF="0.481" />
+  <BLOCK TYPE="柱" X="3836" Y="930" WIDTH="47" HEIGHT="1288" CONF="0.375" />
+</PAGE>
+
+</OCRDATASET>

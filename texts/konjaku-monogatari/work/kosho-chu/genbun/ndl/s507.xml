@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s507.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.904">
+    <LINE TYPE="本文" X="3257" Y="648" WIDTH="34" HEIGHT="1368" CONF="0.257" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷二十 一〇〇六" />
+  <LINE TYPE="本文" X="3183" Y="563" WIDTH="46" HEIGHT="1743" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="ト誓ヲ發シテ其ノ後宇多ノ法皇ノ御子ニ兵部卿有明ノ親王ト云フ人ノ子ト成テ其ノ上ノ腹ニ宿デ生タル誓" />
+    <LINE TYPE="本文" X="3109" Y="567" WIDTH="46" HEIGHT="1734" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ノ如ク法師ト成テ此ノ山ノ僧ト有ケリ名ヲバ明救ト云フ延昌僧正ノ弟子ト 止事无ク成リ上テ僧正マデ成￣ケ淨土" />
+    <LINE TYPE="本文" X="3033" Y="565" WIDTH="47" HEIGHT="887" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="寺ノ僧正ト云ケ亦大豆ノ僧正トモ云トヤ" />
+    <SHAPE><POLYGON POINTS="3035,564,3035,2306,3282,2306,3282,564" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.948">
+    <LINE TYPE="タイトル本文" X="2916" Y="715" WIDTH="52" HEIGHT="914" CONF="0.947" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="震且天狗智羅永壽渡此朝語第二" />
+  <SHAPE><POLYGON POINTS="2916,715,2916,1629,2968,1629,2968,715" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2809" Y="565" WIDTH="43" HEIGHT="1737" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="今昔震旦ニ强キ天狗有ケリ智羅永壽ト云フ此ノ國ニ渡此ノ國ノ天狗ニ尋ネ會テ語テ云ク我ガ國ニハ止事无キ德" />
+    <LINE TYPE="本文" X="2737" Y="564" WIDTH="44" HEIGHT="1739" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="行ノ僧共數有我等ガ進退ニ不懸ラヌ者ハ无シ然レバ此ノ國ニ渡テ修驗ノ僧共有リト聞クニ其等ニ會テ一度力" />
+    <LINE TYPE="本文" X="2666" Y="562" WIDTH="43" HEIGHT="1740" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="競思フヲ何ガ可有キト此ノ國ノ天狗此レヲ聞テ極テ喜ト思テ答テ云ク此ノ國ノ德行ノ僧共ハ我等ガ進退ニ不" />
+    <LINE TYPE="本文" X="2589" Y="567" WIDTH="44" HEIGHT="1734" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="懸ヌハ无シ撓セ思ヘバ心ニ任テ凌ジツ然レバ近來可接キ者共有リ敎ヘ申サム己ガ後ニ立テ御セト云テ行ク後ニ立" />
+    <LINE TYPE="本文" X="2515" Y="564" WIDTH="44" HEIGHT="1740" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="テ震旦ノ天狗モ飛ビ行ク比叡ノ山ノ大嶽ノ石卒都婆ノ許ニ飛ビ登テ震旦ノ天狗モ此ノ天狗モ 道邊ニ並居ヌ此ノ天" />
+    <LINE TYPE="本文" X="2438" Y="561" WIDTH="46" HEIGHT="1741" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="狗震旦ノ天狗ニ敎フル樣我レハ人ニ被見知ヌル身ヲシ現ニハ不有ジ方ノ藪ニ隱テ居ラ其ハ老法師ノ形ト成" />
+    <LINE TYPE="本文" X="2364" Y="568" WIDTH="45" HEIGHT="1736" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="テ此ニ居給テ通ラム人ヲ必ズ捷セ教ヘ置テ我レハ下ノ方ノ藪ノ中ニ目ヲ価シ隱居テ見レバ震旦ノ天狗極氣ナル老" />
+  <LINE TYPE="本文" X="2294" Y="564" WIDTH="44" HEIGHT="1736" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="法師ニ成テ石率都婆ノ傍ニ曲リ居リ眼見糸氣疎氣 少々ノ事ハ必ズ爲ラム見ル 心安ク喜シ暫許有レバ山ノ上ノ" />
+    <LINE TYPE="本文" X="2219" Y="564" WIDTH="46" HEIGHT="1740" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="方ヨリ餘慶律師ト云フ人腰輿ニ乘テ京ヘ下ル此ノ人ハ只今貴キ思ニ有テ何デ持セス思フ ニ極テ喜シ漸ク卒都婆ノ許過" />
+    <LINE TYPE="本文" X="2142" Y="568" WIDTH="45" HEIGHT="1734" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ル程ニ事爲 思テ此ノ老法師ノ方ヲ見レバ老法師モ无シ亦律師モ糸平ラ弟子共數引キ具シテ下ヌ怪ク何ニ不" />
+    <LINE TYPE="本文" X="2068" Y="570" WIDTH="47" HEIGHT="1727" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="見有ヲ思テ震旦ノ天狗ヲ尋シ南ノ谷ニ尻ヲ逆樣ニテ隱レ居リ此ノ天狗寄テ何ト此ニハ隱レ給問ヘバ答" />
+    <SHAPE><POLYGON POINTS="2066,562,2066,2305,2852,2305,2852,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.786">
+    <LINE TYPE="割注" X="802" Y="348" WIDTH="29" HEIGHT="127" CONF="0.774" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="吉クノ下" />
+  <SHAPE><POLYGON POINTS="802,347,802,475,831,475,831,347" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="1922" Y="569" WIDTH="45" HEIGHT="1738" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="樣此ノ過ツル僧ハ誰ソト問ヘバ此ノ天狗此レハ只今ノ止事无キ驗者餘慶律師ト云フ人也山ノ千壽院ヨリ内ノ御修" />
+    <LINE TYPE="本文" X="1845" Y="569" WIDTH="51" HEIGHT="1735" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="法行ヒニ下ルヽ也貴キ僧ヲレ必ズ恥見セス思セツ物ヲ口惜ク過シ給 云ヘバ震旦ノ天狗其ノ事ニ侍リト者ノ體ノ" />
+    <LINE TYPE="本文" X="1769" Y="569" WIDTH="53" HEIGHT="1738" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="貴氣ニ見ユ此レ喜シク思ニテ立出 ト見遣ツル僧ノ形ハ不見ズレ見ズシ腰輿ノ上ノ高ク焔ニテ見ユテ見ユツ" />
+    <LINE TYPE="本文" X="1693" Y="569" WIDTH="50" HEIGHT="1739" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="寄テハ火ニ被燒爲レ此レ許ハ見過テ思テ和ラ隱ヌル也ト云ヘバ此ノ天狗疵咲テ云ク遙ニ震旦ヨリ飛ビ渡テ此" />
+    <LINE TYPE="本文" X="1618" Y="567" WIDTH="52" HEIGHT="1743" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="許ノ者ヲ引キ不轉ズシ過ツル糸弊シ此ノ度グニ渡ラム人必ズ引キ留テ凌ゼ 震旦ノ天狗尤モ宣フ事理也吉シ見給" />
+    <LINE TYPE="本文" X="1546" Y="573" WIDTH="50" HEIGHT="1731" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ハ此ノ度ハト云テ初ノ如ク石率都婆ノ許ニ居ヌ亦此ノ天狗モ初ノ如ク谷ニ下テ藪ニ曲リテ見レバ亦嗅テ人下ル飯室ノ" />
+    <LINE TYPE="本文" X="1470" Y="566" WIDTH="51" HEIGHT="1742" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="深禪權僧正ノ下リ給フ也ケリ腰輿ノ前ニ一町許前立テ髪握 童ノ杖提 タル人ヲ掃ヒ行ク此ノ老法師何" />
+    <LINE TYPE="本文" X="1392" Y="568" WIDTH="53" HEIGHT="1742" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="見遣レバ此ノ童老法師ヲ前ニ追ヒ立テ打チ打チ持行ク法師頭ヲ ヲ迯メ敢テ輿ノ傍ニ可 寄クモ不見ニズ打ヲ掃" />
+    <LINE TYPE="本文" X="1315" Y="567" WIDTH="50" HEIGHT="1735" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ヲ過ヌ其ノ後此ノ天狗震旦ノ天狗ノ隱タル所ニ行テ初ノ如ク恥シメ云ヘバ震旦ノ天狗糸破无キ事ヲモ宜 カ此ノ前ニ" />
+    <LINE TYPE="本文" X="1242" Y="564" WIDTH="52" HEIGHT="1743" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="立タル童ノ可寄クモ非ヌ氣色 レ被捕テ頭打チ不被破タ前ニト思テ忿ギ迯ヌル也己ガ羽ノ疾サハ遙ニ震且ヨリ片" />
+    <LINE TYPE="本文" X="1166" Y="563" WIDTH="51" HEIGHT="1746" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="時ノ間ニ飛渡ルニ此ノ童ノ早氣ナル氣色ハ己ニハ遙ニ增タリ氣也 シ益无ク思ユテ立隱ヌル也ト答レバ此ノ天狗尙此" />
+    <LINE TYPE="本文" X="1093" Y="567" WIDTH="49" HEIGHT="1739" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ノ度ダニ念ジテ渡ラム人ニ取リ懸リ給ヘ此ノ國ニ渡リ給テ甲斐无テ返ラス震旦ノ爲ニ面目无カルヘ 返々ス恥シメ云ヒ" />
+    <LINE TYPE="本文" X="1018" Y="564" WIDTH="49" HEIGHT="1742" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="聞セテ我レハ又本ノ所ニ隱レテ居ヌ暫許有レバ人ノ音多〃シ下ヨリ登ル前ニ赤袈裟着タル僧ノ前ヲ追テ人掃ヲ渡ル次" />
+    <LINE TYPE="本文" X="942" Y="567" WIDTH="51" HEIGHT="1739" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ニ若キ僧三衣筥ヲ持テ渡ル次ニ輿ニ乘テ渡リ給フ人ヲ見レバ山ノ座主ノ登リ給フ也其ノ座主ト云フハ橫川ノ慈惠大" />
+    <LINE TYPE="本文" X="866" Y="561" WIDTH="52" HEIGHT="1745" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="僧正也此ノ法師ニ取懸カラス思テ見レバ髪結 小童部二三十人許座主ノ左右ニ立テ渡メ而ル間此ノ老法師モ不" />
+    <LINE TYPE="本文" X="789" Y="565" WIDTH="53" HEIGHT="1739" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="見エズ初ノ如ク隱レ聞ケバ此ノ小童部ノ云ク此樣ノ所ニハ由无キ者有テ伺フ事有リ所々ニ散テ吉ク□行カム云" />
+  <SHAPE><POLYGON POINTS="788,561,788,2311,1967,2311,1967,561" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="733" Y="647" WIDTH="33" HEIGHT="259" CONF="0.850" />
+  <BLOCK TYPE="柱" X="3257" Y="647" WIDTH="32" HEIGHT="255" CONF="0.373" />
+  <BLOCK TYPE="ノンブル" X="722" Y="1905" WIDTH="33" HEIGHT="103" CONF="0.777" />
+  <BLOCK TYPE="ノンブル" X="3258" Y="1905" WIDTH="32" HEIGHT="104" CONF="0.635" />
+  <BLOCK TYPE="ルビ" X="2483" Y="1407" WIDTH="21" HEIGHT="614" CONF="0.688" />
+  <BLOCK TYPE="ルビ" X="2407" Y="1647" WIDTH="22" HEIGHT="559" CONF="0.608" />
+  <BLOCK TYPE="ルビ" X="2559" Y="1790" WIDTH="20" HEIGHT="33" CONF="0.586" />
+  <BLOCK TYPE="ルビ" X="2777" Y="699" WIDTH="20" HEIGHT="63" CONF="0.570" />
+  <BLOCK TYPE="ルビ" X="1359" Y="1883" WIDTH="17" HEIGHT="38" CONF="0.530" />
+  <BLOCK TYPE="ルビ" X="1508" Y="2256" WIDTH="19" HEIGHT="50" CONF="0.498" />
+  <BLOCK TYPE="ルビ" X="1589" Y="2003" WIDTH="20" HEIGHT="81" CONF="0.497" />
+  <BLOCK TYPE="ルビ" X="1737" Y="1739" WIDTH="21" HEIGHT="559" CONF="0.476" />
+  <BLOCK TYPE="ルビ" X="2184" Y="2182" WIDTH="20" HEIGHT="34" CONF="0.470" />
+  <BLOCK TYPE="ルビ" X="2710" Y="1413" WIDTH="18" HEIGHT="50" CONF="0.458" />
+  <BLOCK TYPE="ルビ" X="1737" Y="2264" WIDTH="24" HEIGHT="36" CONF="0.386" />
+  <BLOCK TYPE="ルビ" X="2337" Y="583" WIDTH="18" HEIGHT="751" CONF="0.347" />
+  <BLOCK TYPE="ルビ" X="1666" Y="805" WIDTH="25" HEIGHT="1437" CONF="0.285" />
+</PAGE>
+
+</OCRDATASET>

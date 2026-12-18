@@ -1,0 +1,53 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s263.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.705">
+    <LINE TYPE="タイトル本文" X="3360" Y="447" WIDTH="43" HEIGHT="192" CONF="0.544" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="此、或當作子" />
+  <SHAPE><POLYGON POINTS="3360,447,3360,639,3403,639,3403,447" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.791">
+    <LINE TYPE="本文" X="3784" Y="919" WIDTH="64" HEIGHT="1327" CONF="0.673" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷九厚谷謀父正不孝語第四十五四百六十" />
+    <SHAPE><POLYGON POINTS="3784,920,3784,2246,3848,2246,3848,920" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="3671" Y="771" WIDTH="89" HEIGHT="1713" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="時ニ二ノ頭共ニ亂ヌ。使亦罐ノ中ヲ見ル間ニ。亦使ノ頭自然ヲ落テ鑵ノ中ニ入ス。" />
+    <LINE TYPE="本文" X="3606" Y="771" WIDTH="86" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="然バ三ノ頭交リ合テ何ト云支デ不ニ知ラ。此ニ依テ一ノ墓ニ逢テ三ノ頭ヲ葬シケ" />
+    <LINE TYPE="本文" X="3548" Y="774" WIDTH="76" HEIGHT="1232" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ。其墓于今春縣ト云フ所ニ有トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3481" Y="814" WIDTH="70" HEIGHT="765" CONF="0.853" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="震旦厚谷謀父正不孝語第四十五。" />
+    <LINE TYPE="本文" X="3389" Y="761" WIDTH="92" HEIGHT="1720" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="今昔。箴旦ノ□代ニ厚谷ト云フ人有ケリ。楚ノ人也。其厚谷ガ父不孝ニシテ其父" />
+    <LINE TYPE="本文" X="3318" Y="771" WIDTH="91" HEIGHT="1702" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ノ遲ク死スル亥ヲ常ニ欲フ。而ル間厚谷ガ父一ノ筆ヲ造テ。老タル父ヲ乘セテ此ノ" />
+    <LINE TYPE="本文" X="3247" Y="767" WIDTH="92" HEIGHT="1710" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="厚谷ト共ニ此レヲ荷チ。深キ山ノ中ニ將テ行テ。父ヲ弄置テ家ニ返ス。其時ニ厚谷" />
+    <LINE TYPE="本文" X="3174" Y="765" WIDTH="94" HEIGHT="1714" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="此ノ祖父ヲ乘セタリタル輩ヲ家ニ持返タリ。父此ヲ見ツ厚谷ニ云ク。汝何ノ故ニ其" />
+    <LINE TYPE="本文" X="3110" Y="763" WIDTH="87" HEIGHT="1714" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="墨ヲ持返ルゾト。厚令答テ云ク。人ノ子ハ老タル父子バ輿ニ乘セテ山ニ芽ツル者也" />
+    <LINE TYPE="本文" X="3041" Y="767" WIDTH="83" HEIGHT="1699" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="タリト知ヌ。然バ我ガ父ヲモ老ナム時ニ此輩ニ乘テ山ニ弃テム。亦更ニ輿ヲ造ラム" />
+    <LINE TYPE="本文" X="2974" Y="767" WIDTH="83" HEIGHT="1698" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ヨリハト。父此ヲ聞テ然ラバ老ナム時必ズ彼」非ナンズト思テ。怖レ迷テ即チ山ニ" />
+    <LINE TYPE="本文" X="2899" Y="758" WIDTH="89" HEIGHT="1715" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="行キテ父ヲ迎テ將返ニケリ。其後ハ厚谷ガ父老父ニ孝養スル吏不愚。此レ偏ニ厚" />
+    <LINE TYPE="本文" X="2830" Y="757" WIDTH="91" HEIGHT="1704" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="谷ガ誠ニ依テ也。然レバ世擧テ厚谷ヲ譽メ感ズル支無限リ。祖父ノ命ヲ助ク父ニ" />
+    <LINE TYPE="本文" X="2771" Y="760" WIDTH="75" HEIGHT="1357" CONF="0.850" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="孝養ヲ令生ル。此ヲ賢キ人ト可云シトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2706" Y="804" WIDTH="71" HEIGHT="831" CONF="0.852" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="三人來會樹下孝其中老語第四十六。" />
+    <LINE TYPE="本文" X="2620" Y="753" WIDTH="85" HEIGHT="1716" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="今昔。震旦ノ□代ニ三人ノ人各家ヲ弃郷ヲ離レテ。自然一ノ樹下ニ至リ合テ共" />
+    <SHAPE><POLYGON POINTS="2619,755,2619,2487,3769,2487,3769,755" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="2147" Y="778" WIDTH="68" HEIGHT="1703" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ニ宿セリ。一人問テ云ク。汝達ハ何ノ人ゾ。何ノ國ヘ行ゾト。然レバ皆問答ヘテ云。" />
+    <LINE TYPE="本文" X="2078" Y="769" WIDTH="68" HEIGHT="1706" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="命ヲ助ムガ爲メニ家ヲ離テ流浪スル也ト。然レバ我等三人ハ皆前ノ世ノ契リ有テ。" />
+    <LINE TYPE="本文" X="2004" Y="770" WIDTH="72" HEIGHT="1703" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="如此ク來リ合ヘル也ト云テ。深キ莢ヲ結ビ永キ腕ヲ成シテ。然バ此ノ中ニ年老タ" />
+    <LINE TYPE="本文" X="1934" Y="775" WIDTH="70" HEIGHT="1702" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ルヲ父トシテ。若キ二人ヲバ其ノ子トシテ。其父ニ供給スル支無限リ。求メ得タ" />
+    <LINE TYPE="本文" X="1862" Y="776" WIDTH="74" HEIGHT="1707" CONF="0.831" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ル物ヲバ彼レ此不別シテ。此父ニ孝養スル事實ノ父母ニモ勝タリ。而ル間父子共" />
+    <LINE TYPE="本文" X="1795" Y="778" WIDTH="70" HEIGHT="1696" CONF="0.841" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ノ心ヲ試ムト思テ。二人ノ子ニ語テ云ク。我河ノ中ニ屋ヲ起テ居所トセムト思フ" />
+    <LINE TYPE="本文" X="1719" Y="772" WIDTH="74" HEIGHT="1707" CONF="0.827" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ト。二人ノ子此ヲ聞テヨリ後。一ノ河ニ土ヲ運テ入ルト云ヘドモ。流レテ更ニ不レ" />
+    <LINE TYPE="本文" X="1652" Y="767" WIDTH="73" HEIGHT="1713" CONF="0.837" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="留。三年ヲ經テ如此ク運ブト云ヘドモ埋ミ成ス事ヲ不得。其時ニ二人ノ子歎テ云" />
+    <LINE TYPE="本文" X="1582" Y="769" WIDTH="76" HEIGHT="1707" CONF="0.823" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ク。我等實ニ不孝ノ身ト成ス。父ノ命ニ不叶ト云ヒ。欺テ寢タル夜ノ夢ニ。一人ノ" />
+    <LINE TYPE="本文" X="1512" Y="769" WIDTH="76" HEIGHT="1708" CONF="0.851" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="人來テ壞レヲ取テ。河ノ中ニ投入ルト見テ夢覺ス。明タル朝ニ見レバ。河ノ中ニ土" />
+    <LINE TYPE="本文" X="1442" Y="766" WIDTH="74" HEIGHT="1712" CONF="0.839" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ヲ埋メル支數十丈。其上ニ騷キ來テ見ル文無限リ。老養ノ志ノ實ナルヲ知テ天神" />
+    <LINE TYPE="本文" X="1373" Y="762" WIDTH="75" HEIGHT="1707" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="感應ヲ垂テ。一夜ノ内ニ河ノ上岳ヲ築テ。若干ノ屋共ヲ起テ父ヲ令居タル也。此ヲ" />
+    <LINE TYPE="本文" X="1301" Y="761" WIDTH="74" HEIGHT="1709" CONF="0.831" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="聞テ譽メ不貴ト云事無シ。實ノ父ニ非ズト云ヘドモ。心ヲ至セバ天ノ感必ズ有リ。" />
+    <LINE TYPE="本文" X="1233" Y="764" WIDTH="71" HEIGHT="1631" CONF="0.807" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="况ヤ骨肉ヲ受ケテ父ノ爲ニ孝養セバ。徳ヲ可思遣トナム。語リ傳ヘタルトヤ。" />
+  <SHAPE><POLYGON POINTS="1236,759,1236,2486,2217,2486,2217,759" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.867">
+    <LINE TYPE="キャプション" X="998" Y="898" WIDTH="59" HEIGHT="1355" CONF="0.787" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷九三人會樹下孝其中老語第四十六四百六十一" />
+  <SHAPE><POLYGON POINTS="998,897,998,2253,1058,2253,1058,897" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

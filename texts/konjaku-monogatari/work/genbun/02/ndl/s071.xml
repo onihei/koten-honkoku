@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s071.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.568">
+    <LINE TYPE="本文" X="3671" Y="982" WIDTH="57" HEIGHT="1294" CONF="0.454" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二龍子免金翅鳥雛語第九七十六" />
+  <SHAPE><POLYGON POINTS="3677,982,3677,2069,3728,2069,3728,982" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.442">
+    <LINE TYPE="本文" X="3669" Y="2173" WIDTH="42" HEIGHT="106" ORDER="1" STRING="七十六" />
+  <SHAPE><POLYGON POINTS="3669,2173,3669,2279,3711,2279,3711,2173" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3556" Y="840" WIDTH="77" HEIGHT="1709" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="栖トス。龍本ノ惡願ヲ遂ル故ニ。其國ヲ亡シ亦國王ヲ害セムト思フ。爰ニ釋迦如來神" />
+    <LINE TYPE="本文" X="3491" Y="836" WIDTH="76" HEIGHT="1706" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="通ノ力ヲ以テ遙ニ此德ノ心ヲ知給テ。中天竺ヨリ此洞ニ來給テ。龍佛ヲ見奉テ毒ノ" />
+    <LINE TYPE="本文" X="3420" Y="836" WIDTH="78" HEIGHT="1709" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="心忽ニ止テ。不殺生戒ヲ受ケ永ク法ヲ殘ラムト誓フ。龍佛ニ向奉テ白テ言サク。佛願" />
+    <LINE TYPE="本文" X="3350" Y="840" WIDTH="76" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="クハ常ニ此洞ニ在マセ。亦諸ノ御弟子ノ比丘ヲ勸給テ。我ガ供養ヲ令受ケ一給ヘ" />
+    <LINE TYPE="本文" X="3284" Y="839" WIDTH="76" HEIGHT="1701" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ト。佛龍ニ告テ宜ク。我不久シテ涅槃ニ入ナムトス。汝爲ニ我影ヲ此洞ニ留置カ" />
+    <LINE TYPE="本文" X="3210" Y="840" WIDTH="79" HEIGHT="1703" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ン。亦五人ノ羅漢ヲ遣シツ。常ニ汝ガ供養ヲ令受ム。汝努メ其事不可怠ル。亦若" />
+    <LINE TYPE="本文" X="3139" Y="837" WIDTH="79" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="シ汝ガ本ノ毒心發ル時有ラバ。我此留メ置キタル影ノ像ヲ可見ル。然ラバ其毒自" />
+    <LINE TYPE="本文" X="3071" Y="830" WIDTH="76" HEIGHT="1710" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="然止ナム。亦此ヨリ後世ニ出給ハム佛モ。汝ヲ哀ビ給フベシト契リ置給テ還リ給" />
+    <LINE TYPE="本文" X="2997" Y="838" WIDTH="79" HEIGHT="1701" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヌ。然レバ其洞ノ佛ノ御影于今不失シテ在マス。其龍ノ名ヲ招波波羅龍王ト云。唐" />
+    <LINE TYPE="本文" X="2931" Y="837" WIDTH="75" HEIGHT="1695" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ノ玄弉三藏ノ天竺ニ渡テ此洞ニ行テ。其影像ヲ見奉テ記シ置給ヘル也トナム。語リ" />
+    <LINE TYPE="本文" X="2886" Y="828" WIDTH="49" HEIGHT="302" CONF="0.855" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2807" Y="852" WIDTH="59" HEIGHT="567" CONF="0.877" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="龍子免金翅鳥難語第九。" />
+    <LINE TYPE="本文" X="2713" Y="822" WIDTH="82" HEIGHT="1709" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。諸ノ龍王ハ大海ノ底ヲ以テ栖トス。必金翅島ノ怖レ有リ。亦龍王ハ無無熱池ト" />
+    <LINE TYPE="本文" X="2646" Y="823" WIDTH="83" HEIGHT="1713" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="云池アリ。其池ニバ金翅鳥ノ難無シ。大海ノ底ニ有ル龍ノ子ヲ生タルヲ。金翅鳥羽" />
+    <LINE TYPE="本文" X="2580" Y="832" WIDTH="73" HEIGHT="1702" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ以テ大海ヲ扇ギ于テ。龍王ノ子ヲ取テ食トス。然レバ龍王此事ヲ欺キ悲テ。佛ノ御" />
+    <LINE TYPE="本文" X="2511" Y="821" WIDTH="75" HEIGHT="1712" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="許ニ參テ佛ニ白シテ言サク。我等翅鳥ノ爲ニ子ヲ被取ラ」ヌ事無シ。何トシテカ此" />
+    <SHAPE><POLYGON POINTS="2509,822,2509,2547,3635,2547,3635,822" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2111" Y="819" WIDTH="63" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="難ヲ可免ト。佛龍王ニ告テ宣ハク。汝比丘ノ着セル袈裟ヲ一ノ角ノ甲ヲ取テ。其ノ" />
+    <LINE TYPE="本文" X="2038" Y="818" WIDTH="65" HEIGHT="1711" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="子ノ上ニ可 置シト。龍王佛ノ如ク袈裟ノ一ノ甲ヲ取テ子ノ上ニ置ツ。其後金" />
+    <LINE TYPE="本文" X="1969" Y="817" WIDTH="68" HEIGHT="1712" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="翅島來テ羽ヲ以テ大海ヲ乾シテ。龍王ノ子ヲ求ムルニ更ニ不見ヘ。然レバ金翅鳥" />
+    <LINE TYPE="本文" X="1902" Y="817" WIDTH="65" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="終ニ龍王ノ子ヲ取ル事不能シテ歸ヌ。此鳥ヲバ迦樓羅鳥トモ云。袈裟ラバ貴ビ敬" />
+    <LINE TYPE="本文" X="1832" Y="823" WIDTH="64" HEIGHT="1697" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヒ可シ奉ル。一ノ甲ヲ上ニ置タルニテ金翅鳥ノ難ヲ免ガル。何况ヤ袈裟ヲ着セラム" />
+    <LINE TYPE="本文" X="1761" Y="815" WIDTH="66" HEIGHT="1713" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="比丘ラバ佛ノ如クニ可敬。譬破戒也ト云ドモ輕シテ得ル事無カレトナム。語リ傳" />
+    <LINE TYPE="本文" X="1711" Y="828" WIDTH="43" HEIGHT="244" CONF="0.863" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1630" Y="861" WIDTH="52" HEIGHT="543" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="金翅鳥子免修羅難語第。" />
+    <LINE TYPE="本文" X="1549" Y="811" WIDTH="66" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。金翅鳥ト云烏有リ。其鳥ハ須彌山ノ片軸ニ巣ヲ作リテ子共ヲ生置リ。須彌山" />
+    <LINE TYPE="本文" X="1477" Y="823" WIDTH="66" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ハ高サ十六萬由旬ノ山也。水ノ際ヨリ上八萬由旬。水ノ際ヨリ下八萬山旬也。其水" />
+    <LINE TYPE="本文" X="1409" Y="823" WIDTH="66" HEIGHT="1701" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ際ヨリ上四萬由旬ニ此鳥ノ巢ヲバ作也。亦阿修羅王ト云フ者有リ。身ノ勢極テ大" />
+    <LINE TYPE="本文" X="1338" Y="818" WIDTH="65" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="キ也。栖二所也。一ハ海ノ側也。一ハ大海ノ底也。其海ノ側ト云フハ須彌由ノ峽大海" />
+    <LINE TYPE="本文" X="1270" Y="818" WIDTH="65" HEIGHT="1698" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ岸也。其レニ金翅鳥ノ巢ヲ作テ生置ケル子共ヲ。阿修羅由ヲ動カシテ。鳥ノ子ヲ" />
+    <LINE TYPE="本文" X="1199" Y="810" WIDTH="67" HEIGHT="1708" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="振ヒ落シテ取テ食ハムトス。其時ニ金翅島此疫ヲ歎キ悉テ佛ノ御許ニ參テ佛ニ白" />
+    <LINE TYPE="本文" X="1130" Y="816" WIDTH="66" HEIGHT="1701" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ言サク。海ノ側阿修羅王ノ爲ニ我子ヲ破」食ル更ニ可爲方無シ。何ニシテカ此難" />
+    <LINE TYPE="本文" X="1062" Y="815" WIDTH="62" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ可遁ル。願クハ佛此ヲ敎へ給ヘト。佛金翅島ニ告テ宜ハク。汝等此難ヲ遁レント" />
+    <SHAPE><POLYGON POINTS="1058,812,1058,2533,2174,2533,2174,812" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.606">
+    <LINE TYPE="本文" X="973" Y="945" WIDTH="48" HEIGHT="945" CONF="0.555" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷二金翅鳥子免修羅羅語第十" />
+    <SHAPE><POLYGON POINTS="973,947,973,1886,1021,1886,1021,947" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.421">
+    <LINE TYPE="本文" X="970" Y="2142" WIDTH="40" HEIGHT="107" CONF="0.362" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="七十七" />
+  <SHAPE><POLYGON POINTS="970,2142,970,2248,1008,2248,1008,2142" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="3823" Y="333" WIDTH="92" HEIGHT="2451" CONF="0.339" />
+  <BLOCK TYPE="柱" X="973" Y="945" WIDTH="48" HEIGHT="945" CONF="0.490" />
+  <BLOCK TYPE="ノンブル" X="3669" Y="2173" WIDTH="42" HEIGHT="106" CONF="0.547" />
+  <BLOCK TYPE="ノンブル" X="970" Y="2142" WIDTH="40" HEIGHT="107" CONF="0.475" />
+  <BLOCK TYPE="ルビ" X="2162" Y="2122" WIDTH="22" HEIGHT="49" CONF="0.561" />
+  <BLOCK TYPE="ルビ" X="1602" Y="2210" WIDTH="23" HEIGHT="47" CONF="0.556" />
+  <BLOCK TYPE="ルビ" X="2779" Y="1708" WIDTH="27" HEIGHT="39" CONF="0.352" />
+</PAGE>
+
+</OCRDATASET>

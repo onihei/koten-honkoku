@@ -1,0 +1,79 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s546.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.924">
+    <LINE TYPE="本文" X="3301" Y="653" WIDTH="32" HEIGHT="252" CONF="0.349" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷二十" />
+  <LINE TYPE="本文" X="3220" Y="570" WIDTH="50" HEIGHT="1727" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="フト答フ義紹院寒シヲ問ヘバ乞丐凝屈テ物モ思ユ不レ候ズト答フ糸惜ト思テ忽ニ着ケル衣一ヲ脫ギ馬ニ乘リ" />
+    <LINE TYPE="本文" X="3145" Y="562" WIDTH="52" HEIGHT="1734" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="乍ラ乞丐ニ打チ懸テ此レヲ得テ着ヨ己ト云ヘバ乞丐起立テ顏ニ打懸タル衣ヲ取テ搔キ□ヲ義紹ニ投返セバ義紹ガ貌ニ" />
+    <LINE TYPE="本文" X="3066" Y="572" WIDTH="54" HEIGHT="1723" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="フタト當ニケ差紹奇異ト思テ此クハ何ニ爲ルソ云ヘバ云ク人ニ物ヲ施スルナ馬ヨリ下テ禮テ可施キ也而ルヲ馬ニ" />
+    <LINE TYPE="本文" X="2988" Y="566" WIDTH="55" HEIGHT="1738" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="乘リ乍ラ打懸ケム施ヲバ誰カ可受キシケル云ツ樣ニ失セヌ其ノ時ニ義紹此レハ只者ニモ非ザリ化人ノ在マシケル有" />
+    <LINE TYPE="本文" X="2910" Y="568" WIDTH="60" HEIGHT="1730" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="ケレ思フニ悲クテ馬ヨリ急ギ下テ此ノ投ゲ返シツ衣ヲ捧テ乞丐ノ有ツル所ヲ泣々ク禮拜スト云更ニ甲斐无シ日暮ル" />
+    <LINE TYPE="本文" X="2837" Y="566" WIDTH="56" HEIGHT="1739" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="思ヒ入テ其ニ有シ答モ无レ馬ヲ引ヘテ十町許ハ歩ミ行テ行テゾ悔ヒ悲セサ此ル乞丐ヲ不可蔑スト義紹後ニ人ニ語" />
+    <LINE TYPE="本文" X="2763" Y="567" WIDTH="53" HEIGHT="1733" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ケル然許止事无キ智者也ト云此ク有ケリ何ニ況ヤ愚癡ナラ者何デ如然ノ事ヲ可知キ然バ只乞丐ヲモ可敬キ" />
+    <LINE TYPE="本文" X="2700" Y="564" WIDTH="46" HEIGHT="324" CONF="0.913" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="也トヲ語リ傳ヘタトヤ" />
+    <SHAPE><POLYGON POINTS="2701,562,2701,2304,3284,2304,3284,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.804">
+    <LINE TYPE="割注" X="2598" Y="352" WIDTH="32" HEIGHT="138" CONF="0.772" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="神目次及一" />
+    <LINE TYPE="割注" X="2566" Y="353" WIDTH="32" HEIGHT="143" CONF="0.722" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="本天神ニ作" />
+    <LINE TYPE="割注" X="2546" Y="355" WIDTH="21" HEIGHT="25" CONF="0.341" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="ル" />
+  <SHAPE><POLYGON POINTS="2548,351,2548,497,2631,497,2631,351" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.937">
+    <LINE TYPE="タイトル本文" X="2575" Y="714" WIDTH="57" HEIGHT="962" CONF="0.942" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="高市中納言依正直感神語第四十一" />
+  <SHAPE><POLYGON POINTS="2575,714,2575,1676,2632,1676,2632,714" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2463" Y="561" WIDTH="51" HEIGHT="1742" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="今昔持統天皇ト申ス女帝ノ御代ニ中納言大神ノ高市麿ト云フ人有ケリ本ヨリ性心直クシ心ニ智リ有ケリ又文ヲ學" />
+    <LINE TYPE="本文" X="2390" Y="565" WIDTH="49" HEIGHT="1736" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="シテ諸道ニ明也ケリ然レバ天皇此ノ人ヲ以テ世ノ政ヲ任セ給ヘリ此レニ依テ高市麿國ヲ治メ民ヲ哀ブ而ル間天皇諸" />
+    <LINE TYPE="本文" X="2313" Y="561" WIDTH="51" HEIGHT="1740" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="司ニ勅シテ獵ニ遊バム爲ニ伊勢ノ國ニ行幸有 速ニ其ノ儲ヲ可營シト被下ル而ルニ其ノ時三月ノ比也高市麿" />
+  <LINE TYPE="本文" X="2239" Y="558" WIDTH="50" HEIGHT="1739" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="奏シテ云ク近來農業ノ比也彼ノ國ニ御行有ラバ必ズ民ノ煩ヒ无キニ非ズ然レバ御行不可有ズト天皇高市麿ノ言ニ" />
+    <LINE TYPE="本文" X="2162" Y="557" WIDTH="53" HEIGHT="1744" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="隨ヒ不給スシ猶御行可有シト被下ル然 高市麿猶重テ奏シテ云ク猶此ノ御行可止給シ今農業ノ盛也田夫" />
+    <LINE TYPE="本文" X="2084" Y="559" WIDTH="57" HEIGHT="1741" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ノ愁ヘ多シ此レニ依テ遂ニ御行止ヌ然レバ民喜ヲ事无限シ或ル時ニハ天下旱魃セル此ノ高市麿我ガ田ノ口ヲ塞" />
+    <SHAPE><POLYGON POINTS="2082,557,2082,2305,2515,2305,2515,557" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.619">
+    <LINE TYPE="本文" X="1743" Y="362" WIDTH="42" HEIGHT="141" CONF="0.259" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="然レバノ下" />
+    <SHAPE><POLYGON POINTS="1706,361,1706,504,1786,504,1786,361" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.972">
+    <LINE TYPE="本文" X="1870" Y="573" WIDTH="62" HEIGHT="1727" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="テ水不入 百姓ノ田ニ水ヲ合入ム水ヲ人ニ施セル依テ既ニ我ガ田燒ヌ此樣ニ我ガ身ヲ弃テ民ヲ哀ブ心有ケリ此レ" />
+  <LINE TYPE="本文" X="1793" Y="572" WIDTH="61" HEIGHT="1729" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="依テ天神感ヲ垂レ龍神雨ヲ降ス但シ高市麿ノ田ノミ雨降テ餘ノ人ノ田ニハ不降ズ此レ偏ニ實ノ心ヲ至セル天此シ" />
+    <LINE TYPE="本文" X="1723" Y="571" WIDTH="54" HEIGHT="1732" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="感ジテ守ヲ加フル故也然レバ人ハ心直 永ク橫樣ノ心ヲ不可仕ズ大和ノ國城上ノ郡ニ三輪ト云フ鄕ハ其ノ中" />
+    <LINE TYPE="本文" X="1646" Y="568" WIDTH="61" HEIGHT="1493" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="納言ノ栖也其ノ家サバ寺ト成テ三輪寺ト云フ其ノ流ヲ以テ其ノ社ノ司トシ今ニ有トナ語リ傳ルタトヤ" />
+    <LINE TYPE="本文" X="1579" Y="609" WIDTH="48" HEIGHT="1009" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="○日本靈異記卷上忠臣少欲足(爲 )諸天見感得環報示奇事緣" />
+    <LINE TYPE="本文" X="1498" Y="604" WIDTH="58" HEIGHT="1700" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="故中納言從三位大神高市萬侶卿者。大后天皇(持統)時忠臣也。有記曰。朱鳥七年壬辰二月詔諸司。當三月" />
+    <LINE TYPE="本文" X="1420" Y="603" WIDTH="59" HEIGHT="1697" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="將幸行伊勢。宜知此狀而設備焉。時中納言恐妨農務。上言諫。天皇不從猶將行幸。於是脫其蟬冠筆上朝廷。" />
+    <LINE TYPE="本文" X="1347" Y="604" WIDTH="56" HEIGHT="1699" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="亦重諫之。方今農節不可也。或遭旱災時。便塞止己田口水施百姓田。施水既窮。諸天感應龍神降雨。唯卿田" />
+    <LINE TYPE="本文" X="1277" Y="605" WIDTH="55" HEIGHT="1700" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="不落餘地。堯雲藹舜雨還需。諒是忠信之至化義也。大賛曰。條神之氏幼年好學。思而有仁潔以无偈。庶民流" />
+    <LINE TYPE="本文" X="1214" Y="601" WIDTH="47" HEIGHT="524" CONF="0.929" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="惠施水塞田。甘雨時瀉美譽長傳。" />
+    <SHAPE><POLYGON POINTS="1214,572,1214,2307,1931,2307,1931,572" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.947">
+    <LINE TYPE="タイトル本文" X="1088" Y="717" WIDTH="59" HEIGHT="1044" CONF="0.948" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="女人依心風流得感應成仙語第四十二" />
+  <SHAPE><POLYGON POINTS="1088,717,1088,1761,1147,1761,1147,717" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="975" Y="563" WIDTH="58" HEIGHT="1735" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="今昔大和國宇陀郡ニ住ム女人有ケリ本ヨリ心風流ヲシ永ク凶害ヲ離レタ七人ノ子ヲ生ゼリ家貧クシ食物无シ然レバ" />
+    <LINE TYPE="本文" X="899" Y="563" WIDTH="56" HEIGHT="1734" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="子共ヲ養フニ便无シ而ルニ此ノ女日々ニ沐浴シ身ヲ淨メ綴ヲ着テ常ニ野ニ行テ菜ヲ採テ業トス又家ニ居タル時ハ家ヲ" />
+    <LINE TYPE="本文" X="825" Y="564" WIDTH="60" HEIGHT="1731" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="淨ル以テ役トス又菜ヲバ調ヘ盛テ咲ヲ含テ人ニ此レヲ令食ム此レテ常ノ常ノ事トシ有ケル間ニ其ノ女遂ニ心直ナル" />
+  <LINE TYPE="本文" X="750" Y="564" WIDTH="58" HEIGHT="1734" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="故ニ神仙此レヲ哀ビテ神仙ニ仕フ遂ニ自然ラ其ノ感應有テ春ノ野ニ出テ菜ヲ採テ食スル程ニ自然ヲ仙草ヲ食シテ天ヲ" />
+    <SHAPE><POLYGON POINTS="749,561,749,2302,1033,2302,1033,561" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="698" Y="647" WIDTH="32" HEIGHT="253" CONF="0.782" />
+  <BLOCK TYPE="柱" X="3301" Y="653" WIDTH="32" HEIGHT="252" CONF="0.579" />
+  <BLOCK TYPE="ノンブル" X="683" Y="1905" WIDTH="31" HEIGHT="103" CONF="0.819" />
+  <BLOCK TYPE="ノンブル" X="3292" Y="1907" WIDTH="29" HEIGHT="102" CONF="0.787" />
+  <BLOCK TYPE="ルビ" X="945" Y="1412" WIDTH="25" HEIGHT="425" CONF="0.559" />
+  <BLOCK TYPE="ルビ" X="1705" Y="675" WIDTH="19" HEIGHT="55" CONF="0.430" />
+  <BLOCK TYPE="ルビ" X="950" Y="1407" WIDTH="18" HEIGHT="48" CONF="0.429" />
+  <BLOCK TYPE="ルビ" X="3118" Y="1107" WIDTH="17" HEIGHT="33" CONF="0.367" />
+  <BLOCK TYPE="ルビ" X="2357" Y="977" WIDTH="19" HEIGHT="300" CONF="0.365" />
+  <BLOCK TYPE="ルビ" X="2815" Y="1005" WIDTH="23" HEIGHT="618" CONF="0.356" />
+  <BLOCK TYPE="ルビ" X="865" Y="2206" WIDTH="15" HEIGHT="46" CONF="0.335" />
+  <BLOCK TYPE="ルビ" X="3265" Y="1047" WIDTH="18" HEIGHT="127" CONF="0.317" />
+  <BLOCK TYPE="ルビ" X="2893" Y="728" WIDTH="25" HEIGHT="1201" CONF="0.289" />
+  <BLOCK TYPE="ルビ" X="825" Y="2194" WIDTH="19" HEIGHT="47" CONF="0.277" />
+  <BLOCK TYPE="ルビ" X="1775" Y="1339" WIDTH="18" HEIGHT="43" CONF="0.277" />
+</PAGE>
+
+</OCRDATASET>

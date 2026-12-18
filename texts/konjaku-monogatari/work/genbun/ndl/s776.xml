@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s776.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.810">
+    <LINE TYPE="本文" X="3111" Y="441" WIDTH="63" HEIGHT="224" CONF="0.660" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="指、一本作錯、" />
+    <SHAPE><POLYGON POINTS="3098,441,3098,665,3174,665,3174,441" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="タイトル本文" X="3845" Y="895" WIDTH="47" HEIGHT="1398" CONF="0.544" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷卅一繪師巨勢廣高出家還俗語第四千四百九十二" />
+  <SHAPE><POLYGON POINTS="3845,895,3845,2293,3892,2293,3892,895" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="3735" Y="760" WIDTH="63" HEIGHT="1704" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="思テケリ。然テ永キ夫妻トシテゾ有ケル。湛慶濫行ニ成畢ニケレバ。忠仁公。湛慶法" />
+    <LINE TYPE="本文" X="3666" Y="759" WIDTH="64" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="師既ニ濫行ニ成タリ。僧ノ身ニテ異樣也。亦內外道ニ付テ極タル者也。此レヲ徒ニ" />
+    <LINE TYPE="本文" X="3597" Y="760" WIDTH="62" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="可被弄キニ非ズ。速ニ逆俗シテ公ニ可仕キ也ト被定テ還俗シツ。名ヲ公輔ト云" />
+    <LINE TYPE="本文" X="3526" Y="767" WIDTH="65" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="フ。本姓高向也。即チ五品ニ叙シテ公ニ仕ル。此レヲ高大夫ト云フ。本止事无キ才人。" />
+    <LINE TYPE="本文" X="3456" Y="760" WIDTH="65" HEIGHT="1712" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="也ケレバ。公ニ仕ルニ心モト无キ事无カリクリ。遂ニ讃岐ノ守ニ任ツテ彌コ家モ豐" />
+    <LINE TYPE="本文" X="3386" Y="761" WIDTH="65" HEIGHT="1697" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="也タリ。此ヲ思フニ人ノ態有ルヲバ此ナム不＿彼非ザリケル。但シ此ノ高大夫俗ノ" />
+    <LINE TYPE="本文" X="3317" Y="759" WIDTH="61" HEIGHT="1697" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="身ニ成テ。眞言ノ密法ヲ吉ク知タリケレバ。極樂寺ト云フ寺ニ本像ノ兩界ノ像御マ" />
+    <LINE TYPE="本文" X="3247" Y="765" WIDTH="63" HEIGHT="1696" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ス。久ク其ノ諸尊ノ座位違ヲ有ケルニ。人有テ此レヲバ誰ガ直シ可。奉キトテ。諸ノ" />
+    <LINE TYPE="本文" X="3179" Y="758" WIDTH="61" HEIGHT="1716" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="眞言師ノ僧ヲ呼デ直サセケレ。樣ニ云ツ直シ得ル事モ无カリクルニ。高大夫此" />
+    <LINE TYPE="本文" X="3106" Y="760" WIDTH="63" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ聞テ極樂寺ニ行テ。其兩界ヲ見奉テ實ニ此ノ座位悉クニ指シ給ヒタリト云テ。" />
+    <LINE TYPE="本文" X="3038" Y="760" WIDTH="61" HEIGHT="1714" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="楚ヲ持テ此ノ佛ハ此ニ可御シト。彼ノ佛ハ彼ニ可御シト差スニ付テ。佛達人モ手" />
+    <LINE TYPE="本文" X="2966" Y="773" WIDTH="61" HEIGHT="1699" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="モ觸レ不奉メニ。踊テ楚ノ差ス所ニ自然ニ居給ケリ。多ク人此ヲ見タリ。高大夫佛" />
+    <LINE TYPE="本文" X="2896" Y="775" WIDTH="62" HEIGHT="1690" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ座位直シ奉ラムガ爲ニ。極樂寺ニ可行シト兼テ聞キ繼デ。可然キ人共モ有ケル" />
+    <LINE TYPE="本文" X="2826" Y="768" WIDTH="61" HEIGHT="1702" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ガ。此ク佛達ノ各直リ給フヲ見テ泣〻ク貴ビタリ。高大夫内外ノ道ニ付テ此クゾ有" />
+    <LINE TYPE="本文" X="2766" Y="767" WIDTH="47" HEIGHT="634" CONF="0.844" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="クルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2694" Y="812" WIDTH="51" HEIGHT="634" CONF="0.828" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="繪師巨勢廣高出家還俗語第四。" />
+    <SHAPE><POLYGON POINTS="2695,757,2695,2475,3799,2475,3799,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.749">
+    <LINE TYPE="本文" X="2228" Y="455" WIDTH="40" HEIGHT="175" CONF="0.570" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ノ、一本无" />
+    <SHAPE><POLYGON POINTS="2228,455,2228,630,2268,630,2268,455" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.764">
+    <LINE TYPE="本文" X="1285" Y="451" WIDTH="78" HEIGHT="243" CONF="0.413" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="ケ字一本此下有" />
+    <SHAPE><POLYGON POINTS="1282,451,1282,694,1363,694,1363,451" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="本文" X="2205" Y="770" WIDTH="59" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔一條ノ院ノ御代ニ繪師巨勢ノ廣高ト云者ノ有ケリ。古ニモ不恥ズ今モ肩ヲ並" />
+    <LINE TYPE="本文" X="2135" Y="775" WIDTH="59" HEIGHT="1698" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ブル者无シ。而ルニ廣高本ヨリ道心有クルニ。身ニ重キ病ヲ受クテ日來煩ヒクル" />
+    <LINE TYPE="本文" X="2066" Y="783" WIDTH="56" HEIGHT="1697" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ。世ノ中ヲ无 端シト思取テ出家シテクリ。其ノ後病愈テ有クルヲ。公此ノ由ヲ聞" />
+    <LINE TYPE="本文" X="1994" Y="780" WIDTH="58" HEIGHT="1688" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="シ食テ。法師ニテモ繪書カム事ハ憚リ不有マシクレ。內裏ノ繪所ニ召テ被仕ム" />
+    <LINE TYPE="本文" X="1924" Y="781" WIDTH="60" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ便无カルベクレバ。速ニ可還俗シト被定テ召テ。可還俗 キト被定ル由ヲ仰" />
+    <LINE TYPE="本文" X="1854" Y="777" WIDTH="60" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="セ給ヒツ。廣高本意ニ非歎キ悲ムト云ヘ。宣旨限リ有レバ力不及ズ。而ル間公" />
+    <LINE TYPE="本文" X="1782" Y="769" WIDTH="61" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="近江ノ守□ノ□ト云フ人ニ廣高ヲ預テ髪ヲ被生ケルニ。守東由ニ有ル所ニ" />
+    <LINE TYPE="本文" X="1712" Y="770" WIDTH="60" HEIGHT="1711" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="廣高ヲ籠メ居エテ。人ヲ付テ髪ヲ令生ム。然レバ其ノ所ニ新キ堂有ケルニ籠リ居" />
+    <LINE TYPE="本文" X="1644" Y="772" WIDTH="58" HEIGHT="1707" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ。人ニモ不」會ズシテ髪ヲ生ジケル間。堂ノ後ニ有クル壁板ニ、徒也ケルマヽニ地" />
+    <LINE TYPE="本文" X="1572" Y="769" WIDTH="60" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="獄繪ヲナム書クリケル。其繪于今有リ。万ノ人行テ皆此ヲ見ル。微妙キ物ニテ有ト" />
+    <LINE TYPE="本文" X="1504" Y="775" WIDTH="58" HEIGHT="1698" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ナム云フ。今ノ長樂寺ト云ハ其繪書タル堂也。廣高其後俗ニテ久ク有テ公ニ仕ケ" />
+    <LINE TYPE="本文" X="1436" Y="777" WIDTH="55" HEIGHT="1693" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="リ。此ノ廣高ガ書タル障紙ノ繪屏風ノ繪ナド可然キ所ニ有リ。一ノ所ノ傳ハリノ" />
+    <LINE TYPE="本文" X="1367" Y="768" WIDTH="58" HEIGHT="1712" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="物ニテ。廣高ガ書クル屏風ノ繪有リ。此ヲ財トシテ大饗臨時客ナドノ時ニゾ取リ被" />
+    <LINE TYPE="本文" X="1314" Y="768" WIDTH="45" HEIGHT="387" CONF="0.820" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="41" STRING="出ルナリ。(下文圖)" />
+  <LINE TYPE="本文" X="1233" Y="817" WIDTH="53" HEIGHT="658" CONF="0.843" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="42" STRING="大藏史生宗岡高助傳娘語第五。" />
+    <LINE TYPE="本文" X="1155" Y="772" WIDTH="61" HEIGHT="1702" CONF="0.864" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="今昔。大藏ノ取下ノ史生ニ宗岡ノ高助ト云フ者有キ。行ク時ニハ垂髮ニテ栗毛ナル" />
+    <SHAPE><POLYGON POINTS="1167,762,1167,2484,2264,2484,2264,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.824">
+    <LINE TYPE="本文" X="1061" Y="913" WIDTH="48" HEIGHT="1395" CONF="0.713" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷卅一大藏史生宗岡高助傳娘語第五千四百九十三" />
+    <SHAPE><POLYGON POINTS="1061,913,1061,2308,1108,2308,1108,913" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

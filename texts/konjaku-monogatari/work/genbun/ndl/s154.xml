@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s154.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.731">
+    <LINE TYPE="本文" X="3396" Y="486" WIDTH="45" HEIGHT="252" CONF="0.374" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="童、原作音、今意" />
+    <SHAPE><POLYGON POINTS="3361,483,3361,739,3442,739,3442,483" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.859">
+    <LINE TYPE="本文" X="2627" Y="487" WIDTH="50" HEIGHT="250" CONF="0.527" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="道果、此下恐脫" />
+    <LINE TYPE="本文" X="2594" Y="488" WIDTH="41" HEIGHT="238" CONF="0.466" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="ヲ得二字○船、" />
+    <LINE TYPE="本文" X="2562" Y="489" WIDTH="40" HEIGHT="145" CONF="0.339" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="恐當作皆" />
+    <SHAPE><POLYGON POINTS="2562,485,2562,737,2677,737,2677,485" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.889">
+    <LINE TYPE="タイトル本文" X="3694" Y="949" WIDTH="45" HEIGHT="1363" CONF="0.581" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔物語卷五國王狩鹿見鹿母夫人爲后語第五二百四十二" />
+  <SHAPE><POLYGON POINTS="3695,949,3695,2312,3739,2312,3739,949" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3587" Y="810" WIDTH="55" HEIGHT="1700" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="若シ男ヲ生ゼラバ詔シテ王位ヲ令繼ト思ス。月滿テ生ルヽヲ待ニ一ノ蓮華ヲ産メ" />
+    <LINE TYPE="本文" X="3519" Y="819" WIDTH="55" HEIGHT="1698" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="リ。王此ヲ見テ大ニ瞋テ宣ハク。此ノ后畜生ノ生ゼル人ナルガ故ニカヽル物ヲバ産" />
+    <LINE TYPE="本文" X="3449" Y="815" WIDTH="55" HEIGHT="1696" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ル也。極テ異樣ト宣テ。忽ニ后ノ職ヲ止メツ。其ノ蓮華ヲ速ニ可レ存シトア池ニ入レ" />
+    <LINE TYPE="本文" X="3377" Y="822" WIDTH="58" HEIGHT="1692" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ツ。其ノ入ル人花ヲ取テ池ニ入テ見レバ。蓮華ニ五百ノ葉ニ一人ノ童男有リ。其ノ" />
+    <LINE TYPE="本文" X="3309" Y="819" WIDTH="57" HEIGHT="1699" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="形貞端正美麗ニシテ世ニ並ビ無シ。大王ニ此由ヲ申スニ。王此ノ由ヲキヽ給テ。皇" />
+    <LINE TYPE="本文" X="3238" Y="815" WIDTH="56" HEIGHT="1701" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="子ヲ皆迎ヘ給フ。后ヲバ本ノ如ク職ヲ授ケ前ノ吏ヲ悔給フ。王其時ニ大臣百官及ビ" />
+    <LINE TYPE="本文" X="3167" Y="817" WIDTH="57" HEIGHT="1698" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="小國ノ王語ノ婆羅門ヲ召テ皆令集會テ五百ノ太子ヲ令抱ム。亦諸ノ相師ヲ召テ" />
+    <LINE TYPE="本文" X="3098" Y="817" WIDTH="59" HEIGHT="1700" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="五百ノ太子ノ吉凶ヲ占ヒ令相也。相師卦ヲ說テ云ク。此ノ五百ノ太子皆止支無キ" />
+    <LINE TYPE="本文" X="3030" Y="807" WIDTH="58" HEIGHT="1713" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="相在マス。必ズ道ノ徳在シテ世ニ貴マレ給フベシ。國ニハ其ノ福ヲ蒙ラム。若シ在" />
+    <LINE TYPE="本文" X="2962" Y="813" WIDTH="59" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="家ナラバ鬼神此レヲ護テ持タム。若シ出家ナラバ生死ノ海ヲ斷ジテ三朝六通ヲ得。" />
+    <LINE TYPE="本文" X="2891" Y="816" WIDTH="59" HEIGHT="1708" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="四通四果ヲ具セムト。大王相師ノ言ヲ聞テ喜ビ給フ克無限リ。國ノ内ニ五百ノ乳" />
+    <LINE TYPE="本文" X="2821" Y="816" WIDTH="59" HEIGHT="1705" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="母ヲ撰ビ取テ各養育ス。而ル程ニ太子等漸ク勢長シテ皆出家ヲ求ム。父母相師ノ言" />
+    <LINE TYPE="本文" X="2753" Y="822" WIDTH="57" HEIGHT="1701" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ如クニ皆出家ヲ許シツ。然バ五百ノ皇子ハ皆出家シテ後ノ園ノ中ニ住ス。勤メ行" />
+    <LINE TYPE="本文" X="2682" Y="822" WIDTH="57" HEIGHT="1701" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ弊支佛ト成リス。如此ノ次第ニ四百九十九人ノ皇子ハ道果ヲ得タリ。父母ノ前" />
+    <LINE TYPE="本文" X="2611" Y="826" WIDTH="58" HEIGHT="1698" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ニ來テ云ク。我等既ニ道果リタリト云テ。種々ノ神變ヲ現ジテ船涅撃ニ入ス。其ノ時" />
+  <LINE TYPE="本文" X="2540" Y="826" WIDTH="60" HEIGHT="1695" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ鹿母夫人四百九十九ノ塔ヲ起テ。其ノ辟支佛管ヲ各納メテ供養セリ。亦取小ノ皇" />
+    <SHAPE><POLYGON POINTS="2540,808,2540,2529,3646,2529,3646,808" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.839">
+    <LINE TYPE="本文" X="1644" Y="461" WIDTH="40" HEIGHT="188" CONF="0.511" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="ル、或當作テ" />
+    <SHAPE><POLYGON POINTS="1644,461,1644,649,1684,649,1684,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2089" Y="790" WIDTH="73" HEIGHT="1701" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="子九十日ヲ過テ亦辟支佛ト成テ。同ク父母ノ前ニ來テ大神變ヲ現ジテ涅槃ニ入ス。" />
+    <LINE TYPE="本文" X="2028" Y="787" WIDTH="69" HEIGHT="1615" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="亦其ノ爲ニ一ツノ塔ヲ立テ前ノ如クニ供養シケリトナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1965" Y="832" WIDTH="60" HEIGHT="745" CONF="0.821" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="般沙羅王五百卯初知父母語第六。" />
+  <LINE TYPE="本文" X="1882" Y="785" WIDTH="73" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔。天竺ノ□□國ニ大王有リ。般沙羅王ト云フ。其后五百ノ卵ヲ産メリ。大王" />
+    <LINE TYPE="本文" X="1812" Y="788" WIDTH="73" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="此ヲ見テ奇異ノ思ヲ成ス。后モ自耻テ小サキ箱ニ入テ使ヲ以テ須伽河ニ流シツ。其" />
+    <LINE TYPE="本文" X="1741" Y="793" WIDTH="73" HEIGHT="1697" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ノ時隣國ノ王橋ニ出テ遊ビ行キ給フ間ニ。此卵ノ箱ノ河ニ流レ行クヲ見付テ。取上" />
+    <LINE TYPE="本文" X="1671" Y="791" WIDTH="73" HEIGHT="1693" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="テ開見ニ五百ノ卵ヲ入タリ。王此レヲ見テ不非シテ宮ニ持還テ置タルニ。日數ヲ" />
+    <LINE TYPE="本文" X="1604" Y="783" WIDTH="74" HEIGHT="1698" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="經ル此ノ五百ノ卵ヨリ各一人ノ男子出タリ。王此ヲ見テ喜ブ。此ノ王子無クメ此レ" />
+    <LINE TYPE="本文" X="1532" Y="792" WIDTH="74" HEIGHT="1694" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ヲ苦ニ養育シ稱ヅク程ニ。五百ノ王子漸ク勢長シテ皆心武クシテ兵ノ道ニ足レリ。" />
+    <LINE TYPE="本文" X="1461" Y="780" WIDTH="74" HEIGHT="1706" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="然レバ國ノ內ニ此ノ五百ノ皇子ニ並ブ者無シ。而ルニ此ノ國本ヨリ彼ノ般沙羅王" />
+    <LINE TYPE="本文" X="1392" Y="791" WIDTH="74" HEIGHT="1685" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ノ國ト敵ニテ有レバ。此ノ五百ノ王子ノ武ク勇ナルヲ得テ。此ヲ以テ彼ノ國ヲ責ム" />
+    <LINE TYPE="本文" X="1321" Y="784" WIDTH="75" HEIGHT="1691" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ト思テ。彼ノ国ニ使テ遣テ勝負ヲ决セムト云。其後軍ヲ發シテ彼ノ國ニ行向テ其ノ" />
+    <LINE TYPE="本文" X="1253" Y="779" WIDTH="73" HEIGHT="1704" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="城ヲ圍ツ。其ノ時ニ般沙羅王大キニ恐レ歎キ給フ。后ノ云ク。王更ニ不可恐ル。其" />
+    <LINE TYPE="本文" X="1182" Y="783" WIDTH="75" HEIGHT="1700" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="ノ故ハ此敵國ノ五百ノ軍ト云ハ皆此レ我ガ子也。子母ヲ見バ惡心自然ラ止ナム。所" />
+    <LINE TYPE="本文" X="1115" Y="777" WIDTH="72" HEIGHT="1700" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="謂ル我ガ生レタリシ所ノ五百ノ卵此等也ト云テ、前ノ交ヲ一々ニ語ル。軍城ニ向フ" />
+    <LINE TYPE="本文" X="1042" Y="776" WIDTH="74" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="47" STRING="時后自ラ高樓ニ昇テ。五百ノ軍ニ向テ云。汝等五百人ハ此レ皆我ガ子也。我レ先年" />
+    <SHAPE><POLYGON POINTS="1044,774,1044,2494,2160,2494,2160,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.812">
+    <LINE TYPE="本文" X="953" Y="912" WIDTH="53" HEIGHT="1364" CONF="0.623" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="48" STRING="今昔物語卷五。般沙羅玉五百卵初知父母語第六二百四十三" />
+    <SHAPE><POLYGON POINTS="953,913,953,2276,1006,2276,1006,913" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2590" Y="2064" WIDTH="20" HEIGHT="50" CONF="0.402" />
+  <BLOCK TYPE="ルビ" X="3360" Y="2198" WIDTH="21" HEIGHT="40" CONF="0.402" />
+</PAGE>
+
+</OCRDATASET>

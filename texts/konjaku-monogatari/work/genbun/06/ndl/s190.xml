@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s190.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="本文" X="3667" Y="953" WIDTH="55" HEIGHT="1326" CONF="0.759" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷六惡海畫彌陀像生極樂語第十六三百十四" />
+    <SHAPE><POLYGON POINTS="3668,952,3668,2277,3722,2277,3722,952" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3558" Y="815" WIDTH="70" HEIGHT="1699" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="釋迦ノ便此レ也ト。亦惠鎌佛ニ白シテ言サク。今亦如此敎ヘ給ヘル佛ハ此レ誰ゾ" />
+    <LINE TYPE="本文" X="3484" Y="818" WIDTH="74" HEIGHT="1698" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ト。佛ノ宜ハク。我ハ此汝ガ造レル所ノ阿彌陀ノ像也。釋迦ハ父ノ如シ。我ハ母ノ如" />
+    <LINE TYPE="本文" X="3418" Y="814" WIDTH="76" HEIGHT="1695" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="シ。娑婆世界ノ衆生ハ赤子ノ如ク也。譬ヘバ父母多ノ子有リ。幼稚ニノ識リ無時ニ" />
+    <LINE TYPE="本文" X="3347" Y="808" WIDTH="73" HEIGHT="1700" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="深キ泥ニ噴入ヌ。父有テ深キ泥ニ入テ其子ヲ抱テ高キ岸ニ置。其ヲ母有テ養育シテ" />
+    <LINE TYPE="本文" X="3276" Y="805" WIDTH="77" HEIGHT="1704" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="誘ヘ敎ヘテ泥ニ不令ノ還。我等然ノ如ク也。釋迦佛ハ娑婆濁世ノ愚癡無ノ無ヲ" />
+    <LINE TYPE="本文" X="3208" Y="807" WIDTH="77" HEIGHT="1696" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="敎化シテ導カム爲ニ。此ノ淨土ノ道ヲ示ス。我ハ淨土ニ有テ請取テ不 令 還也ト。" />
+    <LINE TYPE="本文" X="3141" Y="806" WIDTH="74" HEIGHT="1699" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="惠鏡此哀ヲ聞テ歡喜スル間ニ。忽ニ其所見エズ夢覺ヌ。其後ハ彌ヨ實ノ心ヲ至シテ" />
+    <LINE TYPE="本文" X="3070" Y="805" WIDTH="74" HEIGHT="1707" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="此二佛ヲ禮拜シ。恭敬シ奉ル夏無」眼。然間亦夢ニ前ノ僧來テ吏說ニ告テ宣ハク。汝" />
+    <LINE TYPE="本文" X="3001" Y="801" WIDTH="72" HEIGHT="1709" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="是ヨリ後十三年有テ。當ニ淨土ニ可」生ト宣フト見テ夢覺ス。惠絃此ヲ聞テ後ハ。昔" />
+    <LINE TYPE="本文" X="2932" Y="802" WIDTH="69" HEIGHT="1709" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="夜ニ身心不怠シテ恭敬供養シ奉ル。終ニ生年七十九ト云年死ス。此惠鎭死スル時" />
+    <LINE TYPE="本文" X="2859" Y="814" WIDTH="72" HEIGHT="1682" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ隣ノ房に有ル僧ノ夢ニ。百千ノ菩薩聖衆面ヨリ來テ惠録ガ所ニ來テ。惠鏡ヲ迎ヘ" />
+    <LINE TYPE="本文" X="2787" Y="804" WIDTH="74" HEIGHT="1705" CONF="0.935" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="テ西ヘ去ヌ。其時微妙ノ音樂空ニ聞ヘ。香シキ匂ヒ室ニ滿タリト。空ノ音樂ヲバ聞" />
+    <LINE TYPE="本文" X="2734" Y="809" WIDTH="57" HEIGHT="991" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ク人世ニ多カリクリトナン。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2660" Y="845" WIDTH="62" HEIGHT="961" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="震旦安樂寺惠海畫彌陀像生極樂語第十六" />
+    <LINE TYPE="本文" X="2580" Y="798" WIDTH="74" HEIGHT="1707" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。靈旦ノ隋ノ代ニ江都ニ安樂寺ト云寺有リ。其寺ニ惠海ト云僧住ケリ。本清阿" />
+    <LINE TYPE="本文" X="2511" Y="799" WIDTH="71" HEIGHT="1705" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="武城ノ人也。出家シテ後善經論ヲ受習テ。專ニ淨土ノ業ヲ修ス。其時ニ齊州ノ僧遣" />
+    <SHAPE><POLYGON POINTS="2508,798,2508,2521,3629,2521,3629,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.607">
+    <LINE TYPE="タイトル本文" X="1535" Y="467" WIDTH="46" HEIGHT="253" CONF="0.430" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="喩、據本文恐當" />
+    <LINE TYPE="本文" X="1502" Y="467" WIDTH="40" HEIGHT="102" CONF="0.368" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="作瑜" />
+    <LINE TYPE="タイトル本文" X="1394" Y="466" WIDTH="44" HEIGHT="247" CONF="0.354" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="瑜、城上下文恐" />
+  <LINE TYPE="本文" X="1366" Y="465" WIDTH="33" HEIGHT="197" CONF="0.282" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="當作喩、下同" />
+    <SHAPE><POLYGON POINTS="1366,464,1366,720,1585,720,1585,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2067" Y="793" WIDTH="73" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="領有ナ。阿彌陀佛ノ給像ヲ持來テ。惠海ニ語テ云ク。此像ハ此天竺ノ垂頭摩寺ノ五" />
+    <LINE TYPE="本文" X="1997" Y="790" WIDTH="76" HEIGHT="1705" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="通ノ苦薩ノ。神通ニ乘テ空ヲ飛テ極樂世界ニ行テ。阿彌陀佛ノ容儀ヲ見奉ラ。圖繪" />
+    <LINE TYPE="本文" X="1927" Y="798" WIDTH="77" HEIGHT="1697" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シ奉レル像也ト。惡海此後ヲ見テ。年來ノ思ヒニ補フ害事無ニ限ケ。即佛ノ像ヲ見奉" />
+    <LINE TYPE="本文" X="1857" Y="798" WIDTH="76" HEIGHT="1690" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ルニ正ク光難給フ。惠務希有ノ思ヒヲ成テ。即此極樂世界ニ生レム克テ願フ。而ル" />
+    <LINE TYPE="本文" X="1786" Y="791" WIDTH="79" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="間夜ニ至テ惠海忽ニ起居テ。此繪像ノ前ニ西向ニシテ禮拜シテ念デ奉ル吏無限。" />
+    <LINE TYPE="本文" X="1717" Y="790" WIDTH="76" HEIGHT="1690" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="曉ニ至リテ直グニ坐シテ掌ヲ合セテ。口ニ佛ノ御名ヲ唱テ死ヌ。人寄テ此ヲ見ル" />
+    <LINE TYPE="本文" X="1646" Y="798" WIDTH="79" HEIGHT="1689" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ニ。惠海ガ形生タル時ノ如クニシテ替ル吏無。世ノ人此ヲ見聞テ必ズ極樂ニ生レタ" />
+    <LINE TYPE="本文" X="1592" Y="794" WIDTH="56" HEIGHT="941" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ル人也ト貴ビケリトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1515" Y="809" WIDTH="66" HEIGHT="995" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="震旦開覺寺道喩造彌陀像生極樂語第十七。" />
+    <LINE TYPE="本文" X="1432" Y="785" WIDTH="82" HEIGHT="1698" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔。震旦ノ附ノ世ニ開覺寺ト云寺有。其寺ニ這瑜ト云僧住ケリ。年來阿彌陀佛ヲ" />
+    <LINE TYPE="本文" X="1362" Y="783" WIDTH="81" HEIGHT="1695" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="念ヲ奉テ。更ニ他ノ思ヒ無。旃檀ヲ以テ三寸ノ阿彌陀ノ像ヲ造ル。而も間道喩忽ニ" />
+    <LINE TYPE="本文" X="1295" Y="783" WIDTH="77" HEIGHT="1700" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="死ス。七日不 卵。七日ト云ニ活テ齬テ云ク。我死シ時ニ初テ見シニ一人ノ止夜無ク" />
+    <LINE TYPE="本文" X="1224" Y="783" WIDTH="77" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="氣高キ人有テ。七寳ノ池ノ邊ニ行テ。此人花ヲ廻ル支三運。其時ニ花皆開クヌ。此人" />
+    <LINE TYPE="本文" X="1157" Y="783" WIDTH="76" HEIGHT="1702" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="池ニ入テ花ノ上ニ坐シヌ。其後亦道爺彼人ノ如ク花ヲ廻ルニ花不開。然レバ我手" />
+    <LINE TYPE="本文" X="1086" Y="792" WIDTH="78" HEIGHT="1692" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ヲ以テ花ヲ取ニ其花皆萎ミ落ス。其時ニ阿彌陀佛在マソ我ニ告テ宣ハク。汝曹本國" />
+    <LINE TYPE="本文" X="1019" Y="794" WIDTH="73" HEIGHT="1681" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="ニ還テ心ヲ至テ諸ノ罪ヲ懺悔セヨ。亦普湯ヲ以テ身ヲ沐浴セヨ。明星ノ出ラム時ニ" />
+    <SHAPE><POLYGON POINTS="1013,780,1013,2499,2143,2499,2143,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.666">
+    <LINE TYPE="本文" X="927" Y="918" WIDTH="57" HEIGHT="1321" CONF="0.671" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷六道瑜造彌陀像生極樂語第十七三百十五" />
+    <SHAPE><POLYGON POINTS="927,919,927,2245,984,2245,984,919" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="927" Y="918" WIDTH="57" HEIGHT="1321" CONF="0.291" />
+  <BLOCK TYPE="ノンブル" X="927" Y="2110" WIDTH="35" HEIGHT="138" CONF="0.332" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s531.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.733">
+    <LINE TYPE="割注" X="2736" Y="356" WIDTH="29" HEIGHT="80" CONF="0.604" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ニ作ル" />
+    <SHAPE><POLYGON POINTS="2737,353,2737,489,2794,489,2794,353" /></SHAPE>
+    </TEXTBLOCK>
+    <LINE TYPE="本文" X="3284" Y="646" WIDTH="46" HEIGHT="1360" CONF="0.644" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="今今物語集卷二十一〇五四" />
+  <TEXTBLOCK CONF="0.959">
+    <LINE TYPE="本文" X="3211" Y="563" WIDTH="58" HEIGHT="1734" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="懸テ薪ヲ積テ寺ノ内ニ入ル其ノ時ニ不知ヌ僧寺ノ門ニ出來テ此ノ犢ヲ見テ云ク惠勝法師ハ生タリ時涅槃經ヲ明暮" />
+    <LINE TYPE="本文" X="3132" Y="562" WIDTH="63" HEIGHT="1733" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="讀奉シカ車引ク事コソ哀ナシ犢此レヲ聞テ淚ヲ流シテ忽ニ倒レテ死メ犢ノ主此レヲ見テ大ニ瞋テ其ノ不知ス僧ヲ詈テ" />
+    <LINE TYPE="本文" X="3057" Y="563" WIDTH="62" HEIGHT="1735" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="汝ガ此ノ牛ヲバ咀ヒ笑シツ也ト云テ即チ僧ヲ捕テ公ニ將行テ此ノ由ヲ申ス公ケ此レヲ聞シ食シテ其ノ故ヲ令問シメ給" />
+    <LINE TYPE="本文" X="2980" Y="566" WIDTH="61" HEIGHT="1733" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="先ヅ僧ヲ召テ見給フニ僧ノ形有樣端正シ只人ト不思ヘズ然レバ驚キ怪ビ給テ忽ニ咎行ハム事ヲ恐テ淨キ所" />
+    <LINE TYPE="本文" X="2907" Y="569" WIDTH="60" HEIGHT="1728" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ニ僧ヲ居ヘテ止事无キ繪師共ヲ召シテ此ノ僧ノ形チ有樣世ニ不 似ズ端正也然レバ此ノ形ヲ不謬ズ書テ可奉シト" />
+    <LINE TYPE="本文" X="2830" Y="560" WIDTH="61" HEIGHT="1740" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="繪師等宣旨ヲ奉リテ各筆ヲ振テ書寫シテ持參ル公此レヲ見給フニ本ノ僧ノ形ニハ非スシ皆觀音ノ像也其ノ時ニ僧" />
+    <LINE TYPE="本文" X="2755" Y="562" WIDTH="59" HEIGHT="1734" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="搔消ツ樣ニ失ヌ然レバ公ケ驚キ恐レ給フ事无限シ此レ現ニ知ヌ觀音ノ惠勝ガ牛ト成レル事ヲ人ニ令知ムガ爲ニ僧ノ" />
+    <LINE TYPE="本文" X="2682" Y="561" WIDTH="58" HEIGHT="1735" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="形ト成テ示シ給フ也ケリ牛ノ主此シテ不知シテ僧ニ咎ヲ行ハ ム爲ル事ヲ悔ヒ悲ゼケ人此レヲ以テ可知一塵ノ物也ト" />
+    <LINE TYPE="本文" X="2609" Y="566" WIDTH="59" HEIGHT="1510" CONF="0.913" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="云ドモ借用セシ物ヲバ慥ニ可返キ也不返シテ死ヌレ必ズ畜生ト成テ此レヲ償フ也トナ語リ傳タトヤ" />
+    <LINE TYPE="本文" X="2536" Y="602" WIDTH="47" HEIGHT="941" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="○日本靈異記卷上僧用涌湯之分薪而與他牛役之示奇表縁" />
+  <LINE TYPE="本文" X="2459" Y="601" WIDTH="58" HEIGHT="1698" CONF="0.939" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="尺惠勝者。延興寺之沙門也。法師平生時。涌湯分薪油一束與他而死。其寺有一字而生犢子。長大之後駕車" />
+    <LINE TYPE="本文" X="2382" Y="599" WIDTH="58" HEIGHT="1701" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="載薪。无憇所。控車入寺時。不知僧遇寺門曰。惠勝法師者。炎經雖雖能讀而不能引車。牛聞之流淚。長息忽" />
+    <LINE TYPE="本文" X="2307" Y="599" WIDTH="55" HEIGHT="1701" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="而死。將牛之人嘖其僧言。汝咒牛無。捉之申官。官將問狀請僧見之。面姿奇貴。身體妹妙而添。宴咄居於淨" />
+    <LINE TYPE="本文" X="2234" Y="600" WIDTH="54" HEIGHT="1701" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="屋。召請繪師言。如彼法師之容。不誤繪之持來。繪師等奉詔。繪持進之於官。官見之皆觀音菩薩之像也。彼" />
+    <LINE TYPE="本文" X="2161" Y="600" WIDTH="54" HEIGHT="1700" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="師忽然不觀焉。諒委觀音所示更不應疑。寧所迫飢難食沙土。謹不用食常住僧物。所以大方等經云。四重五" />
+    <LINE TYPE="本文" X="2084" Y="601" WIDTH="49" HEIGHT="772" CONF="0.941" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="逆我亦能救。盜僧物者我所不救者。其斯謂之矣。" />
+    <SHAPE><POLYGON POINTS="2082,560,2082,2307,3300,2307,3300,560" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="1919" Y="614" WIDTH="40" HEIGHT="455" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="元亨釋書卷二十九拾異志" />
+  <LINE TYPE="本文" X="1846" Y="615" WIDTH="45" HEIGHT="1700" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="延興寺沙門慧勝主浴室。偶取薪一束與人。已而死。時寺厨幹牛生一犢。此犢駕浴薪車。能任重致遠。餘不知" />
+    <LINE TYPE="本文" X="1774" Y="612" WIDTH="44" HEIGHT="1703" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="也。故偏充浴車牛。一日異比丘語牛曰。慧勝昔能讀涅槃經。今又好牽車乎。牛聞之垂淚尋而斃。時浴室役夫" />
+    <LINE TYPE="本文" X="1703" Y="614" WIDTH="44" HEIGHT="1701" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="捕此比丘。奏曰。比丘誼寺牛死。有司見此比丘。形貌偉麗。便以聞。救圖寫其像。宛似觀自在大士。帝欽敬召" />
+    <LINE TYPE="本文" X="1625" Y="612" WIDTH="43" HEIGHT="1154" CONF="0.942" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="見比丘。比丘忽然失所在。蓋勝生平持大悲者。讀涅槃經故。菩薩救護耳。" />
+    <SHAPE><POLYGON POINTS="1626,609,1626,2318,1959,2318,1959,609" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.955">
+    <LINE TYPE="タイトル本文" X="1500" Y="728" WIDTH="54" HEIGHT="1084" CONF="0.953" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="武藏國大伴赤麿依惡業受牛身語第廿一" />
+  <SHAPE><POLYGON POINTS="1500,728,1500,1812,1554,1812,1554,728" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.961">
+    <LINE TYPE="本文" X="1394" Y="575" WIDTH="47" HEIGHT="1741" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="今昔武藏ノ國多摩ノ郡ノ大領シ大伴ノ赤麿ト云フ者有ケリ天平勝寶元年ト云フ年ノ十二月十九日ニ忽ニ赤麿" />
+    <LINE TYPE="本文" X="1318" Y="576" WIDTH="47" HEIGHT="1736" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="死ス次ノ年ノ五月七日其ノ家ニ黑斑ナル犢生レタ其ノ牛ノ背ニ碑ノ文有リ云ク赤麿ハ寺ノ物ヲ恣ニ借用テ未ダ返シ" />
+    <LINE TYPE="本文" X="1246" Y="576" WIDTH="45" HEIGHT="1732" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="不納シテ死ヌ此ノ物ヲ償 ム爲ニ牛ノ身ヲ受タル也ト而ルニ赤麿ガ眷屬同寮等此レヲ見聞テ恐ヂ怖ルヽ 事无限シ" />
+    <LINE TYPE="本文" X="1168" Y="574" WIDTH="50" HEIGHT="1741" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="罪ヲ造レ必ズ其ノ報ヒ有リ此レ必ズ可記事也ト云テ此ノ録同年六月ノ一日ニ諸ノ人ヲ集メテ此ノ録ヲ傳ヘ令" />
+    <LINE TYPE="本文" X="1089" Y="573" WIDTH="48" HEIGHT="1737" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="見ム話ノ人此レヲ見テ本ヨリ懺悔ノ心无キ者ハ此レヲ見テ始メテ心ヲ改メテ善ヲ行ズ本ヨリ因果ヲ知レル輩ハ彌ヨ心ヲ" />
+    <LINE TYPE="本文" X="1011" Y="574" WIDTH="49" HEIGHT="1736" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="染テ惡ヲ止ケ實ニ此レヲ思フニ譬ヒ銅ノ湯ヲ飮ムト云フト人寺ノ物ヲバ不可食ズ此レ極テ罪有ル事也ト知テ努々" />
+    <LINE TYPE="本文" X="930" Y="575" WIDTH="53" HEIGHT="534" CONF="0.839" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="犯ス事不可有ナム語リ傳ヘタトヤ" />
+  <LINE TYPE="本文" X="858" Y="612" WIDTH="42" HEIGHT="719" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="○日本靈異記卷中己作寺用其寺物作牛役緣" />
+    <LINE TYPE="本文" X="782" Y="613" WIDTH="47" HEIGHT="1700" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="大伴赤麻呂者。武藏國多摩郡大領也。以天平勝寶元年己丑冬十二月十九日死。以二年庚寅夏五月七日生" />
+    <SHAPE><POLYGON POINTS="727,574,727,2319,1442,2319,1442,574" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="717" Y="655" WIDTH="40" HEIGHT="1366" CONF="0.362" />
+  <BLOCK TYPE="ノンブル" X="722" Y="1916" WIDTH="34" HEIGHT="103" CONF="0.811" />
+  <BLOCK TYPE="ノンブル" X="3300" Y="1903" WIDTH="30" HEIGHT="103" CONF="0.434" />
+  <BLOCK TYPE="ルビ" X="2871" Y="752" WIDTH="22" HEIGHT="90" CONF="0.592" />
+  <BLOCK TYPE="ルビ" X="3284" Y="646" WIDTH="46" HEIGHT="1360" CONF="0.323" />
+  <BLOCK TYPE="ルビ" X="2978" Y="566" WIDTH="23" HEIGHT="53" CONF="0.270" />
+</PAGE>
+
+</OCRDATASET>

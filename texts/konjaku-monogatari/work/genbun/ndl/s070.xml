@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s070.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.351">
+    <LINE TYPE="本文" X="3619" Y="969" WIDTH="53" HEIGHT="1296" CONF="0.584" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二新龍伏本龍語第七十四" />
+  <SHAPE><POLYGON POINTS="3620,975,3620,2267,3672,2267,3672,975" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.958">
+    <LINE TYPE="本文" X="3527" Y="872" WIDTH="53" HEIGHT="456" CONF="0.849" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="新龍伏本龍語第七。" />
+  <LINE TYPE="本文" X="3440" Y="828" WIDTH="74" HEIGHT="1711" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔。天竺ノ大雪山ノ頂ニ一ノ池有リ。其池ニ一ノ龍住ス。其時ニ一人ノ羅漢ノ比" />
+    <LINE TYPE="本文" X="3369" Y="819" WIDTH="75" HEIGHT="1721" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="丘有リ。此龍ノ前ヲ浴テ供養ヲ受ムガ爲ニ。繩床ニ居ナガラ空ヲ飛テ毎日ニ龍ノ栖" />
+    <LINE TYPE="本文" X="3300" Y="841" WIDTH="74" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ニ行ク。然ル間羅漢弟子ニ一人ノ小沙彌有リ。師ノ如ク龍宮ヘ行ヲ見テ師ニ云ク。共" />
+    <LINE TYPE="本文" X="3229" Y="839" WIDTH="74" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ニ龍ノ栖ニ行ムト。師ノ云ク。汝ハ未ダ覺リ無キ者也。誰ノ所ニ行ナバ必ズ惡妄有" />
+    <LINE TYPE="本文" X="3160" Y="833" WIDTH="74" HEIGHT="1699" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ナム。更ニ不可具ト云テ不。具セ。然ル間此ノ沙彌。師ノ龍ノ所ヘ行ノ時。密ニ居タ" />
+    <LINE TYPE="本文" X="3090" Y="830" WIDTH="76" HEIGHT="1696" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ル繩床ノ下ニ取付テ隱レテ行ス。師既ニ龍ノ所ニ至テ弟子沙彌ヲ見テ希有ノ思ヲ" />
+    <LINE TYPE="本文" X="3018" Y="824" WIDTH="76" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="成ス。龍羅漢ヲ供養スルニ香味ノ美食ヲ以テ供養ス。弟子ノ沙彌ニハ例ノ人ノ食ヲ" />
+    <LINE TYPE="本文" X="2949" Y="822" WIDTH="76" HEIGHT="1700" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="以テ與フ。弟子此ヲ食シテ師ノ供養ヲモ皆同ヲ食物ゾト思テ食シツレバ。師食物ノ" />
+    <LINE TYPE="本文" X="2881" Y="820" WIDTH="74" HEIGHT="1713" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="器ヲ洗ツ間。其器ニ付タル粒ヲ取テ食スルニ味ヒ甚ダ美ナリ。更ニ我食物ニ不＿レ似。" />
+    <LINE TYPE="本文" X="2809" Y="821" WIDTH="78" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="此ニ依テ沙彌忽ニ惡心ヲ發テ師ヲ恨ムル哀無限リ。亦籠ヲ妬ムデ思樣。我惡龍ト" />
+    <LINE TYPE="本文" X="2740" Y="818" WIDTH="76" HEIGHT="1711" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="成テ此能ノ命ヲ經テ。此所ニ住テ王ト成ムト願ヒ果テ。師ニ随テ本ノ栖ニ返テ。誠" />
+    <LINE TYPE="本文" X="2671" Y="828" WIDTH="73" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ惡心ヲ發シテ惡能ト成ラムト願フニ。其夜ヲ不過死ス。即チ惡能ト成ス。然レバ" />
+    <LINE TYPE="本文" X="2600" Y="818" WIDTH="72" HEIGHT="1709" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今ノ龍本ノ龍ノ栖ニ行テ。思ヒノ如ク龍ヲ制伏シテ其所ニ往ス。師ノ羅漢此夏ヲ見" />
+    <LINE TYPE="本文" X="2530" Y="820" WIDTH="73" HEIGHT="1700" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ歎キ悲ムデ。其國ノ大王迦藏駝色迦王ノ御許ニ行テ此度ノ始終ヲ申ニ。大王此ノ" />
+    <LINE TYPE="本文" X="2462" Y="813" WIDTH="72" HEIGHT="1712" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="事ヲ聞キ驚テ忽ニ彼池ヲ塡メ給フ。其時ニ惡龍大怨ヲ成シテ沙石ヲ雲ノ如クトリ。" />
+    <SHAPE><POLYGON POINTS="2462,814,2462,2545,3581,2545,3581,814" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2054" Y="807" WIDTH="60" HEIGHT="1715" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="荒キ風木ヲ吹キ拔キ。雲霧降リ覆テ暗夜ノ如ク成ル。其時ニ大王虞テ二ノ眉ヨリ大" />
+    <LINE TYPE="本文" X="1987" Y="818" WIDTH="60" HEIGHT="1702" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ煙焔ヲ出ス。然レバ惡龍恐レテ忽ニ怨止ス。此ニ依テ大王此池ノ跡ニ伽藍ヲ建タ" />
+    <LINE TYPE="本文" X="1914" Y="815" WIDTH="61" HEIGHT="1707" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ザ。惡龍尙怨ノ心不失シテ伽藍ヲ燒ツ。大王重テ伽藍ヲ建タリ。塔掌都婆ヲ建テ。" />
+    <LINE TYPE="本文" X="1844" Y="808" WIDTH="62" HEIGHT="1717" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="其中ニ佛ノ骨肉舍利一升ヲ安置シ奉レリ。其時ニ惡籠婆羅門ノ形ニ成テ大王ノ御" />
+    <LINE TYPE="本文" X="1773" Y="811" WIDTH="62" HEIGHT="1713" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="許ニ來テ云。我惡心ヲ止メテ今ヨリ本ノ心不有ト。然レバ伽藍ニシテ桃推擊龍其" />
+    <LINE TYPE="本文" X="1703" Y="810" WIDTH="60" HEIGHT="1710" CONF="0.871" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="音ヲ聞テ惡心ヲ止テムト云。雖然モ猶トモスレ。バ靈ノ氣常ニ其所ニ出來ル也ト" />
+    <LINE TYPE="本文" X="1645" Y="820" WIDTH="48" HEIGHT="534" CONF="0.838" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="ナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1574" Y="852" WIDTH="53" HEIGHT="357" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="瞿波羅龍語第八。" />
+    <LINE TYPE="本文" X="1495" Y="807" WIDTH="61" HEIGHT="1719" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="今昔。天竺ニ一人ノ牛飼人有リ。國王ニ乳酪ヲ奉ルヲ以テ役トセリ。然ル間乳酪絕" />
+    <LINE TYPE="本文" X="1425" Y="813" WIDTH="62" HEIGHT="1711" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="タル時有テ。心ヨリ外ニ乳酪奉ル事ヲ闕ツ。其ノ時ニ國王大ニ瞋リ給テ。使ヲ彼牛" />
+    <LINE TYPE="本文" X="1356" Y="808" WIDTH="62" HEIGHT="1715" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="飼フ者ノ許ニ遣シテ責ムルコト無限リ。此ノ牛飼フ者貴ノ難ニ堪キニ依テ大ニ怨" />
+    <LINE TYPE="本文" X="1285" Y="817" WIDTH="62" HEIGHT="1705" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヲ成テ。金ノ錢ヲ以テ花ヲ買テ準都婆ニ供養シテ誓ヲ發シテ云ク。我レ咎無シテ責" />
+    <LINE TYPE="本文" X="1217" Y="815" WIDTH="60" HEIGHT="1703" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ヲ蒙ルニ推シ。我惡龍ト成テ成テ國ヲ破リ國王ヲ害セムト嘗テ。巖ノ高所ニ昇ツテ" />
+    <LINE TYPE="本文" X="1148" Y="807" WIDTH="60" HEIGHT="1709" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="身ヲ投テ死ス。願ノ如ク惡龍ト成テ。□寺ノ坤ニ深キ谷有リ。峻ク嶮ク嶮クア恐ロシ" />
+    <LINE TYPE="本文" X="1077" Y="808" WIDTH="63" HEIGHT="1713" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="氣ナル克無限リ。其谷ノ東ノ岸ニ壁ヲ塗タル樣ナル高キ石有リ。其石ニ大ナル洞" />
+    <LINE TYPE="本文" X="1009" Y="817" WIDTH="61" HEIGHT="1699" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ穴有リ。洞ノ口狹クシテ內極テ暗シ。其洞常ニ潤ヒ□ヲ水滴リ。此大龍其洞ヲ" />
+    <SHAPE><POLYGON POINTS="1010,805,1010,2540,2117,2540,2117,805" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.316">
+    <LINE TYPE="本文" X="920" Y="949" WIDTH="44" HEIGHT="733" ORDER="33" STRING="今昔物語卷二 櫻波羅龍語第八" />
+  <SHAPE><POLYGON POINTS="920,949,920,1682,964,1682,964,949" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="920" Y="949" WIDTH="44" HEIGHT="734" CONF="0.766" />
+  <BLOCK TYPE="ノンブル" X="917" Y="2137" WIDTH="37" HEIGHT="107" CONF="0.834" />
+  <BLOCK TYPE="ルビ" X="2595" Y="1381" WIDTH="20" HEIGHT="197" CONF="0.568" />
+  <BLOCK TYPE="ルビ" X="1830" Y="2331" WIDTH="21" HEIGHT="47" CONF="0.391" />
+</PAGE>
+
+</OCRDATASET>

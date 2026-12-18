@@ -1,0 +1,47 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s444.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.498">
+    <LINE TYPE="本文" X="3279" Y="660" WIDTH="30" HEIGHT="253" CONF="0.415" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語集 卷十七" />
+    <LINE TYPE="本文" X="3205" Y="614" WIDTH="44" HEIGHT="713" CONF="0.865" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="先世强修能緣所感之力也。是日本國奇事也。" />
+    <SHAPE><POLYGON POINTS="3204,615,3204,1328,3309,1328,3309,615" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.761">
+    <LINE TYPE="タイトル本文" X="3129" Y="689" WIDTH="41" HEIGHT="301" CONF="0.790" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="(道場法師傳參閲)" />
+  <SHAPE><POLYGON POINTS="3129,689,3129,990,3170,990,3170,689" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="本文" X="3051" Y="613" WIDTH="43" HEIGHT="415" CONF="0.749" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="水鏡卷中敏達天皇ノ條" />
+    <LINE TYPE="本文" X="2978" Y="620" WIDTH="49" HEIGHT="1691" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="カクテ八月十五日ニ、御門ウセサセ給ヒニキ。コノ御時トゾオボエ侍ル、尾張國ニ田ツクルモノアリキ。" />
+    <LINE TYPE="本文" X="2903" Y="615" WIDTH="48" HEIGHT="1692" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="夏ニナリテ田ニ水マカセムトセシ程ニ、俄ニ神ナリ雨フリシカバ、木ノ下ニタチイリテアリシ程ニ、ソ" />
+    <LINE TYPE="本文" X="2830" Y="620" WIDTH="46" HEIGHT="1688" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ノマヘニイカヅチオチニキ。其カタチヲサナキ子ノゴトシ。此男スキヲ持テウタムトセシカバ、此イカ" />
+    <LINE TYPE="本文" X="2757" Y="615" WIDTH="45" HEIGHT="1697" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ヅチ、ワレヲコロスコトナカレ。カナラズ此恩ヲムクハムトイヒキ。ヲノコノイハク、ナニ事ニテ恩ヲ酬" />
+    <LINE TYPE="本文" X="2681" Y="620" WIDTH="48" HEIGHT="1686" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ユベキゾ」トイヒキ。イカヅチコタヘテイハク、汝ニ子ヲマウケサセテ、カレニテ恩ヲムタイン。ワレ" />
+    <LINE TYPE="本文" X="2604" Y="622" WIDTH="49" HEIGHT="1686" CONF="0.934" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ニ楠ノ木ノ舟ヲツクリテ、水ヲイレテ竹ノハヲウカベテ、スミヤカニアタヘヨトイヒシカバ、此ヲノコ、" />
+    <LINE TYPE="本文" X="2530" Y="619" WIDTH="46" HEIGHT="1688" CONF="0.932" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="イカヅチノイフガゴトクニシテアタヘツ。イカヅチ是ヲエテ、スナハチソラヘノボリニキ。其後男子ヲ" />
+    <LINE TYPE="本文" X="2456" Y="620" WIDTH="43" HEIGHT="1688" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="マウケテキ。ウマレシ時ニ、クチナハソノカウベヲマトヒテ、尾カシラウナジノカタニサガレリキ。トシ" />
+    <LINE TYPE="本文" X="2377" Y="617" WIDTH="49" HEIGHT="1699" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="十餘歲ニナリテ、方八尺ノ石ヲナゲキ。コノ童部、元興寺ノ僧ニツカヘシ程ニ、ソノ寺ノカネツキ堂ニ鬼" />
+    <LINE TYPE="本文" X="2302" Y="619" WIDTH="44" HEIGHT="1690" CONF="0.931" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="アリテ、夜ゴトニカネツク人ヲクヒコロスヲ、此ワラハ、鬼ノ人ヲ食ヒ殺ス事ヲトヾメテントイヒシカ" />
+    <LINE TYPE="本文" X="2223" Y="620" WIDTH="47" HEIGHT="1690" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="バ、寺ノ僧ドモ悅ビテ、スミヤカニトヾムベキヨシヲスヽム。其夜ニナリテ、ワラハ鐘ツキ堂ニノボリテ" />
+    <LINE TYPE="本文" X="2149" Y="616" WIDTH="46" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="鐘ヲツク程ニ、レイノゴトクニ鬼來レリ。ワラハ鬼ノカミニトリツキヌ。鬼ハ童ヲ外ヘヒキダサントシ、" />
+    <LINE TYPE="本文" X="2085" Y="620" WIDTH="37" HEIGHT="1678" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="童ハ鬼ヲ内ヘヒキイレナントス。如此スル程ニ、夜タヾ明ニアケナントス。鬼シワビテ、カウギハヲハ" />
+    <SHAPE><POLYGON POINTS="2088,613,2088,2315,3103,2315,3103,613" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="1955" Y="613" WIDTH="37" HEIGHT="1688" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ナチオトシテニゲサリヌ。夜明テ血ヲ尋ネテ求メ侍リシカバ、ソノ寺ノカタハラナル塚ノ本ニテナム血" />
+  <LINE TYPE="本文" X="1881" Y="619" WIDTH="43" HEIGHT="1687" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ハトマリヌ。昔心アシカリシ人ヲウヅメリシ也。其人鬼ニナリタリケルトゾ人々申シアヒタリシ。其後" />
+    <LINE TYPE="本文" X="1804" Y="616" WIDTH="44" HEIGHT="1685" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ハ鬼人ヲコロス事侍ラザリキ。其鬼ノ髮ハ、寶藏ニヲサメテイマダ侍ルナリ。コノワラハハ、男ニナリテ" />
+    <LINE TYPE="本文" X="1727" Y="605" WIDTH="45" HEIGHT="1694" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="猶此寺ニ侍リキ。寺ノ田ヲツクリテ、水ヲマカセントセシニ、人々サマタゲテ、水ヲイレサセザリシカ" />
+    <LINE TYPE="本文" X="1653" Y="611" WIDTH="45" HEIGHT="1687" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="バ、十餘人バカリシテ荷フベキ程ノスキガラヲ作リテ、水ノ口ニタテタリシヲ、人々ヌキステタリシカ" />
+    <LINE TYPE="本文" X="1578" Y="608" WIDTH="45" HEIGHT="1690" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="バ、此男又五百人シテ置ク石ヲトリテ、コト人ノ田ノ水ノ口オキテ、水ヲ寺ノ田ニ入レシカバ、人々オヂ" />
+    <LINE TYPE="本文" X="1502" Y="605" WIDTH="46" HEIGHT="1688" CONF="0.930" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="恐レテ、ソノ水ノ口ヲフサカズナリニキ。カクテ寺ノ田ヤクルコトナカリシカバ、寺ノ僧、此男ノ法師ニ" />
+    <LINE TYPE="本文" X="1426" Y="604" WIDTH="47" HEIGHT="1693" CONF="0.935" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ナル事ヲユルシテ、元興寺ノ寺僧ト成シテ、ユカシキ物ニゾ成リタリケル。世ノ人是レヲ道場法師トゾ" />
+    <LINE TYPE="本文" X="1356" Y="600" WIDTH="38" HEIGHT="169" CONF="0.910" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="申シケル。" />
+    <SHAPE><POLYGON POINTS="1355,606,1355,2305,1991,2305,1991,606" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="755" Y="644" WIDTH="34" HEIGHT="256" CONF="0.897" />
+  <BLOCK TYPE="柱" X="3279" Y="660" WIDTH="30" HEIGHT="253" CONF="0.498" />
+  <BLOCK TYPE="ノンブル" X="3285" Y="1930" WIDTH="30" HEIGHT="85" CONF="0.876" />
+  <BLOCK TYPE="ノンブル" X="751" Y="1923" WIDTH="32" HEIGHT="75" CONF="0.861" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s084.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.700">
+    <LINE TYPE="本文" X="3720" Y="922" WIDTH="39" HEIGHT="838" CONF="0.592" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二跋提長者妻慳食女語" />
+    <SHAPE><POLYGON POINTS="3720,922,3720,1760,3759,1760,3759,922" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.352">
+    <LINE TYPE="本文" X="3723" Y="2113" WIDTH="34" HEIGHT="71" ORDER="2" STRING="百二" />
+  <SHAPE><POLYGON POINTS="3723,2113,3723,2184,3757,2184,3757,2113" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3614" Y="785" WIDTH="53" HEIGHT="1709" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="怯ム事無限シ。只獨人無クシテ靜ナル所ニ行テ。心ノ如ク飮食セムト思フニ。鳥獸" />
+    <LINE TYPE="本文" X="3540" Y="783" WIDTH="56" HEIGHT="1712" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="自然ラ是ヲ見テ來ル。是ニ依テ亦其所ヲ歇テ外ヘ行ヌ。人モ無ク鳥獸モ不來ラ所" />
+    <LINE TYPE="本文" X="3471" Y="782" WIDTH="56" HEIGHT="1710" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="(等ヲ得テ飮食ス。我今節慶縊滔大歡樂餘通毗舍門亦勝天帝釋ト誦シテ。瓶ヲ蹴テ舞" />
+    <LINE TYPE="本文" X="3399" Y="793" WIDTH="55" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="ヒ喜ブ事無限シ。其時ニ天帝釋佛ノ御許ヘ詣デ給フニ。此ノ長者ノ如此嘲ケル聲" />
+    <LINE TYPE="本文" X="3329" Y="791" WIDTH="54" HEIGHT="1703" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ヲ聞キ給テ忿ヲ成シテ。慮至ヲ罸セムガ爲ニ忽ニ變ジテ虚至ガ形チト成テ。盧至ガ" />
+    <LINE TYPE="本文" X="3258" Y="783" WIDTH="54" HEIGHT="1715" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="家ニ至テ自ラ庫倉ヲ開テ。財寶ヲ悉ク取出テ十方ノ人ヲ喚テ與フ。家ノ妻子眷屬奇" />
+    <LINE TYPE="本文" X="3187" Y="784" WIDTH="56" HEIGHT="1713" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="異也ト思フ程ニ。實ノ虚至來テ門ヲ扣ク。家ノ人出テ是ヲ見ルニ。亦同ク形ナル虚" />
+    <LINE TYPE="本文" X="3116" Y="788" WIDTH="55" HEIGHT="1709" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="至來ル。此變化ノ者也ト云テ打追フ時ニ。我ハ此レ實ノ盧至也ト云フ事ヲ不知ラ。" />
+    <LINE TYPE="本文" X="3045" Y="784" WIDTH="54" HEIGHT="1709" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="此ニ依テ證人ヲ以テ判ゼシムルニ。證判ノ者虚至ガ妻子ニ向テ二人ノ實否ヲ問フ。" />
+    <LINE TYPE="本文" X="2976" Y="784" WIDTH="55" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="妻子有テ帝釋ノ姿ヲ給ヘル處至ヲ指テ。此實ノ虚至也ト云フ。又國王ニ此事ヲ申ス" />
+    <LINE TYPE="本文" X="2906" Y="800" WIDTH="57" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ニ。國王二人ノ盧至ヲ召テ見給フニ。同ジ形ノ盧至二人有リ。更ニ實否ヲ不知ラ。" />
+    <LINE TYPE="本文" X="2837" Y="793" WIDTH="55" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="カヽレバ國王實否ヲ知ラムガ爲。二人ノ盧至ヲ具シテ佛ノ御許ニ詣ヅ。其時ニ帝釋" />
+    <LINE TYPE="本文" X="2766" Y="792" WIDTH="56" HEIGHT="1711" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="本ノ形ニ復シテ盧至長者ガ過ヲ申シ給フ。佛盧至長者ヲ勸メ誘ヘ給テ爲ニ法ヲ說" />
+  <LINE TYPE="本文" X="2699" Y="787" WIDTH="54" HEIGHT="1405" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="給フ。長者法ヲ聞テ道ヲ得テ歡喜シクリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2629" Y="836" WIDTH="53" HEIGHT="497" CONF="0.877" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="跋提長者妻慳貪女語第。" />
+    <LINE TYPE="本文" X="2557" Y="787" WIDTH="55" HEIGHT="1716" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。天竺ニ一人ノ長者有リ。跋提ト云。佛ノ御弟子迦葉目連阿那律等ノ敎化ニ依" />
+    <SHAPE><POLYGON POINTS="2555,778,2555,2504,3670,2504,3670,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2095" Y="785" WIDTH="80" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ。邪心ヲ捨テ善遠ニ趣キニケリ。其妻ニ一人女有リ。慳貪女ト云。人ニ物ヲ惜ム事" />
+    <LINE TYPE="本文" X="2026" Y="779" WIDTH="82" HEIGHT="1715" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="眼ヲ守ガ如シ。常ニハ金銀ノ帳ノ内ニシテ煎餅ヲ造テ此ヲ愛シテ食トス。其時ニ佛" />
+    <LINE TYPE="本文" X="1950" Y="786" WIDTH="88" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ノ御弟子ニ賓頭虚尊者ト申ス人有リ。此ハ佛父方ノ從父弟也。賢相第一ノ人也。彼" />
+    <LINE TYPE="本文" X="1882" Y="777" WIDTH="88" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="輕貧女ヲ極テ邪見ナルヲ教化セムガ爲ニ彼女ノ家ニ至ヌ。門ヲ開タレバ神通ヲ" />
+    <LINE TYPE="本文" X="1812" Y="775" WIDTH="87" HEIGHT="1709" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="以テ空ヨリ飛入テ。鉢ヲ捧テ此女ノ煎餅ヲ食フ所ニ至テ煎餅ヲ乞。女深ク借テ更ニ" />
+    <LINE TYPE="本文" X="1744" Y="773" WIDTH="85" HEIGHT="1717" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="不來 供養シ。朝ヨリ未時マデ立テ乞ニ。女ノ云ク。縫ヒ立死給トモ我レ更ニ不ニ供" />
+    <LINE TYPE="本文" X="1673" Y="771" WIDTH="85" HEIGHT="1719" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="義」ト。其時ニ食者倒テ死給ス。忽ニ退キ香家ノ内ニ滿テ上下ノ人疑合ヘル事無限" />
+    <LINE TYPE="本文" X="1604" Y="774" WIDTH="82" HEIGHT="1716" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="リ。女人ヲ催テ曳捨ムト思テ。先ヅ三人ヲ以テ曳スルニ不動カ。數人ヲ加ヘツヽ與" />
+    <LINE TYPE="本文" X="1533" Y="779" WIDTH="83" HEIGHT="1710" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="スルニ不動カ。百千人ヲ以テ曳スルニ彌ヨ重ク成テ不動カ。是キ各彌羅堪ヘ。女" />
+    <LINE TYPE="本文" X="1466" Y="769" WIDTH="80" HEIGHT="1715" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="尊者ニ向テ咒テ云ク。汝ヂ和上蘇生シ給ヘラバ我黨餅ヲ不惜シテ與ヘ申サムト。" />
+    <LINE TYPE="本文" X="1398" Y="767" WIDTH="83" HEIGHT="1718" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="其時ニ筆者忽ニ蘇生シテ立テ又乞フ。女ノ思樣不供養」バ又モゾ死スルト思テ。" />
+    <LINE TYPE="本文" X="1327" Y="767" WIDTH="79" HEIGHT="1718" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="鉢ヲ取テ煎餅二枚ヲ與ルニ。鉢ニ煎餅五枚有リ。女三枚ヲバ取返サムト爲ル時ニ。" />
+  <LINE TYPE="本文" X="1259" Y="770" WIDTH="80" HEIGHT="1716" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="相ヒ互ニ鉢ヲ曳シロリ。其時和上手ヲ放チテ鉢ヲ捻ツ。其鉢忽ニ女ノ鼻ノ上ニ付" />
+    <LINE TYPE="本文" X="1191" Y="776" WIDTH="81" HEIGHT="1707" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヌ。取テ去ト爲ルニ更ニ不堪。灸テ居タルガ如クシテ不離レ。其時ニ女和上ニ向" />
+    <LINE TYPE="本文" X="1121" Y="772" WIDTH="80" HEIGHT="1712" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="テ手ヲ摺テ此苦ヲ免シ給ヘト請フ。和上ノ云ク。我力ラ更ニ不及バ。汝ヂ速ニ我" />
+    <LINE TYPE="本文" X="1054" Y="768" WIDTH="81" HEIGHT="1714" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="大師佛ノ御許ニ詣テ問ヒ奉レ。然ラバ我汝ヲ具シテ佛ノ御許ニ將參ルベシト。女" />
+    <SHAPE><POLYGON POINTS="1049,765,1049,2495,2176,2495,2176,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.304">
+    <LINE TYPE="本文" X="969" Y="901" WIDTH="56" HEIGHT="838" CONF="0.279" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷二 跋提長者妻慳貪女語" />
+  <SHAPE><POLYGON POINTS="969,901,969,1738,1025,1738,1025,901" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="969" Y="901" WIDTH="56" HEIGHT="838" CONF="0.787" />
+  <BLOCK TYPE="柱" X="3720" Y="922" WIDTH="39" HEIGHT="838" CONF="0.411" />
+  <BLOCK TYPE="ノンブル" X="964" Y="2096" WIDTH="37" HEIGHT="69" CONF="0.738" />
+  <BLOCK TYPE="ノンブル" X="3723" Y="2112" WIDTH="34" HEIGHT="72" CONF="0.643" />
+  <BLOCK TYPE="ノンブル" X="79" Y="2880" WIDTH="50" HEIGHT="20" CONF="0.269" />
+  <BLOCK TYPE="ルビ" X="3308" Y="1948" WIDTH="22" HEIGHT="60" CONF="0.474" />
+  <BLOCK TYPE="ルビ" X="1265" Y="967" WIDTH="19" HEIGHT="60" CONF="0.385" />
+  <BLOCK TYPE="ルビ" X="3022" Y="1149" WIDTH="23" HEIGHT="77" CONF="0.337" />
+</PAGE>
+
+</OCRDATASET>

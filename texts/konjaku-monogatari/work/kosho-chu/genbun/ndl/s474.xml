@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s474.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="3209" Y="628" WIDTH="45" HEIGHT="1693" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="りけり。さてこの侍、その後見えざりければ、あやしがりて守たづねさせければ、北山にたふとき聖あり" />
+    <LINE TYPE="本文" X="3134" Y="627" WIDTH="43" HEIGHT="1694" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="けり。そこへ行きて、この得たる衣を二つながらとらせていひけるやう、年まかり老いぬる身の、不幸年" />
+  <LINE TYPE="本文" X="3059" Y="626" WIDTH="43" HEIGHT="1694" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="をおひてまさる。この生のことは益もなき身に候ふめり。後生をだにいかでかとおぼえて、法師にまか" />
+    <LINE TYPE="本文" X="2983" Y="627" WIDTH="45" HEIGHT="1694" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="りならんと思ひ侍れど、戒の師に奉るべき物さぶらはねば、今にすごし候ひつるに、かく思ひがけぬも" />
+    <LINE TYPE="本文" X="2908" Y="628" WIDTH="44" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="のを給びたれば、かぎりなくうれしく思ひ給へて、これを布施にまゐらするなりとて、法師になさせた" />
+    <LINE TYPE="本文" X="2836" Y="624" WIDTH="42" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="まへと、涙にむせかへりてなく〳〵いひければ、聖いみじうたふとがりて、法師になしてけり。さてそこ" />
+    <LINE TYPE="本文" X="2766" Y="623" WIDTH="40" HEIGHT="1098" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="よりゆく方もなくて失せにけり。あり所もしらずなりにけるとか。" />
+    <SHAPE><POLYGON POINTS="2767,623,2767,2324,3262,2324,3262,623" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="タイトル本文" X="2640" Y="734" WIDTH="53" HEIGHT="1103" CONF="0.954" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="讃岐國多度郡五位聞法卽出家語 第十四" />
+  <SHAPE><POLYGON POINTS="2640,734,2640,1837,2693,1837,2693,734" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.977">
+    <LINE TYPE="本文" X="2533" Y="583" WIDTH="47" HEIGHT="1738" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="今昔讃岐國多度ノ郡ノ鄕ニ名ハ不知ズ源大夫ト云フ者有ケリ心極テ猛 シ然生ヲ以テ業トス日夜朝暮ニ山" />
+    <LINE TYPE="本文" X="2457" Y="584" WIDTH="47" HEIGHT="1733" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="野ニ行テ鹿鳥ヲ狩リ河海ニ臨テ魚ヲ捕ル亦人ノ頸ヲ切リ足手ヲ不 折ヌ日ハ少クゾ有ケル亦因果ヲ不知シテ三寶ヲ" />
+    <LINE TYPE="本文" X="2379" Y="585" WIDTH="47" HEIGHT="1733" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="不信ズ何ニ況ヤ法師ト云ハム者ヲバ故ラニ忌テ當 不寄リケ如此シ惡奇異キ惡人ニテ有サレ國ノ人モ皆恐ナゾ" />
+    <LINE TYPE="本文" X="2302" Y="583" WIDTH="49" HEIGHT="1730" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="有ケル而ル間此ノ人郞等四五人許ヲ相ヒ具シテ鹿共多ク取セテ山ヨリ返ル道ニ堂ノ有ケル人多ク集ヲ見テ此レハ" />
+    <LINE TYPE="本文" X="2227" Y="584" WIDTH="49" HEIGHT="1733" CONF="0.915" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="何事爲ル所ゾト問ケル郎等此レハ堂也講ヲ行ニ侍ルメ講ヲ行フト云フハ佛經ヲ供養スル事也哀レニ貴ク侍ル事也ト" />
+    <LINE TYPE="本文" X="2152" Y="586" WIDTH="48" HEIGHT="1731" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="云 五位然ル態ヲ爲ル者有トハ髴ニ時々聞クシ此ク目近クハ不見リツ何ナル事ヲ云フゾ去來行テ聞カム暫ク留レト" />
+  <LINE TYPE="本文" X="2079" Y="588" WIDTH="47" HEIGHT="1725" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="云テ馬ヨリ下ヌ然レバ郞等共モ皆下ヲ此レハ何ナル事 ス有ラム講師ナム後 不便ノ態カナ思フ程ニ五位只步ビ" />
+    <SHAPE><POLYGON POINTS="2080,582,2080,2321,2581,2321,2581,582" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="1909" Y="596" WIDTH="47" HEIGHT="1727" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ニ歩ビ寄テ堂ニ入ルヲ此ノ講ノ庭ニ有ル者共モ此ル惡人ノ入來レバ何ナル事セス有ムト思テ恐ヲ恐ダ騷テ出ヌル者モ" />
+    <LINE TYPE="本文" X="1837" Y="586" WIDTH="49" HEIGHT="1737" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="有リ五位並居タル人ヲ押分テ入レバ風ニ靡ク草ノ樣ニ靡タル中ヲ分ケ行テ高座ノ傍ニ居講師ニ目ヲ見合ヲ云ク講師ハ" />
+    <LINE TYPE="本文" X="1760" Y="587" WIDTH="51" HEIGHT="1738" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="何ナル事ヲ云ヒ居タル我ガ心ニ現ニト思ム許ノ事ヲ云ヒ聞セヨ不然ズバ便无カリ者ソト云テ前ニ差タル刀ヲ押廻シテ" />
+    <LINE TYPE="本文" X="1683" Y="584" WIDTH="53" HEIGHT="1743" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="居タリ講師極テ不祥ニモ値 恐クテ云ハツ事ノ始終モ不思デ引キ被落レス思ケル智惠有ケル者ニテ助ケ給" />
+    <LINE TYPE="本文" X="1607" Y="588" WIDTH="53" HEIGHT="1735" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ヘト念ジテ答ヘテ云ク此ヨリ西ニ多ノ世界ヲ過テ佛ケ在マス阿彌陀佛ト申ス其ノ佛心廣クシ年來罪ヲ造リ積タル人トモ" />
+    <LINE TYPE="本文" X="1531" Y="583" WIDTH="54" HEIGHT="1742" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="思ヒ返シテ一度阿彌陀佛ト申シ 必ズ其ノ人ヲ迎テ樂ク微妙キ國ニ思ヒト思フ事叶フ身ト生シテ遂ニハ佛トヲ成ルト五" />
+    <LINE TYPE="本文" X="1457" Y="582" WIDTH="52" HEIGHT="1737" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="位此レヲ聞テ云ク其ノ佛ハ人ヲ哀ビ給ヒテ我テモ惱ミ不給 講師ノ云ク然也ト五位ノ云ク然ラバ我レ其ノ佛ノ名ヲ" />
+    <LINE TYPE="本文" X="1382" Y="583" WIDTH="54" HEIGHT="1737" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="呼ビ奉 答ヘ給ヒテム講師ノ云ク其レヲ實ノ心ヲ至テ呼ビ奉ラバ何ドカ答ヘ不レ給ヲ五位ノ云ク其ノ佛ハ何ナル人ヲ" />
+    <LINE TYPE="本文" X="1305" Y="581" WIDTH="56" HEIGHT="1742" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="吉トハ宣ソ講師ノ云ク人ノ他人ヨ子ヲ哀レト思フ如クニ佛モ誰ヲモ憾シト不思想サキ御弟子ニ成ル今少シ思ヒ給" />
+    <LINE TYPE="本文" X="1232" Y="582" WIDTH="53" HEIGHT="1740" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="フ也ト五位ノ云ク何ナル弟子トハ云フ講師ノ云ク今日ノ講師ノ樣ニ頭ヲ剃タル者ハ皆佛ノ御弟子也男モ女モ御弟" />
+    <LINE TYPE="本文" X="1155" Y="579" WIDTH="55" HEIGHT="1742" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="子ヲシ尙頭ヲ剃レバ增ル事也ト五位此レヲ聞テ然ハ我ガ此ノ頭刺レト云フ講師哀レニ貴キ事ニ有レ 只今俄ニ何デカ" />
+    <LINE TYPE="本文" X="1080" Y="578" WIDTH="54" HEIGHT="1744" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="其ノ御頭ヲバ剃ラム實ニ思ス事 ラ家ニ返テ妻子眷屬サド云ヒ合セテ萬ヲ拈テ剃リ給 五位ノ云ク汝デ佛ノ御弟子" />
+    <LINE TYPE="本文" X="1002" Y="579" WIDTH="52" HEIGHT="1743" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ト名乘チ佛ハ虛言无キト云テ御弟子ニ成タル人ヲバ哀レト思スト云テ何ニ忽ニ舌ヲ返テ後ニ剃レト云フゾ糸不當タ事" />
+    <LINE TYPE="本文" X="927" Y="579" WIDTH="54" HEIGHT="1737" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="也ト云テ刀ヲバ拔テ自ラ髻ヲ根際ヨリ切ツ此ル惡人ノ俄ニ此ク髻ヲ切ツレ何ナル事出來ヌラム講師モ周テ物モ不云ズ" />
+    <LINE TYPE="本文" X="852" Y="579" WIDTH="55" HEIGHT="1737" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="其ノ庭ニ居タル者共モ嗅リ合タリ亦郞等共此レヲ聞テ我ガ君ハ何ナル事ノ御スルヅ太刀ヲ拔キ箭ヲ番テ走リ入來タリ" />
+    <LINE TYPE="本文" X="775" Y="580" WIDTH="56" HEIGHT="1738" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="主此レヲ見テ大キニ音ヲ擧テ郞等共ヲ靜メテ云ク汝等ハ我ガ吉キ身ト成ラム爲ルヲ何ニ思ナ妨グ 爲ルソ今朝マテ汝" />
+  <SHAPE><POLYGON POINTS="770,578,770,2328,1957,2328,1957,578" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="723" Y="667" WIDTH="36" HEIGHT="256" CONF="0.862" />
+  <BLOCK TYPE="柱" X="3289" Y="673" WIDTH="34" HEIGHT="256" CONF="0.823" />
+  <BLOCK TYPE="ノンブル" X="3287" Y="1946" WIDTH="31" HEIGHT="85" CONF="0.814" />
+  <BLOCK TYPE="ノンブル" X="716" Y="1939" WIDTH="30" HEIGHT="76" CONF="0.781" />
+  <BLOCK TYPE="ルビ" X="2196" Y="1083" WIDTH="21" HEIGHT="900" CONF="0.685" />
+  <BLOCK TYPE="ルビ" X="2423" Y="1681" WIDTH="19" HEIGHT="140" CONF="0.632" />
+  <BLOCK TYPE="ルビ" X="1129" Y="1645" WIDTH="18" HEIGHT="74" CONF="0.616" />
+  <BLOCK TYPE="ルビ" X="1212" Y="871" WIDTH="19" HEIGHT="36" CONF="0.552" />
+  <BLOCK TYPE="ルビ" X="973" Y="2071" WIDTH="18" HEIGHT="41" CONF="0.444" />
+  <BLOCK TYPE="ルビ" X="906" Y="923" WIDTH="19" HEIGHT="41" CONF="0.408" />
+  <BLOCK TYPE="ルビ" X="905" Y="936" WIDTH="22" HEIGHT="981" CONF="0.274" />
+</PAGE>
+
+</OCRDATASET>

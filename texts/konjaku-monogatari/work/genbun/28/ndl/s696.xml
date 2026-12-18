@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s696.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.853">
+    <LINE TYPE="タイトル本文" X="3455" Y="447" WIDTH="41" HEIGHT="213" CONF="0.463" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="呆、一本作量" />
+  <SHAPE><POLYGON POINTS="3455,447,3455,660,3496,660,3496,447" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="本文" X="3833" Y="902" WIDTH="51" HEIGHT="1395" CONF="0.562" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿八御讀經所僧醉非死語第十七千三百二十二" />
+    <SHAPE><POLYGON POINTS="3833,902,3833,2297,3884,2297,3884,902" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3727" Y="764" WIDTH="66" HEIGHT="1698" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="僧ハ死前病テ落居テ不死ズ成ヌ。即チ其ノ由ヲ左大臣殿聞セ給テ。哀ガリ歎カセ" />
+    <LINE TYPE="本文" X="3655" Y="765" WIDTH="71" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="給フ事无限シ。貧カラツル僧ナレバ何カヤスラムト押量ラセ給テ。罪ノ所ニ絹布" />
+    <LINE TYPE="本文" X="3588" Y="767" WIDTH="66" HEIGHT="1704" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="米ナド多ク給ヒタリケレバ。外ニ有ル弟子童子ナド多ク來リ集テ。車ニ乘セテ葬テ" />
+    <LINE TYPE="本文" X="3521" Y="775" WIDTH="64" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="タリ。而ル間東大寺ニ有ル□□ト云ノ僧同ク御讀經ニ候ヒクルニ。其レモ殿ノ過近" />
+    <LINE TYPE="本文" X="3451" Y="774" WIDTH="66" HEIGHT="1701" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="キ所ニ果僧ト同ジ房ニ宿シタリクルニ。其ノ同宿ノ僧ノ見クレバ。□弟子ノ下法師" />
+    <LINE TYPE="本文" X="3379" Y="777" WIDTH="65" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ呼デ私語テ物ヘ遣ツ。要事有テ物へ道ニコソハ有ラメト見ル程ニ。即チ下法師道" />
+    <LINE TYPE="本文" X="3310" Y="775" WIDTH="66" HEIGHT="1697" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="リ來スメリ。袖ニ物ヲ入レテ袖ヲ覆テ隱シテ持來タリ。置クヲ見レバ平茸ヲ一袖ニ" />
+    <LINE TYPE="本文" X="3238" Y="774" WIDTH="65" HEIGHT="1696" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="入レテ持來タル也クリ。此ノ僧此ハ何ゾノ平茸ニカ有ラム。近來此ク奇異キ事有ル" />
+    <LINE TYPE="本文" X="3168" Y="772" WIDTH="64" HEIGHT="1561" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="比。何ナル平茸ニカ有ラムト怖シテ見居タルニ。暫許有テ燒潰ニシテ持來ス。" />
+  <LINE TYPE="本文" X="3098" Y="770" WIDTH="66" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="飯ニモ不合セデ。只此ノ半茸ノ限ヲ皆食ツ。同宿ノ僧此レヲ見テ。此ハ何ゾノ平茸" />
+    <LINE TYPE="本文" X="3029" Y="779" WIDTH="64" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ俄ニ食ゾト問ヘバ。□ガ云ク。此レハ□ガ食テ死タル平茸ヲ取ニ遣ハシテ食" />
+    <LINE TYPE="本文" X="2957" Y="774" WIDTH="65" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="也ト。同宿ノ僧此ハ何ニシ給フ事ゾ。物ニ狂ヒ給フカト云ヘバ。〕□欲ク侍レバト" />
+    <LINE TYPE="本文" X="2887" Y="776" WIDTH="66" HEIGHT="1706" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="答ヘテ。何ニトモ不思タラデ食ヲ。同宿ノ僧制シ可敢クモ非ス程ナレバ。此ク見置" />
+    <LINE TYPE="本文" X="2820" Y="789" WIDTH="60" HEIGHT="1687" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="マヽニ忍デ殿ニ參フ。亦極キ事出詣來候ヒナムトス。然ミノ事ナム候フト申サスレ" />
+    <LINE TYPE="本文" X="2752" Y="787" WIDTH="61" HEIGHT="1694" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="バ。殿此レヲ聞セ給テ奇異キ事カナヽド仰セ給フ程ニ。□御讀經ノ時繼トテ參" />
+    <LINE TYPE="本文" X="2683" Y="791" WIDTH="64" HEIGHT="1688" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ヌ。殿何ニ思テ此ル平茸ヲバ食クルゾト問ハセ給ヘバ。□ガ申ク。□ガ葬料ヲ" />
+    <SHAPE><POLYGON POINTS="2680,765,2680,2483,3790,2483,3790,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.842">
+    <LINE TYPE="本文" X="1294" Y="450" WIDTH="39" HEIGHT="199" CONF="0.431" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="ヌ、一本作タ" />
+    <SHAPE><POLYGON POINTS="1294,450,1294,649,1333,649,1333,450" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2164" Y="774" WIDTH="72" HEIGHT="1708" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="給ハリテ耻テ不見給ハズ成スルガウラヤマシク候也。□モ死候ヒナムニ。大路" />
+    <LINE TYPE="本文" X="2092" Y="782" WIDTH="72" HEIGHT="1694" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ニコソハ被芽候ハメ。然レバ□モ茸ヲ食テ死ニ候ナバ。□ガ樣ニ非祈給ハリ" />
+    <LINE TYPE="本文" X="2024" Y="773" WIDTH="72" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="檢スベカメリト思給ヘテ食ヒ候ヒツル也。其レニ不死ズ成リ候ヒヌレバト申シク" />
+    <LINE TYPE="本文" X="1950" Y="784" WIDTH="75" HEIGHT="1693" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="レバ。殿物ニ狂フ僧カナト仰セ給ヒテナム咲ハセ給ヒケル。然レバ早ウ極キ毒茸ヲ" />
+    <LINE TYPE="本文" X="1881" Y="775" WIDTH="73" HEIGHT="1705" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="食ヘアモ不醉ヌ事ニテ有ケルヲバ。人ヲ愕カサムトテ此ク云居ル也タリ。其ノ比" />
+    <LINE TYPE="本文" X="1814" Y="784" WIDTH="72" HEIGHT="1694" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ハ此ノ事ヲナム世ニ語テ咲ヒクル。然レバ茸ヲ食テ醉テ忽ニ死ヌル人モ有リ。亦此" />
+    <LINE TYPE="本文" X="1746" Y="781" WIDTH="68" HEIGHT="1692" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ク不死ス人モ有レバ。定メテ食フ樣ノ有ルニコソハ有ラメトナム。語リ傳ヘタル" />
+    <LINE TYPE="本文" X="1708" Y="779" WIDTH="37" HEIGHT="107" CONF="0.777" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="32" STRING="トヤ。" />
+  <LINE TYPE="本文" X="1618" Y="808" WIDTH="58" HEIGHT="758" CONF="0.858" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="33" STRING="金峯山別當食毒茸不醉語第十八。" />
+    <LINE TYPE="本文" X="1534" Y="765" WIDTH="76" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔。金峯山ノ別當ニテ有クル老僧有ケリ。古ハ金峯山ノ別當ハ彼ノ山ノ一嶋ヲナ" />
+    <LINE TYPE="本文" X="1465" Y="771" WIDTH="76" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ム用ケル。近ウ成テ然ハ元キ也クリ。其レニ年來一郎ナル老僧別當ニテ有ケルニ。" />
+    <LINE TYPE="本文" X="1395" Y="767" WIDTH="75" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="次ノ龍ナル僧有テ。此ノ別當早ウ死子カシ。我レ別當ニ成ラムト懃ニ思ケレドモ。" />
+    <LINE TYPE="本文" X="1319" Y="766" WIDTH="76" HEIGHT="1708" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="強ヨ強コトシテ死ニ氣モ无カリクレバ。此ノ二腑ノ僧思ヒ侘テ思ヒ得ル樣。此ノ別" />
+    <LINE TYPE="本文" X="1253" Y="762" WIDTH="75" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="當ガ年ハ八十ニ餘スレドモ。身スコヤカニ七十ニ无ク强ミトシテ有ニ。我レモ既ニ" />
+    <LINE TYPE="本文" X="1181" Y="764" WIDTH="77" HEIGHT="1700" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="七十ニ成ヌ。若シ我レ別當ニモ不」成デ前ニ死ヌル事モヅ有ル。然レバ此ノ別當ヲ" />
+    <LINE TYPE="本文" X="1112" Y="762" WIDTH="76" HEIGHT="1708" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="打致サセムモ聞エ現ハナリヌベケレバ。只毒ヲ食セテ致シテムト思フ心付ス。三寳" />
+    <SHAPE><POLYGON POINTS="1107,763,1107,2485,2237,2485,2237,763" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="本文" X="1021" Y="897" WIDTH="55" HEIGHT="1401" CONF="0.639" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷廿八金峯山別當食壽茸不醉語第十八千三百二十三" />
+    <SHAPE><POLYGON POINTS="1021,897,1021,2298,1076,2298,1076,897" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

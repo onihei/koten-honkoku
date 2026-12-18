@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s701.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.869">
+    <LINE TYPE="割注" X="3677" Y="425" WIDTH="41" HEIGHT="169" CONF="0.841" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ヘ、一本元" />
+    <LINE TYPE="本文" X="3609" Y="425" WIDTH="36" HEIGHT="201" CONF="0.353" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ク、一本作ウ" />
+    <SHAPE><POLYGON POINTS="3600,424,3600,627,3719,627,3719,424" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.877">
+    <LINE TYPE="タイトル本文" X="3845" Y="886" WIDTH="44" HEIGHT="1397" CONF="0.737" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿八穀斷聖人持米被咲語第廿四千三百三十二" />
+  <SHAPE><POLYGON POINTS="3845,886,3845,2283,3889,2283,3889,886" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3741" Y="744" WIDTH="55" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="盛レト宜ヘバ。侍匙ニ飯ヲ救ツヽ高ヤカニ盛上テ。高ニ水ヲ少シ入レテ奉タレバ。" />
+    <LINE TYPE="本文" X="3670" Y="743" WIDTH="54" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="中納言葉ヲ引コセテ錠ヲ持上給タルニ。然許大キナル手ニ取納ヘルニ大キナル錠" />
+    <LINE TYPE="本文" X="3600" Y="747" WIDTH="55" HEIGHT="1705" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="カナト見ユルニ。氣シクハ非ヌ程ナルベシ。先ヅ干瓜ヲ三切許ニ食切テ三ツ許食" />
+    <LINE TYPE="本文" X="3529" Y="752" WIDTH="54" HEIGHT="1694" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ツ。次ニ鮨鮎ヲ二切許ニ食切テ。五ツ六ツ許安ラカニ食ツ。次ニ水飯ヲ引寄セテ。二" />
+  <LINE TYPE="本文" X="3460" Y="744" WIDTH="55" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="度許□箸廻シ給フト見ル程ニ飯失スレバ。亦盛レトテ錠ヲ指遣リ給フ。其ノ時ニ" />
+    <LINE TYPE="本文" X="3389" Y="741" WIDTH="56" HEIGHT="1703" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="□水飯ヲ役ト食トモ。此ノ定ニダニ食サバ更ニ御太リ可止マルベキニ非ズト" />
+    <LINE TYPE="本文" X="3318" Y="743" WIDTH="58" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="云テ。迯テ去テ後ニ人ニ語テナム咲ケル。然レバ此ノ中納言彌ヨ太リテ。相撲人ノ" />
+    <LINE TYPE="本文" X="3253" Y="743" WIDTH="48" HEIGHT="870" CONF="0.884" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="樣ニテゾ有ケルトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3184" Y="791" WIDTH="50" HEIGHT="636" CONF="0.901" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="殺斷聖人持米被咲語第廿四。" />
+    <LINE TYPE="本文" X="3110" Y="743" WIDTH="56" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="今昔。文德天皇ノ御代ニ。波太岐ノ山ト云フ所ニ聖人有クリ。穀ヲ斷テ年來テ經ニ" />
+    <LINE TYPE="本文" X="3042" Y="745" WIDTH="52" HEIGHT="1709" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="クリ。天皇此ノ由ヲ聞食テ召出シテ。神泉ニ被居テ皈依セサセ給フ事无限シ。此" />
+    <LINE TYPE="本文" X="2970" Y="757" WIDTH="56" HEIGHT="1697" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ノ聖人永ク穀ヲ斷タル者ナレバ。木ノ葉ヲ以テ食トシテナム有ケル。而ル間若ク勇" />
+    <LINE TYPE="本文" X="2902" Y="750" WIDTH="53" HEIGHT="1698" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="タル殿上人ノ物咲スル數。去來行テ彼ノ穀斷ノ聖人見ムト云テ。彼ノ聖人ノ居タル" />
+    <LINE TYPE="本文" X="2830" Y="744" WIDTH="57" HEIGHT="1705" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="所ニ行ス。聖人ノ極ク貴氣ニテ居タルヲ見テ。殿上人共禮拜シテ問テ云。聖人穀ヲ" />
+    <LINE TYPE="本文" X="2756" Y="745" WIDTH="56" HEIGHT="1701" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="斷テ何年セニ成セ給ヒス。亦年ハ何ニカ成給フト。聖人ノ云。年既ニ七十ニ罷成タ" />
+    <LINE TYPE="本文" X="2687" Y="753" WIDTH="53" HEIGHT="1702" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ルニ。若ヨリ穀ヲ斷タレバ五十余年ニハ罷リ成スト云フ。聞テ一人ノ殿上人忍デ云" />
+    <SHAPE><POLYGON POINTS="2683,740,2683,2454,3797,2454,3797,740" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="本文" X="1617" Y="439" WIDTH="44" HEIGHT="230" CONF="0.435" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="思テ、一本元、" />
+    <LINE TYPE="本文" X="1586" Y="438" WIDTH="37" HEIGHT="73" CONF="0.475" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="當衍" />
+    <SHAPE><POLYGON POINTS="1587,437,1587,669,1661,669,1661,437" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.843">
+    <LINE TYPE="本文" X="1197" Y="446" WIDTH="41" HEIGHT="237" CONF="0.429" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="ヌ、原作ス、據" />
+    <LINE TYPE="本文" X="1167" Y="448" WIDTH="33" HEIGHT="97" CONF="0.429" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="一本改" />
+    <SHAPE><POLYGON POINTS="1165,445,1165,682,1238,682,1238,445" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2083" Y="774" WIDTH="61" HEIGHT="1694" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ク。豐斷ノシタル尿ハ何樣ニカ有ラム。例ノ人ノニハ不似ジカシ。去來行テ見ムト" />
+    <LINE TYPE="本文" X="2015" Y="771" WIDTH="61" HEIGHT="1697" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="云合セテ。二三人許別ニ行テ見レバ。米ノヲ多ク□量タリ。此レヲ見テ穀斷ハ爭デ" />
+    <LINE TYPE="本文" X="1946" Y="764" WIDTH="61" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="此クハ可爲キゾト怪ビ疑ヒテ。聖人ノ居所ニ返リ行タレバ。聖人白地ニ立去タル" />
+    <LINE TYPE="本文" X="1873" Y="766" WIDTH="62" HEIGHT="1698" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="間ニ。居タル疊ヲ引返シテ見レバ。板敷ニ穴有リ。下ニ土ヲ少シ堀タリ。怪シト思テ" />
+    <LINE TYPE="本文" X="1801" Y="763" WIDTH="63" HEIGHT="1710" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="吉ク見レバ。布ノ袋ニ白キ米ヲ黌テ置タリ。殿上人共此ヲ見テ然レバコト思テ。曩" />
+    <LINE TYPE="本文" X="1728" Y="771" WIDTH="64" HEIGHT="1704" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ本ノ如ク敷テ居ルニ聖人返ヌ。其ノ時ニ殿上人其類咲テ。米屎ノ聖〻ト呼喋テ咲" />
+    <LINE TYPE="本文" X="1658" Y="768" WIDTH="63" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ケレバ。聖人耻ヲ迯テ去ケリ。其ノ後行キ方ヲ人不」知ズシテ止ニケリ。早ウ人ノ謀" />
+    <LINE TYPE="本文" X="1585" Y="764" WIDTH="62" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="デ彼貴ムトテ「思テ。」。密ニ米ヲ隱シテ持リクルヲ不」知シテ。穀斷ト知テ天皇モ皈" />
+    <LINE TYPE="本文" X="1520" Y="759" WIDTH="59" HEIGHT="1276" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="依セサセ給ヒ。人モ貴ビクル也ケリトナム語リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="1457" Y="811" WIDTH="53" HEIGHT="721" CONF="0.880" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="39" STRING="彈正彌源顯定出閑被咲語第廿五。" />
+  <LINE TYPE="本文" X="1376" Y="754" WIDTH="66" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="今昔。藤原ノ範國ト云人有ケリ。五位ノ藏人ニテ有クル時。小野ノ宮ノ實養ノ右ノ" />
+    <LINE TYPE="本文" X="1306" Y="757" WIDTH="64" HEIGHT="1708" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="大臣ト申ス人。陣ノ御座ニ着テ上卿トシテ事定メ給ヒタルニ。彼ノ範圍ハ五位ノ繼" />
+    <LINE TYPE="本文" X="1233" Y="755" WIDTH="65" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="事ニテ申文ヲ給ハラムガ爲ニ。陣ノ御座ニ向テ上卿ノ仰セヲ奉ル間。彈正弼源ノ顯" />
+    <LINE TYPE="本文" X="1167" Y="756" WIDTH="62" HEIGHT="1694" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="定ト云フ人殿上人ニテ有ケルガ。南殿ノ東ノ妻ニシテ閉ヲ搔出ス。上卿ハ奧ノ方ニ" />
+    <LINE TYPE="本文" X="1093" Y="754" WIDTH="64" HEIGHT="1706" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="御スレバ否不見給ズ。範國ハ陣ノ御座ノ南ノ上ニテ此レヲ見テ。可咲キニ不堪" />
+    <LINE TYPE="本文" X="1027" Y="757" WIDTH="60" HEIGHT="1695" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="ズシテ咲ヌ。上卿範國ガ咲ヲ見テ案内ヲ不知給ズシテ。何カデ汝ハ公ノ宣ヲ仰セ" />
+    <SHAPE><POLYGON POINTS="1024,754,1024,2475,2143,2475,2143,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.775">
+    <LINE TYPE="本文" X="933" Y="892" WIDTH="49" HEIGHT="1392" CONF="0.584" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="今昔物語卷廿八源藏定出開被咲語第廿五千三百三十三" />
+    <SHAPE><POLYGON POINTS="934,892,934,2286,982,2286,982,892" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

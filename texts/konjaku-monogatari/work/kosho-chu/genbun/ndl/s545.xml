@@ -1,0 +1,76 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s545.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.543">
+    <LINE TYPE="本文" X="3157" Y="370" WIDTH="29" HEIGHT="131" CONF="0.373" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="△一本眠ニ" />
+    <LINE TYPE="割注" X="3128" Y="367" WIDTH="26" HEIGHT="50" CONF="0.666" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="作ル" />
+  <SHAPE><POLYGON POINTS="3126,367,3126,500,3187,500,3187,367" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.736">
+    <LINE TYPE="本文" X="2868" Y="363" WIDTH="28" HEIGHT="142" CONF="0.275" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="仕レム一本" />
+    <LINE TYPE="割注" X="2818" Y="367" WIDTH="41" HEIGHT="139" CONF="0.661" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="仕ヘムニ作" />
+  <SHAPE><POLYGON POINTS="2816,364,2816,508,2898,508,2898,364" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3222" Y="577" WIDTH="43" HEIGHT="1727" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="水此ノ下ノ僧ノ上ニ灑ギ懸ルト思フ時ニ僧ノ衣ニ火付テ只燃ニ燃ヌ其ノ時ニ僧音ヲ擧テ叫テ迷フ只燒ニ燒ル時ニ庭ニ" />
+    <LINE TYPE="本文" X="3146" Y="575" WIDTH="44" HEIGHT="1731" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="臥シ丸ヅ其ノ時ニ菴ノ聖人睡リ醒テ目ヲ見開テ此レヲ見テ亦散杖ヲ香水ニ差シ浸シテ此ノ燒迷フ僧ノ頭ニ瀝グ其ノ" />
+    <LINE TYPE="本文" X="3065" Y="575" WIDTH="48" HEIGHT="1734" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="時火消シ菴ノ聖人寄リ來リ何ゾノ御房ノ座シテ此ル目ヲ見給ゾト云ウレ下ノ僧答ヲ云ク平來吉野河ノ邊ニ菴室ヲ" />
+    <LINE TYPE="本文" X="2991" Y="574" WIDTH="46" HEIGHT="1737" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="造テ行フ修行者聖人ニ候フ而ルニ水上ヨリ常ニ水瓶飛ビ來テ水ヲ汲シヲ怪シク見給ヘテ何ナル人ノ水瓶ニカ有ラム尋" />
+    <LINE TYPE="本文" X="2913" Y="574" WIDTH="45" HEIGHT="1738" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ネニ參リ御見給テ試ミ申サム思テ加持シ申此ク極キ目ヲ見給返々ス貴ノ忝ク思ヒ奉ル今ハ御弟子ト成" />
+    <LINE TYPE="本文" X="2840" Y="573" WIDTH="44" HEIGHT="1737" CONF="0.886" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="テ仕レム云サレ菴ノ聖人糸吉キ事也ト云テ目ヲ見延テ此ノ僧ヲ何ニモ思タル氣色モ无クテ有ケル下ノ僧ハ我レ智リ无" />
+    <LINE TYPE="本文" X="2763" Y="574" WIDTH="46" HEIGHT="1738" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ク悟慢ノ心ヲ成ルヲ三寶ノ慓シト思テ此ル増ル聖人ニ値ハセ給也タリ悔ヒ悲ビテ本ノ菴ニ返リ然レバ人我ガ身賢" />
+  <LINE TYPE="本文" X="2688" Y="578" WIDTH="44" HEIGHT="658" CONF="0.918" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="シト思テ嬌慢ヲ不可成ズム語リ傳ルタトヤ" />
+    <LINE TYPE="本文" X="2612" Y="610" WIDTH="41" HEIGHT="601" CONF="0.917" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="宇治拾遺物語卷十三清瀧川聖の事" />
+    <LINE TYPE="本文" X="2537" Y="609" WIDTH="43" HEIGHT="1701" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="今はむかし、淸瀧川の奧に、柴の庵を作りて行ふ僧ありけり。水ほしき時は水瓶を飛ばして、汲みにやり" />
+    <LINE TYPE="本文" X="2460" Y="612" WIDTH="41" HEIGHT="1696" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="て飮みけり。年へにければ、かばかりの行者はあらじと、時々慢心起りけり。かゝりけるほどに、我が居" />
+    <LINE TYPE="本文" X="2388" Y="609" WIDTH="40" HEIGHT="1698" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="たる上ざまより水瓶來て水を汲む。如何なる物の、又かくはするやらんと、そねましく覺えければ、見あ" />
+    <LINE TYPE="本文" X="2314" Y="608" WIDTH="43" HEIGHT="1696" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="らはさんと思ふほどに、例の水瓶飛び來て水を汲みて行く。その時水瓶につきて行きて見るに、水上に五" />
+    <LINE TYPE="本文" X="2237" Y="608" WIDTH="43" HEIGHT="1696" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="六十町のぼりて庵見ゆ。行きて見れば、三間ばかりなる庵あり。持佛堂別にいみじく造りたり。まことに" />
+    <LINE TYPE="本文" X="2163" Y="614" WIDTH="40" HEIGHT="1693" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="いみじう貴し。物きよくすまひたり。庭に橘の木あり。木の下に行き通ひしたる跡あり。閼伽棚の下に花" />
+    <LINE TYPE="本文" X="2084" Y="608" WIDTH="43" HEIGHT="1695" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="がら多く積れり。砌に苔むしたり。神さびたる事かぎりなし。窓の隙よりのぞけば、机に經多く卷きさし" />
+    <SHAPE><POLYGON POINTS="2082,574,2082,2313,3269,2313,3269,574" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.954">
+    <LINE TYPE="本文" X="1867" Y="590" WIDTH="40" HEIGHT="1710" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="たるなどあり。不斷香の煙滿ちたり。よく見れば、年七八十ばかりなる僧の貴げなる、五鈷を握り脇足に" />
+    <LINE TYPE="本文" X="1791" Y="604" WIDTH="42" HEIGHT="1699" CONF="0.920" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="押しかゝりて眠り居たり。この聖を心みんと思ひて、やはら寄りて火界の咒を持ちで加持す。火焔俄に起" />
+    <LINE TYPE="本文" X="1718" Y="607" WIDTH="40" HEIGHT="1693" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="りて庵につく。聖眠りながら散杖を取りて、香水にさしひたして四方にそゝぐ。その時庵の火は消えて、" />
+    <LINE TYPE="本文" X="1644" Y="604" WIDTH="40" HEIGHT="1698" CONF="0.923" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="我が衣に火つきてたゞやけに燒く。下の聖大聲を放ちてまどふ時に、上の聖目を見あけて、散杖を持ち" />
+    <LINE TYPE="本文" X="1565" Y="605" WIDTH="42" HEIGHT="1697" CONF="0.925" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="て下の聖の頭にそゝぐ。その時火消えぬ。上の聖のいはく、何の料にかゝる目をば見るぞと問ふ。答へて" />
+    <LINE TYPE="本文" X="1488" Y="610" WIDTH="40" HEIGHT="1693" CONF="0.921" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="いはく、これは年比河のつらに庵を結びて、行ひ候ふ修行者にて候ふ。このほど水瓶の來て、水を汲み候" />
+    <LINE TYPE="本文" X="1414" Y="608" WIDTH="39" HEIGHT="1694" CONF="0.914" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ひつる時に、如何なる人のおはしますぞと思ひ候ひて、見あらはし奉らんとて參りたり。ちと心み奉ら" />
+    <LINE TYPE="本文" X="1342" Y="604" WIDTH="40" HEIGHT="1696" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="んとて加持しつるなり。御ゆるし候へ。今日よりは御弟子になりて仕へ侍らんといふに、聖人は何事い" />
+    <LINE TYPE="本文" X="1273" Y="606" WIDTH="38" HEIGHT="1694" CONF="0.924" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ふぞとも思はぬげにてありたりとぞ。下の聖、我ばかりたふときものはあらじと、悟慢の心のありけれ" />
+    <LINE TYPE="本文" X="1195" Y="602" WIDTH="41" HEIGHT="1267" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ば、佛の惡みてまさる聖をまうけて、あはせられけるなりとぞ語り傳へたる。" />
+    <LINE TYPE="本文" X="1115" Y="676" WIDTH="43" HEIGHT="931" CONF="0.830" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="(古事談第三僧行篇。發心集卷四淨藏貴所飛鉢事等參閱)" />
+    <SHAPE><POLYGON POINTS="1115,602,1115,2305,1907,2305,1907,602" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.952">
+    <LINE TYPE="タイトル本文" X="995" Y="712" WIDTH="52" HEIGHT="980" CONF="0.956" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="義紹院不知化人被返施悔語 第四十" />
+  <SHAPE><POLYGON POINTS="995,712,995,1692,1047,1692,1047,712" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.923">
+    <LINE TYPE="本文" X="891" Y="563" WIDTH="40" HEIGHT="1734" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="今昔義紹院ト云フ僧有ケリ元興寺ノ僧トテ止事无キ學生也其レガ京ヨリ元興寺ニ行ク冬ノ比也泉川原ノ風極テ" />
+    <LINE TYPE="本文" X="817" Y="563" WIDTH="41" HEIGHT="1733" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="氣惡ク吹テ寒キ事无限シ夜立ノ杜ノ程ニ行ケル墓ノ隱レニ藁薦ト云フ物ヲ腰ニ卷テ但シ臥セル法師有リ義紹院此レ" />
+    <LINE TYPE="本文" X="740" Y="563" WIDTH="41" HEIGHT="1737" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="見テ死タル者カト思テ馬ヲ引テ吉ク見レバ動ク樣ニス義紹院此レハ何ナル奴ノ此テハ臥問ヘバ息ノ下ニ乞丐ニ候" />
+  <SHAPE><POLYGON POINTS="735,562,735,2299,932,2299,932,562" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="672" Y="649" WIDTH="31" HEIGHT="256" CONF="0.285" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語集 卷二十" />
+  <BLOCK TYPE="柱" X="672" Y="649" WIDTH="31" HEIGHT="256" CONF="0.804" />
+  <BLOCK TYPE="柱" X="3293" Y="660" WIDTH="32" HEIGHT="257" CONF="0.637" />
+  <BLOCK TYPE="柱" X="3126" Y="367" WIDTH="61" HEIGHT="133" CONF="0.389" />
+  <BLOCK TYPE="ノンブル" X="672" Y="1903" WIDTH="31" HEIGHT="102" CONF="0.850" />
+  <BLOCK TYPE="ノンブル" X="3293" Y="1919" WIDTH="34" HEIGHT="99" CONF="0.688" />
+  <BLOCK TYPE="ルビ" X="2807" Y="799" WIDTH="19" HEIGHT="459" CONF="0.694" />
+  <BLOCK TYPE="ルビ" X="2127" Y="870" WIDTH="19" HEIGHT="93" CONF="0.667" />
+  <BLOCK TYPE="ルビ" X="781" Y="2149" WIDTH="18" HEIGHT="71" CONF="0.612" />
+  <BLOCK TYPE="ルビ" X="860" Y="1817" WIDTH="18" HEIGHT="51" CONF="0.600" />
+  <BLOCK TYPE="ルビ" X="2282" Y="1759" WIDTH="21" HEIGHT="33" CONF="0.581" />
+  <BLOCK TYPE="ルビ" X="2959" Y="1415" WIDTH="16" HEIGHT="51" CONF="0.549" />
+  <BLOCK TYPE="ルビ" X="1834" Y="1873" WIDTH="17" HEIGHT="35" CONF="0.535" />
+  <BLOCK TYPE="ルビ" X="3188" Y="639" WIDTH="20" HEIGHT="37" CONF="0.467" />
+  <BLOCK TYPE="ルビ" X="3268" Y="1943" WIDTH="16" HEIGHT="33" CONF="0.401" />
+  <BLOCK TYPE="ルビ" X="2884" Y="1509" WIDTH="18" HEIGHT="35" CONF="0.396" />
+  <BLOCK TYPE="ルビ" X="3290" Y="661" WIDTH="36" HEIGHT="1353" CONF="0.361" />
+  <BLOCK TYPE="ルビ" X="1387" Y="1028" WIDTH="17" HEIGHT="64" CONF="0.267" />
+</PAGE>
+
+</OCRDATASET>

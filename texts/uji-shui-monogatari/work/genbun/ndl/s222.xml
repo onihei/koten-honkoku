@@ -1,0 +1,35 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s222.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2190" Y="567" WIDTH="51" HEIGHT="1608" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="國へおはしぬ。此國の洲股の渡に舟もなくて立ち給ひたりけるに、女の大なる舟に布入" />
+    <LINE TYPE="本文" X="2114" Y="569" WIDTH="50" HEIGHT="1606" CONF="0.947" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="れて洗ひけるに、この渡何ともして渡してんやとの給ひければ、女申しけるは、一昨日" />
+    <LINE TYPE="本文" X="2033" Y="569" WIDTH="51" HEIGHT="1609" CONF="0.961" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="大友の大臣の御使といふ者來たりて、渡の舟ども皆取り隱させていにしかば、これを渡" />
+    <LINE TYPE="本文" X="1962" Y="568" WIDTH="49" HEIGHT="1606" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="し奉りたりとも、多くの渡え過ぎさせ給ふまじ、かく謀りぬる事なれば、今軍攻め來ら" />
+    <LINE TYPE="本文" X="1883" Y="566" WIDTH="49" HEIGHT="1612" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="んずらん、いかゞして遁れ給ふべきといふ。さてはいかゞすべきとの給ひければ、女申" />
+    <LINE TYPE="本文" X="1804" Y="566" WIDTH="50" HEIGHT="1609" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="しけるは、見奉るやうたゞにはいませぬ人にこそ、さらば隱し奉らんといひて、湯槽をう" />
+    <LINE TYPE="本文" X="1727" Y="570" WIDTH="47" HEIGHT="1604" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="つぶしになして、その下に伏せ奉りて、上に布を多く置きて、水酌みかけて洗ひ居たり。" />
+    <LINE TYPE="本文" X="1647" Y="561" WIDTH="49" HEIGHT="1610" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="暫時ばかりありて、兵四五百人ばかり來たり。女に問うていはく、これより人や渡りつ" />
+    <LINE TYPE="本文" X="1568" Y="568" WIDTH="48" HEIGHT="1608" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="るといへば、女のいふやう、やごとなき人の。軍千人ばかり具しておはしつる、今は信" />
+    <LINE TYPE="本文" X="1490" Y="562" WIDTH="49" HEIGHT="1601" CONF="0.961" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="濃國には入り給ひぬらん、いみじき龍のやうなる馬に乘りて、飛ぶが如くしておはしき、" />
+    <LINE TYPE="本文" X="1411" Y="565" WIDTH="48" HEIGHT="1607" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="この少勢にては、追ひつき給ひたりとも皆殺され給ひなん、これよりかへりて、軍を多" />
+    <LINE TYPE="本文" X="1338" Y="564" WIDTH="42" HEIGHT="1603" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="く整へてこそ追ひ給はめといひければ、誠に思ひて、大友皇子の兵皆引き返しにけり。" />
+  <SHAPE><POLYGON POINTS="1339,562,1339,2179,2243,2179,2243,562" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.308">
+    <LINE TYPE="キャプション" X="274" Y="593" WIDTH="32" HEIGHT="210" CONF="0.464" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="卷十五" />
+  <SHAPE><POLYGON POINTS="274,593,274,804,306,804,306,593" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="図版" X="315" Y="300" WIDTH="996" HEIGHT="1905" CONF="0.906" />
+  <BLOCK TYPE="柱" X="2302" Y="584" WIDTH="37" HEIGHT="218" CONF="0.895" />
+  <BLOCK TYPE="柱" X="274" Y="593" WIDTH="38" HEIGHT="1287" CONF="0.659" />
+  <BLOCK TYPE="ノンブル" X="2294" Y="1774" WIDTH="30" HEIGHT="104" CONF="0.787" />
+  <BLOCK TYPE="ノンブル" X="279" Y="1778" WIDTH="32" HEIGHT="104" CONF="0.584" />
+  <BLOCK TYPE="ルビ" X="1842" Y="2017" WIDTH="17" HEIGHT="77" CONF="0.794" />
+  <BLOCK TYPE="ルビ" X="1699" Y="562" WIDTH="16" HEIGHT="62" CONF="0.774" />
+  <BLOCK TYPE="ルビ" X="2239" Y="981" WIDTH="17" HEIGHT="187" CONF="0.766" />
+  <BLOCK TYPE="ルビ" X="1373" Y="1739" WIDTH="17" HEIGHT="79" CONF="0.765" />
+  <BLOCK TYPE="ルビ" X="2150" Y="2077" WIDTH="16" HEIGHT="92" CONF="0.700" />
+  <BLOCK TYPE="ルビ" X="2156" Y="978" WIDTH="24" HEIGHT="1186" CONF="0.306" />
+</PAGE>
+
+</OCRDATASET>

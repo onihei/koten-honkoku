@@ -1,0 +1,67 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s121.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.706">
+    <LINE TYPE="本文" X="3714" Y="926" WIDTH="42" HEIGHT="1346" CONF="0.717" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今 昔物語卷四 陀樓和尙行所々見僧行語第九 百七十六" />
+  <SHAPE><POLYGON POINTS="3714,927,3714,2253,3756,2253,3756,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3611" Y="786" WIDTH="53" HEIGHT="1710" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="陀樓摩和尚猶此二人ハ樣有ル者ナラント思ヒテ。還テ其ノ碁打ツ房ニ入給ヒヌ。二" />
+    <LINE TYPE="本文" X="3540" Y="786" WIDTH="55" HEIGHT="1710" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="人ノ古老ノ碁打ツ傍ニ居テ見給ヘバ。一局打チ畢テ一人ノ古老ハ起チス。一人ノ古" />
+  <LINE TYPE="本文" X="3470" Y="787" WIDTH="54" HEIGHT="1710" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="老ハ居タリ。暫ク有テ此居タル古老掻消樣ニ失ス。恠シト思フ裡ニ乍二人出來" />
+    <LINE TYPE="本文" X="3399" Y="791" WIDTH="56" HEIGHT="1700" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヌ。亦失ス。亦暫計有テ出來ス。如此ク爲ヲ見ルニ奇異也ト思フ。寺ノ諸ノ比丘ノ。" />
+    <LINE TYPE="本文" X="3331" Y="784" WIDTH="53" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="碁ヲ打ツヨリ外ノ事無シトテ蔑リ穢ナミツルハ。極タル僻支ニコソ有ツレ。實ニ貴" />
+    <LINE TYPE="本文" X="3258" Y="790" WIDTH="55" HEIGHT="1706" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="キ聖人遂ニコソ繼キクン。猶此ノ人ニ有樣問ント思テ。陀樓處和尙二人ノ古老ニ問" />
+    <LINE TYPE="本文" X="3191" Y="790" WIDTH="54" HEIGHT="1695" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="テ云ク。此ハ何ニ碁ヲ打ツヲ役ニテ年月ヲ送リ給フト聞所ニ。善ク所行ヲ見奉レバ" />
+    <LINE TYPE="本文" X="3119" Y="786" WIDTH="57" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="證果ノ人ニコソ坐スレ。其由承ハラント。二人ノ古老答テ云ク。我等年月碁ヲ打ツ" />
+    <LINE TYPE="本文" X="3048" Y="792" WIDTH="55" HEIGHT="1702" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ヨリ外ノ他ノ吏ハ無シ。但シ黒勝ツ時ニハ我ガ身ノ煩惱増リ。白勝ツ時ニハ我身" />
+    <LINE TYPE="本文" X="2976" Y="792" WIDTH="57" HEIGHT="1701" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ノ菩提增リ。煩惱ノ黑ヲ打チ隨テ菩提ノ白ノ增ルト思フ。此ニ付テ我ガ無常ヲ觀ズ" />
+    <LINE TYPE="本文" X="2910" Y="792" WIDTH="56" HEIGHT="1699" CONF="0.866" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="レバ。其ノ功德忽ニ顯レテ澄果ノ身トハ成レル也ト云フヲ聞クニ。淚雨ノ如ク落テ" />
+    <LINE TYPE="本文" X="2841" Y="784" WIDTH="55" HEIGHT="1701" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="悲シキ夏無限リ。和尚ノ云ク。如」此ク徳行ヲ年來隱シテ露人ニ不知ラ。寺ノ中ノ" />
+    <LINE TYPE="本文" X="2770" Y="784" WIDTH="56" HEIGHT="1698" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="人ニモ不用無慚ノ者ニ思ハセ給ヒケル心ノ貴キ支ヲ云フテ。返々禮テ房ヲ出テ" />
+    <LINE TYPE="本文" X="2701" Y="783" WIDTH="56" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="他ノ比丘ニ値ス。此由ヲ語レバ諸ノ比丘此ヲ開テ貴ブ支無限シ。我等愚ニシテ年" />
+    <LINE TYPE="本文" X="2628" Y="784" WIDTH="58" HEIGHT="1712" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="來證果ノ羅漢ト不知シテ。蔑リ輕シメケル事ヲゾ悔ヒ悲ビケル。陀廉和尚其寺" />
+    <LINE TYPE="本文" X="2561" Y="789" WIDTH="54" HEIGHT="1700" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ヲ出テ。山ノ麓ニ人里アル所ニ行テ其夜宿シヌ。夜聞ケバ明ク音アリ。云フナル樣。" />
+    <SHAPE><POLYGON POINTS="2560,781,2560,2497,3668,2497,3668,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.817">
+    <LINE TYPE="本文" X="1443" Y="459" WIDTH="47" HEIGHT="42" CONF="0.273" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="以" />
+    <LINE TYPE="本文" X="1450" Y="462" WIDTH="42" HEIGHT="248" CONF="0.367" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="(1)、原作眼、今意" />
+    <LINE TYPE="本文" X="1381" Y="462" WIDTH="54" HEIGHT="247" CONF="0.313" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="眠、原作眼、今意" />
+    <LINE TYPE="本文" X="1353" Y="458" WIDTH="35" HEIGHT="40" CONF="0.328" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="改" />
+    <SHAPE><POLYGON POINTS="1353,457,1353,710,1492,710,1492,457" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="2110" Y="794" WIDTH="76" HEIGHT="1705" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="多クノ强盜ガ入テ我ヲ殺サントス。年來貯ヘタリツル財皆奪ヒ取ラレヌ。卿ノ人我" />
+    <LINE TYPE="本文" X="2042" Y="797" WIDTH="77" HEIGHT="1689" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ助ケヨト音ヲ高クシテ明ブ。郷ノ人是ヲ聞テ。毎手ニ火ヲ燃シテ出來ヌ。此ノ" />
+    <LINE TYPE="本文" X="1971" Y="794" WIDTH="78" HEIGHT="1698" CONF="0.848" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="音ハ何クゾト云ヘバ。一人ノ云ク。東ノ林ノ中ニ坐ル聖人ノ方ニコソ此ノ昔ハ爲" />
+    <LINE TYPE="本文" X="1903" Y="801" WIDTH="79" HEIGHT="1687" CONF="0.856" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="レ。其ノ方ニ尋ホテ行ント云テ卿ノ人共。毎」手ニ弓箭ヲ取テ火ヲ燃シテ唯テ行バ。" />
+    <LINE TYPE="本文" X="1832" Y="791" WIDTH="83" HEIGHT="1704" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="聖人ノ殺サルヽト云ヘバ何ナル事ゾト戀シクテ。和尚モ具シテ行テ見給ヘバ。林" />
+    <LINE TYPE="本文" X="1762" Y="794" WIDTH="82" HEIGHT="1690" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ノ中ニ大笠計ノ草ノ菴リ有リ。柴ヲ貫キタル戸ヲ曳開テ見レバ。其中ニ八十計ナル" />
+    <LINE TYPE="本文" X="1693" Y="788" WIDTH="83" HEIGHT="1699" CONF="0.863" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="比丘居レリ。綴リ袈裟ヨリ外ニ着物無シ。前ニ脇息ヨリ外ニ物無シ。盜人ノ可取キ" />
+    <LINE TYPE="本文" X="1625" Y="784" WIDTH="82" HEIGHT="1708" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="物露不見エズ。亦タ盜人モ一人不見エズ。人行タルヲ見テ此聖人泣ク夜ハ無限" />
+    <LINE TYPE="本文" X="1553" Y="786" WIDTH="81" HEIGHT="1700" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="リ。人々問テ云ク。聖人ノ御家ノ内ニ盜人ノ可取キ物不見エズ。何事ニ依テ問ビ" />
+    <LINE TYPE="本文" X="1484" Y="783" WIDTH="78" HEIGHT="1700" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="給ヒタルプト。聖人答テ云ク。何ニ依テ問ヒ給フゾ。年來家ノ内ニ露不ニ入ザリツル" />
+    <LINE TYPE="本文" X="1414" Y="780" WIDTH="78" HEIGHT="1708" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="限リノ盜人ノ此曉ニ成程ニ入來テ。倉ニ貯タル七聖財寳ヲ奪ヒ取リツレバ。不被" />
+    <LINE TYPE="本文" X="1344" Y="786" WIDTH="81" HEIGHT="1706" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="取ジト取リ組テ叫ビツル也ト云テ哭ク妄無限シ。陀樓摩和尚ノ思ヒ給フ樣。皆" />
+    <LINE TYPE="本文" X="1276" Y="780" WIDTH="75" HEIGHT="1709" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="人ノ打解テ寢ヌ。此ノ聖人ノ年來不寢シテ。適々眠リ入テハカク座ル也ケリト思" />
+    <LINE TYPE="本文" X="1207" Y="785" WIDTH="80" HEIGHT="1704" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="テ。互ニ深キ契ヲ成シテ還リ給ヌ。鄕ノ人々モ皆還ス。和尙亦他ノ郷ヲ行テ見レバ。" />
+  <LINE TYPE="本文" X="1146" Y="780" WIDTH="69" HEIGHT="1702" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="林ノ中ニ一人ノ比丘有リ。居タリト見レバ起ヌ。起ヌト見レバ走ル。走ルト見レバ" />
+    <LINE TYPE="本文" X="1072" Y="782" WIDTH="73" HEIGHT="1705" CONF="0.858" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="廻ル。廻ルト見レバ臥ス。臥ヌト見レバ起ス。東ニ向ヒ又南ニ向ヒヌ。亦西ニ向ス。" />
+    <SHAPE><POLYGON POINTS="1065,777,1065,2497,2188,2497,2188,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.708">
+    <LINE TYPE="本文" X="976" Y="924" WIDTH="62" HEIGHT="1324" CONF="0.565" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷四陀樓摩和尚行所々見僧行語第九百七十七" />
+    <SHAPE><POLYGON POINTS="977,924,977,2248,1037,2248,1037,924" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="976" Y="924" WIDTH="62" HEIGHT="1324" CONF="0.424" />
+  <BLOCK TYPE="ノンブル" X="854" Y="2707" WIDTH="114" HEIGHT="16" CONF="0.308" />
+  <BLOCK TYPE="ノンブル" X="3713" Y="2119" WIDTH="40" HEIGHT="146" CONF="0.306" />
+  <BLOCK TYPE="ルビ" X="3594" Y="1571" WIDTH="19" HEIGHT="90" CONF="0.457" />
+  <BLOCK TYPE="ルビ" X="2609" Y="1946" WIDTH="16" HEIGHT="53" CONF="0.397" />
+  <BLOCK TYPE="ルビ" X="2813" Y="2201" WIDTH="25" HEIGHT="85" CONF="0.371" />
+  <BLOCK TYPE="ルビ" X="1951" Y="2276" WIDTH="27" HEIGHT="79" CONF="0.370" />
+  <BLOCK TYPE="ルビ" X="3450" Y="2099" WIDTH="21" HEIGHT="50" CONF="0.337" />
+  <BLOCK TYPE="ルビ" X="3381" Y="1485" WIDTH="18" HEIGHT="34" CONF="0.257" />
+</PAGE>
+
+</OCRDATASET>

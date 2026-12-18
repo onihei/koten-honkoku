@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s700.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="本文" X="3851" Y="909" WIDTH="50" HEIGHT="1375" CONF="0.613" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷廿八忠輔中納言付異名語第廿二千三百三十" />
+    <SHAPE><POLYGON POINTS="3852,910,3852,2284,3901,2284,3901,910" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="3747" Y="780" WIDTH="63" HEIGHT="1694" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="リ臨セ給ケルニ。兼通ノ中將我ガ身ヨリ始テ隨身モ皆ヒタ青ナル裝束ヲシテ。青キ" />
+    <LINE TYPE="本文" X="3673" Y="772" WIDTH="65" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="食物ノ限ヲ持セテ多タレバ。此レヲ咲フ也タリト御覽シテ可咲ク思食クレバ。否腹" />
+    <LINE TYPE="本文" X="3606" Y="771" WIDTH="63" HEIGHT="1709" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="立セ不給デ。天皇モ極ク咲ハセ給ケル。其ノ後ハマメヤカニ六借ヲセ給フ事モ无" />
+    <LINE TYPE="本文" X="3538" Y="777" WIDTH="61" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="カリクレバ。殿上人共彌コナム咲ヒ啌クル。然レバ靑經ノ君ニ異名付テ止ニケリト" />
+    <LINE TYPE="本文" X="3482" Y="777" WIDTH="48" HEIGHT="438" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="ナム語リ傳ヘタトヤ。" />
+    <LINE TYPE="本文" X="3405" Y="810" WIDTH="52" HEIGHT="594" CONF="0.873" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="忠輔中納言付異名語第廿二。" />
+  <LINE TYPE="本文" X="3327" Y="767" WIDTH="63" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。中納言藤原ノ忠輔ト云フ人有ケリ。此ノ人常ニ仰デ空ヲ見ル樣ニテノミ有ク" />
+    <LINE TYPE="本文" X="3254" Y="777" WIDTH="63" HEIGHT="1703" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="レバ。世ノ人此レヲ仰キ中納言トゾ付タリケル。而ニ其ノ人ノ右中弁ニテ殿上人ニ" />
+    <LINE TYPE="本文" X="3184" Y="773" WIDTH="64" HEIGHT="1707" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ有クル時ニ。小一條ノ左大將濟時ト云クル人内ニ參リ給ヘリタルニ。此ノ右中弁" />
+    <LINE TYPE="本文" X="3114" Y="776" WIDTH="66" HEIGHT="1696" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ニ會ス。大將右中弁ノ仰タルヲ見テ。戯レテ只今天ニハ何事カ侍ルト被云ケレバ。" />
+    <LINE TYPE="本文" X="3047" Y="765" WIDTH="64" HEIGHT="1698" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="右中弁此ク被」云テ少變緣發クレバ。只今天ニハ大將ヲ犯ス星ナム現ジタルト答ヘ" />
+    <LINE TYPE="本文" X="2979" Y="769" WIDTH="62" HEIGHT="1698" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="クレバ。大將頗ル半无ク彼思クレドモ。戯ナレバ否不腹立ズシテ苦咲テ止ニケ" />
+    <LINE TYPE="本文" X="2910" Y="769" WIDTH="64" HEIGHT="1694" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="リ。其ノ後大將幾ク程ヲ不經ズシテ失給ヒタリ。然レバ此ノ戯言ノ爲ルニヤトゾ" />
+    <LINE TYPE="本文" X="2839" Y="763" WIDTH="63" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="右中弁思ヒ合セケル。人ノ命ヲ失フ事ハ皆前世ノ報トハ云乍ラ。由无カラム戯言" />
+    <LINE TYPE="本文" X="2767" Y="763" WIDTH="64" HEIGHT="1709" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="不可云ズ。此ク思ヒ合スル事モ有レバ也。右中弁ハ其ノ後久ク有テ中納言マデ成" />
+    <LINE TYPE="本文" X="2696" Y="764" WIDTH="62" HEIGHT="1708" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ有クレドモ。尚其ノ異名不失ズシテ。世ノ人仰中納言トゾ付テ咲クルトナム語" />
+    <SHAPE><POLYGON POINTS="2695,764,2695,2484,3814,2484,3814,764" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.479">
+    <LINE TYPE="タイトル本文" X="1685" Y="418" WIDTH="60" HEIGHT="244" CONF="0.422" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="一本作重" />
+  <SHAPE><POLYGON POINTS="1672,412,1672,663,1745,663,1745,412" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.798">
+    <LINE TYPE="タイトル本文" X="1290" Y="410" WIDTH="41" HEIGHT="208" CONF="0.630" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="三、一本作二" />
+  <SHAPE><POLYGON POINTS="1290,410,1290,618,1331,618,1331,410" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2111" Y="749" WIDTH="43" HEIGHT="346" CONF="0.809" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2031" Y="790" WIDTH="57" HEIGHT="634" CONF="0.800" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="三條中納言食水飯語第廿三。" />
+  <LINE TYPE="本文" X="1943" Y="736" WIDTH="76" HEIGHT="1710" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="今昔。三條ノ中納言ト云ケル人有クリ。名ヲバ□トゾ云ケル。三條ノ右大臣ト申" />
+    <LINE TYPE="本文" X="1869" Y="741" WIDTH="79" HEIGHT="1712" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ケル人ノ御子也。身ノ才賢カリケレバ。唐ノ事モ此ノ朝ノ事モ皆古ク知テ思量リ有" />
+    <LINE TYPE="本文" X="1796" Y="741" WIDTH="83" HEIGHT="1712" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="リ。肝太クメ押柄ニナム有ケル。亦笙ヲ吹ク事ナム極タル上手也ケル。亦身ノ徳" />
+    <LINE TYPE="本文" X="1731" Y="746" WIDTH="73" HEIGHT="1703" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ナドモ有ケレバ家ノ内モ豊ナリケリ。長高クシテ太リニ太リテナム有クレバ。太リ。" />
+    <LINE TYPE="本文" X="1661" Y="749" WIDTH="74" HEIGHT="1688" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ責テ苦シキマデ肥タリケレバ。醫師和氣ノ□ヲ呼ブ。此ク太ルヲバ何ガセム" />
+    <LINE TYPE="本文" X="1593" Y="743" WIDTH="75" HEIGHT="1689" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ト爲ル。起居ナド爲ルガ身ノ重クテ極ク苦キ也ト宜ケレバ。□ガ申クル樣。冬ハ" />
+    <LINE TYPE="本文" X="1526" Y="737" WIDTH="76" HEIGHT="1700" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="湯漬。夏ハ水漬ニテ御飯ヲ可含キ也ト。其ノ時六月許ノ事ナレバ。中納言□ヲ" />
+    <LINE TYPE="本文" X="1450" Y="736" WIDTH="79" HEIGHT="1707" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="然バ暫ク居タレ。水飯食ヲ見セムト宣クレバ。□宣フニ隨テ候クルニ。中納言侍" />
+    <LINE TYPE="本文" X="1383" Y="740" WIDTH="76" HEIGHT="1701" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ召セバ。侍一人出來タリ。中納言例食フ樣ニシテ水飯持來ト宣へバ侍立ス。暫許" />
+    <LINE TYPE="本文" X="1313" Y="732" WIDTH="78" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="有テ御臺行□ヲ持參テ御前ニ居エツ。臺ニハ箸ノ臺許ヲ居ユタリ。次ギテ侍盤" />
+    <LINE TYPE="本文" X="1245" Y="742" WIDTH="78" HEIGHT="1698" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ捧テ持來ル。□ノ侍臺ニ居ウルヲ見レバ。中ノ瑕ニ白キ干瓜ノ三寸許ナル不ヒ" />
+    <LINE TYPE="本文" X="1173" Y="732" WIDTH="77" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="切ズシテ十許盛タリ。亦中ノ宴ニ鮨鮎ノ大キニ廣ラカナルヲ。尾頭許ヲ押テ卅許盛" />
+    <LINE TYPE="本文" X="1103" Y="738" WIDTH="76" HEIGHT="1697" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="タリ。大キナル銃ヲ具シタリ。皆臺ニ取リ居ニツ。亦一人大キナル銀ノ提ニ大キナ" />
+    <LINE TYPE="本文" X="1035" Y="737" WIDTH="73" HEIGHT="1686" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ル銀ノ匙ヲ立テ。重氣ニ持テ前ニ居タリ。然レバ中納言鏡ヲ取テ侍ニ給テ。此レニ" />
+    <SHAPE><POLYGON POINTS="1038,730,1038,2450,2151,2450,2151,730" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.831">
+    <LINE TYPE="本文" X="941" Y="867" WIDTH="57" HEIGHT="1391" CONF="0.567" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿八三條中納言食水飯語第廿三千三百三十一" />
+    <SHAPE><POLYGON POINTS="941,867,941,2258,997,2258,997,867" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1991" Y="2221" WIDTH="25" HEIGHT="62" CONF="0.347" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s320.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.737">
+    <LINE TYPE="本文" X="3727" Y="511" WIDTH="48" HEIGHT="241" CONF="0.366" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ト、一本押本元、" />
+    <LINE TYPE="本文" X="3701" Y="510" WIDTH="37" HEIGHT="70" CONF="0.273" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="恐衍" />
+    <SHAPE><POLYGON POINTS="3701,509,3701,753,3774,753,3774,509" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.275">
+    <LINE TYPE="タイトル本文" X="3177" Y="511" WIDTH="38" HEIGHT="239" CONF="0.382" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="造ツ、此下一本" />
+  <SHAPE><POLYGON POINTS="3145,504,3145,753,3217,753,3217,504" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.775">
+    <LINE TYPE="本文" X="3818" Y="961" WIDTH="43" HEIGHT="1372" CONF="0.792" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="今昔物語卷十一代々天皇造大安寺語第十六五百七十四" />
+    <SHAPE><POLYGON POINTS="3819,960,3819,2334,3861,2334,3861,960" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.929">
+    <LINE TYPE="本文" X="3714" Y="831" WIDTH="53" HEIGHT="1701" CONF="0.839" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="天ニ生タリ。世ノ人尤モ禮可奉「ト」。奈良ノ元興寺ト云フ是也トナム。語リ傳ヘタ" />
+    <LINE TYPE="本文" X="3660" Y="834" WIDTH="40" HEIGHT="157" CONF="0.735" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="ルトヤ。" />
+    <LINE TYPE="本文" X="3579" Y="844" WIDTH="51" HEIGHT="761" CONF="0.778" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="代々天皇造大安寺所々語第十六。" />
+    <LINE TYPE="本文" X="3503" Y="827" WIDTH="59" HEIGHT="1712" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。聖德太子熊凝ノ村ニ寺ヲ造給フ。不造畢給ル間ニ太子失給スレバ。即チ推" />
+    <LINE TYPE="本文" X="3434" Y="826" WIDTH="57" HEIGHT="1698" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="古天皇此ノ寺ヲ造給フ。凡推古天皇ヨリ始テ聖武天皇ニ至マデ九代ノ天皇受傳ヘ" />
+    <LINE TYPE="本文" X="3366" Y="834" WIDTH="56" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ツヽ造給ヘル寺也。舒明天皇ノ御代ニ。百濟河ノ追ニ廣キ地ヲ撰テ彼ノ熊疑ノ寺ヲ" />
+    <LINE TYPE="本文" X="3294" Y="828" WIDTH="58" HEIGHT="1709" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="移シ造給フ。是ヲ百濟大寺ト云フ。其寺造ル間。行事官有テ傍ナル神ノ社ノ木ヲ此" />
+    <LINE TYPE="本文" X="3226" Y="825" WIDTH="57" HEIGHT="1710" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="寺ノ所ニ多ク伐リ用タリケレバ。神喰テ火ヲ放テ寺ヲ燒ツ。天皇大キニ恐レ給フト" />
+    <LINE TYPE="本文" X="3157" Y="826" WIDTH="55" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="云ヘ寺ヲ營ミ造ツ。亦天智天皇ノ御代ニ。丈六ノ釋迦ノ像ヲ造テ心ニ祈リ願ヒ" />
+    <LINE TYPE="本文" X="3087" Y="824" WIDTH="57" HEIGHT="1711" CONF="0.812" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="給ヘル夜ノ曉ニ。夢ノ中ニ三人ノ妙ナル花ヲ以テ佛ニ供" />
+    <LINE TYPE="本文" X="3015" Y="822" WIDTH="59" HEIGHT="1712" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="養シテ敬ヒ讃ル 此ノ佛ハ靈山ノ實ノ佛ト不異シテ形チ少モ違不" />
+    <LINE TYPE="本文" X="2945" Y="820" WIDTH="58" HEIGHT="1714" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="給ハ。此ノ國ノ人心ヲ至シテ崇奉レト云テ。空ニ昇ヌト見テ夢覺ヌ。開眼供養ノ日。" />
+    <LINE TYPE="本文" X="2876" Y="827" WIDTH="56" HEIGHT="1703" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="紫雲空ニ滿テ妙ナル音樂天ニ聞ユ。亦天武天皇ノ御代ニ。高市ノ郡ニ地ヲ撰テ此ノ" />
+    <LINE TYPE="本文" X="2806" Y="827" WIDTH="56" HEIGHT="1709" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="寺ヲ改メ移シ造ル。是ヲ大官大寺ト云フ。天皇亦塔ヲ起給フ。亦天皇古キ釋迦ノ丈" />
+    <LINE TYPE="本文" X="2733" Y="826" WIDTH="61" HEIGHT="1713" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="六ノ像ヲ移シ造奉ラムト思フ願ヲ發テ。吉キ工ヲ令得給ヘト祈給フ。夜ノ曉ニ夢" />
+    <LINE TYPE="本文" X="2665" Y="835" WIDTH="57" HEIGHT="1704" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="ノ中ニ一人ノ僧來テ天皇ニ申テ云ク。前ニ此ノ佛ヲ造奉レリシ者ハ化人也。亦難" />
+    <SHAPE><POLYGON POINTS="2664,821,2664,2541,3763,2541,3763,821" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.944">
+    <LINE TYPE="本文" X="2060" Y="827" WIDTH="75" HEIGHT="1709" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="來カリナム。吉キ工ト云ヘドモ措シ刀ノ錯无キニ非ズ。吉キ繪師ト云ヘドモ丹ノ色" />
+    <LINE TYPE="本文" X="1995" Y="836" WIDTH="70" HEIGHT="1694" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="ニ必ズ咎有リ。然レバ只此ノ佛ノ御前ニ大ナル鏡ヲ懸テ。影ヲ移シテ可シ。" />
+    <LINE TYPE="本文" X="1927" Y="824" WIDTH="71" HEIGHT="1710" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="造ニモ非ズ書ニモ非ズシテ自然三身ヲ可備シ。形テ見レバ應身也、影ヲ浮レバ報" />
+    <LINE TYPE="本文" X="1855" Y="819" WIDTH="75" HEIGHT="1708" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="身也。虛ヲ智レバ法身也。功德勝ル事是ニハ不過ト云ト見テ夢覺ヌ。天皇驚キ喜ビ" />
+    <LINE TYPE="本文" X="1785" Y="818" WIDTH="76" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="給テ。夢ノ如クニ一ノ大ナル鏡ヲ佛ノ御前ニ懸テ。五百人ノ僧ヲ堂ノ内ニ請テテ。" />
+    <LINE TYPE="本文" X="1716" Y="822" WIDTH="71" HEIGHT="1705" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="大キニ法會ヲ儲テ供養シ給ケリ。亦元明天皇ノ御代ニ和銅三年ト云フ年。此ノ寺ヲ" />
+    <LINE TYPE="本文" X="1643" Y="819" WIDTH="76" HEIGHT="1713" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="移シテ奈良ノ京ニ被造ル。聖武天皇受傳ヘテ被造レムト爲ル間ニ逆惑ト云フ僧有" />
+    <LINE TYPE="本文" X="1574" Y="824" WIDTH="72" HEIGHT="1696" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="リ。心ニ智有テ世ニ重ク被貴ル。先ニ大寳元年ト云フ年。法を傳へムが爲に雲旦ニ" />
+    <LINE TYPE="本文" X="1503" Y="818" WIDTH="74" HEIGHT="1712" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="渡テ。養老二年ト云フ年。逐來テ天皇ニ奏シテ云ク。我レ唐ニ渡シ時。心ノ内ニ歸朝" />
+    <LINE TYPE="本文" X="1436" Y="828" WIDTH="71" HEIGHT="1702" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ク大キナル寺ヲ造ラムト思ヒキ。是ニ依テ西明寺ノ造レル樣ヲ移シ取テ來レル也" />
+    <LINE TYPE="本文" X="1366" Y="823" WIDTH="75" HEIGHT="1698" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="ト。天皇是ヲ聞食テ喜テ。我ガ願ノ滿スル也ト宣テ。天平元年ト云フ年。道慈ニ仰テ" />
+    <LINE TYPE="本文" X="1295" Y="819" WIDTH="74" HEIGHT="1710" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="此寺ヲ改メ令造給フ。即チ道慈ニ被付ヌ。中天竺舎衞國ノ祇園精舍ハ兜率天ノ宮" />
+    <LINE TYPE="本文" X="1224" Y="824" WIDTH="73" HEIGHT="1705" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ヲ學ビ造レリ。震旦ノ西明寺ハ祇園精舍ヲ移シ造レリ。本朝ノ大安寺ハ西明寺ヲ移" />
+    <LINE TYPE="本文" X="1155" Y="825" WIDTH="73" HEIGHT="1703" CONF="0.861" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="セル也。十四年ノ間ニ造畢テ。大ニ法會ヲ儲テ供養シ給フ。天平七年ト云フ年。大官" />
+    <LINE TYPE="本文" X="1086" Y="820" WIDTH="73" HEIGHT="1696" CONF="0.477" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="大寺ヲ改メテ大安寺ト云フ也。亦善ノ始メ燒シ" />
+  <LINE TYPE="本文" X="1018" Y="815" WIDTH="69" HEIGHT="1704" CONF="0.640" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="事ハ。高市ノ郡ノ子部ノ□用ルニ依テ也。彼ノ神ハ雷神トシテ" />
+    <SHAPE><POLYGON POINTS="1024,816,1024,2538,2136,2538,2136,816" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.302">
+    <LINE TYPE="本文" X="922" Y="950" WIDTH="61" HEIGHT="1367" CONF="0.674" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="今昔物語卷十一代々天皇遣大安寺語第十六五百七十五" />
+    <SHAPE><POLYGON POINTS="922,823,922,2527,1083,2527,1083,823" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="922" Y="950" WIDTH="61" HEIGHT="1367" CONF="0.260" />
+  <BLOCK TYPE="ルビ" X="1926" Y="1033" WIDTH="21" HEIGHT="62" CONF="0.304" />
+</PAGE>
+
+</OCRDATASET>

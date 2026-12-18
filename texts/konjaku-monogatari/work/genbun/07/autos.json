@@ -1,0 +1,26 @@
+[
+ {
+  "page": "s219R",
+  "j1": 327,
+  "j2": 328,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s219R",
+  "j1": 335,
+  "j2": 336,
+  "ndl": "",
+  "opus": "」",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s227L",
+  "j1": 387,
+  "j2": 388,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ }
+]

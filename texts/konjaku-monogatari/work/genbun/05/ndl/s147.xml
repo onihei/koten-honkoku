@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s147.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.863">
+    <LINE TYPE="タイトル本文" X="2707" Y="466" WIDTH="40" HEIGHT="195" CONF="0.527" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="鳥、或當作島" />
+  <SHAPE><POLYGON POINTS="2707,466,2707,661,2748,661,2748,466" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.871">
+    <LINE TYPE="タイトル本文" X="3694" Y="935" WIDTH="52" HEIGHT="1358" CONF="0.716" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷五僧迦羅五百商人共至羅刹國語第一二百二十八" />
+  <SHAPE><POLYGON POINTS="3694,935,3694,2292,3745,2292,3745,935" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="3584" Y="792" WIDTH="70" HEIGHT="1712" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="解スベシ。然レドモ僧迦羅ハ大キニ嗅テ劔ヲ拔テ切ラムトスレバ。無限リ怨テ其" />
+    <LINE TYPE="本文" X="3518" Y="791" WIDTH="66" HEIGHT="1708" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="家ヲ出ヌ。王宮ニ參リメ。國王ニ申サスル樣。僧迦羅ハ我ガ年來ノ夫也。然ルニ我ヲ" />
+    <LINE TYPE="本文" X="3446" Y="790" WIDTH="70" HEIGHT="1713" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="捨テ不 支誰ニカ訴ヘ申サム。天皇此ヲ裁リ給ヘトカノ云ヲ。王宮人皆出テ見" />
+    <LINE TYPE="本文" X="3377" Y="795" WIDTH="68" HEIGHT="1699" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ルニ美麗ナル支無ニ並シ。此ヲ見ナ意欲ヲ不」發ザル者ナシ。國王此由ヲ開給テ密ニ" />
+    <LINE TYPE="本文" X="3306" Y="792" WIDTH="69" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="見給ニ。實ニ美麗無並シ。若干ノ寵愛ノ后ニ見競ルニ。彼レハ土ノ如シ。此ハ玉ノ" />
+    <LINE TYPE="本文" X="3237" Y="792" WIDTH="68" HEIGHT="1711" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="如シ。此ヲ不 接僧迦緣ガ心抽シト思給テ。僧伽羅ヲ召テ被問ニ。答申シテ云ク。此" />
+    <LINE TYPE="本文" X="3167" Y="798" WIDTH="68" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="レハ人ヲ殺セル鬼也。更ニ王宮ニ不可被入レ。遂ニ可被追出ト申シテ出ヌ。" />
+    <LINE TYPE="本文" X="3094" Y="792" WIDTH="71" HEIGHT="1711" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="國王此ヲ聞給ト云ヘドモ不信給シテ。深ク愛欲ノ心ヲ發シテ。夜ル後ノ方ヨリ大" />
+    <LINE TYPE="本文" X="3024" Y="790" WIDTH="72" HEIGHT="1716" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="殿ニ召シツ。國王近ク召寄テ見給フニ。實ニ近增リ倍々セリ。懷抱後ハ更ニ此ノ愛" />
+    <LINE TYPE="本文" X="2956" Y="791" WIDTH="70" HEIGHT="1711" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="欲ニ依テ國政ヲ不知給ハ。三日不起給ハ。其時ニ僧伽羅王宮ニ參テ申サク。世" />
+    <LINE TYPE="本文" X="2886" Y="798" WIDTH="68" HEIGHT="1703" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ極タル大事出來ナントス。此レハ鬼ノ女ニ戀シタル也。速ニ可被害也ト云ヘド" />
+    <LINE TYPE="本文" X="2814" Y="794" WIDTH="68" HEIGHT="1701" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="モ。一人トシテ耳ニ聞入ルヽ者無シ。如此シテ三日過ヌ。明ル朝ニ此ノ女大殿ヨリ" />
+  <LINE TYPE="本文" X="2745" Y="784" WIDTH="70" HEIGHT="1716" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="出テ塲ニ立リ。人此ヲ見レバ眼見替テ頗ル怖シキ氣有リ。口ニ血付タリ。暫ク見廻" />
+    <LINE TYPE="本文" X="2675" Y="793" WIDTH="67" HEIGHT="1705" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ殿ノ檐ヨリ烏ノ如クシテ飛テ雲ニ付テ失ス。國王ニ夏ノ由ヲ申サムガ爲ニ人寄" />
+    <LINE TYPE="本文" X="2605" Y="792" WIDTH="67" HEIGHT="1705" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="テ伺フニ。軈テ御音氣色無シ。其時ニ驚キ怪テ寄テ見レバ。御帳ノ内ニ血流レテ國" />
+    <LINE TYPE="本文" X="2534" Y="789" WIDTH="70" HEIGHT="1705" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="王見ヘ不 給ハ。御帳ノ內ヲ見レバ赤キ御髪シ一ツ殘レリ。其時ニ宮ノ內騷キ勤ズ" />
+    <SHAPE><POLYGON POINTS="2535,783,2535,2507,3655,2507,3655,783" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2076" Y="791" WIDTH="78" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ル事無限リ。大臣百官集テ哭キ欺クト云ヘドモ更ニ甲斐ナシ。其後御子即位ニ即" />
+    <LINE TYPE="本文" X="2006" Y="783" WIDTH="78" HEIGHT="1709" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="給ヒヌ。僧伽羅ヲ召シテ此事ヲ彼問ハ。僧伽羅申テ云ク。然レバ速ニ可被害由" />
+    <LINE TYPE="本文" X="1940" Y="783" WIDTH="75" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="段々申テ。今我レ彼羅刹國ヲ知レリ。今宣旨ヲ奉テ行テ。彼ノ羅刹ヲ討テ奉ラムト。" />
+    <LINE TYPE="本文" X="1867" Y="785" WIDTH="80" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="宣旨ニ云ク。速ニ行テ可ニ討シ申シト。詰ムニ隨テ軍ヲ可給ト。僧伽羅申シテ云" />
+    <LINE TYPE="本文" X="1797" Y="788" WIDTH="78" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ク。弓箔ヲ帶セラレン兵ヲ万人。劔ヲ帶セラレムヒタブル万人。百驗船ニ乘テ出立" />
+    <LINE TYPE="本文" X="1729" Y="789" WIDTH="76" HEIGHT="1698" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="シ。是レテ相具シテ行ムト思フト。申シ請フニ可ク依ト即皆出立シヌ。僧迦羅此ノ二" />
+    <LINE TYPE="本文" X="1655" Y="784" WIDTH="80" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="万ノ軍ヲ引具シテ彼ノ恐利國ニ漕ギ着ヌ。前ノ如ク商人ノ樣ナル者共十人計ヲ演" />
+    <LINE TYPE="本文" X="1588" Y="790" WIDTH="78" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ニ遣テ令遊バ。亦美麗ナル女十人計出來テ。歌ヲ詠テ寄テ商人等ニ語ヒ付ヌ。前ノ" />
+    <LINE TYPE="本文" X="1514" Y="780" WIDTH="79" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="如クニ女ヲ前ニ立テ行ク。其ノ尻ニ此二万ノ軍立ツ。行間亂レ入テ此女共ヲ打テ切" />
+    <LINE TYPE="本文" X="1446" Y="784" WIDTH="78" HEIGHT="1703" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="リ射。暫クハ恨タル形ヲ現ハス美麗ノ樣ヲ見セケレドモ。僧廻羅大ニ聲ヲ放テ走リ" />
+    <LINE TYPE="本文" X="1376" Y="780" WIDTH="77" HEIGHT="1707" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="廻リツマハリツ行ヒクレバ。形ヲ隱ス克不能シテ終ニ羅刹ノ形ニ成テ。大キニ口" />
+    <LINE TYPE="本文" X="1304" Y="787" WIDTH="81" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ開キ懸ル時ニ。劔ヲ以テ頭ヲ打落シ。或ハ肩ヲ打落シ。或ハコシヲ打折ス。惣テ全" />
+    <LINE TYPE="本文" X="1239" Y="784" WIDTH="74" HEIGHT="1697" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="キ鬼ハ一人モ無シ。或ハトビテ去ル夜刄有レバ弓ヲ射テ落シツ。一人トシテ逃ルヽ" />
+    <LINE TYPE="本文" X="1164" Y="777" WIDTH="80" HEIGHT="1703" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="者ハ無シ。屋共ニ火ヲ付テ燒テ失ナヒツシテ。空シキ國ト成シテ後ニ。國王ニ此ノ" />
+    <LINE TYPE="本文" X="1095" Y="778" WIDTH="78" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="由ヲ申シケレバ。其ノ國ヲ僧伽羅ニ給ヒツ。然レバ僧迦羅其國ノ王トシテ。二万ノ" />
+    <LINE TYPE="本文" X="1028" Y="782" WIDTH="77" HEIGHT="1699" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="軍ヲ引具シテ住ケル。木ノ接ヨリモ樂シクテゾ有ケル。其ヨリ僧迦羅ガ孫今ニ其ノ" />
+  <SHAPE><POLYGON POINTS="1021,773,1021,2493,2152,2493,2152,773" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="本文" X="935" Y="919" WIDTH="60" HEIGHT="1364" CONF="0.618" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷五 僧迦羅五百商人共至羅刹國語第一二百二十九" />
+    <SHAPE><POLYGON POINTS="935,918,935,2282,995,2282,995,918" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2807" Y="886" WIDTH="21" HEIGHT="49" CONF="0.266" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,60 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s402.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.887">
+    <LINE TYPE="割注" X="2915" Y="460" WIDTH="43" HEIGHT="250" CONF="0.800" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="持、一本押本此" />
+    <LINE TYPE="割注" X="2881" Y="462" WIDTH="38" HEIGHT="139" CONF="0.785" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="下有經字" />
+  <SHAPE><POLYGON POINTS="2882,459,2882,709,2959,709,2959,459" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.786">
+    <LINE TYPE="本文" X="3763" Y="927" WIDTH="50" HEIGHT="1364" CONF="0.681" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷十三花嚴法使二人持者諸第卅九七百三十八" />
+    <SHAPE><POLYGON POINTS="3764,927,3764,2287,3814,2287,3814,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3663" Y="794" WIDTH="56" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ナム有ル。然レドモ迯ゲム心モ无シ。迯ゲ候ハマシカバ早ウ迯テ罷去リナマシト。" />
+    <LINE TYPE="本文" X="3587" Y="793" WIDTH="66" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="正家此レヲ聞テ希有也ト思テ。速ニ其ノ男ヲ召シ出デヽ可レ問シト云テ。召シテ問" />
+    <LINE TYPE="本文" X="3517" Y="791" WIDTH="64" HEIGHT="1695" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="アニ。男ゾ云ク。己レ更ニ搆ル事无シ。只幼ヨリ持チ奉ル所ノ法花經ノ四要品ヲナ" />
+    <LINE TYPE="本文" X="3447" Y="789" WIDTH="62" HEIGHT="1696" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ム。若シ死ニ候ナバ後世ヲ助ケ給ヘト思テ。日來誦シ奉ル驗ニヤ。幻ノ如クニ白キ" />
+    <LINE TYPE="本文" X="3377" Y="784" WIDTH="61" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="楚ヲ持給ヘル兒ノ御シテ。楚ヲ振リ給フト見ル程ニ。械モ拔ケ縛リ緒モ解クテ皆被" />
+    <LINE TYPE="本文" X="3305" Y="788" WIDTH="64" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="免ルヽ也。其ノ後見述ニ出デヨト宣ヘドモ。我レ不」錯ズ事ニ依テ不可迯ズ。此" />
+    <LINE TYPE="本文" X="3238" Y="785" WIDTH="63" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="許リ助ケ給ニテハ今自然ラ被免レナムト思テ。守ル人ヲ驚シツツ告ゲ候也ト。正" />
+    <LINE TYPE="本文" X="3165" Y="783" WIDTH="67" HEIGHT="1710" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="家此レヲ開クニ。貴ク哀ニ思テ即チ免シテクリ。此レヲ聞ク人皆涙ヲ流シテ。法花" />
+    <LINE TYPE="本文" X="3098" Y="783" WIDTH="65" HEIGHT="1706" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="經ノ靈驗ノ新ナル事ヲ信ツクリ。世ノ末ニ及ブト云ヘドモ。古ク持チ奉レル者ノ爲" />
+    <LINE TYPE="本文" X="3028" Y="790" WIDTH="64" HEIGHT="1697" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="メニハ。靈驗ヲ施シ給フ事既ニ如此キ也。正家ガ京ニ上テ語ルヲ聞テ。語リ傳ヘタ" />
+    <LINE TYPE="本文" X="2982" Y="791" WIDTH="37" HEIGHT="153" CONF="0.829" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="ルトヤ。" />
+  <LINE TYPE="本文" X="2896" Y="829" WIDTH="54" HEIGHT="752" CONF="0.886" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="出雲國花嚴法花二人持・者語第卅九。" />
+    <LINE TYPE="本文" X="2817" Y="781" WIDTH="67" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="今昔。出雲ノ國ニ二人ノ聖人有ケリ。一人ハ花嚴經ヲ持テ奉リ。名ラバ法嚴ト云フ。" />
+    <LINE TYPE="本文" X="2749" Y="789" WIDTH="67" HEIGHT="1702" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="一人ハ法花經ヲ持チ奉ル。名ヲバ蓮藏ト云フ。此ノ二人ノ聖人共ニ本大安寺ノ僧" />
+    <LINE TYPE="本文" X="2680" Y="779" WIDTH="67" HEIGHT="1706" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="也。各ノ事ノ緣有ルニ依テ。本寺ヲ去チ此ノ國ニ來リ住ス。皆心直クソ身淸シ。而ル" />
+    <LINE TYPE="本文" X="2608" Y="790" WIDTH="65" HEIGHT="1698" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ法嚴聖人ハ花嚴ヲ誦スル事既ニ廿年ニ成ルニ。常ニ日ノ食ノ心ニ不叶ザル事ヲ" />
+    <SHAPE><POLYGON POINTS="2607,777,2607,2495,3722,2495,3722,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="タイトル本文" X="1988" Y="462" WIDTH="72" HEIGHT="247" CONF="0.311" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="此、一本此下有" />
+  <SHAPE><POLYGON POINTS="1986,462,1986,709,2061,709,2061,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2064" Y="780" WIDTH="60" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="歎ク。其ノ時ニ議法ノ善神人ノ形ニ成テ。來テ聖人ニ告テ宣ハク。我レ汝ガ爲メニ" />
+    <LINE TYPE="本文" X="1993" Y="781" WIDTH="62" HEIGHT="1710" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="檀那ト成テ毎日ニ供テ猶ヘム。然レバ此ニヨリ後日ノ食ヲ歎ク事无クシテ。專ニ大" />
+    <LINE TYPE="本文" X="1922" Y="781" WIDTH="64" HEIGHT="1713" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="乘ヲ修行セコト。聖人此レヲ聞テ喜テ。毎日ニ此ノ供ヲ受テ。歎ク事无クシテ目來" />
+    <LINE TYPE="本文" X="1850" Y="790" WIDTH="65" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ヲ經ル間。法嚴上人善神ニ申サク。明日ノ朝ニハ二人ノ供祈ヲ持來リ給ヘ。我レ法" />
+    <LINE TYPE="本文" X="1782" Y="783" WIDTH="64" HEIGHT="1711" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="花ノ持者ヲ請シテ令食メムト。善人聖人ノ言ニ随テ。明日ノ朝ニ二前ノ膳ヘテ供" />
+    <LINE TYPE="本文" X="1710" Y="789" WIDTH="64" HEIGHT="1698" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="セムトス。而ル間法嚴聖人運搬聖人ヲ請ズ。蓮藏即チ來レリ。食ヲ持來ラムヲ待ツ" />
+    <LINE TYPE="本文" X="1642" Y="783" WIDTH="63" HEIGHT="1706" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="間ニ更ニ不見ズシテ。時既ニ過テ日暮ニ成ヌレバ蓮藏聖人返ヌ。其ノ時ニ善神食ヲ" />
+    <LINE TYPE="本文" X="1572" Y="779" WIDTH="64" HEIGHT="1711" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="持來テ。法嚴聖人ニ語テ云ク。昨日ノ聖人ノ言ニ依テ早ク食ヲ持來ラムト爲ル間" />
+    <LINE TYPE="本文" X="1502" Y="789" WIDTH="63" HEIGHT="1702" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ。法花守護ノ聖衆梵天帝釋四大天王。持者ヲ圍繞シテ四方ニ充滿セリ。然レバ其" />
+    <LINE TYPE="本文" X="1430" Y="791" WIDTH="62" HEIGHT="1696" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ側ニ辭シ。何况ヤ其ノ道ヲ得ムヤ。此ニ依テ我レ朝ヨリ今ニ至ルマデ供養ヲ" />
+    <LINE TYPE="本文" X="1359" Y="784" WIDTH="64" HEIGHT="1709" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="捧ゲ乍ラ不來ル也。彼ノ法花ノ聖人返リ去ルニ。謚法ノ聖衆モ同ジク共ニ去リ給" />
+    <LINE TYPE="本文" X="1291" Y="789" WIDTH="63" HEIGHT="1704" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヌレバ。其ノ時ニ持來レル也ト。法嚴聖人此レヲ聞テ希有也ト貴ビ敬テ。自ラ供具" />
+    <LINE TYPE="本文" X="1221" Y="786" WIDTH="62" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ヲ捧テ蓮藏聖人ノ許ニ行テ供養シテ禮拜シタリ。其ノ後法嚴法花ノ功徳殊勝ナル" />
+    <LINE TYPE="本文" X="1153" Y="783" WIDTH="61" HEIGHT="1707" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="事ヲ知テ。更ニ法花經ヲ副ヘテ持シ誦シテ。蓮藏聖人ヲ皈依シケリトナム。語リ傳" />
+    <LINE TYPE="本文" X="1098" Y="797" WIDTH="45" HEIGHT="241" CONF="0.863" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1020" Y="827" WIDTH="55" HEIGHT="734" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="38" STRING="陸奧國法花取勝二人持者語第四十。" />
+    <SHAPE><POLYGON POINTS="1022,779,1022,2496,2126,2496,2126,779" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.769">
+    <LINE TYPE="本文" X="918" Y="919" WIDTH="50" HEIGHT="1365" CONF="0.735" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十三法花宸勝二人持者語第四十七百三十九" />
+    <SHAPE><POLYGON POINTS="918,919,918,2284,968,2284,968,919" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

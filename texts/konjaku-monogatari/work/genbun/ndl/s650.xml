@@ -1,0 +1,51 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s650.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.807">
+    <LINE TYPE="本文" X="3801" Y="938" WIDTH="47" HEIGHT="1367" CONF="0.667" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷廿七或所膳部見善雄靈語第十一千二百三十" />
+    <SHAPE><POLYGON POINTS="3802,938,3802,2304,3848,2304,3848,938" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3699" Y="800" WIDTH="55" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="登テ。南殿ノ北ノ脇ニ開タル脇戸ノ許ニ副立テ。音モ不爲ズシテ伺クルニ。丑ノ時" />
+    <LINE TYPE="本文" X="3629" Y="809" WIDTH="55" HEIGHT="1696" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="ニ成ヤシヌラムト思フ程ニ。物ノ足音シテ來ル。此レナメリト思フニ御燈油ヲ取" />
+    <LINE TYPE="本文" X="3560" Y="805" WIDTH="56" HEIGHT="1703" CONF="0.931" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ル。重キ物ノ足音ニテ有レドモ躰ハ不見ニズ。只御燈油ノ限リ南殿ノ戶樣ニ浮テ登" />
+    <LINE TYPE="本文" X="3488" Y="802" WIDTH="57" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ケルヲ。弁走リ懸テ南殿ノ戸ノ許ニシテ足ヲ持上テ強ク蹴ケレバ。足ニ物痛ク當" />
+    <LINE TYPE="本文" X="3422" Y="804" WIDTH="56" HEIGHT="1693" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ル。御燈油ハ打泛シツ。物ハ南樣ニ走リ去ヌ。弁ハ返テ殿上ニテ火ヲ燈テ足ヲ見レ" />
+    <LINE TYPE="本文" X="3352" Y="803" WIDTH="59" HEIGHT="1700" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="バ。大指ノ爪缺テ血付タリ。夜寢テ蹴ツル所ヲ行テ見ケレバ。蘇枋色ナル血多ク泛" />
+    <LINE TYPE="本文" X="3280" Y="802" WIDTH="58" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="テ南殿ノ塗籠ノ方樣ニ其血流レタリ。塗籠ヲ開テ見ケレバ血ノミ多ク泛テ他ノ物" />
+    <LINE TYPE="本文" X="3210" Y="808" WIDTH="57" HEIGHT="1693" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ハ旡カリタリ。然レバ天皇極ク公忠ノ弁ヲ感ゼサセ給ケリ。此ノ弁ハ兵ノ家ナムト" />
+    <LINE TYPE="本文" X="3138" Y="806" WIDTH="58" HEIGHT="1687" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニハ非壬ドモ。心賢ク思量有テ物恐不爲ヌ人ニテナム有ケル。然レバ此ル物ヲモ" />
+    <LINE TYPE="本文" X="3069" Y="795" WIDTH="56" HEIGHT="1699" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="不恐シテ伺テ蹴ルゾカシ。異人ハ極キ仰セ有ト云フトモ。然許暗キニ其ノ南殿ノ" />
+    <LINE TYPE="本文" X="2999" Y="795" WIDTH="55" HEIGHT="1709" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="迫ニ只獨リ立タリナムヤ。其ノ後此ノ御燈油取ル事絶テ旡カリケリトナム語リ傳" />
+    <LINE TYPE="本文" X="2944" Y="804" WIDTH="44" HEIGHT="250" CONF="0.874" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="ヘタルトヤ。" />
+  <LINE TYPE="本文" X="2865" Y="844" WIDTH="53" HEIGHT="826" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="或所膳部見善雄伴大納言靈語第十一。" />
+    <LINE TYPE="本文" X="2790" Y="795" WIDTH="60" HEIGHT="1716" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="今昔□ノ比天下ニ咳病盛リニ發テ。不病ヌ人无ク上中下ノ人病臥タル比有ケリ。" />
+    <LINE TYPE="本文" X="2720" Y="796" WIDTH="59" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="其レニ或ル所ニ瞻部シクル男。家内ノ事共皆ナシ畢テクレバ。亥ノ時許ニ人皆靜マ" />
+    <LINE TYPE="本文" X="2650" Y="799" WIDTH="57" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="リテ後家ヘ出ケルニ。円ニ赤キ表ノ衣ヲ着冠シタル人ノ極ク氣高ク怖シ氣ナル指" />
+    <SHAPE><POLYGON POINTS="2650,798,2650,2512,3759,2512,3759,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2181" Y="801" WIDTH="65" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="合タリ。見ルニ人ノ躰ノ氣高クレバ。誰トハ不知子ドモ下祕ニハ非ザメリト思テ" />
+    <LINE TYPE="本文" X="2111" Y="802" WIDTH="69" HEIGHT="1708" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="突居ルニ。此ノ人ノ云ク。汝チ我レヲバ知タリヤト。膳部不 知奉「ズト答フレバ。此" />
+    <LINE TYPE="本文" X="2040" Y="806" WIDTH="64" HEIGHT="1701" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ人亦云ク。我レハ此レ古ヘ此ノ國ニ有リシ大納言伴ノ善雄ト云シ人也。伊豆ノ國" />
+    <LINE TYPE="本文" X="1970" Y="807" WIDTH="67" HEIGHT="1694" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ニ被配流」テ早ク死ニキ。其レガ行疫流行神ト成テ有ル也。我レハ心コリ外ニ公ノ" />
+    <LINE TYPE="本文" X="1899" Y="799" WIDTH="69" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="御爲ニ犯ヲ成シテ重キ罪ヲ蒙レリキト云ヘドモ。公ニ仕ヘテ有シ圓我ガ國ノ恩多" />
+    <LINE TYPE="本文" X="1832" Y="802" WIDTH="64" HEIGHT="1706" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="カリキ。此レニ依テ今年天下ニ疾疫發テ國〻ノ人皆可キ病死」カリツルヲ。我レ咳病" />
+    <LINE TYPE="本文" X="1764" Y="808" WIDTH="65" HEIGHT="1692" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ニ申行ツル也。然レバ世ニ咳病隱无キ也。我レ其ノ事ヲ云聞カセムトテ此ニ立タリ" />
+    <LINE TYPE="本文" X="1695" Y="804" WIDTH="65" HEIGHT="1702" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ツル也。汝デ不可ニ怖ズト云テ。掻消ツ樣ニ失ニクリ。腦部此レヲ聞テ。恐〻家ニ返" />
+    <LINE TYPE="本文" X="1625" Y="802" WIDTH="64" HEIGHT="1697" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="テ語リ傳ヘタル也。其ノ後コリナム伴大納言ハ行疫流行神ニテ有クリトハ人知ク" />
+    <LINE TYPE="本文" X="1554" Y="802" WIDTH="66" HEIGHT="1696" CONF="0.934" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ル。但シ世ニ人多カレドモ何テ此ノ膳部ニシモ此ノ事ヲ告クム。其モ樣コソハ有ラ" />
+    <LINE TYPE="本文" X="1499" Y="802" WIDTH="53" HEIGHT="602" CONF="0.901" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="メ。此ナム語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1421" Y="839" WIDTH="61" HEIGHT="803" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="於朱雀院被取餌袋菓子語第十二。" />
+    <LINE TYPE="本文" X="1343" Y="792" WIDTH="72" HEIGHT="1700" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。六條ノ院ノ左大臣ト申ス人御クリ。名ラバ重信トゾ申シケル。其ノ大臣方違ニ" />
+    <LINE TYPE="本文" X="1275" Y="793" WIDTH="69" HEIGHT="1704" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="朱雀院ヘ一夜御ケルニ。石見守藤原ノ賴信ト云シ者ノ其ノ時ニ瀧口ニテ有ケルガ。" />
+    <LINE TYPE="本文" X="1205" Y="789" WIDTH="70" HEIGHT="1711" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="其ノ大臣ノ御許ニ有クレバ。其ノ賴信ヲ前立テ朱雀院ニ遣テ待居タレト有ケレバ。" />
+    <LINE TYPE="本文" X="1134" Y="786" WIDTH="69" HEIGHT="1712" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="頼信前立テ朱雀院ニ行ケルニ。大キナル餌袋ニ交菓子ヲ錠ト等シク調ヘ入レテ。緋" />
+    <SHAPE><POLYGON POINTS="1120,790,1120,2510,2245,2510,2245,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.747">
+    <LINE TYPE="本文" X="1041" Y="935" WIDTH="54" HEIGHT="1385" CONF="0.780" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷廿七於朱雀院被取餌袋菓子語第十二千二百三十一" />
+    <SHAPE><POLYGON POINTS="1041,936,1041,2322,1095,2322,1095,936" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s296.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.353">
+    <LINE TYPE="本文" X="3801" Y="906" WIDTH="48" HEIGHT="1372" CONF="0.638" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十長安市汲粥施人題話第卅八五百二十六" />
+    <SHAPE><POLYGON POINTS="3802,906,3802,2285,3852,2285,3852,906" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.933">
+    <LINE TYPE="本文" X="3705" Y="779" WIDTH="49" HEIGHT="1352" CONF="0.822" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="山崩レテ海ニ成リニケリ。奇異ノ事也トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3631" Y="823" WIDTH="51" HEIGHT="688" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="4" STRING="長安市汲粥施人姫語第三十八。" />
+    <LINE TYPE="本文" X="3557" Y="778" WIDTH="57" HEIGHT="1711" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔。雲旦ノ長安ノ市ニ粥ヲ多ク煮テ。市ノ人ニ令食スル姫有ケリ。此ノ市ニ行違" />
+    <LINE TYPE="本文" X="3487" Y="785" WIDTH="54" HEIGHT="1704" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="フ人ノ員不 知。日イ出ツル時ヨリ日ノ入ル時ニ至ルマデ。市門ヲ出入スルニ。市門" />
+    <LINE TYPE="本文" X="3418" Y="783" WIDTH="54" HEIGHT="1705" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ノ前ニ罹テ多ク糞儲ア。百千ノ器ヲ並ベ置テ。其ノ粥ヲ器ニ盛テ人ニ令食ムル功" />
+    <LINE TYPE="本文" X="3350" Y="775" WIDTH="54" HEIGHT="1704" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="德ヲ造ケリ。而ルニ始メハ其ノ粥ヲ枚ニ汲テ慥ニ器ニ入レケルニ。漸ク年月積ルニ" />
+    <LINE TYPE="本文" X="3280" Y="775" WIDTH="54" HEIGHT="1705" CONF="0.932" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="隨テ功入リケレバ。三丈ノ杓ニ粥ヲ汲擲チ入ルヽガ。塵計モ不誤リタリ。猶年月ヲ" />
+    <LINE TYPE="本文" X="3209" Y="776" WIDTH="54" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="經テ久ク積ルニ隨テ。四五丈去テ杓ニ粥ヲ汲テ擲入ルヽガ。露計モ不」誤リケルヲ。" />
+    <LINE TYPE="本文" X="3137" Y="774" WIDTH="56" HEIGHT="1706" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="見ル人ノ云フ樣。然ラバ何事也ト云フトモ。年來ノ功入ナバ如此ク可有キ事也ケ" />
+    <LINE TYPE="本文" X="3075" Y="778" WIDTH="48" HEIGHT="1006" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="リトナム云合ケルトナム。語リ傳ヘタルトヤ。一" />
+    <LINE TYPE="本文" X="3003" Y="781" WIDTH="51" HEIGHT="1081" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="於海中二龍戰獵師射殺一龍潟玉語第三十九。" />
+    <LINE TYPE="本文" X="2932" Y="773" WIDTH="53" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。震貝ニ一人ノ獵師有ケリ。海邊ニ山ノ指出タル所ニ行テ。鹿ノ來タルヲ待テ" />
+    <LINE TYPE="本文" X="2862" Y="770" WIDTH="55" HEIGHT="1714" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="射ムト思テ。隱レ居タル間ニ見レバ。海ノ中ニ一ノ籠出來タリ。一ハ青シ。一ハ赤" />
+    <LINE TYPE="本文" X="2791" Y="782" WIDTH="54" HEIGHT="1704" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="シ。此ノ二ノ能互ニクヒ合テ戰テ。獵師奇異也ト見テ居タル間ニ。一時計リ戰テ青" />
+    <LINE TYPE="本文" X="2718" Y="773" WIDTH="55" HEIGHT="1708" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="龍負テ迯ス。獵師其ノ夜其ノ所ニ宿ズ。亦ノ日見レバ。昨日ノ同時ニ至テ亦此ノ二" />
+    <LINE TYPE="本文" X="2648" Y="779" WIDTH="56" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ龍出來ヌ。前ノ如ク瞰合テ戰フ程ニ。亦青龍負ヲ迯ス。既ニ二日青龍負ス。獵師此" />
+    <SHAPE><POLYGON POINTS="2650,768,2650,2489,3735,2489,3735,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.288">
+    <LINE TYPE="本文" X="1727" Y="455" WIDTH="76" HEIGHT="251" CONF="0.503" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="玉、原作土、城下" />
+    <LINE TYPE="本文" X="1464" Y="469" WIDTH="44" HEIGHT="193" CONF="0.536" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="也、イ本作之" />
+    <SHAPE><POLYGON POINTS="1464,455,1464,705,1806,705,1806,455" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.963">
+    <LINE TYPE="本文" X="2092" Y="788" WIDTH="52" HEIGHT="1695" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ事ヲ見ムガ爲ニ猶其夜其ノ所ニ宿シス。三日ト云フニ亦二ノ寵出來ヌ。前ノ如ク" />
+    <LINE TYPE="本文" X="2022" Y="778" WIDTH="52" HEIGHT="1713" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="瞰合ニ。亦青龍負スベク弱ク見ルニ。糸惜キ事無限シ。其ノ時ニ獵師ノ思ハク。此" />
+    <LINE TYPE="本文" X="1952" Y="792" WIDTH="51" HEIGHT="1697" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ノ三日見ルニ二日ハ既ニ青龍負ヌ。彼レヲ助クムガ爲ニ赤ヲ射殺シテムト思テ。箭" />
+    <LINE TYPE="本文" X="1885" Y="787" WIDTH="51" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ヲ矯テ赤龍ニ指シ宛テ射ルニ。軍モ中ヲ射ツ。然レバ赤龍迯テ海ノ中ニ入ヌ。此レ" />
+    <LINE TYPE="本文" X="1815" Y="787" WIDTH="51" HEIGHT="1701" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ニ依テ青竜身平カニシテ亦海ノ中ニ入ヌ。其ノ後見レバ青竜海ノ中ヨリ出來レリ。" />
+    <LINE TYPE="本文" X="1745" Y="781" WIDTH="51" HEIGHT="1704" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="玉ヲ毆テ陸ヲ指テ來ル。爰ニ獵師ノ思ハク。青竜既ニ敵ノ赤竜ヲ射タルニ依テ勝ツ" />
+    <LINE TYPE="本文" X="1675" Y="776" WIDTH="51" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="事ヲ得タリ。此我ガ恩ニ依テ也。然レバ其恩ヲ報ゼムガ爲ニ寶珠ヲ持來テ。我レニ" />
+    <LINE TYPE="本文" X="1605" Y="778" WIDTH="50" HEIGHT="1713" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="令得メムト爲ル也クリト心得テ。海邊ニ寄タレバ。青竜獵師ヲ見テ彌ヨ近付キ來" />
+    <LINE TYPE="本文" X="1533" Y="782" WIDTH="51" HEIGHT="1703" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ玉ヲ陸ニ吐キ置テ海ノ中ヘ返リ入ス。其ノ時獵師玉ヲ取テ家ニ返ス。其ノ後諸ノ" />
+    <LINE TYPE="本文" X="1463" Y="778" WIDTH="50" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="財心ニ任セテ出來テ乏キ支無シ。然レバ家豐ニ成テ財寳ニ飽キ滿ヌ。此レ奇異也事" />
+    <LINE TYPE="本文" X="1393" Y="785" WIDTH="49" HEIGHT="695" CONF="0.867" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="35" STRING="トナム。世ニ語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1321" Y="824" WIDTH="49" HEIGHT="569" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="36" STRING="燕丹令生馬角語第四十。" />
+    <LINE TYPE="本文" X="1252" Y="776" WIDTH="52" HEIGHT="1714" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔。震旦ノ泰代ニ燕丹ト云フ人アリケリ。此ノ人心猛ク悟リ有リ。幼稚ノ時ニ固" />
+    <LINE TYPE="本文" X="1183" Y="779" WIDTH="51" HEIGHT="1711" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="王ニ隨テ秦ニ趣ク。其ノ後返ラムト思フト云ヘドモ返ル克ヲ不得シテ。父母ヲ見" />
+    <LINE TYPE="本文" X="1115" Y="785" WIDTH="51" HEIGHT="1698" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="ル事無シ。此レニ依テ燕丹父母ヲ戀愬テ。國王ニ返ラム克ヲ謂フニ更ニ不許。而ル" />
+    <LINE TYPE="本文" X="1043" Y="793" WIDTH="52" HEIGHT="1696" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="ニ猶泣キ悲ムデ返ラム亥ヲ請フニ。國王ノ宣ハク。汝ヂ然ラバ白キ烏ノ頭。白キ馬" />
+    <SHAPE><POLYGON POINTS="1041,772,1041,2490,2146,2490,2146,772" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.261">
+    <LINE TYPE="本文" X="945" Y="914" WIDTH="46" HEIGHT="1373" CONF="0.421" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷十 燕丹令生馬角語第四十五百二十七" />
+    <SHAPE><POLYGON POINTS="945,915,945,2289,992,2289,992,915" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1442" Y="2400" WIDTH="22" HEIGHT="31" CONF="0.462" />
+  <BLOCK TYPE="ルビ" X="1726" Y="780" WIDTH="21" HEIGHT="58" CONF="0.370" />
+</PAGE>
+
+</OCRDATASET>

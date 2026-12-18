@@ -1,0 +1,66 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s446.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.847">
+    <LINE TYPE="割注" X="2745" Y="354" WIDTH="34" HEIGHT="136" CONF="0.572" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="見一本有ニ" />
+  <LINE TYPE="割注" X="2718" Y="354" WIDTH="31" HEIGHT="54" CONF="0.686" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="作ル" />
+    <SHAPE><POLYGON POINTS="2719,352,2719,492,2779,492,2779,352" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.713">
+    <LINE TYPE="割注" X="2450" Y="382" WIDTH="19" HEIGHT="20" CONF="0.673" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="," />
+  <SHAPE><POLYGON POINTS="2450,382,2450,402,2469,402,2469,382" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.936">
+    <LINE TYPE="本文" X="3255" Y="648" WIDTH="33" HEIGHT="255" CONF="0.324" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語集 卷十九" />
+  <LINE TYPE="本文" X="3179" Y="564" WIDTH="41" HEIGHT="946" CONF="0.813" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="如法經書キ給フ所ニ詣テ法師ニ成ス其ノ時ニ少將獨リ事ニ云ク" />
+    <LINE TYPE="本文" X="3112" Y="757" WIDTH="38" HEIGHT="1192" CONF="0.859" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="タラチネハカヽレトテシモムバタマノワガクロカミヲナデズヤアリケム" />
+    <LINE TYPE="本文" X="3029" Y="567" WIDTH="49" HEIGHT="1730" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="云ケル其ノ後慈覺大師ノ御弟子ト成テ法ヲ受ケ習テ其レ今少シ深ク入テ懃ニ佛道ヲ行フ程ニ聞ケバ今ノ天皇" />
+    <LINE TYPE="本文" X="2955" Y="569" WIDTH="47" HEIGHT="1420" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ノ位ニ卽セ給テ諒暗ナド畢テヽ世ノ人皆衣ノ色替リスラ押シ量リテ物哀レニ思ケレ入道獨リ事ニ" />
+    <LINE TYPE="本文" X="2883" Y="760" WIDTH="39" HEIGHT="1004" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ミナ人ハ花ノ衣ニナリヌラムコケノタモトハカワキダニセズ" />
+    <LINE TYPE="本文" X="2803" Y="565" WIDTH="53" HEIGHT="1729" CONF="0.872" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ云ケル如此シ行ケ程ニ年月ヲ經ケ而ル間十月許ニ笠置ト云フ所ニ詣デテ只獨リ禮堂ノ片角ニ表ヲ打敷テ" />
+    <LINE TYPE="本文" X="2729" Y="564" WIDTH="49" HEIGHT="1732" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="行ヒ居タル程ニ見レバ人參ル主ト見ユル女一人女房立タル女一人侍ト思シキ男一人下ノ男女合セテ二三人許ナム見" />
+    <LINE TYPE="本文" X="2652" Y="567" WIDTH="49" HEIGHT="1729" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="ケル居タル所二間許ヲ去キテ此等ハ居ヌ我レハ暗キ所ニ居レ人有トモ不知シテ忍テ佛ニ申ス事共粗〻聞ニ吉ク聞ク" />
+    <LINE TYPE="本文" X="2578" Y="566" WIDTH="46" HEIGHT="1730" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="此ノ女人申ス樣世ニ失ニシ人ノ有樣知ラセ給ヘト泣キ氣ハヒニテ哀レニ申スヲ耳ヲ立テ吉ク聞ケバ我ガ妻ニテ有シ" />
+    <LINE TYPE="本文" X="2503" Y="565" WIDTH="50" HEIGHT="1735" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="人ノ氣ハヒニテ聞キ成シツ我ヲ尋ネム爲ニ此ク行フ也ケリ思ヒ哀レニ悲シキ事无限シ我レ此ニ有リト云ハ思ドモ知" />
+    <LINE TYPE="本文" X="2424" Y="566" WIDTH="51" HEIGHT="1735" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="セテ何セ佛ハ此ル中ヲバ別キ返々ス敎ヘ給ケル事ナレ思ヒ念ジテ居タル程ニ夜モ曙方ニ成ル此ノ詣タル人々出" />
+    <LINE TYPE="本文" X="2351" Y="562" WIDTH="48" HEIGHT="1737" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ヲ禮堂ノ方ヨリ歩ビテ出タル見レバ男ハ我ガ乳母子ニテ帶刀ニテ有リシ者也ケリ七八歳許有シ我ガ男子ヲ背ニ負テゾ" />
+    <LINE TYPE="本文" X="2277" Y="563" WIDTH="51" HEIGHT="1737" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="有ル女ハ四五歳許也シ我ガ女子ヲ抱 禮堂ヨリ出テテ霧ノ降タル步ビ隱ルケ程ニ吉ク心不强ザラ人ハ被知サム" />
+    <LINE TYPE="本文" X="2199" Y="565" WIDTH="51" HEIGHT="1738" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="思ルケ如此修行スル程ニ靈驗實ニ强ク成 病ニ煩フ人ノ許ニ念珠獨鈷ヲ遣タリケ物ノ氣現レテ靈驗揭焉" />
+    <LINE TYPE="本文" X="2125" Y="570" WIDTH="48" HEIGHT="1730" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ナル事共有ケリ而ル間ダ恐レ奉シ春宮位ニテ文德天皇ト申サル御惱有テ既ニ失セ給ケ其ノ後其ノ清和天皇" />
+    <LINE TYPE="本文" X="2055" Y="568" WIDTH="44" HEIGHT="1727" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="位ニ卽給ヒテ世ヲ政ヲ給フ間御惱有テ諸ノ 止事无キ驗シ有ル僧共ヲ召シテ樣々ノ御祈共有シ露ノ驗不 御ザリケ" />
+    <SHAPE><POLYGON POINTS="2053,560,2053,2305,3261,2305,3261,560" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.862">
+    <LINE TYPE="割注" X="1797" Y="374" WIDTH="31" HEIGHT="133" CONF="0.814" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="照一本昭ニ" />
+    <LINE TYPE="割注" X="1767" Y="373" WIDTH="29" HEIGHT="48" CONF="0.724" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="作ル" />
+  <SHAPE><POLYGON POINTS="1767,373,1767,507,1828,507,1828,373" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.946">
+    <LINE TYPE="本文" X="1924" Y="587" WIDTH="41" HEIGHT="1716" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="人有テ奏シテ云ク比叡ノ山ノ横川ニ慈覺大師ノ弟子シ頭ノ少將宗貞法師懃ニ佛道ヲ修行シテ靈驗揭焉也彼レヲ" />
+    <LINE TYPE="本文" X="1850" Y="583" WIDTH="52" HEIGHT="1725" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="召テ可令祈給シト天皇此レヲ聞食シテ速ニ可シ度々宣旨有けシ參タル御前ニ參テ御加持ニ參ル程忽ニ其ノ" />
+    <LINE TYPE="本文" X="1773" Y="580" WIDTH="52" HEIGHT="1733" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="驗有テ御病嚥セ給 法眼ノ位ニ被成ケ其ノ後行ヒ緩ム事无クシ有ケル陽成院ノ天皇ノ御代ニ成テ亦靈驗揭焉" />
+    <LINE TYPE="本文" X="1699" Y="582" WIDTH="50" HEIGHT="1727" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="ナル事有テ僧正ニ被成其ノ後ハ花山ト云フ所住ケル名ヲバ遍照トナ云ケル年來其ノ花山ニ住テ有ケル封戸ヲ" />
+    <LINE TYPE="本文" X="1624" Y="578" WIDTH="50" HEIGHT="1732" CONF="0.928" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="給ハリ輦車ノ宣旨ヲ蒙テ遂ニ寛平二年ト云フ年ノ正月ノ十九日ニ失￣ヶ年七十二也ケリ花山ノ僧正ト云フ此レ也" />
+    <LINE TYPE="本文" X="1547" Y="575" WIDTH="51" HEIGHT="1736" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="然ハ出家皆機緣有ル事也年來深草ノ天皇ノ寵人 文德天皇ニ恐レ奉ルニ依テ忽ニ道心ヲ發シテ出家スル以テ出" />
+    <LINE TYPE="本文" X="1482" Y="575" WIDTH="44" HEIGHT="642" CONF="0.923" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="家ノ緣有 可知キ也タトヤ" />
+    <LINE TYPE="本文" X="1408" Y="584" WIDTH="40" HEIGHT="294" CONF="0.834" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="○續日本往生傳" />
+  <LINE TYPE="本文" X="1325" Y="613" WIDTH="46" HEIGHT="1695" CONF="0.933" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="僧正遍照者。承和之寵臣也。俗名宗貞。歷近衞將補藏人頭。出自累葉淸華之家。居於前齡後承之任。才操相" />
+    <LINE TYPE="本文" X="1253" Y="612" WIDTH="48" HEIGHT="1693" CONF="0.936" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="兼衆聖所歸。又長和歌。及宮車晏駕。不堪戀慕以入道。慈覺大師之弟子。安然和尚之師匠也。難行苦行自効" />
+    <LINE TYPE="本文" X="1176" Y="610" WIDTH="51" HEIGHT="1694" CONF="0.942" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="驗。公家不捨授以僧正職。兼爲御持僧。天狗託人語曰。貞觀之世住於此山。欲知當世有驗之僧。變爲小僧立" />
+    <LINE TYPE="本文" X="1098" Y="610" WIDTH="50" HEIGHT="1694" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="於樹下。逢一樵父謂曰。送我於當時執政之家。將有大報。父曰將何爲。我曰。持一革囊明夕可來。父如其言。" />
+    <LINE TYPE="本文" X="1023" Y="609" WIDTH="48" HEIGHT="1696" CONF="0.940" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="卽爲飛鳶入囊。晩頭到於右相家中門。開其口便到寢殿。以足蹈右相胸。稱有頓病家中大騷。擧足下足或活" />
+    <LINE TYPE="本文" X="951" Y="609" WIDTH="48" HEIGHT="1690" CONF="0.937" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="或死。請當時名德。敢無可畏之人。經一兩日家司來曰。猶可被請華山僧正。巳時遣請書。未時有領狀。總角二" />
+    <LINE TYPE="本文" X="876" Y="609" WIDTH="48" HEIGHT="1692" CONF="0.942" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="人捧白杖。隨状相副。我頗恐之。暫而爲塗壇場。承仕以下到來。又有護法五六人。入夜僧正光臨。護法之數" />
+    <LINE TYPE="本文" X="799" Y="608" WIDTH="50" HEIGHT="1692" CONF="0.938" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="及十餘人。我漸收足不能任意。相忍而居。修法七日之間。病巳平愈。未及伏我。家司重請延以二箇日。此時" />
+    <SHAPE><POLYGON POINTS="796,579,796,2313,1965,2313,1965,579" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="743" Y="654" WIDTH="33" HEIGHT="253" CONF="0.905" />
+  <BLOCK TYPE="柱" X="3255" Y="648" WIDTH="33" HEIGHT="255" CONF="0.787" />
+  <BLOCK TYPE="ノンブル" X="3260" Y="1921" WIDTH="31" HEIGHT="81" CONF="0.864" />
+  <BLOCK TYPE="ノンブル" X="736" Y="1926" WIDTH="29" HEIGHT="82" CONF="0.848" />
+  <BLOCK TYPE="ノンブル" X="561" Y="2266" WIDTH="35" HEIGHT="37" CONF="0.415" />
+  <BLOCK TYPE="ルビ" X="1826" Y="1412" WIDTH="19" HEIGHT="317" CONF="0.417" />
+  <BLOCK TYPE="ルビ" X="2852" Y="2131" WIDTH="19" HEIGHT="30" CONF="0.312" />
+  <BLOCK TYPE="ルビ" X="2778" Y="2261" WIDTH="21" HEIGHT="33" CONF="0.283" />
+</PAGE>
+
+</OCRDATASET>

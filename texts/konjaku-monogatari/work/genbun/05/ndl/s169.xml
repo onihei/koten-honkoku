@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s169.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.827">
+    <LINE TYPE="本文" X="2955" Y="473" WIDTH="73" HEIGHT="229" CONF="0.479" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="字、此下或脱リ" />
+    <SHAPE><POLYGON POINTS="2955,473,2955,702,3028,702,3028,473" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.810">
+    <LINE TYPE="本文" X="3687" Y="938" WIDTH="46" HEIGHT="1359" CONF="0.646" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷五善生人通就頭女語第廿二二百七十二" />
+    <SHAPE><POLYGON POINTS="3687,938,3687,2296,3732,2296,3732,938" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3579" Y="796" WIDTH="61" HEIGHT="1716" CONF="0.876" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="今昔東城國ニ王有ケリ。明頸頸演現王ト云フ。一人ノ皇子有リ。善生人ト云フ。其皇" />
+    <LINE TYPE="本文" X="3509" Y="797" WIDTH="62" HEIGHT="1716" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="子勢長シテ妻無シ。亦西城國ニ王有リ。一人ノ女子アリ。阿就頸女ト云フ。端正美麗" />
+    <LINE TYPE="本文" X="3437" Y="796" WIDTH="63" HEIGHT="1714" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="並ビ無シ。東城國ノ善生人阿就領女ハ美麗ナル由ヲ聞テ。妻ト爲ムト思フ心有テ彼" />
+    <LINE TYPE="本文" X="3368" Y="797" WIDTH="61" HEIGHT="1714" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="國ヘ出立テ行ク。三尺ノ觀音ノ像ヲ造テ行カム。聞ノ海ノ難ヲ助ク給ヘト申ス。彼" />
+    <LINE TYPE="本文" X="3298" Y="797" WIDTH="61" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="兩國ノ中間ニ舍衙國有リ。其間ニ七日渡ル大海有リ。善生人其レニ浮テ渡リ行ク程" />
+    <LINE TYPE="本文" X="3230" Y="804" WIDTH="60" HEIGHT="1706" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ。忽ニ逆風出來テ他國へ吹キ持行ク。其ノ時ニ善生人觀音我ガ身ヲ助ケ給ヘト哭" />
+    <LINE TYPE="本文" X="3156" Y="802" WIDTH="62" HEIGHT="1709" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="キ悲ム程ニ。逆風止テ順風ヲ得タリ。悦ビ乍ラ行ク間。三日ト云フニ無爲ノ津ニ着" />
+    <LINE TYPE="本文" X="3088" Y="805" WIDTH="60" HEIGHT="1705" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヌ。其ヨリ眷屬ヲバ皆返シ遣セバ。蕃生人只獨指テ行クニ十五日ニ西城國ノ王ノ許" />
+    <LINE TYPE="本文" X="3016" Y="804" WIDTH="61" HEIGHT="1697" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="ニ至ヌ。門ノ邉ニ立ルニ阿就領女ハ善生人可來シト兼テ知テ。出テ門外ヲ見ルニ" />
+    <LINE TYPE="本文" X="2949" Y="795" WIDTH="59" HEIGHT="1710" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="端正ナル男一人立テヽ。此レ善生人ナラムト思テ。何方ヨリ來レル人ヅト問ヘバ。" />
+    <LINE TYPE="本文" X="2878" Y="797" WIDTH="63" HEIGHT="1713" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="我ハ東城國ノ王ノ子善生人也ト答フ。阿就願女ハ悅テ竊ニ密所ニ具シテ入ス。他人" />
+    <LINE TYPE="本文" X="2810" Y="803" WIDTH="61" HEIGHT="1698" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ不具セ。七日ト云フニ阿就頭女ノ父ノ王ハ人ヲ召テ。寢屋ニ有ルナルハ誰人ゾ" />
+    <LINE TYPE="本文" X="2741" Y="798" WIDTH="60" HEIGHT="1705" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ト問給ヘバ。東城國ノ王ノ子菩生人也ト答フ。其ノ時ニ國王善生人ヲ呼ビ出シテ" />
+    <LINE TYPE="本文" X="2668" Y="796" WIDTH="66" HEIGHT="1713" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="見給ニ。端正ナル支並ビ無シ。然レバ傅キ給フ支無限リ。而ル程ニ阿就頭女ハ懷" />
+    <LINE TYPE="本文" X="2599" Y="792" WIDTH="64" HEIGHT="1720" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="妊シヌ。王ノ后ハ阿就須女ニハ繼母ニテ御坐シケレバ。此ノ善生人ヲ不愛シテ。王" />
+    <LINE TYPE="本文" X="2527" Y="801" WIDTH="62" HEIGHT="1707" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="ノ御坐スル時ニハ白飯ヲ與ヘ。王ノ不御坐ルノ時ニハ粮飯ヲ與ヘヌ。善生人ノ云" />
+  <SHAPE><POLYGON POINTS="2528,794,2528,2518,3639,2518,3639,794" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2108" Y="816" WIDTH="76" HEIGHT="1700" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ク我ガ許ニ無量ノ財有リ。我レ行テ取テ來テ汝ニ與ヘムト。同就瀨女ノ云ク。我レ既" />
+    <LINE TYPE="本文" X="2037" Y="813" WIDTH="77" HEIGHT="1695" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ニ汝ガ子ヲ懷妊セリ。還リ來ラン程何カ爲ムトスルト。然レドモ善生人一月ヲ經テ" />
+    <LINE TYPE="本文" X="1971" Y="805" WIDTH="74" HEIGHT="1701" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="東埔國ヘ行ヌ。阿號須女其後ニ八月ヲ經テ一度ニ二男ヲ生ゼリ。父ノ王コレテアイ" />
+    <LINE TYPE="本文" X="1897" Y="813" WIDTH="75" HEIGHT="1694" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="シタマフコト無限リ。兄テバ終尤ト云ヒ弟テバ朋尤ト云。養生人ハ即チ可。歸來" />
+    <LINE TYPE="本文" X="1829" Y="808" WIDTH="74" HEIGHT="1704" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="キニハ父ノ王ノ死ナン日ニ値ハムト思テ。不還來ラ」程ニ年來ニ成ス。一リハ三" />
+    <LINE TYPE="本文" X="1757" Y="802" WIDTH="80" HEIGHT="1710" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="歲ニ成ス。阿蘇頌女ハ二子ニ語テ曰ク。我レ汝等ガ父ヲ待ツニ久シク不見ヘ。亦他" />
+    <LINE TYPE="本文" X="1691" Y="810" WIDTH="78" HEIGHT="1697" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ夫ヲ不」可ニ求ム。然レバ汝等ガ父善生人ガ許ヘ行ムト思フ。緩ヒ命ハ終ルト云ド" />
+    <LINE TYPE="本文" X="1622" Y="811" WIDTH="77" HEIGHT="1701" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="モ我レ他ノ身トハ不可憫ト云テ。竊ニ米五舛ヲ取テ。一人ヲバ負ヒ一人ヲバ前" />
+    <LINE TYPE="本文" X="1547" Y="813" WIDTH="81" HEIGHT="1698" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ立テヽ。負ヒ替ツヽ東城國へ指テ行ク。七日ヲ經ルニ五舛ノ米ハ盡ス。單衣ヲ脫" />
+    <LINE TYPE="本文" X="1481" Y="807" WIDTH="80" HEIGHT="1689" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ四舛ノ米ヲ買取テ。其レヲ以テ猶行ク。今日無爲ノ津ニ行キ着カムト爲ル路中ニ" />
+    <LINE TYPE="本文" X="1414" Y="808" WIDTH="76" HEIGHT="1692" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ツ。同就頭女ハ重病ヲ受テ道ニ臥ス。其ノ時ニ二人ノ子ハ母ノ邊ヲ不去シテ泣キ" />
+    <LINE TYPE="本文" X="1342" Y="800" WIDTH="79" HEIGHT="1707" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="悲ム。阿胱頭女ハ子ニ敢テ云ク。我ガ命有ラム事ハ今日許也。死ナン後ニハ汝等爰" />
+    <LINE TYPE="本文" X="1274" Y="802" WIDTH="75" HEIGHT="1698" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ不去シテ。往還ノ人ニ一合ノ物ヲ乞食シテ居タル。人有テ汝等ハ何人ノ子ゾト" />
+    <LINE TYPE="本文" X="1203" Y="796" WIDTH="79" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="問ハヾ。我ガ母ハ西城國ノ王娘ニテ阿號顯女也。我ガ父ハ東城國ノ王ノ子善生人ト" />
+    <LINE TYPE="本文" X="1136" Y="797" WIDTH="75" HEIGHT="1711" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="答ヘヨト云置テ即チ死ス。二人ノ子母ノ敎ヘノ如ク其ノ骸ノ邊ノ藪ノ下ニ入居テ。" />
+    <LINE TYPE="本文" X="1066" Y="795" WIDTH="75" HEIGHT="1713" CONF="0.865" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="物ヲ乞ヒ食テ一月ヲ經タリ。其時ニ善生人東城國ヨリ數万人ヲ具シテ來ルニ。二人" />
+  <SHAPE><POLYGON POINTS="1056,798,1056,2518,2187,2518,2187,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.513">
+    <LINE TYPE="本文" X="973" Y="939" WIDTH="63" HEIGHT="1347" CONF="0.659" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷五各生人通就頭女語第廿二二百七十三" />
+    <SHAPE><POLYGON POINTS="972,939,972,2289,1035,2289,1035,939" /></SHAPE>
+    </TEXTBLOCK>
+</PAGE>
+
+</OCRDATASET>

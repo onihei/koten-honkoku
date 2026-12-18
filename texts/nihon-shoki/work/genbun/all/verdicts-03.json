@@ -1,0 +1,734 @@
+[
+ {
+  "id": 443,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 444,
+  "pick": "A",
+  "text": "",
+  "note": "兄が刷られている (頭注「兄、私記及ホ本无」)"
+ },
+ {
+  "id": 445,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 446,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 447,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 448,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 449,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 450,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 451,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 452,
+  "pick": "X",
+  "text": "操",
+  "note": "扌の操。頭注「操、舊紀作巢」"
+ },
+ {
+  "id": 453,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 454,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 456,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 457,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 459,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 462,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 463,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 464,
+  "pick": "A",
+  "text": "",
+  "note": "咒 (吅の下に儿)"
+ },
+ {
+  "id": 465,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 466,
+  "pick": "A",
+  "text": "",
+  "note": "咒"
+ },
+ {
+  "id": 467,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 469,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 470,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 471,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 472,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 473,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 474,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 477,
+  "pick": "A",
+  "text": "",
+  "note": "咒"
+ },
+ {
+  "id": 478,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 480,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 481,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 482,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 483,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 488,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 489,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 490,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 491,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 492,
+  "pick": "A",
+  "text": "",
+  "note": "苔: 艹の下が厶、訓ト。頭注「苔、舊紀作苦、下同」"
+ },
+ {
+  "id": 493,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 494,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 495,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 497,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 498,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 499,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 501,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 502,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 503,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 504,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 505,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 506,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 507,
+  "pick": "A",
+  "text": "",
+  "note": "辟+言の譬 (訓ヒ)"
+ },
+ {
+  "id": 508,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 509,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 510,
+  "pick": "A",
+  "text": "",
+  "note": "苔 (訓ト)"
+ },
+ {
+  "id": 511,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 512,
+  "pick": "A",
+  "text": "",
+  "note": "苔"
+ },
+ {
+  "id": 513,
+  "pick": "A",
+  "text": "",
+  "note": "⺮の笞 (訓チ)"
+ },
+ {
+  "id": 514,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 515,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 518,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 519,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 520,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 521,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 522,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 523,
+  "pick": "A",
+  "text": "",
+  "note": "尚の下が甘の甞"
+ },
+ {
+  "id": 525,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 526,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 527,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 528,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 529,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 530,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 531,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 532,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 533,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 534,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 536,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 537,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 538,
+  "pick": "X",
+  "text": "莽勾儞",
+  "note": "勾 (句でない)、儞 (亻つき)。莽は同じ組の他の莽と同じ字形"
+ },
+ {
+  "id": 540,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 543,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 544,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 545,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 546,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 547,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 548,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 549,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 551,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 552,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 553,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 554,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 555,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 557,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 558,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 559,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 561,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 563,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 568,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 569,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 572,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 574,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 576,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 580,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 582,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 583,
+  "pick": "?",
+  "text": "",
+  "note": "纖/纎は字が小さく右上の从/十の区別がつかない"
+ },
+ {
+  "id": 584,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 585,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 587,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 588,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 598,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 599,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 600,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 601,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 602,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 603,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 604,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 605,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 609,
+  "pick": "A",
+  "text": "",
+  "note": "右下が寸の欝"
+ },
+ {
+  "id": 610,
+  "pick": "A",
+  "text": "",
+  "note": "門の中が下の閇"
+ },
+ {
+  "id": 612,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 613,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ },
+ {
+  "id": 615,
+  "pick": "A",
+  "text": "",
+  "note": "右下が寸の欝"
+ },
+ {
+  "id": 616,
+  "pick": "B",
+  "text": "",
+  "note": ""
+ }
+]

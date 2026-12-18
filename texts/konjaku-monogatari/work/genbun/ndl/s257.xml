@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s257.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.540">
+    <LINE TYPE="タイトル本文" X="3555" Y="449" WIDTH="40" HEIGHT="196" CONF="0.368" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="遇、或當作福" />
+    <LINE TYPE="タイトル本文" X="3414" Y="449" WIDTH="41" HEIGHT="234" CONF="0.365" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="置、上下文作景" />
+    <LINE TYPE="本文" X="3343" Y="449" WIDTH="41" HEIGHT="245" CONF="0.327" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="徒、イ本此下有" />
+    <LINE TYPE="タイトル本文" X="3307" Y="448" WIDTH="46" HEIGHT="72" CONF="0.282" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="從字" />
+  <SHAPE><POLYGON POINTS="3307,445,3307,694,3598,694,3598,445" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.798">
+    <LINE TYPE="本文" X="3769" Y="913" WIDTH="61" HEIGHT="1364" CONF="0.618" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔物語卷九號仁藉願知冥途支語第卅六四百四十八" />
+    <SHAPE><POLYGON POINTS="3769,913,3769,2277,3830,2277,3830,913" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.962">
+    <LINE TYPE="本文" X="3662" Y="773" WIDTH="71" HEIGHT="1698" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="人ト神ト道異也。何ニ依テカ我君ニ付テ交リ遊バムヤト。景ガ云フ。君豈ニ我レニ" />
+    <LINE TYPE="本文" X="3591" Y="769" WIDTH="75" HEIGHT="1710" CONF="0.855" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="恐テ馴レ睦夏無ラム。我ハ人ノ爲メニ吉ク答有シ度有リ。其故ハ若君ガ爲メニ可" />
+    <LINE TYPE="本文" X="3520" Y="769" WIDTH="76" HEIGHT="1714" CONF="0.827" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="來カラム遇難ヲ令去メ。横ノ害ヲ可令遁シ。但シ宿業ノ命トシテ大ナル過ヲ致" />
+    <LINE TYPE="本文" X="3450" Y="772" WIDTH="77" HEIGHT="1712" CONF="0.820" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="サム事ニ於テハ力ラ不可及ト云フニ。仁藉其ハ人ノ身ニ尤モ可ニ望キ賣等也ト思" />
+    <LINE TYPE="本文" X="3379" Y="771" WIDTH="78" HEIGHT="1712" CONF="0.814" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="テ。恐々ツ置ニ隨ヒヌ。然バ景徒一人ヲ仁羲ニ付テ常ニ仁蔵ガ身ノ上ニ可有ル事" />
+    <LINE TYPE="本文" X="3308" Y="772" WIDTH="79" HEIGHT="1708" CONF="0.806" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ヲ令ノ知ト教ヘヲハリテ景ハ去ヌ。然レバ徒リハ仁藏ニ隨テ弊キ從者ノ如クシテ不リ" />
+    <LINE TYPE="本文" X="3235" Y="765" WIDTH="79" HEIGHT="1710" CONF="0.810" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="離シテ副テ。身ノ上ニ可來キ克ノ不知ルヲ告グ。而間大業ノ始ノ比岑之象ト云フ" />
+    <LINE TYPE="本文" X="3172" Y="767" WIDTH="75" HEIGHT="1715" CONF="0.802" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="人有リ。邯鄲ノ令也。其子ニ文本ト云フ人有リ。年未ダ弱冠也。親之象仁藉ヲ喚テ文" />
+  <LINE TYPE="本文" X="3095" Y="766" WIDTH="80" HEIGHT="1715" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="本ニ文令敎ム。仁藩文本ト師弟ニテ有ル程ニ互ニ隔ツル心ナシ。此ニ依テ仁讀文" />
+    <LINE TYPE="本文" X="3030" Y="767" WIDTH="75" HEIGHT="1710" CONF="0.819" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="本ニ告テ曰ク。我レ武ノ長史ト云フ鬼ヲ知レリ。彼ノ鬼我ニ見ヘテ語テ云ク。我ガ" />
+    <LINE TYPE="本文" X="2958" Y="768" WIDTH="75" HEIGHT="1711" CONF="0.826" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="云シ夏他人ニ語ル事無カレト。而ルニ我レ君ト師弟トシテ交リ睦ツ。不云バ不可" />
+    <LINE TYPE="本文" X="2891" Y="766" WIDTH="77" HEIGHT="1707" CONF="0.823" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="有。鬼ノ中ニ食有リト云ヘトモ飽ク支不能ハ。然バ常ニ餓ヲ苦ム支無限リ。而ルニ" />
+    <LINE TYPE="本文" X="2816" Y="761" WIDTH="75" HEIGHT="1720" CONF="0.812" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="若シ人ノ一ノ食ヲ得ツレバ一年ノ間飽ク支ヲ得也。但シ諸ノ鬼ハ人ノ食ヲ盗テ食" />
+    <LINE TYPE="本文" X="2751" Y="769" WIDTH="69" HEIGHT="1701" CONF="0.822" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ヲ役トス。我ハ身高ク心重クノ人ノ食ヲ盜ム支無シ。只君ニ隨テ一ノ食ヲ請ケムト" />
+    <LINE TYPE="本文" X="2678" Y="770" WIDTH="70" HEIGHT="1700" CONF="0.807" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="云ヒキト文本ニ語ル。文本此支ヲ聞テ彼ノ鬼ニ食ヲ與ヘムト思フ。其ノ膳ヲ儲クル" />
+    <LINE TYPE="本文" X="2610" Y="775" WIDTH="69" HEIGHT="1696" CONF="0.852" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="ニ珍物ヲ調フ。其時ニ仁菘云ク。鬼ハ敢テ人ノ宅ニ不入ニ。只外ナル水過ニ幕ヲ" />
+    <SHAPE><POLYGON POINTS="2607,759,2607,2487,3738,2487,3738,759" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2139" Y="769" WIDTH="75" HEIGHT="1712" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="張リ席ヲ儲ケ。其上ニ酒食ヲ盡メ備ヘヨト。文本仁藉ガ言ニ隨テ其ヲ設テ。其時" />
+    <LINE TYPE="本文" X="2070" Y="782" WIDTH="80" HEIGHT="1695" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ニ量ガ二ノ客ヲ相具シテ來テ坐スルヲ見ル。并ニ從者百餘騎有リ。來テ既ニ彼ノ席" />
+    <LINE TYPE="本文" X="2004" Y="778" WIDTH="75" HEIGHT="1694" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ坐シヌ。文本席ニ向テ再拜シテ。食ヲ不精ヌ妄ヲ謝シテ納メ給ヘト申ス。仁窟モ" />
+    <LINE TYPE="本文" X="1932" Y="767" WIDTH="78" HEIGHT="1711" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="亦景ガ心ヲ知テ此旨ヲ申シ謝ス。而ルニ文本初メテ此食ヲ儲ケントスルニ。時ニ仁" />
+    <LINE TYPE="本文" X="1862" Y="767" WIDTH="76" HEIGHT="1706" CONF="0.835" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="藉金ノ薄ヲ以テ送ル。文本此ヲ得テ此レ何物ゾト問フニ。仁義答テ云ク。鬼ノ用ル" />
+    <LINE TYPE="本文" X="1793" Y="766" WIDTH="76" HEIGHT="1712" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="所人ト異也ト云ヘドモ。鬼專ニ黄金及ビ用ルガ故ニ此ヲ送ル也。但シ假ノ物也ト云" />
+    <LINE TYPE="本文" X="1720" Y="773" WIDTH="76" HEIGHT="1706" CONF="0.837" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="トモ吉シ。然ドモ不加黄ナル色ヲ以テ錫ヲ塗リテ金ヲ造リ。紙ヲ以テ絹帛トメ尤" />
+    <LINE TYPE="本文" X="1649" Y="770" WIDTH="79" HEIGHT="1706" CONF="0.838" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="モ可用シト。文本此ノ敎ヘニ隨テ造リ儲タリケリ。景既ニ食シ畢テ後。亦從ノ騎馬" />
+    <LINE TYPE="本文" X="1580" Y="773" WIDTH="77" HEIGHT="1700" CONF="0.806" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ノ者共ヲ替リ令坐テ此ヲ令ニ食セ。文本金錢絲綿ヲ亦替フ。其時ニ景深ク喜ビ謝シ" />
+  <LINE TYPE="本文" X="1511" Y="771" WIDTH="80" HEIGHT="1704" CONF="0.826" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="テ云ク。我レ豈ニ此支ヲ思ヒ不知ラ」ヤト云テ咲テ去ヌ。其後數年ヲヘテ仁積身" />
+    <LINE TYPE="本文" X="1445" Y="774" WIDTH="77" HEIGHT="1693" CONF="0.832" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="ニ病デ受甚ダ重ク因テ。久ク起ル支無シテ月日ヲ經タリ。然レバ仁和此ノ相ヒ副タ" />
+    <LINE TYPE="本文" X="1371" Y="769" WIDTH="81" HEIGHT="1701" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ル鬼ニ此病何夏ゾト問ニ。鬼此ヲ不知メ主ノ長史ニ問フ。長史答テ云ク。此ノ仁籍" />
+    <LINE TYPE="本文" X="1303" Y="766" WIDTH="79" HEIGHT="1701" CONF="0.843" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="ガ病國ノ内ニ不知ラ。今後ノ月ニ大山ニ集ラムトス。具ニ子細ヲ尋テ問テ可然" />
+    <LINE TYPE="本文" X="1225" Y="761" WIDTH="85" HEIGHT="1705" CONF="0.849" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="シト。遂ニ後ノ月ニ至テ長吏自ラ來テ仁藏ニ告テ云ク。此吏ヲ学スルニ君郷ノ人趣" />
+    <LINE TYPE="本文" X="1158" Y="761" WIDTH="78" HEIGHT="1704" CONF="0.830" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="44" STRING="ノ大山ノ主簿ト有リ。主簿一人闕タルニ依テ君ヲ勅シテ其ノ官ト爲ムトス。文案經" />
+    <LINE TYPE="本文" X="1093" Y="750" WIDTH="76" HEIGHT="1702" CONF="0.833" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="45" STRING="記の爲ニ君ヲ召也。其故ニ君煩へり。文案ト成バ君必ズ死給ヒナムトスト。仁萩ノ" />
+    <SHAPE><POLYGON POINTS="1091,754,1091,2483,2216,2483,2216,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.622">
+    <LINE TYPE="キャプション" X="1005" Y="895" WIDTH="58" HEIGHT="1016" CONF="0.414" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="47" STRING="今昔物語卷九 睦仁義願知冥途事語第卅六" />
+    <LINE TYPE="本文" X="999" Y="2082" WIDTH="40" HEIGHT="180" CONF="0.379" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="49" STRING="四百四十九" />
+    <SHAPE><POLYGON POINTS="1000,895,1000,2257,1063,2257,1063,895" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1005" Y="895" WIDTH="58" HEIGHT="1016" CONF="0.486" />
+  <BLOCK TYPE="柱" X="999" Y="2082" WIDTH="40" HEIGHT="180" CONF="0.317" />
+  <BLOCK TYPE="ルビ" X="3365" Y="1975" WIDTH="25" HEIGHT="71" CONF="0.313" />
+</PAGE>
+
+</OCRDATASET>

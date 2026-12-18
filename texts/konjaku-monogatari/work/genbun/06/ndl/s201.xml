@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s201.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.777">
+    <LINE TYPE="タイトル本文" X="2910" Y="462" WIDTH="45" HEIGHT="194" CONF="0.579" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="載、恐當作或" />
+  <SHAPE><POLYGON POINTS="2910,462,2910,656,2955,656,2955,462" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="本文" X="3683" Y="925" WIDTH="44" HEIGHT="1370" CONF="0.602" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷六道參始讀阿彌陀經語第四十三百三十六" />
+    <SHAPE><POLYGON POINTS="3683,925,3683,2295,3727,2295,3727,925" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="3576" Y="796" WIDTH="56" HEIGHT="1595" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ズト皆人知ヌ。然レバ此交世ニ聞テ皆人貴ビケリトナム。語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3508" Y="835" WIDTH="55" HEIGHT="733" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="震日道珍始讀阿彌陀經語第四十。" />
+    <LINE TYPE="本文" X="3435" Y="785" WIDTH="57" HEIGHT="1717" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="今昔。震旦ノ梁ノ代ニ僧有ケリ。名ヲ道珍ト云。偏ニ念佛ヲ修シテ水觀ヲ成ス。而間" />
+    <LINE TYPE="本文" X="3365" Y="782" WIDTH="59" HEIGHT="1716" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="道珍夢ニ水ヲ見ルニ。百人同船ニ乘テ西方ニ行カムト爲ルニ。道珍其船ニ乘ラムト" />
+    <LINE TYPE="本文" X="3293" Y="782" WIDTH="61" HEIGHT="1711" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="爲ルヲ。此船ニ乘レル人不許。道珍ノ云ク。我一生ノ間西方ノ業ヲ修ス。何ノ故ニ" />
+    <LINE TYPE="本文" X="3227" Y="783" WIDTH="60" HEIGHT="1719" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="我船ニ乘ルヲ不許ゾト。船ノ人答テ云ク。法師ノ西方ノ業未不滿。其故ハ未阿彌" />
+    <LINE TYPE="本文" X="3156" Y="783" WIDTH="61" HEIGHT="1715" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="陀經ヲ不讀。并ニ温室ヲ不行ト云テ。船ノ人一時ニ去ヌ。其後道珍初テ阿彌陀經" />
+    <LINE TYPE="本文" X="3088" Y="789" WIDTH="59" HEIGHT="1702" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ讀習ヒ。亦多ノ衆僧ヲ集メテ令沐浴。其後亦夢ニ。一人ノ天人白銀ノ樓臺ニ乘テ" />
+    <LINE TYPE="本文" X="3017" Y="784" WIDTH="60" HEIGHT="1718" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="道珍ニ語テ云。汝淨土ノ業既ニ滿リ。必ズ西方ニ可生ト告グト見テ夢覺ヌ。其後此" />
+    <LINE TYPE="本文" X="2949" Y="784" WIDTH="58" HEIGHT="1718" CONF="0.867" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="等ノ事人ニ不語シテ。記シテ經箱ノ中ニ入テ納メ置テケリ。然レバ人知克無シ。遂" />
+    <LINE TYPE="本文" X="2877" Y="792" WIDTH="60" HEIGHT="1712" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ニ道珍命終ノ時ニ臨テ。山ノ戲ニ數千ノ火ヲ燃タルガ如クニ光明有リ。異音寺ノ内" />
+    <LINE TYPE="本文" X="2806" Y="790" WIDTH="62" HEIGHT="1709" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ニ滿タリ。然バ必ズ極樂ニ生レヌト皆人知。後ニ弟子等經筥ヲ開テ見ニ此記有。其" />
+    <LINE TYPE="本文" X="2737" Y="781" WIDTH="61" HEIGHT="1717" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="時ニナム此夏世ニ弘マリ彌ミ信ヲ發シケリ。然バ阿彌陀經ハ必ズ可 讀奉」經也。亦" />
+    <LINE TYPE="本文" X="2673" Y="782" WIDTH="56" HEIGHT="952" CONF="0.873" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="温室ノ功徳モ無量トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2602" Y="806" WIDTH="55" HEIGHT="835" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="張居道書寫四卷經得活語第四十一。" />
+    <LINE TYPE="本文" X="2526" Y="780" WIDTH="61" HEIGHT="1715" CONF="0.866" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="今昔。震旦ニ温州ノ治中トシテ。張ノ居道ト云人有ケリ。女子ノ克ニ依テ猪羊鵝鴨" />
+    <SHAPE><POLYGON POINTS="2527,774,2527,2502,3632,2502,3632,774" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="2099" Y="784" WIDTH="94" HEIGHT="1707" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="弊ヲ殺ス。其後未ダ一旬ヲ不經程ニ。居道刑ヲ受テ死ヌ。三夜ヲ經テ活テ語ヲ云" />
+    <LINE TYPE="本文" X="2027" Y="785" WIDTH="98" HEIGHT="1704" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ク。我初死シ時見レバ四人ノ人來レリ。懷ノ中ヨリ一張ノ文書ヲ拔出テ。居道ニ示" />
+    <LINE TYPE="本文" X="1962" Y="787" WIDTH="93" HEIGHT="1698" CONF="0.867" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="シテ云ク。此ハ汝ガ殺セル所ノ猪羊鶏鴨等ノ同断訴テ云ク。我等ハ前身ニ罪造リテ" />
+    <LINE TYPE="本文" X="1889" Y="776" WIDTH="98" HEIGHT="1706" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="今畜生ノ身ヲ受タリト云ヘドモ命限リ有リ。而ルニ居道ガ爲ニ非分ニ命ヲ被奪タ" />
+    <LINE TYPE="本文" X="1825" Y="782" WIDTH="90" HEIGHT="1696" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="リト。此ニ依テ汝ヲ召ス也ト云テ打縛テ將去。一ツ道ヲ北ニ向テ行ク。門路ノ中ニ" />
+    <LINE TYPE="本文" X="1748" Y="785" WIDTH="95" HEIGHT="1701" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="シテ此謂ヘル使我ニ云ク。汝未ダ死ノ期ニ不至。何ナル方便ヲ以テカ活ル克可シ得" />
+    <LINE TYPE="本文" X="1682" Y="784" WIDTH="99" HEIGHT="1702" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ト。居道ガ云ク。實ニ自ラ發生セル夏ヲ思ヘバ極テ難ニ免。使ノ云ク。汝殺セル所多" />
+    <LINE TYPE="本文" X="1613" Y="781" WIDTH="91" HEIGHT="1700" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="シト云ヘドモ。其殺セル生類ノ爲ニ心ヲ發シテ。四卷ノ金光明經ヲ書寫シ奉ラムト" />
+    <LINE TYPE="本文" X="1542" Y="773" WIDTH="98" HEIGHT="1698" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="願セバ免ルヽ事ヲ得テムト。居道此數ヲ聞テ再ビ其吏ヲ唱フ。而ル商途ニ城ノ内ニ" />
+    <LINE TYPE="本文" X="1466" Y="773" WIDTH="102" HEIGHT="1706" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="至ヌ。見レバ節ノ前ニ無數徵ノ罪人有。皆悲ミ痛ム。其音ヲ聞ニ居道恐怖ルヽ事無ノ" />
+    <LINE TYPE="本文" X="1399" Y="769" WIDTH="105" HEIGHT="1711" CONF="0.840" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="服。其時ニ使者居道ヲ將參レル由テ王ニ申ス。王此猪羊藥鴨等ノ訴ノ状ヲ以テ。居" />
+  <LINE TYPE="本文" X="1337" Y="769" WIDTH="94" HEIGHT="1704" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="道ニ示シ給フ。居道ガ云〻我殺セシ所實也更ニ陳ズル所無シ。但我願ハ殺セル所ノ" />
+    <LINE TYPE="本文" X="1259" Y="767" WIDTH="100" HEIGHT="1713" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="瘡羊細胞等ノ爲ニ。四卷ノ金光明經テ書寫シ供養セムト思ト。其時ニ此殺シタル生" />
+    <LINE TYPE="本文" X="1195" Y="767" WIDTH="94" HEIGHT="1706" CONF="0.847" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="願皆此功徳ニ依テ。各業ニ隨テ形ヲ化シツ。王亦此ヲ聞給テ歡喜シテ。居道ヲ生涯" />
+    <LINE TYPE="本文" X="1123" Y="776" WIDTH="95" HEIGHT="1695" CONF="0.854" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ニ尽シ給。此ニ依テ我居ル也ト語ル。其後心ヲ發シテ忽ニ四卷ノ金光明經ヲ書寫シ" />
+    <LINE TYPE="本文" X="1058" Y="763" WIDTH="88" HEIGHT="1707" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="供養シ奉リツ。此ヲ聞人一百餘人殺生ヲ斷。肉食ヲ止メタリトナム。語リ傳ヘタル" />
+    <SHAPE><POLYGON POINTS="1050,766,1050,2490,2193,2490,2193,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.790">
+    <LINE TYPE="本文" X="967" Y="911" WIDTH="70" HEIGHT="1349" CONF="0.608" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷六張居道寫經得活語第四十一三百三十七" />
+    <SHAPE><POLYGON POINTS="968,911,968,2258,1037,2258,1037,911" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2023" Y="1702" WIDTH="28" HEIGHT="93" CONF="0.463" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,178 @@
+[
+ {
+  "page": "s282L",
+  "j1": 17,
+  "j2": 29,
+  "ndl": "",
+  "opus": "毛野明に察して死囚を免す",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s284R",
+  "j1": 510,
+  "j2": 511,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s284L",
+  "j1": 371,
+  "j2": 375,
+  "ndl": "",
+  "opus": "女兒は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s287L",
+  "j1": 203,
+  "j2": 204,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s288L",
+  "j1": 486,
+  "j2": 487,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s290L",
+  "j1": 10,
+  "j2": 11,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s291R",
+  "j1": 0,
+  "j2": 6,
+  "ndl": "",
+  "opus": "第百五十七回",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s291L",
+  "j1": 101,
+  "j2": 108,
+  "ndl": "",
+  "opus": "管領の隊に屬く",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s292R",
+  "j1": 473,
+  "j2": 479,
+  "ndl": "",
+  "opus": "晃星の頭鎧、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s292L",
+  "j1": 199,
+  "j2": 200,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s292L",
+  "j1": 403,
+  "j2": 411,
+  "ndl": "",
+  "opus": "慨しく思ひなば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s296R",
+  "j1": 484,
+  "j2": 490,
+  "ndl": "",
+  "opus": "敵に敗られて",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s297R",
+  "j1": 161,
+  "j2": 171,
+  "ndl": "",
+  "opus": "扇谷の間諜假使を導く",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s299R",
+  "j1": 448,
+  "j2": 456,
+  "ndl": "",
+  "opus": "隨卽杉倉直元に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s299L",
+  "j1": 275,
+  "j2": 275,
+  "ndl": "〔頭注・省略〕",
+  "opus": "",
+  "rule": "opus:tochu"
+ },
+ {
+  "page": "s302L",
+  "j1": 550,
+  "j2": 551,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s303L",
+  "j1": 62,
+  "j2": 63,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s304R",
+  "j1": 486,
+  "j2": 497,
+  "ndl": "",
+  "opus": "鼕々と鳴る二六の大鼓、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s305L",
+  "j1": 299,
+  "j2": 304,
+  "ndl": "",
+  "opus": "この故に、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s306R",
+  "j1": 470,
+  "j2": 471,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s306R",
+  "j1": 500,
+  "j2": 501,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s306L",
+  "j1": 321,
+  "j2": 322,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

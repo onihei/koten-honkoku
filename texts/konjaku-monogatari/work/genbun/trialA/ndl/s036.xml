@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s036.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.822">
+    <LINE TYPE="割注" X="3434" Y="499" WIDTH="65" HEIGHT="248" CONF="0.784" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="咳、恐當作愛○" />
+    <LINE TYPE="割注" X="3386" Y="497" WIDTH="47" HEIGHT="74" CONF="0.727" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="意改" />
+    <SHAPE><POLYGON POINTS="3388,496,3388,749,3499,749,3499,496" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.751">
+    <LINE TYPE="本文" X="3729" Y="969" WIDTH="43" HEIGHT="977" CONF="0.687" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷一悉達太子在城受樂語第三一" />
+  <SHAPE><POLYGON POINTS="3730,971,3730,1961,3771,1961,3771,971" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3613" Y="831" WIDTH="61" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="メ物ノ心吉知給ザリケル時ヨリ。夜ハ靜ニ心ヲ鎭メテ。思ヲ不ヒ亂シテ聖ノ道ヲ觀" />
+    <LINE TYPE="本文" X="3546" Y="832" WIDTH="59" HEIGHT="1697" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ジ給タリ。大王ハ日々ニ諸ノ采女ニ間給フ。太子ハ妃ト睦ビ給ヤト。釆女共ノ申ス" />
+    <LINE TYPE="本文" X="3477" Y="820" WIDTH="60" HEIGHT="1704" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="權。太子妃ト睦ツビ給フ事未ダ不見ト。大王此ノ事ヲ聞給テ大キニ歎キ給テ。彌コ" />
+    <LINE TYPE="本文" X="3403" Y="824" WIDTH="63" HEIGHT="1710" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="目出タキ女ノ舞ヒ歌ヒ遊ブヲ加テ 晩メ給フ。然ハアレドモ猶妃ニ睦ビ給フ事無" />
+    <LINE TYPE="本文" X="3339" Y="829" WIDTH="60" HEIGHT="1699" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="シ。然レバ大王彌ヨ恐欺キ給フ。此テ太子園ノ花ノ開ケ榮エ。泉ノ水ノ清ク冷シキ" />
+    <LINE TYPE="本文" X="3266" Y="831" WIDTH="59" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ヲ開給テ。園ニ出テ遊バムト欲シテ此ノ釆女ヲ遣テ大王ニ申シ給フ。宮ニ候フニ日" />
+    <LINE TYPE="本文" X="3197" Y="824" WIDTH="59" HEIGHT="1694" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="長クシテ遊ブ克無シ。暫ク出テ遊バムト欲フト。大王此レヲ聞給テ喜ビ給フ。忽ニ" />
+    <LINE TYPE="本文" X="3126" Y="822" WIDTH="60" HEIGHT="1709" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="大臣百官ニ仰セテ。道ヲ造ラセ。万ノ所ヲ清メサシム。太子先ヅ父ノ王ノ御許ニ行" />
+    <LINE TYPE="本文" X="3054" Y="824" WIDTH="62" HEIGHT="1706" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="テ。王ヲ拜シ給出テ行キ給フ。王大臣ノ年老才有リ弁ヘ賢キヲ。太子ノ御共ニ遣" />
+    <LINE TYPE="本文" X="2983" Y="829" WIDTH="58" HEIGHT="1697" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ス。此テ太子諸ノ眷屬ヲ引將テ。城ノ東ノ門ヨリ出給フ。國ノ內ノ上中下男女集リ" />
+    <LINE TYPE="本文" X="2914" Y="818" WIDTH="57" HEIGHT="1712" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="來テ。見奉ル事雲ノ如シ。其時淨居天變化シテ老タル翁ト成ヌ。頭白ク背幅マシテ。" />
+  <LINE TYPE="本文" X="2845" Y="818" WIDTH="57" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="杖ニ懸リテ贏レ步ブ。太子此ヲ見給テ御其ノ人ニ問テ宣ハク。此ハ何人ゾト。答テ" />
+    <LINE TYPE="本文" X="2774" Y="820" WIDTH="59" HEIGHT="1699" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="曰。此ハ老タル人也。又問給ハク。何ヲ老タルトハ云フゾト。答テ云ク。此ノ人昔ハ" />
+    <LINE TYPE="本文" X="2703" Y="818" WIDTH="58" HEIGHT="1715" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="若ク盛ナリキ。今ハ齡積リテ形衰ヘタルヲ老タル人ト云也ト。太子又間給ハク。只" />
+    <LINE TYPE="本文" X="2630" Y="818" WIDTH="58" HEIGHT="1713" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="此人ノミ老タルカ。万人ノ人皆此ク有ル妄カト。答テ云。万ノ人皆此ク有ル也ト。太" />
+    <LINE TYPE="本文" X="2563" Y="817" WIDTH="55" HEIGHT="1703" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="子車ヲ返シテ宮ニ返給ヌ。又暫ノ程ヲ經テ。太子王ニ前ノ如ク出テ遊バム事ヲ申シ" />
+    <SHAPE><POLYGON POINTS="2561,816,2561,2534,3675,2534,3675,816" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2134" Y="824" WIDTH="65" HEIGHT="1716" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="給。王此事ヲ聞給テ歎キ思ス樣。太子先ニ出テ道ニ老人ヲ見テ。憂ノ心有リテ樂ブ心" />
+  <LINE TYPE="本文" X="2064" Y="824" WIDTH="66" HEIGHT="1718" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="無シ。今何ゾ又出ムト思シテ不許給ハ。雖然モ諸ノ大臣ヲ集メテ議シ給フ。太子" />
+    <LINE TYPE="本文" X="1993" Y="832" WIDTH="65" HEIGHT="1711" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="先ニ城ノ東ノ門ヲ出テ。老人ヲ見テ不樂。今既ニ又出ムトス。此ノ度ハ道ヲ揮ク前" />
+    <LINE TYPE="本文" X="1924" Y="837" WIDTH="67" HEIGHT="1702" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ老人如クナラム輩ヲ不可有ト仰テ許シ給ヒツ。太子先如ク百官ヲ引將テ。城ノ" />
+    <LINE TYPE="本文" X="1852" Y="831" WIDTH="69" HEIGHT="1707" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="南ノ門ヨリ出給フ。淨居變化シテ病人ト成ヌ。身羸レ腹大キニツクレテ喘ギ吟フ。" />
+    <LINE TYPE="本文" X="1781" Y="832" WIDTH="68" HEIGHT="1709" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="太子此ヲ見給テ問テ宜ク。此レハ何人ゾト。答テ云ハク。此病ヒスル人也。太子又間" />
+    <LINE TYPE="本文" X="1709" Y="830" WIDTH="65" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="給ハク。何ナルテ病人トハ爲スゾト。答テ云ク。病人ト云ハ否ニ依テ飮食スレドモ" />
+    <LINE TYPE="本文" X="1640" Y="828" WIDTH="66" HEIGHT="1712" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="喩ル事ナク。四大不調シテ彌ヨ變ジテ百節皆苦シミ痛ム。氣力虛微シテ眠リ臥テ" />
+    <LINE TYPE="本文" X="1566" Y="836" WIDTH="71" HEIGHT="1705" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="不安。手足有レドモ自ラ運ブ事不能シテ。他人ノ力ヲ假テ臥シ起ク。此ヲ病人ト" />
+    <LINE TYPE="本文" X="1499" Y="833" WIDTH="64" HEIGHT="1712" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="爲也ト。太子慈悲ノ心ヲ以テ。彼ノ病人ノ爲ニ自ラ悲ヲ成テ。又問給フ。此ノ人ノミ" />
+    <LINE TYPE="本文" X="1426" Y="839" WIDTH="66" HEIGHT="1712" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="此病ヲバ爲カ。又餘人モ皆而ルカ。答テ云ハク。一切ノ人貴賤ヲ不擇。皆此ノ病有" />
+    <LINE TYPE="本文" X="1361" Y="840" WIDTH="62" HEIGHT="1713" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="リト。太子車ヲ廻シテ宮ニ返テ。自ラ此事ノ悲テ彌コ樂ブ支無シ。王御共ノ人ニ間" />
+    <LINE TYPE="本文" X="1289" Y="843" WIDTH="64" HEIGHT="1711" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ宣ハク。太子此度出テ樂ム事有ツヤ否ヤ。答テ云ハク。南ノ門ヲ出給ニ。道ニ病人" />
+    <LINE TYPE="本文" X="1219" Y="847" WIDTH="63" HEIGHT="1706" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ヲ見テ。此レヲ問聞給テ。彌ヨ不樂給。王此吏ヲ聞給テ大ニ歎キ給フ。今ヨリハ城" />
+    <LINE TYPE="本文" X="1148" Y="847" WIDTH="62" HEIGHT="1704" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ出給フ吏ヲ恐レ給テ。彌コ暖メ給フ。其ノ時ニ一人ノ婆羅門ノ子有リ。憂陀夷ト" />
+    <LINE TYPE="本文" X="1079" Y="841" WIDTH="60" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="云フ。聰明惠智ニシヲ弁才有リ。王此ノ人ヲ宮ノ内ニ請ジ入テ。語テ宣ハク。太子今" />
+    <SHAPE><POLYGON POINTS="1074,826,1074,2550,2204,2550,2204,826" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.781">
+    <LINE TYPE="本文" X="985" Y="988" WIDTH="46" HEIGHT="946" CONF="0.509" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="今昔物語卷一 悉達太子在城受樂語第三" />
+    <SHAPE><POLYGON POINTS="985,989,985,1933,1031,1933,1031,989" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="985" Y="988" WIDTH="46" HEIGHT="946" CONF="0.468" />
+  <BLOCK TYPE="ノンブル" X="3875" Y="2627" WIDTH="46" HEIGHT="134" CONF="0.261" />
+  <BLOCK TYPE="ルビ" X="1927" Y="2334" WIDTH="21" HEIGHT="137" CONF="0.526" />
+  <BLOCK TYPE="ルビ" X="3458" Y="1571" WIDTH="25" HEIGHT="47" CONF="0.361" />
+  <BLOCK TYPE="ルビ" X="1199" Y="1434" WIDTH="24" HEIGHT="59" CONF="0.358" />
+  <BLOCK TYPE="ルビ" X="2960" Y="2326" WIDTH="28" HEIGHT="65" CONF="0.343" />
+  <BLOCK TYPE="ルビ" X="2610" Y="971" WIDTH="25" HEIGHT="43" CONF="0.260" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,66 @@
+[
+ {
+  "page": "s206R",
+  "j1": 0,
+  "j2": 0,
+  "ndl": "四〇〇",
+  "opus": "",
+  "rule": "opus:pillar"
+ },
+ {
+  "page": "s206R",
+  "j1": 16,
+  "j2": 29,
+  "ndl": "",
+  "opus": "里見諸將士稻村の城に凱旋す",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s206R",
+  "j1": 343,
+  "j2": 348,
+  "ndl": "",
+  "opus": "勇婦音音、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s206L",
+  "j1": 88,
+  "j2": 89,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s209L",
+  "j1": 561,
+  "j2": 568,
+  "ndl": "",
+  "opus": "壽祝に事繁く、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s209L",
+  "j1": 584,
+  "j2": 599,
+  "ndl": "",
+  "opus": "光陰の過るを覺ず。日影遲々々、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s213L",
+  "j1": 337,
+  "j2": 349,
+  "ndl": "",
+  "opus": "蟻兒の甘きに聚ふが像く、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s213L",
+  "j1": 357,
+  "j2": 366,
+  "ndl": "",
+  "opus": "、施さるゝ東西も亦",
+  "rule": "opus:ndl-drop"
+ }
+]

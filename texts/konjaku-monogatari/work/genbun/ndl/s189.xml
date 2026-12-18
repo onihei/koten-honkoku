@@ -1,0 +1,52 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s189.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.832">
+    <LINE TYPE="タイトル本文" X="3650" Y="948" WIDTH="49" HEIGHT="1325" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷六張亮値雷依佛助得活語第十四三百十二" />
+  <SHAPE><POLYGON POINTS="3650,948,3650,2276,3699,2276,3699,948" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3543" Y="817" WIDTH="61" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="ク給タル也ケリト思フ也ト云ヲ聞テ。大安妻子并ニ家ノ人共ニ詣テ佛像ヲ見ニ。夢" />
+    <LINE TYPE="本文" X="3471" Y="820" WIDTH="62" HEIGHT="1697" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ニ見エシ所ノ如。其背ノ朱點鮮ニシテ綴レリ。所違フ夏無。然レバ大安佛ヲ恭敬禮拜" />
+    <LINE TYPE="本文" X="3405" Y="817" WIDTH="59" HEIGHT="1584" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="シ奉テ。其ヨリ後深ク佛法ヲ信ジテ書ヲ修シケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3338" Y="856" WIDTH="59" HEIGHT="995" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="雲旦幽州都督張亮値 雷依佛助 存命語第十四。" />
+    <LINE TYPE="本文" X="3265" Y="808" WIDTH="62" HEIGHT="1708" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今言。震旦ノ玄宗ノ代ニ幽州ノ都營ニテ有シ張亮ト云人有ケリ。府ノ長吏トナリ。" />
+    <LINE TYPE="本文" X="3193" Y="810" WIDTH="62" HEIGHT="1701" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="心ニ佛法ヲ貴ビ信ズ。其人若寺ニ入テ佛ノ長ヲ計テ。我身ト等ク在マスヲ見テ此ヲ" />
+    <LINE TYPE="本文" X="3126" Y="807" WIDTH="62" HEIGHT="1710" CONF="0.927" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="供養シ奉リケリ。寺ニ詰テ佛ノ御前ニ居タル間ニ。二人ノ從者有リ。皆庭ニ立テリ。" />
+    <LINE TYPE="本文" X="3055" Y="807" WIDTH="64" HEIGHT="1711" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="其時ニ忽ニ雷電有リ。張亮雷ノ音ヲ聞テ恐ル心有テ。此我身ト等ク在マス佛ヲ。心" />
+    <LINE TYPE="本文" X="2985" Y="816" WIDTH="62" HEIGHT="1703" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヲ至シテ念ツ奉ル。而間宙電露襲シテ寺ノ柱ヲ震カス。此從者一人走リ出テ階ニ至" />
+    <LINE TYPE="本文" X="2914" Y="810" WIDTH="63" HEIGHT="1696" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ即死ス。此雷ノ雲カス柱壞レテ迸テ張亮ガ額ニ當。張亮我經破レヌト思フニ更ニ" />
+    <LINE TYPE="本文" X="2844" Y="804" WIDTH="63" HEIGHT="1704" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="痛キ夏無シ。即人ヲ呼テ此レヲ令」見ルニ。其木ノ迸テ當レル所ニ赤キ痕有リ。而モ" />
+    <LINE TYPE="本文" X="2774" Y="808" WIDTH="63" HEIGHT="1702" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="痛度無。柱ヲ見ニ其木半ヲバ裂テ地ニ蓄スル夏ハ。人ノ態ト斧ヲ以テ裂テ碎ケルガ" />
+    <LINE TYPE="本文" X="2703" Y="808" WIDTH="64" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="如シ。其時ニ張亮佛ノ御許ニ詣テ佛ヲ見奉ルニ。佛ノ額ニ大ナル痕アリ。此正シク" />
+    <LINE TYPE="本文" X="2633" Y="808" WIDTH="64" HEIGHT="1709" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="張亮ガ痕ノ所ニ當レリ。露計違更無。張亮此レヲ見テ。佛ノ我ガ急難ヲ救ガ爲ニ我" />
+    <LINE TYPE="本文" X="2563" Y="812" WIDTH="62" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="レニ代リ給ヘル也ケリト思フニ。哀ニ悲キ夏云ハン方無。其寺ノ諸ノ僧等モ佛ヲ見" />
+  <LINE TYPE="本文" X="2494" Y="805" WIDTH="63" HEIGHT="1710" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="奉テ悲ミ貴ベル支無限。張亮家ニ返テ諸ノ人ニ語テ彌ヨ佛ヲ信ジ奉リケリ。幽州" />
+    <SHAPE><POLYGON POINTS="2492,806,2492,2529,3607,2529,3607,806" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="2081" Y="813" WIDTH="67" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ人モ皆此夏ヲ見聞ク者ハ貴ガリ奉テ。皆其寺ニ參テ佛ノ御痕ヲ見テ。禮拜シ恭敬" />
+    <LINE TYPE="本文" X="2027" Y="811" WIDTH="55" HEIGHT="792" CONF="0.911" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="シ奉リケリトナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1950" Y="848" WIDTH="62" HEIGHT="967" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="震旦悟眞寺惠鏡造彌陀像生極樂語第十五。" />
+    <LINE TYPE="本文" X="1870" Y="801" WIDTH="73" HEIGHT="1712" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。震旦ノ京ニ悟眞寺ト云寺有リ。其寺ニ惠鏡ト云僧住ケリ。本ハ治州ノ人也。出" />
+    <LINE TYPE="本文" X="1801" Y="799" WIDTH="73" HEIGHT="1709" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="家シテ後常ニ疏食ニシテ道ヲ修スル支懸也。此ノ人亦身ニ工能有テ。自作ニ釋迦阿" />
+    <LINE TYPE="本文" X="1732" Y="800" WIDTH="72" HEIGHT="1706" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="彌陀二佛ノ像ヲ造テ供養シ奉リ。專ニ淨土ヲ願フ心深クシテ。常ニ此ノ二佛ノ像ヲ" />
+    <LINE TYPE="本文" X="1662" Y="799" WIDTH="71" HEIGHT="1707" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="禮拜シ恭敬シ奉ル支無限。而ルニ惠饒年六十七ト云年ノ正月十五日ノ夜ノ夢ニ。" />
+    <LINE TYPE="本文" X="1594" Y="812" WIDTH="71" HEIGHT="1691" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="一人ノ僧來レリ。身ノ色金色ニシテ光ヲ放ツ。僧惠鏡ニ踞テ云ク。汝淨土ヲ見ムト" />
+    <LINE TYPE="本文" X="1524" Y="796" WIDTH="68" HEIGHT="1703" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="思ヤ否ヤト。惠鏡答テ曰。願クハ我淨土ヲ見ムト思フト。亦僧ノ云。佛ヲ見奉ラムト" />
+    <LINE TYPE="本文" X="1453" Y="795" WIDTH="71" HEIGHT="1710" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="思ヤ否ヤト。惠覺答テ云ク。佛ヲ見奉ラムト思フ心深シト。其時ニ僧一ツノ鉢ヲ以" />
+    <LINE TYPE="本文" X="1383" Y="801" WIDTH="69" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="テ惠饒ニ授テ云ク。汝此ノ鉢ノ内ヲ可見ト。惠鏡即鉢ノ内ヲ見ルニ。鉢ノ内ゾト思" />
+    <LINE TYPE="本文" X="1312" Y="796" WIDTH="68" HEIGHT="1702" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="フ程ニ遙ニ廣キ世界ニテ有リ。佛ノ淨土也ケリ。黄金ヲ以テ地トセリ。宮殿樓閣重" />
+  <LINE TYPE="本文" X="1243" Y="790" WIDTH="69" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="重ニシテ皆衆賓ヲ以テ旺嚴トセリ。惣テ心ノ及眼ノ至所ニ非ズ。諸天童子ハ遊レ戱" />
+    <LINE TYPE="本文" X="1171" Y="796" WIDTH="73" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="レ。菩薩聲聞ハ佛ヲ圍繞シテ前後ニ在マス。亦有ツル僧モ佛ノ御前ニ在マス。惠鸞" />
+    <LINE TYPE="本文" X="1102" Y="791" WIDTH="72" HEIGHT="1707" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="其價ノ後ニ隨テ漸ク佛ノ御前ニ進ミ至ルニ。僧忽ニ失セテ見ヘ不給。惠燈堂ヲ合" />
+    <LINE TYPE="本文" X="1035" Y="794" WIDTH="61" HEIGHT="1695" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="セテ佛ニ白シテ言サク。我ヲ導キ給ヘル僧ハ此雄ゾト。佛ノ宣ハク。汝ガ造ル所ノ" />
+    <SHAPE><POLYGON POINTS="1033,790,1033,2520,2148,2520,2148,790" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.803">
+    <LINE TYPE="本文" X="938" Y="927" WIDTH="52" HEIGHT="1327" CONF="0.560" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷六 惠鏡造彌陀像生極樂語第十五 三百十三" />
+    <SHAPE><POLYGON POINTS="938,928,938,2253,990,2253,990,928" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="922" Y="1455" WIDTH="22" HEIGHT="34" CONF="0.371" />
+</PAGE>
+
+</OCRDATASET>

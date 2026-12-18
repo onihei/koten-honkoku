@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s205.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.788">
+    <LINE TYPE="タイトル本文" X="2964" Y="458" WIDTH="41" HEIGHT="161" CONF="0.570" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="ノ玉、恐衍" />
+  <SHAPE><POLYGON POINTS="2963,458,2963,619,3005,619,3005,458" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.798">
+    <LINE TYPE="本文" X="3672" Y="919" WIDTH="47" HEIGHT="1372" CONF="0.664" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷七書寫大般若經語第三百四十四" />
+    <SHAPE><POLYGON POINTS="3673,921,3673,2286,3719,2286,3719,921" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="3566" Y="785" WIDTH="59" HEIGHT="1709" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="同音ニ偈ヲ説テ宜ク。般若佛母深妙典。於諸經中取第一。若有一經其五者。連得無" />
+    <LINE TYPE="本文" X="3498" Y="783" WIDTH="60" HEIGHT="1709" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="上正等覺。書寫受持讀誦者。一花一香供艱者。是人希有遇靈瑞。是人必盡生死際ト。" />
+    <LINE TYPE="本文" X="3428" Y="787" WIDTH="58" HEIGHT="1705" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="説キ給フト見テ夢覺ヌ。其後三藏ニ此支ヲ申ス。三藏ノ宣ク。如此經ノ中ニ千佛現" />
+    <LINE TYPE="本文" X="3356" Y="792" WIDTH="63" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="シ給フ也ト。此大般若經ヲ供養シ奉ル初也。其後國擧テ此經ヲ恭敬供須シ受持讀誦" />
+    <LINE TYPE="本文" X="3292" Y="792" WIDTH="58" HEIGHT="1459" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="シ奉ル。必靈驗揚焉ナル支多シ。于今不絶トナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3227" Y="808" WIDTH="54" HEIGHT="805" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="唐高宗代書生書寫大般若經語第二。" />
+  <LINE TYPE="本文" X="3151" Y="785" WIDTH="59" HEIGHT="1709" CONF="0.903" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="今昔。震旦ノ唐ノ高宗ノ代ニ。乾封元年ニ一人ノ書生有。身ニ重病ヲ受テ忽ニ死ヌ。" />
+    <LINE TYPE="本文" X="3082" Y="795" WIDTH="58" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="一日二夜ヲ經テ活テ語テ云ク。我死シ時ニ赤キ衣ヲ着タル冥官來テ。文牒ヲ持テ我" />
+    <LINE TYPE="本文" X="3012" Y="792" WIDTH="59" HEIGHT="1690" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ召ス。即此冥官ニ隨テ行ニ。大ナル城ノ門ニ至ヌ。使者ノ云。城内ノ天王「ノ玉」ハ" />
+    <LINE TYPE="本文" X="2943" Y="783" WIDTH="57" HEIGHT="1703" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="此息諍ノ王也。彼文牒ヲ持テ汝ヲ召ス也ト。我レコレヲ聞テ驚キ怖シテ我身ヲ見レ" />
+    <LINE TYPE="本文" X="2873" Y="787" WIDTH="58" HEIGHT="1705" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="バ。右ノ手ニ大光明ヲ放テリ。其光直ニ王ノ前ニ至ル。此光日月ノ光リニ過タリ。王" />
+    <LINE TYPE="本文" X="2802" Y="782" WIDTH="59" HEIGHT="1710" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="此ヲ見テ驚キ怪テ。坐ヨリ立テ掌ヲ合セテ。光ヲ尋テ此ヲ推テ門ヲ出ツ。我ヲ見給" />
+    <LINE TYPE="本文" X="2733" Y="784" WIDTH="61" HEIGHT="1711" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ宣ハク。汝何ナル功德ヲ修シテ。右ノ手ヨリ光ヲ放テルゾト。答テ云ク。我更ニ善" />
+    <LINE TYPE="本文" X="2664" Y="784" WIDTH="62" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="根ヲ不修セズ。亦光ヲ放ノ故ヲ不悟。王此ヲ聞テ城ノ内ニ還リ入テ。一卷ノ書ヲ" />
+    <LINE TYPE="本文" X="2594" Y="782" WIDTH="61" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="撿ヘテ亦門出デ。歡喜シテ我レニ語テ宣ハク。汝高宗ノ勅命ニ依テ大般若經十卷ヲ" />
+    <LINE TYPE="本文" X="2525" Y="783" WIDTH="60" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="書寫セリ。右ノ手ヲ以テ寫シニ依テ其手ニ光明有也ト。我此ヲ聞ク時ニ其文ヲ思ヒ" />
+    <SHAPE><POLYGON POINTS="2526,778,2526,2497,3628,2497,3628,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.970">
+    <LINE TYPE="本文" X="2089" Y="786" WIDTH="80" HEIGHT="1700" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="出セリ。王ノ宣ク。我汝ヲ速ニ可レ還ト。其時ニ我王ニ申サク。忽ニ來ツル道ヲ忘レ" />
+    <LINE TYPE="本文" X="2019" Y="787" WIDTH="84" HEIGHT="1707" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="タリト。王ノ宜ク。汝光ヲ尋テ可レ還シト。然レバ王ノ教ニ隨テ光ヲ尋テテ還ルニ舊" />
+    <LINE TYPE="本文" X="1946" Y="785" WIDTH="84" HEIGHT="1706" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="生ニ近付ク。其時ニ光失セテ我活ル事ヲ得タル也ト語ラ。涙ヲ流シテ暗悲ム。其後" />
+    <LINE TYPE="本文" X="1880" Y="783" WIDTH="83" HEIGHT="1708" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="所有ノ財寳ヲ弃テ。大般若經百卷ヲ書寫シ奉レリ。此ヲ以テ思フニ。國王ノ仰ニ依" />
+    <LINE TYPE="本文" X="1809" Y="787" WIDTH="80" HEIGHT="1704" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テ不意ニ一經ヲ書ケル人ノ功徳猫シ如此シ。何况ヤ心ヲ發シテ一部ヲ書タラン人" />
+    <LINE TYPE="本文" X="1757" Y="791" WIDTH="61" HEIGHT="888" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ノ功德可思遣」トナン。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1686" Y="811" WIDTH="63" HEIGHT="775" CONF="0.845" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="震且豫州神母開般若生天語第三。" />
+  <LINE TYPE="本文" X="1602" Y="777" WIDTH="79" HEIGHT="1702" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。震貝ノ豫州ニ一人ノ老母有クリ。若キヨリ邪見深シテ。神道ニ仕ヘテ三寳ヲ" />
+    <LINE TYPE="本文" X="1528" Y="778" WIDTH="85" HEIGHT="1706" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="不信。世ノ人擧テ此レテ神母ト云フ。三寳ヲ嫌ハムガ故ニ寺塔ノ邊ニ不ニ近付。若" />
+    <LINE TYPE="本文" X="1459" Y="780" WIDTH="81" HEIGHT="1693" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シ道ヲ行ノ時ニ僧ニ値ヌレバ。目ヲ塞テ過求ス。而ル間一ノ黃牛有テ。神母ガ門ノ" />
+    <LINE TYPE="本文" X="1389" Y="772" WIDTH="81" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="外ニ立テリ。三日ヲ經ニ更ニ牛ノ主ト云フ者無シ。然レバ神母此レ神ノ給ハル也ト" />
+    <LINE TYPE="本文" X="1318" Y="772" WIDTH="81" HEIGHT="1700" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="思テ。自ラ出テ牛ヲ家ニ引入レムト爲ルニ。牛ノ力強クシテ不＿〵引得。神母自ラ衣ノ" />
+    <LINE TYPE="本文" X="1251" Y="772" WIDTH="81" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="帶ヲ解テ牛ノ鼻ニ繋グ程ニ牛引テ迯ス。神母追テ行ニ。牛寺ニ入ヌ。神母此牛及ビ" />
+    <LINE TYPE="本文" X="1179" Y="770" WIDTH="80" HEIGHT="1710" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="帶ヲ惜ムガ故ニ。目ヲ塞テ寺ニ入テ而ヲ背テ立テリ。其時ニ寺ハ衆僧驚キ出テ。神" />
+    <LINE TYPE="本文" X="1111" Y="770" WIDTH="84" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="母ガ邪見ナルヲ哀ムガ故ニ。各南無大般若波羅密多經ト稱ス。神母此ヲ聞テ捨テ走" />
+    <LINE TYPE="本文" X="1041" Y="773" WIDTH="79" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="リ出テ迯ヌ。水ノ邊ニ臨テ耳ヲ洗テ云ク。我今日不淨ノ事ヲ聞キツ。所謂南無般若" />
+    <SHAPE><POLYGON POINTS="1042,766,1042,2492,2169,2492,2169,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.583">
+    <LINE TYPE="本文" X="950" Y="903" WIDTH="60" HEIGHT="1362" CONF="0.609" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="今昔物語卷七神母聞般若生天語第三百四十五" />
+    <SHAPE><POLYGON POINTS="950,903,950,2266,1011,2266,1011,903" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="2653" Y="932" WIDTH="24" HEIGHT="108" CONF="0.283" />
+</PAGE>
+
+</OCRDATASET>

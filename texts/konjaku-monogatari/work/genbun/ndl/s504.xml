@@ -1,0 +1,51 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s504.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.874">
+    <LINE TYPE="タイトル本文" X="3808" Y="912" WIDTH="42" HEIGHT="1345" CONF="0.673" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷十六從鎭西上人依觀音助持命語第廿九百四十" />
+  <SHAPE><POLYGON POINTS="3808,912,3808,2257,3850,2257,3850,912" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="3704" Y="792" WIDTH="52" HEIGHT="1704" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="裝束ナド解テ臥シヌ。前ノ物ナド器量シク酒ナド有レドモ。苦サニ惱シクテ不見" />
+    <LINE TYPE="本文" X="3635" Y="792" WIDTH="52" HEIGHT="1701" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="入 ズ。前ナル女房ナド皆物食ニ酒ナド飮テ臥ヌタリ。我レ妻夫ハ苦サニ不 彼」寢デ" />
+    <LINE TYPE="本文" X="3566" Y="791" WIDTH="53" HEIGHT="1694" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="物語ナドシテ哀ナル契テシテ。此ル族ノ空ニテ何ナルベキニカ恠シク心細ク思ユ" />
+    <LINE TYPE="本文" X="3496" Y="798" WIDTH="54" HEIGHT="1696" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ルカナト云フ程ニ。夜漸ク深ク成ス。而ル間奧ノ方ヨリ人ノ足音シテ來ル。惟シト思" />
+    <LINE TYPE="本文" X="3427" Y="800" WIDTH="52" HEIGHT="1695" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="フ程ニ近ク來テ枕上ナル遣戸ヲ引開ク。男誰ゾト思テ起上ル。髪ヲ取テ只引キニ引" />
+    <LINE TYPE="本文" X="3357" Y="791" WIDTH="53" HEIGHT="1697" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="出ス。力有ル人ナレドモ俄ノ事ナレバ我レニモ非デ被ニ引ル程ニ。枕ナル乃ラダニ" />
+    <LINE TYPE="本文" X="3287" Y="791" WIDTH="53" HEIGHT="1706" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="不取敢ズ。茲ノ本ヲ放テ男ヲ押シ出シテ云ク。金尼丸有ヤ。例ノ事吉ク仕レト。怖" />
+    <LINE TYPE="本文" X="3217" Y="795" WIDTH="55" HEIGHT="1702" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="シ氣ナル音ニテ候フト答テ。我ガ立頸ヲ取テ引キ持行ク。早々片角ニ築垣ヲ築廻シ" />
+    <LINE TYPE="本文" X="3147" Y="795" WIDTH="54" HEIGHT="1698" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ。脇戸ヲシテ其ノ内ニ深サ三丈許井ノ樣ナル穴ヲ堀テ。底ニ竹ノ鋭杭ヲ剛无ク立" />
+    <LINE TYPE="本文" X="3078" Y="794" WIDTH="54" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テヽ。年來如此ク上リ下ル人ヲ謀リ入レテ。一日一夜死タルガ如ク醉フ酒ヲ構テ。" />
+    <LINE TYPE="本文" X="3006" Y="791" WIDTH="54" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="其レヲ飮セテ主ラバ此ノ穴ニ突キ入レテ。從者其ノ醉死タル物ヲ剥セ取リ。可レ致" />
+    <LINE TYPE="本文" X="2937" Y="790" WIDTH="53" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="キヲバ致シ。可生キラバ生クテ仕ヒクル也。其レヲ不知ズシテ來ル也タリ。然テ" />
+    <LINE TYPE="本文" X="2866" Y="792" WIDTH="53" HEIGHT="1702" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="金尾丸我レヲ引テ其ノ穴ノ許ニ引キ持テ行テ。脇戸ヲ開テ金尼丸脇戸ノ此方ニ立" />
+    <LINE TYPE="本文" X="2798" Y="796" WIDTH="55" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="テ突キ入ルヽニ。脇戸ノ保ミ立ヲ捕ヘテ不被突入子バ。金尼丸穴ノ方ニ立テ引" />
+    <LINE TYPE="本文" X="2727" Y="798" WIDTH="54" HEIGHT="1697" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="キ入ムト爲ルヲ。少シ小坂ナルニ去樣ニ金尾丸ヲ強ク突クバ逆ニ穴ニ落入スレバ。" />
+    <LINE TYPE="本文" X="2660" Y="794" WIDTH="52" HEIGHT="1699" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="脇戶ヲ閉テ延ノ下ニ曲リ居テ思フニ爲ム方无シ。眷屬共ヲ起シニ行カムト爲レバ" />
+  <SHAPE><POLYGON POINTS="2659,788,2659,2501,3759,2501,3759,788" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.987">
+    <LINE TYPE="本文" X="2148" Y="768" WIDTH="52" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="皆醉ヒ死タルニ。只遭ヲ隔テヽ橋ヲ引テタリ。和ラ板敷ノ下ニ入テ開ケバ。法師我" />
+    <LINE TYPE="本文" X="2079" Y="770" WIDTH="51" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ガ妻ノ音ニ來テ云フナル樣。轉ト思スラム。然レドモ晝牟子ヲ風ノ吹キ開タリツル" />
+    <LINE TYPE="本文" X="2006" Y="775" WIDTH="51" HEIGHT="1699" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ヨリ見奉ツルニ。更ニ物不思ズ罪免シ給ヘトテ打寢テ臥シス。然レドモ女ノ云ク。" />
+    <LINE TYPE="本文" X="1936" Y="771" WIDTH="52" HEIGHT="1708" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="我レ宿願有テ百日ノ精進ヲナムシテ上ツルニ。今只三日有ルヲ。同クハ其レ畢テ云" />
+    <LINE TYPE="本文" X="1865" Y="778" WIDTH="52" HEIGHT="1697" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="ハム事ニ随ハムト。法師ノ云ク。其レニ增タル功德ヲ造ラセ奉ラムト云ヘドモ。女" />
+    <LINE TYPE="本文" X="1797" Y="769" WIDTH="51" HEIGHT="1701" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="罪タリツル人ハ此ク目前ニ无ク成スレバ。今ハ身ヲ任セ可」奉キ身ナレバ可辭ニ" />
+    <LINE TYPE="本文" X="1724" Y="768" WIDTH="54" HEIGHT="1701" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="非ズ。更ニ恐キ不可給ズト云テ親クモ不成子バ。法師現ニ然モ有ル事也ト云テ" />
+    <LINE TYPE="本文" X="1657" Y="766" WIDTH="54" HEIGHT="1707" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="内ヘ入ス。女ノ思ハク。然リトモ我ガ男ハ世モ无下ノ死ニハ不爲ヲ物フト思フニ。" />
+    <LINE TYPE="本文" X="1590" Y="768" WIDTH="54" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="板敷ノ下ニシテ此レヲ聞クニ妬ク悲シ。此ノ妻ノ居タル前ノ程ニ板敷ニ大ナル穴" />
+    <LINE TYPE="本文" X="1519" Y="768" WIDTH="55" HEIGHT="1710" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="有ケリ。其レヲ見付テ木ノ端ヲ以テ穴ヨリ指上タルヲ。妻見付テ然ハコソト思テ其" />
+    <LINE TYPE="本文" X="1450" Y="777" WIDTH="53" HEIGHT="1704" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノ木ヲ引キ動シタレバ。心得テクリト思フニ。此ノ法師度〻來テ語フト云ヘドモ。女" />
+    <LINE TYPE="本文" X="1380" Y="776" WIDTH="52" HEIGHT="1704" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="トカク云ヒツツ不撒子バ亦入ス。其ノ時ニ女和ヲ柿ヲ放ケレバ。板敷ノ下ヨリ出" />
+    <LINE TYPE="本文" X="1312" Y="775" WIDTH="52" HEIGHT="1697" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="デヽ入來テ。先ヅ互ニ泣ク事无 限シ。死ヌトモ共ニ死ナムト思テ。太刀ハ何ガシツ" />
+    <LINE TYPE="本文" X="1241" Y="775" WIDTH="52" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ルト間ヘバ。被 引出シ程ニ疊ノ下ニ指入タリトテ取出シタレバ。男喜テ衣一ツ許" />
+    <LINE TYPE="本文" X="1172" Y="770" WIDTH="53" HEIGHT="1696" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="着セテ。太刀ヲ持テ北面ノ居タル方ニ和ラ行テ臨ケバ。長地火爐ニ爼共七八ヲ立テ" />
+    <LINE TYPE="本文" X="1100" Y="773" WIDTH="53" HEIGHT="1690" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="テ。萬ノ食物置キ散シテ男共有リ。弓胡録甲冑刀釼立並タリ。法師ハ前ニ臺一雙ニ" />
+  <SHAPE><POLYGON POINTS="1099,767,1099,2480,2202,2480,2202,767" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="タイトル本文" X="1002" Y="905" WIDTH="47" HEIGHT="1360" CONF="0.821" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷十六 從鎭西上人依觀音助持命語第廿九百四十一" />
+  <SHAPE><POLYGON POINTS="1002,905,1002,2265,1048,2265,1048,905" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

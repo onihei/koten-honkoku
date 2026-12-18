@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s358.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.781">
+    <LINE TYPE="キャプション" X="3729" Y="985" WIDTH="70" HEIGHT="1327" CONF="0.528" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="1" STRING="今昔物語卷十二肥後國書生奧羅細雕語廿八六百五十" />
+  <SHAPE><POLYGON POINTS="3730,984,3730,2313,3798,2313,3798,984" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3612" Y="843" WIDTH="97" HEIGHT="1709" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="來テ云ク。此レ今日ノ我少食ニ當レル者也。而ルヲ何ソ召シ取テ不給ザル。如此" />
+    <LINE TYPE="本文" X="3552" Y="847" WIDTH="96" HEIGHT="1700" CONF="0.870" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ク非違ナル事ヲ常ニ至テセ給フ。我レ歎キ趣スト。此ノ音ヲ開クニ。然レ得タリト" />
+    <LINE TYPE="本文" X="3479" Y="842" WIDTH="97" HEIGHT="1698" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="思フ穴ヲモ知ニケリト書生思フ程ニ。穴ノ内ニ留有ヲ云ク。此レハ我ガ今日ノ食ニ" />
+    <LINE TYPE="本文" X="3408" Y="838" WIDTH="98" HEIGHT="1708" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="當レリ。然レバ不可可與ズ。汝ハ搬ヒツル馬ニテ有リナムト。其生光ヲ開クニ。何樣" />
+    <LINE TYPE="本文" X="3338" Y="846" WIDTH="94" HEIGHT="1697" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ニテモ我デ命ハ不レ可」遁ス事ニコソ有ツシ。鬼ヲコツ光」限ノ怖ロシ。ト思ヒツル" />
+    <LINE TYPE="本文" X="3266" Y="841" WIDTH="98" HEIGHT="1704" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ニ。此ノ穴ノ内ニハ増サル史ノ有テ。我ヲ敢アムト爲ルニコツ有クレト思フニ。悲" />
+    <LINE TYPE="本文" X="3193" Y="838" WIDTH="100" HEIGHT="1707" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="キ事光ニ限シ。我レ觀音ヲ念ジ奉ルト云ヘドニ。只今命終ナムトス。此レ前生ノ宿種" />
+    <LINE TYPE="本文" X="3120" Y="828" WIDTH="105" HEIGHT="1713" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="也ト思フ。而ル胎外ノ泉度ミ慰ニ稱フト云ヘドモ内ノ音不許ズシテ。外ノ患作」數" />
+    <LINE TYPE="本文" X="3057" Y="833" WIDTH="98" HEIGHT="1704" CONF="0.836" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ヲ返スト聞テ。今ヤ表シテ引キ寄セテ唯アト思フ程ニ。此ノ穴ノ内ノ音ノ云ク。汝" />
+  <LINE TYPE="本文" X="2990" Y="829" WIDTH="99" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ガ今日此ノ鬼ノ爲ニ食ト可成カリツルニ。汝チ懃ニ親言ヲ念ヲ念ヲ奉ルニ依テ。此ノ" />
+    <LINE TYPE="本文" X="2916" Y="825" WIDTH="95" HEIGHT="1711" CONF="0.868" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="難ヲ既ニ免ル事ヲ得タリ。汝デ此ヨリ後心ヲ至シテ佛ヲ念ツ奉リ。法華經ヲ受持國" />
+    <LINE TYPE="本文" X="2843" Y="819" WIDTH="101" HEIGHT="1716" CONF="0.851" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="無シ可タ。抑抑如此ク云フ我レ子バ散デ知レリヤ否ヤト。書生不知ザル由ヲ答" />
+    <LINE TYPE="本文" X="2782" Y="829" WIDTH="92" HEIGHT="1704" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="フ。音ノ云ク。我レハ此シ鬼ニモ非ズ。此ノ穴ハ昔シ此ノ所ニ聖人有テ。此ノ西ノ峯" />
+    <LINE TYPE="本文" X="2700" Y="829" WIDTH="100" HEIGHT="1693" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ上ニ卒部婆ヲ建テヽ法華經ヲ編メ奉レトキ。其後多ノ年積テ卒華婆モ皆捕失セ" />
+    <LINE TYPE="本文" X="2639" Y="818" WIDTH="95" HEIGHT="1702" CONF="0.855" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="給ヒニキ。只取初ノ妙ノ一字許殘リ留テ在マス。其妙ノ一字ト云フハ如此カ云フ" />
+    <LINE TYPE="本文" X="2574" Y="818" WIDTH="88" HEIGHT="1709" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="我也。我レ此ノ所ニ有テ。此ノ鬼ノ爲ニ被嗽ムト爲ル人九百九十九人ヲ助ケタリ。" />
+    <SHAPE><POLYGON POINTS="2574,817,2574,2552,3719,2552,3719,817" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.749">
+    <LINE TYPE="本文" X="2138" Y="504" WIDTH="42" HEIGHT="182" CONF="0.670" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="ヘ、一本作ニ" />
+    <SHAPE><POLYGON POINTS="2138,503,2138,686,2180,686,2180,503" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2113" Y="816" WIDTH="64" HEIGHT="1707" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="今汝ヲ加ヘテ千人ニ滿ス。汝ヂ速ニ此ヲ出テ家ヘ可至シ。汝尚努ミ佛ヲ念テ奉リ。" />
+    <LINE TYPE="本文" X="2041" Y="817" WIDTH="67" HEIGHT="1695" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="法華經ヲ受持讀誦シ可奉シト宣テ。端正ノ童子一人ヲ副ヘテ家ニ送ル。書生泣〻" />
+    <LINE TYPE="本文" X="1968" Y="823" WIDTH="68" HEIGHT="1703" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ禮拜シテ。童子ニ随テ家ニ返ル事ヲ得タリ。童子家ノ門ニ送リ付テ書生ニ敎テ云" />
+    <LINE TYPE="本文" X="1899" Y="825" WIDTH="69" HEIGHT="1701" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="ク。汝デ專ニ心ヲ發シテ法華經ヲ受持讀誦シ可奉シト云テ。搔消ツ樣ニ失ス。其後" />
+    <LINE TYPE="本文" X="1830" Y="816" WIDTH="69" HEIGHT="1702" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="書生泣ミク禮拜シテ。夜半ノ程ニソ家ニ返リ來タリケル。父母妻子ニ此ノ事ヲ具ニ" />
+    <LINE TYPE="本文" X="1757" Y="817" WIDTH="70" HEIGHT="1707" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="語ル。父母妻子此シヲ聞テ喜ビ悲シム事无」限シ。其後書生懃ニ心ヲ發シテ。法華經" />
+    <LINE TYPE="本文" X="1692" Y="822" WIDTH="63" HEIGHT="1701" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ヲ受持讀誦シ奉リ。彌ヨ觀音ヲ恭敬シ奉リケリ。此レヲ以テ思フニ。妙ノ一字ソラ" />
+    <LINE TYPE="本文" X="1619" Y="816" WIDTH="67" HEIGHT="1711" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="朽殘リテ人ヲ救ヒ給フ事如此シ。何ニ况ヤ誠ノ心ヲ二一一。法ノ如ク法華經ヲ書" />
+    <LINE TYPE="本文" X="1551" Y="812" WIDTH="63" HEIGHT="1708" CONF="0.860" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="寫シタラム功德可思遣シ。現世ノ利益尙シ如此シ。後生ノ拔苦不可可疑ズトナ" />
+    <LINE TYPE="本文" X="1495" Y="825" WIDTH="50" HEIGHT="463" CONF="0.842" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="ム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1417" Y="864" WIDTH="59" HEIGHT="756" CONF="0.865" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="沙彌所持法華經不燒給 語第廿九。" />
+    <LINE TYPE="本文" X="1340" Y="813" WIDTH="66" HEIGHT="1719" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。聖武天皇ノ御代ニ牟婁ノ沙彌ト云フ者有ケリ。俗姓ハ榎本ノ氏。本ヨリ名元" />
+    <LINE TYPE="本文" X="1270" Y="819" WIDTH="66" HEIGHT="1707" CONF="0.846" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="シ。紀伊ノ國牟婁ノ郡ノ人也。此レニ依テ牟婁ノ沙彌トハ云ナルベシ。而ルニ同國" />
+    <LINE TYPE="本文" X="1199" Y="824" WIDTH="68" HEIGHT="1699" CONF="0.833" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ノ安諦ノ郡ノ荒田ノ村ニ居住ス。此ノ沙彌髮ヲ剃袈裟ヲ着タリト云ヘドモ却ヒ俗" />
+  <LINE TYPE="本文" X="1131" Y="822" WIDTH="64" HEIGHT="1698" CONF="0.837" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="ノ如シ。朝暮ニ家ノ業ヲ營ミテ。晝夜ニ妻子眷屬ヲ養フ計ヲ巧ム。而ル間沙彌願ヲ" />
+    <LINE TYPE="本文" X="1063" Y="813" WIDTH="63" HEIGHT="1707" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="發シテ法ノ如ク淸淨ニシテ。自ラ法華經一部ヲ書寫シ奉ル。故ニ此ノ經ヲ書寫シ奉" />
+    <SHAPE><POLYGON POINTS="1058,811,1058,2536,2179,2536,2179,811" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.743">
+    <LINE TYPE="タイトル本文" X="968" Y="918" WIDTH="54" HEIGHT="1381" CONF="0.510" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING=")今昔物語卷十二沙彌所持經不燒給語第廿九六百五十" />
+  <SHAPE><POLYGON POINTS="969,918,969,2299,1022,2299,1022,918" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ノンブル" X="2138" Y="504" WIDTH="42" HEIGHT="182" CONF="0.255" />
+  <BLOCK TYPE="ルビ" X="1252" Y="2379" WIDTH="21" HEIGHT="67" CONF="0.599" />
+</PAGE>
+
+</OCRDATASET>

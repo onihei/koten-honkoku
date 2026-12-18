@@ -1,0 +1,57 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s719.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.888">
+    <LINE TYPE="タイトル本文" X="3873" Y="921" WIDTH="43" HEIGHT="1397" CONF="0.670" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷廿八傳大納言書烏帽子侍語第卅三千三百六十八" />
+  <SHAPE><POLYGON POINTS="3873,921,3873,2318,3916,2318,3916,921" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.973">
+    <LINE TYPE="本文" X="3768" Y="783" WIDTH="54" HEIGHT="1698" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="タリツル大刀ヲモ落シツ許コソ篩ヒツレト云バ。我ガ篩ヒケル影ノ移タルヲ見テ" />
+    <LINE TYPE="本文" X="3698" Y="777" WIDTH="55" HEIGHT="1710" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="云ナルベシ。然テ妻ニ彼レ行テ追出セ。我ヲ見テ歸ツルハ怖シト思ツルニコソ有" />
+    <LINE TYPE="本文" X="3627" Y="784" WIDTH="56" HEIGHT="1694" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="メレ。我レハ物ヘ行カムズル門出ナレバ。墓无キ疵モ被打付ナバ由旡シ。女ヲバ" />
+    <LINE TYPE="本文" X="3558" Y="783" WIDTH="54" HEIGHT="1702" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ヨモ不切ツト云テ。衣ヲ引被テ臥ニケレバ。妻云甲斐旡シ。此テヤ弓箭ヲ捧テ月見" />
+    <LINE TYPE="本文" X="3485" Y="775" WIDTH="56" HEIGHT="1708" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="行クト云テ。起テ亦見ムトテ立出タルニ。夫ノ傍ニ有クル紙障子ノ不怠ニ倒レテ。" />
+    <LINE TYPE="本文" X="3415" Y="776" WIDTH="55" HEIGHT="1705" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="夫ニ倒レ懸リタリクレバ。夫此ハ有ツル盜人ノ厭ヒ懸リタル也タリト心得テ。音ヲ" />
+    <LINE TYPE="本文" X="3345" Y="772" WIDTH="54" HEIGHT="1713" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="擧テ明ケレバ。妻慳可咲ク思テ。耶彼ノ主盜人ハ早ウ出テ去ニケリ。其ノ上ニハ障" />
+    <LINE TYPE="本文" X="3275" Y="771" WIDTH="55" HEIGHT="1708" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="紙ノ倒レ懸タルゾト云フ時ニ。夫起上リテ見ルニ實ニ盜人モ旡ケレバ。障子ノソマ" />
+    <LINE TYPE="本文" X="3203" Y="782" WIDTH="55" HEIGHT="1695" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ロニ倒レ懸リケル也ケリト思ヒ得テ。其ノ時ニ起上リテ裸ナル脇ヲ掻テ。手ヲ駈テ" />
+    <LINE TYPE="本文" X="3135" Y="771" WIDTH="53" HEIGHT="1713" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="其奴ハ實ニハ我ガ許ニ入リ來テ。安ラカニ物取デハ去ナムヤ。盜人ノ奴ノ障紙ヲ踏" />
+    <LINE TYPE="本文" X="3065" Y="771" WIDTH="54" HEIGHT="1705" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="懸クテ去ニケリ。今暫シ有ラマシカバ必ズ搦テマシ。和御許ノ弊クテ此ノ盜人サハ" />
+    <LINE TYPE="本文" X="2993" Y="772" WIDTH="54" HEIGHT="1713" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="對シツルゾト云ケレバ。変可咳ト思テ喋テ正ニケリ。世ニハ此ル嗚呼ノ者モ有ル也" />
+    <LINE TYPE="本文" X="2923" Y="775" WIDTH="54" HEIGHT="1700" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ケリ。實ニ妻ノ云クム樣ニ然許臆病ニテハ。何ゾノ故ニ刀弓箭ヲモ取テ。人ノ邊ニ" />
+    <LINE TYPE="本文" X="2855" Y="782" WIDTH="53" HEIGHT="1704" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="モ立寄ル。此レヲ聞ク人皆男ヲ倦ミ咲ケリ。此レハ妻ノ人ニ語ケルヲ聞繼テ此ク語" />
+    <LINE TYPE="本文" X="2790" Y="778" WIDTH="47" HEIGHT="345" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="2716" Y="816" WIDTH="52" HEIGHT="734" CONF="0.861" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="18" STRING="傅大納言得烏帽子侍語第四十三。" />
+  <SHAPE><POLYGON POINTS="2716,771,2716,2487,3820,2487,3820,771" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.860">
+    <LINE TYPE="本文" X="1703" Y="450" WIDTH="43" HEIGHT="212" CONF="0.323" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="頭、一本作領" />
+    <SHAPE><POLYGON POINTS="1703,450,1703,662,1746,662,1746,450" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.988">
+    <LINE TYPE="本文" X="2173" Y="771" WIDTH="55" HEIGHT="1706" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。博大納言ト云フ人御シキ。名ヲバ道綱トナム云シ。家ハ一條ニナム有シ。其ノ" />
+    <LINE TYPE="本文" X="2106" Y="771" WIDTH="54" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="家ニ世ノ□者ニテ物可咲ク云テ人咲ハスル侍有クリ。字ヲハ内藤トゾ云ヒケル。其" />
+    <LINE TYPE="本文" X="2035" Y="778" WIDTH="55" HEIGHT="1696" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="レガ其ノ家ニテ夜ル寢タリケル程ニ。烏帽子ヲ鼠ノ昨テ持行テ。散々ニ呼ヒ掛タリ" />
+    <LINE TYPE="本文" X="1965" Y="778" WIDTH="56" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="クレバ。取替ノ烏帽子モ无クテ。烏帽子モ不爲デ宿直臺屋ニ袖ヲ被テ籠居タリケ" />
+    <LINE TYPE="本文" X="1895" Y="781" WIDTH="54" HEIGHT="1692" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="レバ。主大納言此ヲ聞給テ糸惜キ事カナトテ。我ガ烏帽子ヲ此レ取セコトテ給ハ" />
+    <LINE TYPE="本文" X="1824" Y="776" WIDTH="54" HEIGHT="1706" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="セタリケレバ。内藤其ノ烏帽子ヲ給ハリテ。其レヲシテ臺屋ヨリ出テ。異侍共ニ向" />
+    <LINE TYPE="本文" X="1755" Y="772" WIDTH="54" HEIGHT="1709" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ云クル樣。主逹コ此レ見コ。寺冠社冠ノ得テセムヤハ。一ノ大納言ノ御舊烏帽子" />
+    <LINE TYPE="本文" X="1684" Y="779" WIDTH="55" HEIGHT="1703" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ノコソハ給ハリテセメトテ。頭ヲ持立テシタリ顏ニ袖ヲ打合セテ居タリケルヲ見" />
+    <LINE TYPE="本文" X="1612" Y="774" WIDTH="57" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ人皆ナ咲ヒクリ。世ニハ墓元キ事ニ付テ。此ク物可咲ク云フ者ノ有也ケリ。大納" />
+    <LINE TYPE="本文" X="1544" Y="767" WIDTH="53" HEIGHT="1182" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="言モ此レヲ聞テ。咲ヒ給ヒケリトナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="1475" Y="815" WIDTH="52" HEIGHT="701" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="31" STRING="近江國篠原入墓穴男語第四十四。" />
+    <LINE TYPE="本文" X="1401" Y="766" WIDTH="57" HEIGHT="1711" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="今昔。美濃ノ國ノ方ヘ行ケル下衆男ノ。近江ノ國ノ篠原ト云フ所ヲ通タル程ニ。空" />
+    <LINE TYPE="本文" X="1331" Y="767" WIDTH="57" HEIGHT="1704" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="暗テ雨降クレバ立宿リヌベキ所ヤ有ルト見廻シクルニ。人氣撞キ野中ナレバ可ニ立" />
+    <LINE TYPE="本文" X="1262" Y="767" WIDTH="55" HEIGHT="1704" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="寄キ所无カリケルニ。墓穴ノ有ケルヲ見付テ。其レニ這入テ暫ク有ケル程ニ。日モ" />
+    <LINE TYPE="本文" X="1190" Y="766" WIDTH="57" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="暮テ暗ク成ニタリ。雨ハ不止ズ降ケレバ。今夜許ハ此ノ墓穴ニテ夜ヲ明サムト思" />
+    <LINE TYPE="本文" X="1127" Y="767" WIDTH="52" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="テ。奧樣ヲ見ルニ廣カリケレバ。糸吉ク打息テ寄居タルニ。夜打深更ル程ニ聞クニ。" />
+  <SHAPE><POLYGON POINTS="1124,765,1124,2483,2228,2483,2228,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.875">
+    <LINE TYPE="キャプション" X="1028" Y="903" WIDTH="45" HEIGHT="1401" CONF="0.551" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語卷廿八近江國篠原入墓穴男語第四十四千三百六十九" />
+    <SHAPE><POLYGON POINTS="1029,903,1029,2304,1073,2304,1073,903" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3467" Y="1748" WIDTH="17" HEIGHT="38" CONF="0.399" />
+  <BLOCK TYPE="ルビ" X="1665" Y="1380" WIDTH="20" HEIGHT="29" CONF="0.274" />
+</PAGE>
+
+</OCRDATASET>

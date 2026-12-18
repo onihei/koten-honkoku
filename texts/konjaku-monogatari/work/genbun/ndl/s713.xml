@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s713.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.819">
+    <LINE TYPE="本文" X="3212" Y="462" WIDTH="44" HEIGHT="246" CONF="0.273" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="墓、原作基、據" />
+    <SHAPE><POLYGON POINTS="3183,461,3183,708,3257,708,3257,461" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.848">
+    <LINE TYPE="本文" X="3860" Y="921" WIDTH="55" HEIGHT="1407" CONF="0.642" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷廿八義清阿闍梨鳴呼給語第卅六千三百五十六" />
+    <SHAPE><POLYGON POINTS="3861,920,3861,2329,3915,2329,3915,920" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3752" Y="791" WIDTH="69" HEIGHT="1694" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="受デナム有シ。只世ニ並无キ嗚呼繪ノ上手ト云フ名ヲ立テ。眞言吉ク習テ貴キ者ト" />
+    <LINE TYPE="本文" X="3687" Y="789" WIDTH="70" HEIGHT="1699" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="ハ人ニ不被知デナム有シ。彼レガ有樣吉ク知タル人コソ止事无キ者トハ知タレ。" />
+    <LINE TYPE="本文" X="3614" Y="785" WIDTH="71" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="不然ラヌ人ハ只鳴呼繪書トノミナム知タリシ。面ル間無動寺ノ修正行ヒケルニ。" />
+    <LINE TYPE="本文" X="3542" Y="784" WIDTH="71" HEIGHT="1689" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="七日既ニ畢テ佛供ノ餅ヲ一寺ノ僧ニ分キ與ヘタル事ハ。此ノ養清阿闍梨ナム中ノ" />
+    <LINE TYPE="本文" X="3471" Y="782" WIDTH="72" HEIGHT="1704" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="上薦ニテ分子クルニ。慶命座主ノ愛弟ニテ慶範ト云テ。下野ノ守藤原ノ公政カ子ナ" />
+    <LINE TYPE="本文" X="3400" Y="790" WIDTH="73" HEIGHT="1701" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ル僧有キ。年若クソ形端正ナレバ。座主此レヲ軍愛ニシテ寵スル程ニ。慶範世ヲ世" />
+    <LINE TYPE="本文" X="3332" Y="787" WIDTH="69" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="トモ不思デ翔フ程ニ。其ノ餅ヲ此ノ慶範ニ少ク宛タリタレバ。慶範大キニ腹立テ。" />
+  <LINE TYPE="本文" X="3260" Y="781" WIDTH="70" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="何カデ其ノ阿闍梨ハ我レニハ餅ヲバ少ク得サセタルゾ。希有ノ態爲ル阿闍梨カナ。" />
+    <LINE TYPE="本文" X="3191" Y="779" WIDTH="72" HEIGHT="1711" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="老ノミ老テ墓不知ヌ狐トハ此レヲ云也。不覺ノ僧カナ。此ノ僧ニ怠リ出サセム。此" />
+    <LINE TYPE="本文" X="3121" Y="786" WIDTH="71" HEIGHT="1703" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ル老耄ヲバ然樣ニシテゾ懲スベキ。異人ニモ此シケリト見セムト云クルヲ。義清阿" />
+    <LINE TYPE="本文" X="3047" Y="779" WIDTH="72" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="闍梨ノ得意也ケル者ノ弟子ニテ有クル。此レヲ聞テ怖レテ老ノ浪ニ極キ耻見給ハ" />
+    <LINE TYPE="本文" X="2976" Y="787" WIDTH="71" HEIGHT="1694" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ムズル御房カナト云テ。手迷ヲシテ急ギ行テ。阿闍梨ニ告クレバ。養清阿闍梨極ク" />
+    <LINE TYPE="本文" X="2906" Y="779" WIDTH="69" HEIGHT="1699" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="騷タル顏シテ恐デ畏マリテ。此レヲバ何ガセムト爲ル侘シキ事カナ。然ラバ先ツ" />
+    <LINE TYPE="本文" X="2835" Y="779" WIDTH="70" HEIGHT="1704" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="不宣ハハヌ前ニ。怠リ文ヲ書テ進テムト云テ。忽ニ手箱ヲ開テ古キ紙四枚ヲ取出シ" />
+    <LINE TYPE="本文" X="2764" Y="780" WIDTH="70" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="テ。何カニ書ニカ有ラム書ツ。其レヲ押卷テ懸紙ヲ。立文ニシテ上書ニハ。某ノ房ノ" />
+    <LINE TYPE="本文" X="2693" Y="778" WIDTH="72" HEIGHT="1713" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="御房ニ大法師養箭ガ上ト書テ。苅萱ニ付遣ツ。而ル間座主ノ房ニハ人〻集テ。二月" />
+    <SHAPE><POLYGON POINTS="2691,778,2691,2492,3823,2492,3823,778" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.882">
+    <LINE TYPE="本文" X="1293" Y="443" WIDTH="40" HEIGHT="180" CONF="0.585" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="着 當作差" />
+    <SHAPE><POLYGON POINTS="1293,443,1293,623,1333,623,1333,443" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="2187" Y="776" WIDTH="52" HEIGHT="1696" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ノ行ヒキ事定ムトテ居タル所ニ。使此ノ文ヲ捧テ義清阿闍梨ノ某ノ御房ニ奉ル御" />
+    <LINE TYPE="本文" X="2125" Y="766" WIDTH="51" HEIGHT="857" CONF="0.907" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="文也ト。事ミシク云ヘバ。慶範我レ(下文圖)" />
+    <LINE TYPE="本文" X="2052" Y="808" WIDTH="52" HEIGHT="638" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="東人通花山院御門語第卅七。" />
+    <LINE TYPE="本文" X="1975" Y="761" WIDTH="57" HEIGHT="1712" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔。東ノ人否不知ズシテ花山院ノ御門ヲ馬ニ乘乍ラ渡ニケリ。院ノ内ヨリ人〻" />
+    <LINE TYPE="本文" X="1903" Y="765" WIDTH="59" HEIGHT="1702" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="出來テ。此レヲ見テ走リ寄テ。馬ノ口ヲ取リ鐙ヲ抑ヘテ。御門ノ內ニハ只引入レニ" />
+    <LINE TYPE="本文" X="1833" Y="766" WIDTH="57" HEIGHT="1712" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="引入レツ。中門ノ許ニ乘セ乍ラ。此彼藤灣トテ喋ルヲ。院聞食テ何事ヲ曉ルゾト問" />
+    <LINE TYPE="本文" X="1761" Y="778" WIDTH="57" HEIGHT="1698" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ハセ給ヒケレバ。御門ヲ馬ニ乘テ渡ル者ヲ乘セ乍。引入レテ候フ也ト申ケレバ。院" />
+    <LINE TYPE="本文" X="1693" Y="768" WIDTH="55" HEIGHT="1708" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="此レヲ聞食ヲ瞋ラセ給テ。何カデ我ガ門ヲバ馬ニ乘テ可渡キゾ。其奴乘セ乍ラ南" />
+    <LINE TYPE="本文" X="1624" Y="768" WIDTH="56" HEIGHT="1706" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="面ニ將參レト仰セ給ケレバ。人二人シテ馬ノ左右ノ轡ヲ取リ。亦二人ハ左右ノ籍ヲ" />
+    <LINE TYPE="本文" X="1556" Y="768" WIDTH="55" HEIGHT="1701" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="抑サヘテ南面ニ將參ス。院ハ寢殿ノ南面ノ御簾ノ内ニテ御覽クケルニ。年卅餘許ノ" />
+    <LINE TYPE="本文" X="1484" Y="767" WIDTH="54" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="男ノ鬚黒ク鬢クキ吉キガ。顏少シ面長ニテ色白クテ形チ月ミシク。綾藺笠ヲモ着セ" />
+    <LINE TYPE="本文" X="1413" Y="766" WIDTH="55" HEIGHT="1711" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="乍ラ有ルニ。笠ノ下ヨリ□テ見ユル顏現ニ吉キ者ト見ニテ。魂有ラムト思ユ。紺" />
+    <LINE TYPE="本文" X="1341" Y="775" WIDTH="56" HEIGHT="1696" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ノ水干ニ白キ帷ヲ着テ。夏毛ノ行騰ノ星付キ白ク色赤キヲ履タリ。打出ノ太刀ヲ" />
+    <LINE TYPE="本文" X="1271" Y="772" WIDTH="55" HEIGHT="1700" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="帶テ。節黒ノ胡録ノ厂跨ニ並征醤四十許着タルヲ負タリ。蠶簿ハ塗蠶簿ナルベシ。" />
+    <LINE TYPE="本文" X="1201" Y="770" WIDTH="53" HEIGHT="1706" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="黒ク□メキテ見ユ。猪ノ片股ヲ履タリ。草所〻卷タル弓ノ太キヲ持タリ。眞鹿毛" />
+    <LINE TYPE="本文" X="1132" Y="775" WIDTH="51" HEIGHT="1700" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="ナル馬ノ法師髮ニテ長五ツキ許ナルガ。足固クテ年七八歳許也。哀レ一物ヤ極ノ乘" />
+  <SHAPE><POLYGON POINTS="1123,764,1123,2483,2241,2483,2241,764" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.836">
+    <LINE TYPE="本文" X="1038" Y="902" WIDTH="42" HEIGHT="1409" CONF="0.595" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷廿八束入通花山院御門語第卅七千三百五十七" />
+    <SHAPE><POLYGON POINTS="1038,902,1038,2311,1080,2311,1080,902" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1817" Y="1560" WIDTH="24" HEIGHT="78" CONF="0.479" />
+  <BLOCK TYPE="ルビ" X="2245" Y="909" WIDTH="23" HEIGHT="49" CONF="0.462" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s509.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.890">
+    <LINE TYPE="本文" X="3497" Y="470" WIDTH="41" HEIGHT="203" CONF="0.572" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="セ、一本作ナ" />
+    <SHAPE><POLYGON POINTS="3497,470,3497,673,3538,673,3538,470" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.751">
+    <LINE TYPE="本文" X="3284" Y="464" WIDTH="44" HEIGHT="248" CONF="0.388" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="待、原作侍、據押" />
+    <LINE TYPE="本文" X="3219" Y="467" WIDTH="54" HEIGHT="205" CONF="0.401" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="8" STRING="ト、一本作ヲ" />
+    <SHAPE><POLYGON POINTS="3219,464,3219,712,3329,712,3329,464" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.881">
+    <LINE TYPE="タイトル本文" X="3791" Y="930" WIDTH="45" HEIGHT="1328" CONF="0.727" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="今昔物語卷十六錯入海人依觀音助存命語第廿四九百五十" />
+  <SHAPE><POLYGON POINTS="3792,929,3792,2259,3836,2259,3836,929" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="3686" Y="792" WIDTH="55" HEIGHT="1695" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="藥師寺ノ東門ニ居テ布ノ巾ヲ前ニ敷タリ。心ヲ至シテ目摩尼ノ御名ヲ呼ブ。行來ノ" />
+    <LINE TYPE="本文" X="3617" Y="790" WIDTH="55" HEIGHT="1702" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="人此レヲ見テ哀ムデ錢米ナドヲ巾ノ上ニ置ク。亦日中ノ時ニ鐘ヲ撞ク音ヲ聞テ。寺" />
+    <LINE TYPE="本文" X="3546" Y="797" WIDTH="56" HEIGHT="1687" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ニ入テ諸ノ僧ニ食ヲ乞テ命ヲ繼テ年來ヲ經ル間。阿倍ノ天皇ノ御代ニ此ノ宮人ノ" />
+    <LINE TYPE="本文" X="3476" Y="790" WIDTH="57" HEIGHT="1699" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="所ニ二ノ人來レリ。此レ本ヨリ不知ザル人也。亦百セルニ依テ其ノ形ヲ不見ズ。" />
+    <LINE TYPE="本文" X="3406" Y="784" WIDTH="58" HEIGHT="1703" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="此ノ二ノ人官人ニ告テ云ク。我等汝ヲ哀ガ故ニ汝ガ眼ヲ滌ハムト云テ。左右ノ目ヲ" />
+    <LINE TYPE="本文" X="3336" Y="783" WIDTH="58" HEIGHT="1708" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="各治ス。治シ畢テ盲人ニ語テ云ク。我等今二日ヲ經テ必ズ此ノ所ニ可來シ。不忘" />
+    <LINE TYPE="本文" X="3266" Y="790" WIDTH="56" HEIGHT="1702" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="シテ可待シト云テ去ス。其ノ後其ノ盲目忽ニ開テ物ヲ見ル事本ノ如シ。而ルニ彼" />
+    <LINE TYPE="本文" X="3195" Y="790" WIDTH="60" HEIGHT="1701" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ノ二ノ人來ラムト契シ日待ニ不」見エズ。然レバ遂ニ其ノ人ト見ル事无シ。此レ觀" />
+  <LINE TYPE="本文" X="3126" Y="783" WIDTH="57" HEIGHT="1708" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="音ノ變クテ來テ助ケ給ケルト知テ。涙ヲ流シテ悲ビ喜ビケリ。此レヲ見聞ク人。觀" />
+    <LINE TYPE="本文" X="3057" Y="784" WIDTH="57" HEIGHT="1515" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="音ノ利益ノ不可思議ナル事ヲ貴ビ敬ヒ奉ケリトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2993" Y="830" WIDTH="52" HEIGHT="782" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="錯入。海人依觀音助存命語第廿四。" />
+    <LINE TYPE="本文" X="2917" Y="780" WIDTH="58" HEIGHT="1702" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="今昔。下野ノ守中原ノ維孝ト云フ者有タリ。任國ニ下テ國ヲ治テ一任既ニ畢テ上ケ" />
+    <LINE TYPE="本文" X="2847" Y="788" WIDTH="58" HEIGHT="1696" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ル時ニ。駿河ノ國ニ□尻ト云フ渡有リ。其レハ□河ト云フ大河ノ海ニ流レ出タル" />
+    <LINE TYPE="本文" X="2777" Y="783" WIDTH="56" HEIGHT="1707" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="尻也。其レガ湊ノ浪ニ被打塞テ堤ノ樣ニ成タリケルニ。維孝其ヲ渡ケル間ニ。前" />
+    <LINE TYPE="本文" X="2706" Y="781" WIDTH="57" HEIGHT="1706" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="前モ人皆渡ル道ナレバ。維孝ガ郎等宇源二。其ノ堤ノ樣ナル上ヨリ渡ルニ。俄ニ上" />
+    <LINE TYPE="本文" X="2635" Y="792" WIDTH="56" HEIGHT="1697" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ヨリ水押シ崩ス。然レバ源二水ニ被押テ馬ニ乘乍ラ水ニ入タルニ。ヤガテ鹽ニ被リ" />
+    <SHAPE><POLYGON POINTS="2633,777,2633,2493,3743,2493,3743,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.412">
+    <LINE TYPE="本文" X="1106" Y="465" WIDTH="82" HEIGHT="245" CONF="0.397" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="29" STRING="バ、一本元〇ケ" />
+    <LINE TYPE="本文" X="1092" Y="466" WIDTH="49" HEIGHT="240" CONF="0.346" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="ル、一本作ルヨ" />
+    <SHAPE><POLYGON POINTS="1089,465,1089,712,1188,712,1188,465" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.982">
+    <LINE TYPE="本文" X="2190" Y="782" WIDTH="49" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="引シテ海ノ息ニ出ス。遙ニ被引テ伊豆ノ國顏ガ崎ト云フ所ノ息マデ出ニクリ。乘" />
+    <LINE TYPE="本文" X="2120" Y="784" WIDTH="51" HEIGHT="1703" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="タル馬ハ源二ヲ離シテ游テ上ニタリ。陸ナル人〻ハ守ヨリ始メテ。彼レハ彼レハト" />
+    <LINE TYPE="本文" X="2048" Y="780" WIDTH="51" HEIGHT="1709" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="睡リ合タレドモ更ニ甲斐无シ。烏ノ程ニ見ヱクルガ後ニハ不見エズ成ニタリ。落" />
+    <LINE TYPE="本文" X="1979" Y="783" WIDTH="51" HEIGHT="1702" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="入ケル時巳ノ時許ナリクルガ目モ漸ク暮ヌ。然リトテ可有キ事ナラ子バ。守ヨリ" />
+    <LINE TYPE="本文" X="1909" Y="781" WIDTH="51" HEIGHT="1708" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="始テ皆人ミ船ヨリ渡テ此方ニ宿シス。源二ハ海ニノ胡録ヲ枕ニシテ不」沈ズシテ仰" />
+    <LINE TYPE="本文" X="1840" Y="786" WIDTH="51" HEIGHT="1693" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ク樣ニ臥タリクルニ。枕上ニ人ノ居タルト思エクリ。東西モ不思エ ズ只夢ノ樣ニ" />
+    <LINE TYPE="本文" X="1769" Y="786" WIDTH="53" HEIGHT="1692" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="テ漂コヒ行クル程ニ。忽ニ二尋許ノ柱ノ樣ナル本寄リ合ニケリ。其ニ係リ有ル程ニ" />
+    <LINE TYPE="本文" X="1700" Y="781" WIDTH="50" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="鹽モ漸ク返リ。夜モ漸ク喋ス。而ル間此ノ枕上ニ有ツル人ハ失ス。返ル鹽ニ被」引テ" />
+    <LINE TYPE="本文" X="1628" Y="783" WIDTH="53" HEIGHT="1708" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="陸ノ方ヘ漸ク行ニ。陸ナル人〻夜喋テ息ノ方ヲ見遣レバ。作日ハ不見ザリシニ水" />
+    <LINE TYPE="本文" X="1558" Y="790" WIDTH="51" HEIGHT="1699" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ノ上ニ遙ニ遠ク小キ物見ユ。遠クレバ何物不見ヌ程ニ。風ノ少シ息ノ方ヨリ吹" />
+    <LINE TYPE="本文" X="1487" Y="791" WIDTH="53" HEIGHT="1697" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="クニ近ク吹キ寄スルヲ。陸ナル人〻彼ハ人カナド噪リ合ヘレドモ。船无クレバ乘テ" />
+    <LINE TYPE="本文" X="1417" Y="787" WIDTH="51" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="行テモ貢スニ。旡下ニ近ク寄ヌ。源二也ケリト見テ馬ノ差繩ヲ結テ投造タレバ。其" />
+    <LINE TYPE="本文" X="1348" Y="790" WIDTH="51" HEIGHT="1705" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="レヲ捕ヘテ終リ付テ上リ來ル。此レヲ見ル人奇異ナル事无限シ。中〻ニ上テ後死" />
+    <LINE TYPE="本文" X="1277" Y="787" WIDTH="53" HEIGHT="1705" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="入タルヲ。口ニ水ヲ入テ火ニ炮ナシテ生出タルニ。海ノ問ヒダノ事共ヲ語クリ。譬" />
+    <LINE TYPE="本文" X="1208" Y="788" WIDTH="52" HEIGHT="1697" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="46" STRING="ニ小キ觀音ヲヅ付奉ケル。枕ノ上ナリツル人ハ。然バ此ノ觀音ノ在シケルト思フニ" />
+    <LINE TYPE="本文" X="1132" Y="784" WIDTH="59" HEIGHT="1706" CONF="0.829" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="47" STRING="貴ク基キ事无限シ。此ノ源二ハ毎月ノ十八日持齋シテ觀音ヲゾ念ヲ奉クル。亦爲" />
+  <SHAPE><POLYGON POINTS="1126,777,1126,2493,2242,2493,2242,777" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.817">
+    <LINE TYPE="タイトル本文" X="1042" Y="919" WIDTH="43" HEIGHT="1365" CONF="0.581" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="49" STRING="今昔物語卷十六錯入海人依觀音助存命語第廿四九百五十一" />
+  <SHAPE><POLYGON POINTS="1042,920,1042,2285,1085,2285,1085,920" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

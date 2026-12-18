@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s521.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.836">
+    <LINE TYPE="本文" X="3809" Y="912" WIDTH="45" HEIGHT="1371" CONF="0.753" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷十六二千度詣男打入雙六語第卅七九百七十四" />
+    <SHAPE><POLYGON POINTS="3809,912,3809,2284,3853,2284,3853,912" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.380">
+    <LINE TYPE="本文" X="3704" Y="790" WIDTH="58" HEIGHT="1691" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="ニ不聞ズ。只極テ怖シ氣ナル鬼神ヲノミ見ル。此ノ深キ山ヲ超擧テ大ナル河有リ。" />
+    <LINE TYPE="本文" X="3636" Y="771" WIDTH="57" HEIGHT="1714" CONF="0.896" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="廣ク深クシテ怖シ氣ナル事无限シ。其ノ河ノ此方ノ岸ニ一人嫗有リ。其ノ形鬼ノ如" />
+    <LINE TYPE="本文" X="3565" Y="785" WIDTH="57" HEIGHT="1692" CONF="0.530" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="ク也。甚ダ怖ロシ。一ノ大□ニ居タリ。衣ヲ懸タ" />
+    <LINE TYPE="本文" X="3495" Y="780" WIDTH="57" HEIGHT="1705" CONF="0.774" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ。而ル間此ノ嫗ニ鬼河也。我レハ此レ三途河ノ嫗" />
+    <LINE TYPE="本文" X="3424" Y="777" WIDTH="57" HEIGHT="1698" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="也。汝ヂ速ニ衣ヲ脱テ我レニ令得テ河可渡シト。其ノ時ニ蓮秀衣ヲ脱テ嫗ニ與ヘ" />
+    <LINE TYPE="本文" X="3354" Y="779" WIDTH="56" HEIGHT="1704" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ムト爲ル間。四人ノ天童俄ニ來テ蓮秀ガ嫗ニ與ヘムト爲ル衣ヲ奪取テ。嫗ニ云ク蓮" />
+    <LINE TYPE="本文" X="3285" Y="770" WIDTH="57" HEIGHT="1706" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="秀ハ此レ法花ノ持者。觀音ノ加護シ給ソ人也。汝デ姫鬼何ゾ蓮秀ガ衣ヲ可得キゾ" />
+    <LINE TYPE="本文" X="3213" Y="779" WIDTH="58" HEIGHT="1701" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ト。其ノ時ニ姫鬼掌ヲ合セテ。逆秀ヲ敬テ衣ヲ不 得ズ。而ル間天童遠秀ニ踞テ云" />
+    <LINE TYPE="本文" X="3143" Y="778" WIDTH="57" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ク。汝デ此ヲバ知レリヤ。冥途也。惡業ノ人ノ來ル所也。汝デ速ニ本國ニ返テ吉ケ法" />
+    <LINE TYPE="本文" X="3071" Y="770" WIDTH="57" HEIGHT="1707" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="花經ヲ讀誦シ。彌コ觀音ヲ念ジ奉。生死ヲ離レテ淨土ニ生レム事ヲ願ヘト教ヘテ。" />
+    <LINE TYPE="本文" X="3000" Y="770" WIDTH="57" HEIGHT="1713" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="遠秀ヲ具シテ將返ル間途中ニ亦二人ノ天童來リ向テ云ク。我等ハ此レ賀茂ノ明神" />
+    <LINE TYPE="本文" X="2928" Y="780" WIDTH="60" HEIGHT="1701" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ノ遺秀ガ良途ニ趣クテ見給テ。令 將返メムガ爲ニ遣ス所也ト云フト思フ程ニ活" />
+    <LINE TYPE="本文" X="2860" Y="778" WIDTH="59" HEIGHT="1701" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="レル也ト語ル。其ノ後病忽ニ止テ飮食スル事本ノ如シ。亦起居輕クシテ前ニ不違" />
+    <LINE TYPE="本文" X="2791" Y="772" WIDTH="57" HEIGHT="1701" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ズ。其ノ後ハ彌コ法花經ヲ讀誦シ觀音ニ仕ケリ。亦賀茂ノ御社ニ參ケリ。神ニ在ス" />
+    <LINE TYPE="本文" X="2721" Y="776" WIDTH="57" HEIGHT="1583" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ト云ヘドモ。賀茂ハ冥途ノ事ヲモ助給フ也ケリ。此クナム語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2656" Y="815" WIDTH="51" HEIGHT="777" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="清水二千度詣男打入雙六語第卅七。" />
+    <SHAPE><POLYGON POINTS="2659,769,2659,2483,3759,2483,3759,769" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.880">
+    <LINE TYPE="割注" X="1608" Y="453" WIDTH="37" HEIGHT="203" CONF="0.865" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="ヌ、恐當作ム" />
+  <SHAPE><POLYGON POINTS="1608,453,1608,656,1645,656,1645,453" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.895">
+    <LINE TYPE="割注" X="1337" Y="449" WIDTH="39" HEIGHT="213" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="20" STRING="ト、城押本補" />
+  <SHAPE><POLYGON POINTS="1337,449,1337,662,1376,662,1376,449" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.763">
+    <LINE TYPE="本文" X="2165" Y="771" WIDTH="52" HEIGHT="1714" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="今昔。京ニ有所ニ彼仕青侍有ケリ。爲事ノ旡カリケルニヤ人ノ詣ケルヲ見テ。清水" />
+    <LINE TYPE="本文" X="2094" Y="786" WIDTH="52" HEIGHT="1697" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ヘ千度詣二度ナム參タリクル。其ノ後幾ク程ヲ不」經ズシテ。主ノ許ニシテ同樣也" />
+    <LINE TYPE="本文" X="2024" Y="779" WIDTH="53" HEIGHT="1706" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ケル侍ト雙六ヲ打合クリ。二千度詣ノ侍多ク負テ可渡物ノ无カリタルヲ。□顯" />
+    <LINE TYPE="本文" X="1954" Y="784" WIDTH="54" HEIGHT="1701" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="ニ責ケレバ思ヒ侘テ云ク。我レ露持タル物无シ。只今貯ヘタル物トテハ清水ノ二千" />
+    <LINE TYPE="本文" X="1886" Y="773" WIDTH="52" HEIGHT="1706" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="度詰タル事ナム有ルヲ。其レヲ渡タサムト云ヘバ。傍ニ見證スル者共此シヲ聞テ。" />
+    <LINE TYPE="本文" X="1815" Y="771" WIDTH="54" HEIGHT="1715" CONF="0.885" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="此レハ打量ル也ケリ。嗚呼ノ事也ト咲ケルヲ。此ノ勝タル□ノ□此レ糸吉キ事" />
+    <LINE TYPE="本文" X="1748" Y="773" WIDTH="51" HEIGHT="1712" CONF="0.641" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="二千度諸ヲ渡サバ。速ニ速ニ此ノ三云ヘバ。勝侍ノ云" />
+  <SHAPE><POLYGON POINTS="1764,770,1764,2489,2218,2489,2218,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.797">
+    <LINE TYPE="本文" X="1748" Y="780" WIDTH="51" HEIGHT="1706" CONF="0.258" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="三千度詣ヲ渡サバ。速ニ 此ノ「 云ヘバ。勝侍ノ云" />
+  <LINE TYPE="本文" X="1677" Y="780" WIDTH="53" HEIGHT="1695" CONF="0.790" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ク。否ヤ。此クテハ不 二莖御前ニシテ事ノ由ノ申シテ。慥ニ" />
+    <LINE TYPE="本文" X="1606" Y="773" WIDTH="52" HEIGHT="1711" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="己レ渡ス由ノ渡文ヲ□テ。金打テ渡サバ請取ヌト云ヘバ。負ケ侍糸吉キ事也ト契" />
+    <LINE TYPE="本文" X="1534" Y="775" WIDTH="54" HEIGHT="1711" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="テ。其ノ日ヨリ精進ヲ始テ三日ト云フ日。勝侍負侍ニ然バ去來參テムト云ヘバ。負" />
+    <LINE TYPE="本文" X="1465" Y="768" WIDTH="53" HEIGHT="1705" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="侍嗚呼ノ白物ニ合タリト思テ其ニ參ス。勝侍ノ云フニ隨テ。渡山ノ文ヲ書テ觀音ノ" />
+    <LINE TYPE="本文" X="1395" Y="769" WIDTH="54" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="御前ニシテ師ノ僧ヲ呼テ。金打テ事ノ由ヲ申サセテ。某ガ二千度參タル事慥ニ某ニ" />
+    <LINE TYPE="本文" X="1323" Y="771" WIDTH="55" HEIGHT="1705" CONF="0.905" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="雙六ニ打入レツト書テ與タリケレバ。勝侍請取テ臥シ禮ムデ。其後幾程ヲ不經ズ" />
+    <LINE TYPE="本文" X="1253" Y="777" WIDTH="54" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="シテ。此ノ打入タル侍不思懸ヌ事ニ係テ被捕テ獄ニ被禁ニケリ。打取タル侍ハ" />
+    <LINE TYPE="本文" X="1183" Y="769" WIDTH="53" HEIGHT="1713" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="忽ニ便有ル妻ヲ儲テ。不思懸ヌ人ノ徳ヲ繋テ。富貴ニ成テ官ニ任ジテ樂クテゾ有" />
+    <LINE TYPE="本文" X="1112" Y="776" WIDTH="54" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="37" STRING="ケル。三寳ハ目ニ不見給ヌ事ナレドモ。誠ノ心ヲ至シテ請取タリケレバ。觀音ノ" />
+    <SHAPE><POLYGON POINTS="1105,768,1105,2487,1763,2487,1763,768" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.779">
+    <LINE TYPE="本文" X="1018" Y="907" WIDTH="41" HEIGHT="1370" CONF="0.750" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今 告物語卷十六 二千度諸男打入雙六 卅七 九百七十五" />
+    <SHAPE><POLYGON POINTS="1018,908,1018,2276,1058,2276,1058,908" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1017" Y="2095" WIDTH="39" HEIGHT="180" CONF="0.281" />
+  <BLOCK TYPE="ルビ" X="1586" Y="1718" WIDTH="19" HEIGHT="42" CONF="0.331" />
+</PAGE>
+
+</OCRDATASET>

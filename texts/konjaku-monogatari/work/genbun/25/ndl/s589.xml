@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s589.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.764">
+    <LINE TYPE="割注" X="3356" Y="443" WIDTH="39" HEIGHT="247" CONF="0.868" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="南ノ亭、原傍注" />
+    <LINE TYPE="割注" X="3321" Y="447" WIDTH="34" HEIGHT="144" CONF="0.834" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="云亭南歟" />
+  <LINE TYPE="割注" X="3217" Y="447" WIDTH="41" HEIGHT="242" CONF="0.875" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="事、恐當作古文" />
+    <SHAPE><POLYGON POINTS="3217,444,3217,685,3395,685,3395,444" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.846">
+    <LINE TYPE="割注" X="2801" Y="458" WIDTH="35" HEIGHT="170" CONF="0.823" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="ニ、今意補" />
+  <SHAPE><POLYGON POINTS="2801,458,2801,632,2836,632,2836,458" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.453">
+    <LINE TYPE="タイトル本文" X="3805" Y="893" WIDTH="43" HEIGHT="993" CONF="0.606" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿五平將門發謀反被誅語第一" />
+  <SHAPE><POLYGON POINTS="3802,893,3802,2192,3848,2192,3848,893" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3700" Y="760" WIDTH="59" HEIGHT="1700" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="家ニ此由ヲ奏ス。其ノ時ニ新皇ノ弟ニ將平ト云者有リ。新皇ニ云。帝皇ノ位ニ至ル" />
+    <LINE TYPE="本文" X="3628" Y="760" WIDTH="56" HEIGHT="1700" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="事ハ此レ天ノ與ル所也。此ノ事吉ク思惟シ可給シト。新皇ノ云ク。我レ弓箭ノ道ニ" />
+    <LINE TYPE="本文" X="3559" Y="768" WIDTH="60" HEIGHT="1700" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="足レリ。今ノ世ニハ討勝ヲ以テ君トス。何ヲ憚ラムヤト云テ敢テ承引デ。即チ" />
+    <LINE TYPE="本文" X="3486" Y="764" WIDTH="63" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="諸國ノ受領ヲ成ス。下野守ニ弟將賴。上野守ニ多治ノ常明。常陸ノ介ニ藤原玄茂。上" />
+    <LINE TYPE="本文" X="3421" Y="767" WIDTH="57" HEIGHT="1704" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="總介ニ興世王。安房守ニ文屋ノ好立。相摸介ニ平將文。伊豆守ニ平將武。下總守ニ平" />
+    <LINE TYPE="本文" X="3350" Y="768" WIDTH="57" HEIGHT="1703" CONF="0.876" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="將爲等也。亦王城ヲ下總國ノ南ノ亭ニ可建キ議ヲ成ス。亦礒津ノ橋ヲ京ノ山崎ノ" />
+  <LINE TYPE="本文" X="3281" Y="767" WIDTH="57" HEIGHT="1714" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="橋トシ。相馬ノ郡ノ大井ノ津ヲ京ノ大津トス。亦左右ノ大臣納言參議百官六弁八史" />
+    <LINE TYPE="本文" X="3209" Y="767" WIDTH="60" HEIGHT="1712" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="皆定ム。內印外印可 無キ寸法更正文定メツ。但シ曆ノ博士力不及ルカ。而ルニ諸" />
+    <LINE TYPE="本文" X="3142" Y="768" WIDTH="56" HEIGHT="1703" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="國ノ司等此ノ事ヲ漏リ聞テ。忿テ京ニ皆上ヌ。新皇ハ武藏相摸等ノ國ニ至マデ廻リ" />
+    <LINE TYPE="本文" X="3070" Y="769" WIDTH="57" HEIGHT="1711" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="行テ。皆印鑑ヲ領シテ公事ヲ可働キ由ヲ留守ノ國司等仰ス。亦我天位ヲ可能キ由" />
+    <LINE TYPE="本文" X="3001" Y="777" WIDTH="58" HEIGHT="1701" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ヲ太政官ニ奏シ上グ。其時ニ公ヨリ始メ奉テ諸人皆驚キ。官ノ内皆騷グ事旡限リ。" />
+    <LINE TYPE="本文" X="2932" Y="772" WIDTH="57" HEIGHT="1710" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="公ケ今ハ佛力ヲ仰ギ神明ノ助ヲ可蒙ト思食シテ。山ミ寺〻ニ顯密ニ付テ多ノ御祈" />
+    <LINE TYPE="本文" X="2861" Y="770" WIDTH="57" HEIGHT="1707" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="有リ。亦社〻ニ申サセ給フ事正ニ愚ナラムヤ。而ル間新皇相摸國ヨリ下總國ニ返リ" />
+    <LINE TYPE="本文" X="2793" Y="777" WIDTH="58" HEIGHT="1706" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="テ。未ダ馬ノ蹄ヲ不＿ルニ。遣ル所ノ敵等ヲ罸失ナハムガ爲ニ。多ノ兵ヲ具メ常" />
+    <LINE TYPE="本文" X="2720" Y="772" WIDTH="61" HEIGHT="1712" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="陸國ニ向フ。時ニ有ル藤原ノ氏ノ者共。堺ニシテ微妙ノ大饗ヲ儲テ新皇ニ奉ル。新" />
+    <LINE TYPE="本文" X="2650" Y="773" WIDTH="60" HEIGHT="1709" CONF="0.895" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="皇ノ云。藤原ノ氏ノ輩平貞盛等有ラム所ヲ敎ヨト。答テ云ク。彼等ガ身聞ク如クバ。" />
+    <SHAPE><POLYGON POINTS="2649,762,2649,2484,3761,2484,3761,762" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2156" Y="769" WIDTH="69" HEIGHT="1696" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="浮タル雲ノ如シテ居タル所ヲ不定ト。而ル間貞盛護扶等ガ妻ヲ拘得ツ。新皇此ヲ" />
+    <LINE TYPE="本文" X="2088" Y="767" WIDTH="70" HEIGHT="1694" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="聞テ女ノ耻ヲ可隱由ヲ云ドモ。此由ヲ不開ル前ニ兵等ノ爲ニ被犯タリ。然ドモ" />
+    <LINE TYPE="本文" X="2017" Y="761" WIDTH="73" HEIGHT="1702" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="新皇此ノ女等ヲ免シテ皆返シ遣シツ。新皇其ノ所ニシテ日來ヲ經ト云ヘドモ。敵ノ" />
+    <LINE TYPE="本文" X="1943" Y="761" WIDTH="73" HEIGHT="1712" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="有所ヲ不 聞カ。然レバ諸國ノ兵等普返シツ。遺所僅ニ千人ニ不足ラ。爰ニ貞盛并" />
+    <LINE TYPE="本文" X="1873" Y="768" WIDTH="72" HEIGHT="1706" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ニ押領使藤原秀鄕等此レヲ傳ヘ聞テ。彼等公家ノ恥ヲ助クムト思フ。身命ヲ弃テ合" />
+    <LINE TYPE="本文" X="1803" Y="761" WIDTH="69" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="戰ト思フト相語チ。秀鄕等多ノ兵ヲ具シテ行向ニ。新泉大ニ驚テ兵引具シテ向フ。" />
+    <LINE TYPE="本文" X="1734" Y="761" WIDTH="71" HEIGHT="1708" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="既ニ秀郷ガ陣ニ打合フ。秀郷計賢クテ新皇ノ兵ヲ討靡ス。貞盛秀鄕等跡ニ付テ退程" />
+    <LINE TYPE="本文" X="1665" Y="766" WIDTH="69" HEIGHT="1687" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニ追看ス。新皇相向テ合戰ツト云ドモ。兵ノ員遙ニ劣ニ依テ過テ。敵等ヲ謀リ寄ム" />
+    <LINE TYPE="本文" X="1596" Y="765" WIDTH="67" HEIGHT="1689" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ト思テ幸島ノ北ニ隱居タル間ニ。貞盛新皇ノ尿ヨリ始テ。其ノ從領共ノ家等一ミニ" />
+    <LINE TYPE="本文" X="1519" Y="757" WIDTH="74" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="塩掃ヒツ。然テ新皇當ニ具タル所ノ兵八千餘人未ダ不集ル間。僅ニ兵四百餘人有" />
+    <LINE TYPE="本文" X="1453" Y="760" WIDTH="74" HEIGHT="1699" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ。幸島ノ北山ニ陣ヲ張テ相待ツ。貞盛秀鄕等追行テ合戰ツ間。初ハ新皇順風ヲ" />
+    <LINE TYPE="本文" X="1384" Y="756" WIDTH="73" HEIGHT="1706" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="得テ貞盛秀郷等ガ兵被討返ルト云ヘドモ。後ニハ貞盛秀鄕等還テ順風ヲ得タリ。" />
+  <LINE TYPE="本文" X="1313" Y="753" WIDTH="73" HEIGHT="1713" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="身命ヲ不惜マ 合戰フ。新泉駿馬ヲ疾テ自ラ合戰ア。時ニ現ニ天器有テ。馬モ不 走" />
+    <LINE TYPE="本文" X="1246" Y="755" WIDTH="72" HEIGHT="1703" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="手モ不思エ」シテ。遂ニ當テ野ノ中ニシテ死ヌ。貞盛秀鄕秀鄕等喜ビ乍ラ猛キ兵ヲ" />
+    <LINE TYPE="本文" X="1174" Y="754" WIDTH="74" HEIGHT="1707" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="以テ其ノ頸ヲ切ツ。即チ下野國ヨリ解文ヲ副テ其ノ頭ヲ上ク。新皇名ヲ失ヒ命ヲ滅" />
+    <LINE TYPE="本文" X="1108" Y="760" WIDTH="71" HEIGHT="1690" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ス事。彼ノ興世王等ガ謀ノ致ス所也。朝庭ニハ此ノ事ヲ感ジ喜テ。將門ガ兄弟并ニ" />
+    <SHAPE><POLYGON POINTS="1106,754,1106,2478,2225,2478,2225,754" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="1022" Y="897" WIDTH="51" HEIGHT="972" CONF="0.256" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿五平將門發謀反被誅語第一" />
+  <BLOCK TYPE="柱" X="1022" Y="897" WIDTH="51" HEIGHT="972" CONF="0.813" />
+  <BLOCK TYPE="柱" X="3805" Y="893" WIDTH="43" HEIGHT="993" CONF="0.309" />
+  <BLOCK TYPE="ノンブル" X="1016" Y="2082" WIDTH="36" HEIGHT="108" CONF="0.786" />
+  <BLOCK TYPE="ノンブル" X="3815" Y="2082" WIDTH="34" HEIGHT="109" CONF="0.662" />
+</PAGE>
+
+</OCRDATASET>

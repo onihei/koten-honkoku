@@ -1,0 +1,63 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s081.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.279">
+    <LINE TYPE="本文" X="3642" Y="951" WIDTH="44" HEIGHT="788" CONF="0.526" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷二 須達家老婢得道語" />
+    <LINE TYPE="キャプション" X="3641" Y="2143" WIDTH="38" HEIGHT="104" CONF="0.542" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="九十六" />
+    <SHAPE><POLYGON POINTS="3640,953,3640,2247,3686,2247,3686,953" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="3533" Y="820" WIDTH="60" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ル。佛王宮ニ至リ給テ正門ヨリ入リ給フ。難陀ハ左ニアリ。阿難ハ右ニ有リ。羅喉羅" />
+    <LINE TYPE="本文" X="3462" Y="808" WIDTH="63" HEIGHT="1717" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="後ニ隨ヘリ。老婢佛ヲ見奉テ驚キ騷ギテ。心迷ヒ毛堅テ云ク。此惡人既ニ我ニ陥テ來" />
+    <LINE TYPE="本文" X="3389" Y="816" WIDTH="65" HEIGHT="1708" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="レリ。我速ニ返リナムト云テ迯テ走ル。正門ニハ佛在マセバ。其方ヘハ不 向シテ脇" />
+    <LINE TYPE="本文" X="3318" Y="811" WIDTH="60" HEIGHT="1715" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="戶ヨリ出ムト爲ルニ。脇戶自然ニ閉テ塞リヌ。然レバ老婢扇ヲ以テ面ニ覆テ。佛其" />
+    <LINE TYPE="本文" X="3249" Y="807" WIDTH="61" HEIGHT="1717" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="前ニ在マシテ。扇ヲ鏡ノ如ク成シテ障フル事無シ。老婢騷キ迷フテ東方ヲ見レバ佛" />
+    <LINE TYPE="本文" X="3181" Y="808" WIDTH="59" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="在マス。南西北方ヲ見ルニ又佛在マス。仰ギ上ヲ見レバ佛在マス。俯シテ下ヲ見レ" />
+    <LINE TYPE="本文" X="3107" Y="814" WIDTH="63" HEIGHT="1698" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="バ又佛在マス。手ヲ以テ面ニ覆ヘバ手ノ十指ノ前每ニ化佛在マス。眼ヲ塞ゲバ心ニ" />
+    <LINE TYPE="本文" X="3040" Y="807" WIDTH="60" HEIGHT="1715" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="11" STRING="非ズ眼開ケヌ。虛空ヲ見レバ十方界ニ化佛滿給ヘリ。又自本城ノ内ニ廿五人ノ旃" />
+    <LINE TYPE="本文" X="2968" Y="809" WIDTH="63" HEIGHT="1717" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="陀羅女有リ。又五十人婆羅門女有リ。又宮ノ内ニ佛ヲ信ジ不奉ル五百ノ女有リ。佛" />
+  <LINE TYPE="本文" X="2899" Y="805" WIDTH="64" HEIGHT="1721" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="老婢ノ爲ニ無數ノ身ヲ現ツ給ヲ見テ。各ノ本ノ邪見ヲ弃テ。始テ佛ヲ拜禮シテ南" />
+    <LINE TYPE="本文" X="2827" Y="806" WIDTH="65" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="無佛ト稱ス。忽ニ菩提心ヲ發シツ。老婢ハ邪見深クシテ猶不ヲ信ゼ。然リト云ヘドモ" />
+    <LINE TYPE="本文" X="2758" Y="807" WIDTH="62" HEIGHT="1713" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="親ク佛ヲ見奉レルニ依テ諸ノ生死ノ罪ヲ滅シツ。老婢長者ノ家ニ返リテ須達ノ妻" />
+    <LINE TYPE="本文" X="2687" Y="817" WIDTH="64" HEIGHT="1706" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ニ申サク。我レ今日君ノ使トシテ王宮ニ至ル間。痴景王宮ノ門ニ有。諸ノ幻化ヲ成" />
+    <LINE TYPE="本文" X="2617" Y="808" WIDTH="61" HEIGHT="1712" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="シツルヲ見ツ。身ハ金山ノ如ク眼ハ青蓮ニ過タリ。光ヲ放ツ事無量也ツト云テ。木" />
+    <LINE TYPE="本文" X="2546" Y="814" WIDTH="64" HEIGHT="1705" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヲ以テ籠ヲ造テ其中ニ入テ臥ヌ。佛ハ祇園精舍ニ歸リ給ハムトスルニ。末利夫人佛" />
+    <LINE TYPE="本文" X="2477" Y="814" WIDTH="65" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="ニ言サク。願クハ佛此ノ老婢ヲ化度シ給テ後精舍ニ返リ給ヘト。佛宣ハク。此老婢" />
+    <SHAPE><POLYGON POINTS="2478,805,2478,2533,3594,2533,3594,805" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.748">
+    <LINE TYPE="タイトル本文" X="1674" Y="461" WIDTH="48" HEIGHT="248" CONF="0.368" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="22" STRING="詣、原作請、今" />
+  <SHAPE><POLYGON POINTS="1651,458,1651,710,1723,710,1723,458" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="2005" Y="794" WIDTH="103" HEIGHT="1712" CONF="0.858" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="邪重クシテ我ニ緣無シ。睡瞼羅此ノ化度セムニ縁有リト宣ヲ返リ拾ヒヌ。然テ巖雄" />
+    <LINE TYPE="本文" X="1926" Y="791" WIDTH="107" HEIGHT="1708" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="難ナ類達ガ家ニ達ス。雖敗羅彼老牌ヲ度セルガ爲ニ變シテ轉輪王ト爲メ。千二百五" />
+    <LINE TYPE="本文" X="1866" Y="789" WIDTH="105" HEIGHT="1705" CONF="0.863" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="十ノ比丘化シテ千子ト成テ須達ノ家ニ至リヌ。彼老婢ヲ以テ玉女爲リ。老傳歡落シ" />
+    <LINE TYPE="本文" X="1790" Y="791" WIDTH="102" HEIGHT="1710" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="テ權王ヲ敬禮ス。猶三十善ヲ能テ婢ニ歸シメ。十善ヲ問テ心ニ開伏シヌ。其後羅僑" />
+    <LINE TYPE="本文" X="1724" Y="785" WIDTH="106" HEIGHT="1712" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="攝及ビ諸ノ比丘各本形ニ復シヌ。老婢此ヲ見テ云ク。他法清淨ニシテ衆生ヲ不ニ發行" />
+    <LINE TYPE="本文" X="1649" Y="787" WIDTH="106" HEIGHT="1708" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ。我愚疑ナル故ニ年來此ヲ不ヒ信ゼ『我弊惡ナルヲ告ケ化度シ給ヘリト云テ。五種" />
+    <LINE TYPE="本文" X="1586" Y="787" WIDTH="100" HEIGHT="1708" CONF="0.866" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ヲ受テ須津源兵ヲ得ツ。即チ佛ノ御許ニ出テ前ノ罪ヲ懺悔シテ出家ヲ求ムルニ。又" />
+    <LINE TYPE="本文" X="1514" Y="781" WIDTH="101" HEIGHT="1706" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="同攝濃果ヲ語シツ。虚空ニ昇テ十八變ヲ現ズ。波斯匿王此ヲ見テ傳ニ白シテ甘サ" />
+    <LINE TYPE="本文" X="1442" Y="781" WIDTH="105" HEIGHT="1710" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="テ。此ノ老婢前世ニ何ナル罪有ル。人ノ傳ト成テ厭ハレ。又何ナル禍有テ佛ニ値奉" />
+    <LINE TYPE="本文" X="1369" Y="778" WIDTH="98" HEIGHT="1707" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="テ道ヲ得ツト。佛王ニ告テ宣ハク。過去ノ久監ニ佛世ニ出給ヘリキ。彼蓋燈王佛ト" />
+    <LINE TYPE="本文" X="1298" Y="768" WIDTH="109" HEIGHT="1716" CONF="0.853" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="申シキ。證縱ニ入給テ後像法ノ中ニ王有キ。殊寳花光ト云。王子有リ、快見ト云キ。" />
+  <LINE TYPE="本文" X="1231" Y="768" WIDTH="103" HEIGHT="1713" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="其人出來シテ道ヲ學ブ。自ラ王子ト恃ムデ常ニ憐慢ヲ成シス。師ニ和上有リキ。王" />
+    <LINE TYPE="本文" X="1160" Y="769" WIDTH="105" HEIGHT="1713" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="子ノ爲ニ甚深教若ノ空義ヲ說ク。王子此ヲ聞テ邪說ト思キ。師滅シテ後云ク。我師" />
+    <LINE TYPE="本文" X="1088" Y="767" WIDTH="108" HEIGHT="1716" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="智惠誦シテ空ノ義ヲ説ク。我願クハ後ノ世ニ此人ニ不被ト。其後又一人ノ阿闍梨" />
+    <LINE TYPE="本文" X="1020" Y="766" WIDTH="102" HEIGHT="1707" CONF="0.853" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="有リキ。又其人ヲ師トシ云ク。我師阿闍梨ノ智惠郎ニシテ弁才有リ。願クハ世々ニ" />
+    <LINE TYPE="本文" X="955" Y="768" WIDTH="100" HEIGHT="1706" CONF="0.870" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="此人ト善智識ト成ラムト云テ。諸ノ弟子ヲ教ヘテ空ノ義ヲ邪説也ト信ゼサセキ。然" />
+    <SHAPE><POLYGON POINTS="949,765,949,2509,2107,2509,2107,765" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.654">
+    <LINE TYPE="本文" X="883" Y="900" WIDTH="63" HEIGHT="781" CONF="0.464" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="今昔物語卷二須達家老婢得道語" />
+    <SHAPE><POLYGON POINTS="883,900,883,1681,946,1681,946,900" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="883" Y="900" WIDTH="63" HEIGHT="781" CONF="0.666" />
+  <BLOCK TYPE="柱" X="3642" Y="951" WIDTH="44" HEIGHT="788" CONF="0.374" />
+  <BLOCK TYPE="ノンブル" X="866" Y="2092" WIDTH="41" HEIGHT="106" CONF="0.824" />
+  <BLOCK TYPE="ノンブル" X="3641" Y="2143" WIDTH="38" HEIGHT="104" CONF="0.325" />
+  <BLOCK TYPE="ルビ" X="2054" Y="2311" WIDTH="27" HEIGHT="48" CONF="0.496" />
+  <BLOCK TYPE="ルビ" X="1919" Y="2111" WIDTH="24" HEIGHT="73" CONF="0.355" />
+  <BLOCK TYPE="ルビ" X="1649" Y="1591" WIDTH="31" HEIGHT="104" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,114 @@
+[
+ {
+  "page": "s013L",
+  "j1": 15,
+  "j2": 25,
+  "ndl": "",
+  "opus": "第九輯巻之七第百四囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s015R",
+  "j1": 46,
+  "j2": 51,
+  "ndl": "",
+  "opus": "甚麽ぞや。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s016R",
+  "j1": 229,
+  "j2": 235,
+  "ndl": "",
+  "opus": "、世の庸人は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s020R",
+  "j1": 342,
+  "j2": 347,
+  "ndl": "",
+  "opus": "由緣の人に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s021L",
+  "j1": 513,
+  "j2": 521,
+  "ndl": "",
+  "opus": "奸計に陷られて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s023R",
+  "j1": 119,
+  "j2": 120,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s023L",
+  "j1": 361,
+  "j2": 371,
+  "ndl": "",
+  "opus": "と仰に大家額を衝て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s023L",
+  "j1": 412,
+  "j2": 413,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s025L",
+  "j1": 44,
+  "j2": 45,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s026L",
+  "j1": 253,
+  "j2": 294,
+  "ndl": "",
+  "opus": "ふべうもあらず。こは神女のこの穉兒に、憑りていはせ給ふならん、と思ひにければ謹て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s028L",
+  "j1": 32,
+  "j2": 43,
+  "ndl": "",
+  "opus": "塚の頭にゆきて見るに、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s028L",
+  "j1": 81,
+  "j2": 82,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s028L",
+  "j1": 442,
+  "j2": 450,
+  "ndl": "",
+  "opus": "の黨は、昨日寄隊",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s029L",
+  "j1": 422,
+  "j2": 427,
+  "ndl": "",
+  "opus": "姊も妹も、",
+  "rule": "opus:ndl-drop"
+ }
+]

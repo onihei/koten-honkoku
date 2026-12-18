@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s357.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.855">
+    <LINE TYPE="本文" X="3535" Y="500" WIDTH="49" HEIGHT="243" CONF="0.404" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ニ、一本作ハ、押" />
+    <SHAPE><POLYGON POINTS="3508,495,3508,744,3585,744,3585,495" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.835">
+    <LINE TYPE="タイトル本文" X="3755" Y="961" WIDTH="58" HEIGHT="1358" CONF="0.588" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷十二肥後國書生免羅刹難語廿八六百四十八" />
+  <SHAPE><POLYGON POINTS="3754,961,3754,2319,3813,2319,3813,961" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.966">
+    <LINE TYPE="本文" X="3644" Y="822" WIDTH="75" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="人ニ申テ言サク。實ニ此レ魚ノ躰也ト云ヘドモ。聖人ノ食物ト有ルガ故ニ化シテ經" />
+    <LINE TYPE="本文" X="3574" Y="825" WIDTH="74" HEIGHT="1693" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ト成クリ。愚癡邪見ニシテ因果ヲ不知ザルニ依テ。此ノ事ヲ疑テ度ミ責メ惱マシ" />
+    <LINE TYPE="本文" X="3502" Y="818" WIDTH="76" HEIGHT="1697" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ケリ。願クハ聖人此ノ過ヲ免シ給ヘ。此ヨリ後ニ聖人ヲ以テ我ガ大師トシテ。懃ニ" />
+    <LINE TYPE="本文" X="3430" Y="815" WIDTH="78" HEIGHT="1696" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="恭敬供振シ奉ラムト云テ泣〻ク返ヌ。其後ハ此ノ男聖人ノ爲ニ大檀起ト成テ。常ニ" />
+    <LINE TYPE="本文" X="3362" Y="812" WIDTH="77" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="山寺ニ行テ心ヲ至シテ供服シケリ。此レ奇異ノ事也。此レヲ思フニ。佛法ヲ修行シ" />
+    <LINE TYPE="本文" X="3291" Y="814" WIDTH="79" HEIGHT="1706" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="テ身ヲ助ケムガ爲ニハ。諸ノ毒ヲ食スト云フトモ返テ藥ト成ル。諸ノ肉ヲ食フト云" />
+    <LINE TYPE="本文" X="3222" Y="820" WIDTH="75" HEIGHT="1699" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="フトモ罪ヲ犯スニ非ズト可知シ。然バ魚忽ニ化シテ經ト成レル也ル也。努ミ如此ナラ" />
+    <LINE TYPE="本文" X="3167" Y="821" WIDTH="62" HEIGHT="939" CONF="0.852" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="12" STRING="ム事ヲ不可謗ズトナム。語リ傳ヘタリトヤ。" />
+    <LINE TYPE="本文" X="3101" Y="857" WIDTH="61" HEIGHT="682" CONF="0.841" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="肥後國書生免羅刹難語第廿八。" />
+  <LINE TYPE="本文" X="3012" Y="807" WIDTH="80" HEIGHT="1712" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="今昔。肥後ノ國ニ一人ノ妻生有クリ。朝暮ニ舘ニ參テ公事ノ勤テ 年來ヲ經ル間ニ。" />
+    <LINE TYPE="本文" X="2944" Y="807" WIDTH="79" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="急事有テ早朝ニ家ヲ出テ舘ニ參ケルニ。從者无クシテ只我レ一人馬ニ乘テ行ク。書" />
+    <LINE TYPE="本文" X="2872" Y="806" WIDTH="84" HEIGHT="1706" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="生ヅ家ヨリ舘ノ間十餘町ノ程ナレバ。例ハ程モ旡ク行キ若クニ。今日ハ行クニ随テ" />
+    <LINE TYPE="本文" X="2802" Y="804" WIDTH="77" HEIGHT="1710" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="遠ク成テ。行キ者ク事ヲ不得ズシテ道ニ達テ。何トモ不思ズ廣キ野ニ出ニタリ。" />
+    <LINE TYPE="本文" X="2730" Y="807" WIDTH="79" HEIGHT="1698" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="如此クシテ終日行クニ既ニ日晩レス。可行宿キ所无クシテ只野ニ有リ。然レバ" />
+    <LINE TYPE="本文" X="2662" Y="801" WIDTH="76" HEIGHT="1700" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="歎キ悲ムデ人里ニ出ナム事ヲ願フ間ニ。尼崎ノ有ル上ヨリ。吉ク造タル屋ノ妻僅ニ" />
+    <LINE TYPE="本文" X="2590" Y="803" WIDTH="76" HEIGHT="1708" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="見ユ。人里ノ近ク成ニケル事ト思フニ。嘗テ忿テ其家ニ打寄テ見レバ人氣无シ。打" />
+    <SHAPE><POLYGON POINTS="2589,803,2589,2529,3724,2529,3724,803" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.364">
+    <LINE TYPE="タイトル本文" X="1624" Y="481" WIDTH="52" HEIGHT="188" CONF="0.304" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="ゲ、一本作ナ" />
+  <LINE TYPE="割注" X="1479" Y="480" WIDTH="51" HEIGHT="244" CONF="0.787" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="頻ニ鞭、操押木" />
+    <LINE TYPE="割注" X="1422" Y="482" WIDTH="51" HEIGHT="245" CONF="0.563" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="逃、原作迷、線押" />
+    <LINE TYPE="割注" X="1389" Y="482" WIDTH="72" HEIGHT="246" CONF="0.621" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="述、原作達、採部" />
+    <SHAPE><POLYGON POINTS="1384,475,1384,728,1685,728,1685,475" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2100" Y="800" WIDTH="57" HEIGHT="1706" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="廻テ云ク。此家ニ人ヤ在マス出給ヘ。此ノ里ヲバ何トカ云フト。家ノ內ニ女音ヲ以" />
+    <LINE TYPE="本文" X="2031" Y="803" WIDTH="59" HEIGHT="1706" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ答テ云ク。此レ誰カ宜ヘルゾ。速ニ可ニ入來給シト。書生此ノ音ヲ聞クニ極テ怖" />
+    <LINE TYPE="本文" X="1958" Y="806" WIDTH="60" HEIGHT="1700" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="シ。然レドモ書生ノ云ク。我ハ此レ道ニ迷ヘル人也。忿ガシキ事有ルニ依テ不可" />
+    <LINE TYPE="本文" X="1891" Y="801" WIDTH="58" HEIGHT="1702" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="入ズ。只道ヲ教ヘ給ヘト。女ノ云ク。然ラバ暫ク立給ベシ。出デヽ道ヲ教ヘムト云テ" />
+    <LINE TYPE="本文" X="1820" Y="798" WIDTH="60" HEIGHT="1710" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="女ノ出來ムト爲ルニ。極テ怖シク思エテ馬ヲ取テ返シテ選足ニ成ルヲ。聞テ女ノ云" />
+    <LINE TYPE="本文" X="1751" Y="805" WIDTH="59" HEIGHT="1700" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ク。耶ミ暫ク待テトテ出來ル。女ヲ見返テ見レバ。長ハ屋ノ檐ト等クタ眼ノ光ヲ見" />
+    <LINE TYPE="本文" X="1680" Y="810" WIDTH="60" HEIGHT="1691" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ユレバ。然レバコソ我レハ鬼ノ家ニ來リニクリト思テ。鞭ヲ打テ逃グル時ニ。女ノ" />
+    <LINE TYPE="本文" X="1610" Y="800" WIDTH="59" HEIGHT="1709" CONF="0.874" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="云ク。汝ハ何シテ迯ゲムト爲ルゾ。速ニ罷リ留レト云フ。音ヲ聞クニ怖シト云モ愚" />
+    <LINE TYPE="本文" X="1541" Y="799" WIDTH="59" HEIGHT="1709" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="也ヤ。肝碎ケ心迷テ見レバ。長ハ一丈許ノ者ノ目口ヨリ火ヲ出シテ電光ノ如ク。" />
+    <LINE TYPE="本文" X="1468" Y="801" WIDTH="61" HEIGHT="1704" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="大口ヲ開キテ手ヲ打チツツ追テ來レバ。見ルニ魂失セテ馬ヨリ落ヌベキヲ。「頻ニ" />
+    <LINE TYPE="本文" X="1399" Y="797" WIDTH="62" HEIGHT="1706" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="鞭打テ避クルニ。觀音助ク給ヘ。我ガ今日ノ命救ヒ給ヘト念ジ奉テ迯ルニ。乘レル" />
+    <LINE TYPE="本文" X="1329" Y="798" WIDTH="60" HEIGHT="1701" CONF="0.844" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="馬走リ倒ス。書生ハ拔ケテ馬ノ前ニ落ヌ。今ゾ被捕テ被嗽スト思フ間ニ。墓穴ノ" />
+  <LINE TYPE="本文" X="1259" Y="796" WIDTH="59" HEIGHT="1715" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="有ルニ我レニモ非ズ走リ入ス。鬼其ノ跡ニ來テ云ク。何ラ此ニ有ツル奴ハト。鬼來" />
+    <LINE TYPE="本文" X="1188" Y="808" WIDTH="59" HEIGHT="1696" CONF="0.866" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="41" STRING="ヌト聞ク程ニ。我ラバ不求ズシテ先ヅ馬ヲ嗽ス。書生此レヲ聞クニ。馬ヲ歌ヒ畢ナ" />
+    <LINE TYPE="本文" X="1120" Y="805" WIDTH="57" HEIGHT="1706" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="42" STRING="バ我ガ身ヲ瞰ハム事ハ疑无シ。此ノ穴ニ入テ有ラバ不知ニヤ有ルラムト思テ。只" />
+    <LINE TYPE="本文" X="1052" Y="798" WIDTH="55" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="觀音助ク給ヘト念ヲ奉ル事无限シ。而ルニ此ノ奧馬ヲ願ヒ畢テ。此ノ穴ノ許ニ寄" />
+    <SHAPE><POLYGON POINTS="1048,797,1048,2514,2157,2514,2157,797" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.771">
+    <LINE TYPE="本文" X="956" Y="936" WIDTH="46" HEIGHT="1366" CONF="0.581" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="今昔物語卷十二肥後國書生免羅刹難語廿八六百四十九" />
+    <SHAPE><POLYGON POINTS="956,937,956,2301,1002,2301,1002,937" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

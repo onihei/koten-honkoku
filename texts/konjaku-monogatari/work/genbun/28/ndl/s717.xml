@@ -1,0 +1,56 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s717.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.872">
+    <LINE TYPE="タイトル本文" X="3243" Y="428" WIDTH="42" HEIGHT="203" CONF="0.583" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="殺、一本作凝" />
+  <SHAPE><POLYGON POINTS="3243,428,3243,631,3285,631,3285,428" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.886">
+    <LINE TYPE="タイトル本文" X="3881" Y="896" WIDTH="52" HEIGHT="1408" CONF="0.622" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="今昔物語卷廿八以外術被盜食瓜語第四千三百六十四" />
+  <SHAPE><POLYGON POINTS="3882,895,3882,2303,3933,2303,3933,895" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3773" Y="774" WIDTH="66" HEIGHT="1691" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ノ云ク。其ノ瓜一ツ我レニ食ハセ給ヘ。喉乾テ術无シト。瓜ノ下衆其ノ云ク。此ノ瓜" />
+    <LINE TYPE="本文" X="3704" Y="770" WIDTH="65" HEIGHT="1691" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ハ皆己等ガ私物ニハ非ズ。糸惜サニ一ツテモ可進ケレドモ。人ノ京ニ遣ス物ナレ" />
+    <LINE TYPE="本文" X="3637" Y="769" WIDTH="64" HEIGHT="1692" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="バ否不食マジキ也ト。翁ノ云ク。情不座ザリクル主達カナ。年老タル者ヲバ哀レ" />
+    <LINE TYPE="本文" X="3566" Y="766" WIDTH="66" HEIGHT="1689" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ト云フコソ吉キコトナレ。然ハレ何ニ涅サセ給フ。然ラバ翁瓜ヲ作テ食ハムト云ヘ" />
+    <LINE TYPE="本文" X="3494" Y="766" WIDTH="67" HEIGHT="1691" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="バ。此ノ下衆共戯言ヲ云ナメリト。可咲ト思テ咲ヒ合タルニ。翁傍ニ木ノ端ノ有ル" />
+    <LINE TYPE="本文" X="3424" Y="763" WIDTH="64" HEIGHT="1691" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ヲ取テ。居タル傍ノ地ヲ堀ツヽ畠ノ樣ニ成シツ。其ノ後ニ此ノ下衆共何態ヲ此レハ" />
+    <LINE TYPE="本文" X="3350" Y="757" WIDTH="67" HEIGHT="1712" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="爲ルゾト見レバ。此ノ食ヒ散シタル瓜ノ核共ヲ取リ集メテ。此ノ習シタル地ニ植" />
+    <LINE TYPE="本文" X="3281" Y="764" WIDTH="65" HEIGHT="1706" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ツ。其ノ後チ程モ无ク其ノ種瓜ニテ二葉ニテ生出タリ。此ノ下衆共此レヲ見テ奇異" />
+    <LINE TYPE="本文" X="3209" Y="761" WIDTH="66" HEIGHT="1710" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ト思テ見ル程。其ノ二葉ノ瓜只生ヒニ生テ道殺ス。只繁リニ繋テ花榮テ瓜成ス。其" />
+    <LINE TYPE="本文" X="3141" Y="760" WIDTH="63" HEIGHT="1699" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ瓜只大キニ成テ皆微妙キ瓜ニ熟シヌ。其ノ時ニ此ノ下衆共此レヲ見テ。此ハ神ナ" />
+    <LINE TYPE="本文" X="3070" Y="760" WIDTH="63" HEIGHT="1697" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="ドニヤ有ラムト恐テ思フ程ニ。翁此ノ瓜ヲ取テ食ヒテ。此ノ下衆共ニ云ク。主達ノ" />
+    <LINE TYPE="本文" X="3003" Y="755" WIDTH="63" HEIGHT="1706" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="不食ザリツル瓜ハ。此ク瓜作リ出シテ食ト云テ。下衆共ニモ皆食ハス。瓜多カリケ" />
+  <LINE TYPE="本文" X="2932" Y="760" WIDTH="63" HEIGHT="1699" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="レバ道行ク者共ヲモ呼ツヽ食ハスレバ喜デ食ヒクリ。食畢ツレバ翁今ハ罷ナムト" />
+    <LINE TYPE="本文" X="2865" Y="755" WIDTH="63" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="云テ立チ去ス。行方ヲ不知ラズ。其ノ後下衆共馬ニ瓜ヲ發セテ行カムトテ見ルニ。" />
+    <LINE TYPE="本文" X="2791" Y="753" WIDTH="65" HEIGHT="1712" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="籠ハ有テ其ノ内ノ瓜一ツモ无シ。其ノ時ニ下衆共手ヲ打テ奇異カルヿ无レ限シ。單" />
+    <LINE TYPE="本文" X="2719" Y="755" WIDTH="65" HEIGHT="1706" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ウ翁ノ龍ノ瓜ヲ取リ出シクルヲ。我等ガ目ヲ蹈マシテ不見セザリケル也ケリト知" />
+    <SHAPE><POLYGON POINTS="2720,754,2720,2473,3838,2473,3838,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.979">
+    <LINE TYPE="本文" X="2169" Y="745" WIDTH="67" HEIGHT="1700" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="テ嫉カリケレドモ。翁行クム方ヲ不知ズシテ。更ニ甲斐无クテ皆大和ニ返テケリ。" />
+    <LINE TYPE="本文" X="2097" Y="742" WIDTH="70" HEIGHT="1702" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="道行ケル者共此ヲ見テ。且ハ奇ミ且ハ咲ヒタリ。下衆共瓜ヲ不惜ズシテ二ツ三ツ" />
+    <LINE TYPE="本文" X="2026" Y="745" WIDTH="69" HEIGHT="1698" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ニテモ翁ニ食セタラマシカバ。皆ハ不被取ザラマシ。惜ミクルヲ翁モ憚テ此モシ" />
+    <LINE TYPE="本文" X="1951" Y="746" WIDTH="75" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="タルナメリ。亦變化ノ者ナドニテモヤ有ケム。其ノ稜チ其ノ翁ヲ遂ニ誰人ト不知" />
+    <LINE TYPE="本文" X="1904" Y="742" WIDTH="53" HEIGHT="777" CONF="0.892" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="デ止ニケリトナム語リ傳ヘタルト也。" />
+    <LINE TYPE="本文" X="1836" Y="781" WIDTH="54" HEIGHT="622" CONF="0.886" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="近衞御門倒人蝦蟆語第卅一。" />
+  <LINE TYPE="本文" X="1749" Y="735" WIDTH="72" HEIGHT="1712" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="今昔□□天皇ノ御代ニ近衞ノ御門ニ人倒ス蝦蟆有ケリ。何也タル事ニカ有ラム。近" />
+    <LINE TYPE="本文" X="1679" Y="734" WIDTH="69" HEIGHT="1714" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="術ノ御門ノ内ニ大キナル蝦蟆一ツ有テ。生夕暮ニ成スレバ出來テ。只半ナル石ノ樣" />
+    <LINE TYPE="本文" X="1609" Y="741" WIDTH="70" HEIGHT="1695" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ニテ有ケレバ。内へ参リ罷出ル上下ノ人此レヲ踏デ不」倒メ人元カリクリ。人倒レ" />
+    <LINE TYPE="本文" X="1540" Y="742" WIDTH="67" HEIGHT="1696" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="スレバ即チ這隱レテ失ニクリ。後〻ニハ人此ク知ニケレドモ。何ナルヿニカ有ケ" />
+    <LINE TYPE="本文" X="1469" Y="738" WIDTH="71" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ム。同ジ人此レヲ踏デ返ミル倒レケル。而ル間一人ノ大學ノ衆有クリ。世ノ嗚呼ノ" />
+    <LINE TYPE="本文" X="1400" Y="732" WIDTH="70" HEIGHT="1711" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="者ニテ糸痛ウ物咲ヒシテ。物謗リ爲ル者ニアゾ有クル。其レガ此ノ蝦蟆ノ人倒ス事" />
+    <LINE TYPE="本文" X="1331" Y="742" WIDTH="68" HEIGHT="1694" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="ヲ聞テ。一度コソ錯テ倒レメ。然ダニ知リ得ナムニハ押倒ス人有ト云フトモ倒レナ" />
+    <LINE TYPE="本文" X="1262" Y="739" WIDTH="65" HEIGHT="1700" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="ムヤナド云テ。暗ク成ル程ニ大學ヨリ出テ。内遊ノ女房ノ知タリケルニ物云ハムト" />
+    <LINE TYPE="本文" X="1188" Y="734" WIDTH="70" HEIGHT="1694" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="テ行クルニ。近衞ノ御門ノ内ニ蝦蟆平ミテ居クリ。大學ノ衆イデ然リトモ然樣ニハ" />
+    <LINE TYPE="本文" X="1118" Y="731" WIDTH="71" HEIGHT="1710" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="人ラニソ謀カルトモ。我レテバ謀ラムヤト云テ。平ミ居ル蝦蟆ヲ踊リ越ル程ニ。押" />
+    <SHAPE><POLYGON POINTS="1107,729,1107,2450,2236,2450,2236,729" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.706">
+    <LINE TYPE="本文" X="1026" Y="865" WIDTH="57" HEIGHT="1401" CONF="0.567" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="今昔物語、卷廿八近衞御門倒人蝦蟆語第千三百六十五" />
+    <SHAPE><POLYGON POINTS="1027,866,1027,2267,1083,2267,1083,866" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1026" Y="865" WIDTH="57" HEIGHT="1401" CONF="0.362" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,45 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s220.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.843">
+    <LINE TYPE="割注" X="1987" Y="309" WIDTH="27" HEIGHT="187" CONF="0.893" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="いづら〳〵しい" />
+    <LINE TYPE="割注" X="1958" Y="308" WIDTH="26" HEIGHT="190" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="かに〳〵といふ" />
+  <LINE TYPE="割注" X="1927" Y="309" WIDTH="26" HEIGHT="79" CONF="0.897" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="に同じ" />
+    <SHAPE><POLYGON POINTS="1927,308,1927,498,2013,498,2013,308" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.989">
+    <LINE TYPE="本文" X="2205" Y="541" WIDTH="41" HEIGHT="1609" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="らば、わらはかし奉りてんかしと言ひければ、物語はせじ、唯笑はかさんとあるは、猿" />
+    <LINE TYPE="本文" X="2127" Y="541" WIDTH="40" HEIGHT="1607" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="樂をし給ふか、それは物語よりは優る事にてこそあらめと、まだしきに笑ひければ、さ" />
+    <LINE TYPE="本文" X="2048" Y="544" WIDTH="40" HEIGHT="1603" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="も侍らず、只笑はかし奉らんと思ふなりと言ひければ、こは何事ぞ、疾く笑はかし給へ、" />
+    <LINE TYPE="本文" X="1969" Y="549" WIDTH="40" HEIGHT="1602" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="いづら〳〵と責められて、何にかあらん、物持ちて火の明き所へ出で來りて、何事せん" />
+    <LINE TYPE="本文" X="1890" Y="545" WIDTH="41" HEIGHT="1607" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="ずるぞと見れば、算の袋をひき解きて、算をさら〳〵と出しければ、これを見て女房ど" />
+    <LINE TYPE="本文" X="1812" Y="547" WIDTH="40" HEIGHT="1606" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="も、これをかしき事にてあるか〳〵、いざ〳〵笑はんなど嘲るを、いらへもせで算をさ" />
+    <LINE TYPE="本文" X="1734" Y="548" WIDTH="39" HEIGHT="1607" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="らさらと置き居たりけり。置きはてて、廣さ七八分ばかりの算のありけるを、一つとり" />
+    <LINE TYPE="本文" X="1655" Y="548" WIDTH="40" HEIGHT="1609" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="出でて、手に捧げて、御前等さはいたく笑ひ給ひて侘び給ふなよ、いざわらはかし奉ら" />
+    <LINE TYPE="本文" X="1577" Y="550" WIDTH="40" HEIGHT="1605" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="んといひければ、その算捧げ給へるこそをこがましくてをかしけれ、何事にて佗ぶばか" />
+    <LINE TYPE="本文" X="1498" Y="550" WIDTH="41" HEIGHT="1599" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="りは笑はんぞ、など言ひ合ひたりけるに、その八分ばかりの算をおき加ふると見れば、" />
+    <LINE TYPE="本文" X="1420" Y="552" WIDTH="40" HEIGHT="1606" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ある人みなながら、すどろにゑつほに入りにけり。痛く笑ひて止まらんとすれどもかな" />
+    <LINE TYPE="本文" X="1350" Y="556" WIDTH="36" HEIGHT="1600" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="はず、腹の脹切る〻心地して、死ぬべく覺えければ涙をこほし、すべきかたなくて、ゑ" />
+  <SHAPE><POLYGON POINTS="1352,542,1352,2159,2245,2159,2245,542" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.989">
+    <LINE TYPE="本文" X="1252" Y="533" WIDTH="35" HEIGHT="1598" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="つほに入りたる者ども物をだにえいはで、入道に向ひて手を摺りければ、さればこそ申" />
+  <LINE TYPE="本文" X="1175" Y="530" WIDTH="41" HEIGHT="1607" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="しつれ、笑ひ飽き給ひぬやと言ひければ、うなづきさわぎて、伏しかへり笑ふ〳〵手を" />
+    <LINE TYPE="本文" X="1096" Y="526" WIDTH="42" HEIGHT="1612" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="摺りければ、能く侘びしめて後に、置きたる算をさら〳〵と押し毀ちたりければ、笑ひ" />
+    <LINE TYPE="本文" X="1018" Y="530" WIDTH="40" HEIGHT="1608" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="さめにけり。今暫しあらましかば死なまし、又かばかり堪へ難き事こそ無かりつれとぞ" />
+    <LINE TYPE="本文" X="939" Y="529" WIDTH="42" HEIGHT="1609" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="言ひあひける。笑ひ困じて、集りふして病むやうにぞしける。か〻れば、人をおき殺し" />
+    <LINE TYPE="本文" X="861" Y="533" WIDTH="40" HEIGHT="1605" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="おき生くる術ありといひけるをも、傳へたらましかば、いみじからましとぞ人もいひけ" />
+    <LINE TYPE="本文" X="784" Y="535" WIDTH="39" HEIGHT="841" CONF="0.957" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="る。算の道は恐しき事にてぞありけるとなん。" />
+    <SHAPE><POLYGON POINTS="784,527,784,2141,1286,2141,1286,527" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="300" Y="548" WIDTH="34" HEIGHT="208" CONF="0.902" />
+  <BLOCK TYPE="柱" X="2304" Y="539" WIDTH="37" HEIGHT="235" CONF="0.893" />
+  <BLOCK TYPE="ノンブル" X="295" Y="1737" WIDTH="34" HEIGHT="94" CONF="0.899" />
+  <BLOCK TYPE="ノンブル" X="2306" Y="1727" WIDTH="33" HEIGHT="120" CONF="0.863" />
+  <BLOCK TYPE="ルビ" X="1696" Y="962" WIDTH="18" HEIGHT="120" CONF="0.815" />
+  <BLOCK TYPE="ルビ" X="1460" Y="1706" WIDTH="16" HEIGHT="38" CONF="0.756" />
+  <BLOCK TYPE="ルビ" X="981" Y="902" WIDTH="15" HEIGHT="40" CONF="0.730" />
+  <BLOCK TYPE="ルビ" X="1386" Y="762" WIDTH="15" HEIGHT="40" CONF="0.719" />
+  <BLOCK TYPE="ルビ" X="2085" Y="1798" WIDTH="19" HEIGHT="20" CONF="0.655" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s213.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.903">
+    <LINE TYPE="割注" X="1963" Y="312" WIDTH="28" HEIGHT="189" CONF="0.909" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="たべまづ-まづ" />
+    <LINE TYPE="割注" X="1932" Y="310" WIDTH="27" HEIGHT="102" CONF="0.900" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="返し給へ" />
+  <SHAPE><POLYGON POINTS="1932,309,1932,502,1990,502,1990,309" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="2198" Y="548" WIDTH="44" HEIGHT="1612" CONF="0.944" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="きてうち振りて見るま〻に、あさましと思ひたる顏氣色にて、これはいくらほどと問ひ" />
+    <LINE TYPE="本文" X="2121" Y="549" WIDTH="43" HEIGHT="1611" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ければ、ほしと思ひたる顏氣色を見て、十貫といひければ、惑ひて十貫に買はんといひ" />
+    <LINE TYPE="本文" X="2042" Y="549" WIDTH="43" HEIGHT="1610" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="けり。實は二十貫といひければ、それをも惑ひ買はんといひけり。さては價高きものに" />
+    <LINE TYPE="本文" X="1963" Y="551" WIDTH="45" HEIGHT="1610" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="やあらんと思ひて、たべ、まづと乞ひけるを、惜みけれどもいたく乞ひければ、我にも" />
+    <LINE TYPE="本文" X="1884" Y="551" WIDTH="44" HEIGHT="1616" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="あらで取らせたりければ、今よく定めて賣らんとて、袴の腰に包みて退きにければ、唐" />
+    <LINE TYPE="本文" X="1805" Y="553" WIDTH="44" HEIGHT="1603" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="人すべきやうもなくて、さだしげと向ひたる船頭がもとに來て、その事ともなくさへ" />
+    <LINE TYPE="本文" X="1728" Y="552" WIDTH="44" HEIGHT="1614" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="づりければ、この船頭うちうなづきてさだしけに言ふやう、御從者の中に珠持ちたる者" />
+    <LINE TYPE="本文" X="1649" Y="553" WIDTH="43" HEIGHT="1612" CONF="0.955" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="あり、その珠取りて賜はらんといひければ、さだしけ人を呼びて、この供なる者の中に" />
+    <LINE TYPE="本文" X="1568" Y="552" WIDTH="45" HEIGHT="1612" CONF="0.959" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="珠持ちたる者やある、それ尋ねて呼べといひければ、このさへづる唐人走り出でて、や" />
+    <LINE TYPE="本文" X="1492" Y="551" WIDTH="43" HEIGHT="1617" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="がてその男の袖をひかへて、くはこれぞ〳〵とて引き出でたりければ、さだしげ誠に珠" />
+    <LINE TYPE="本文" X="1412" Y="558" WIDTH="44" HEIGHT="1610" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="や持ちたると問ひければ、澁々にさぶらふ由をいひければ、いでくれよと乞はれて、袴" />
+    <LINE TYPE="本文" X="1343" Y="562" WIDTH="36" HEIGHT="1600" CONF="0.939" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="の腰より取り出でたりけるを、さだしげ郎等して取らせけり。それを取りて、向ひ居た" />
+  <SHAPE><POLYGON POINTS="1343,548,1343,2168,2244,2168,2244,548" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.915">
+    <LINE TYPE="割注" X="921" Y="318" WIDTH="26" HEIGHT="191" CONF="0.913" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="たうし―導師か" />
+  <SHAPE><POLYGON POINTS="921,318,921,509,947,509,947,318" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.990">
+    <LINE TYPE="本文" X="1216" Y="562" WIDTH="36" HEIGHT="1603" CONF="0.941" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="る唐人手に入れ受け取りて、うち振りて見て立ち走り内に入りぬ。何事にかあらんと見" />
+    <LINE TYPE="本文" X="1140" Y="558" WIDTH="39" HEIGHT="1610" CONF="0.944" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="る程に、さだしけが七十貫が質に置きし太刀どもを、十ながら取らせたりければ、さだ" />
+    <LINE TYPE="本文" X="1061" Y="558" WIDTH="39" HEIGHT="1601" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="しげは呆れたるやうにてぞありける。古水干一つに換へたるものを、若干のものに換へ" />
+  <LINE TYPE="本文" X="981" Y="560" WIDTH="41" HEIGHT="1608" CONF="0.940" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="て止みにけん、實にあきれぬべき事ぞかし。珠の價は限なきものといふ事は、今始めた" />
+    <LINE TYPE="本文" X="903" Y="562" WIDTH="40" HEIGHT="1605" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="る事にはあらず。筑紫にたうしせうずといふ者あり、それが語りけるは、物へ行きける" />
+    <LINE TYPE="本文" X="825" Y="556" WIDTH="40" HEIGHT="1612" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="道に、反古の端に包みたる珠を、懷より引き出でて取らせたり" />
+    <LINE TYPE="本文" X="747" Y="557" WIDTH="40" HEIGHT="1609" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="けるを見れば、木樂子よりも小き珠にてぞありける。これはいくらと問ひければ、絹二" />
+    <LINE TYPE="本文" X="667" Y="560" WIDTH="41" HEIGHT="1615" CONF="0.946" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="十疋といひければ、あさましと思ひて物へいきけるを止めて、珠持の男具して家に歸" />
+    <LINE TYPE="本文" X="589" Y="561" WIDTH="40" HEIGHT="1609" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="りて、絹のありけるま〻に、六十疋ぞ取らせたりける。これは二十疋のみはすまじきも" />
+    <LINE TYPE="本文" X="512" Y="563" WIDTH="40" HEIGHT="1606" CONF="0.942" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="のを、少くいふがいとほしさに、六十疋を取らするなりと言ひければ、男喜びていにけ" />
+    <LINE TYPE="本文" X="433" Y="562" WIDTH="41" HEIGHT="1606" CONF="0.945" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="り。その珠を持ちて唐に渡りてけるに、道の程恐しかりけれども、身をも放たず守などの" />
+    <LINE TYPE="本文" X="356" Y="562" WIDTH="40" HEIGHT="1608" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="やうに頸にかけてぞありける。惡しき風の吹きければ、唐人は荒き浪風に逢ひぬれば、" />
+    <SHAPE><POLYGON POINTS="356,556,356,2171,1253,2171,1253,556" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="270" Y="575" WIDTH="32" HEIGHT="216" CONF="0.861" />
+  <BLOCK TYPE="柱" X="2297" Y="560" WIDTH="40" HEIGHT="1294" CONF="0.404" />
+  <BLOCK TYPE="ノンブル" X="268" Y="1767" WIDTH="31" HEIGHT="105" CONF="0.776" />
+  <BLOCK TYPE="ノンブル" X="2304" Y="1753" WIDTH="33" HEIGHT="106" CONF="0.732" />
+  <BLOCK TYPE="ルビ" X="1771" Y="1669" WIDTH="18" HEIGHT="100" CONF="0.814" />
+  <BLOCK TYPE="ルビ" X="864" Y="682" WIDTH="17" HEIGHT="618" CONF="0.807" />
+  <BLOCK TYPE="ルビ" X="475" Y="932" WIDTH="16" HEIGHT="1137" CONF="0.779" />
+  <BLOCK TYPE="ルビ" X="1100" Y="1840" WIDTH="18" HEIGHT="83" CONF="0.779" />
+  <BLOCK TYPE="ルビ" X="1454" Y="1052" WIDTH="16" HEIGHT="78" CONF="0.775" />
+  <BLOCK TYPE="ルビ" X="708" Y="1593" WIDTH="18" HEIGHT="352" CONF="0.774" />
+  <BLOCK TYPE="ルビ" X="2244" Y="1500" WIDTH="15" HEIGHT="77" CONF="0.759" />
+  <BLOCK TYPE="ルビ" X="2081" Y="676" WIDTH="16" HEIGHT="61" CONF="0.743" />
+  <BLOCK TYPE="ルビ" X="1931" Y="1833" WIDTH="16" HEIGHT="19" CONF="0.676" />
+  <BLOCK TYPE="ルビ" X="788" Y="849" WIDTH="16" HEIGHT="102" CONF="0.627" />
+  <BLOCK TYPE="ルビ" X="473" Y="2010" WIDTH="16" HEIGHT="59" CONF="0.321" />
+</PAGE>
+
+</OCRDATASET>

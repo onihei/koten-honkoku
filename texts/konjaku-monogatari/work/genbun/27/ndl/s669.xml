@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s669.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.873">
+    <LINE TYPE="割注" X="3499" Y="452" WIDTH="38" HEIGHT="209" CONF="0.826" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ウ、イ本作ヲ" />
+    <LINE TYPE="割注" X="3429" Y="448" WIDTH="41" HEIGHT="216" CONF="0.812" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="喊、一本作魂" />
+  <SHAPE><POLYGON POINTS="3429,448,3429,663,3536,663,3536,448" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.675">
+    <LINE TYPE="本文" X="3302" Y="445" WIDTH="39" HEIGHT="218" CONF="0.269" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="散、一本作徹" />
+    <SHAPE><POLYGON POINTS="3301,445,3301,663,3341,663,3341,445" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.866">
+    <LINE TYPE="タイトル本文" X="3815" Y="913" WIDTH="37" HEIGHT="1396" CONF="0.566" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿七 被呼姓名射顯野猪語第卅四 千二百六十八" />
+  <SHAPE><POLYGON POINTS="3815,913,3815,2309,3852,2309,3852,913" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3711" Y="779" WIDTH="51" HEIGHT="1700" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="見エーズ。應天門ト會邑門トノ間ヲ通ケルニ。奇異ク怖カリケレ思ヒ念ジテ過ヌ。" />
+    <LINE TYPE="本文" X="3637" Y="775" WIDTH="54" HEIGHT="1710" CONF="0.889" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="彼ノ僧ノ房ニ行着テ弟ノ僧ヲ尋スルニ。其ノ僧今朝山ヘ登ニケレバ。亦程モ无ク走" />
+    <LINE TYPE="本文" X="3566" Y="782" WIDTH="53" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="リ返ルニ。初ノ如ク應天門ト會邑門トノ間ヲ通ケルニ。前ノ度ヨリモ增テ怖カリケ" />
+    <LINE TYPE="本文" X="3494" Y="784" WIDTH="55" HEIGHT="1701" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="レバ。急テ走リ過クルニ。應天門ノ上ノ層ヲ見上タレバ。眞サウニ光ル物有リ。暗" />
+    <LINE TYPE="本文" X="3426" Y="781" WIDTH="55" HEIGHT="1697" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ケレバ何物トモ不見エ」ヌ程ニ。噂ヲ頻ニソナムカヽト咲ケル。頭毛太リテ死ヌル" />
+    <LINE TYPE="本文" X="3356" Y="772" WIDTH="55" HEIGHT="1708" CONF="0.869" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="心地シケレドモ。狐ニコソハ有ラメト思ヒ念ジテ過テ西樣ヘ行クルニ。豐樂院ノ北" />
+    <LINE TYPE="本文" X="3286" Y="782" WIDTH="56" HEIGHT="1697" CONF="0.881" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="ノ野ニ圓ナル物ノ光ル有クリ。其レヲナム鳴ル箭ヲ以テ射タリクレバ。射散スト見" />
+    <LINE TYPE="本文" X="3214" Y="779" WIDTH="56" HEIGHT="1697" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ケレバ失ニケリ。然テナム西ノ京ノ家ニ夜半許ニ返リ着タリタル。其ノ怖シト思ク" />
+    <LINE TYPE="本文" X="3144" Y="780" WIDTH="56" HEIGHT="1687" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ル氣ニヤ。日來温テナム病ケル。思フニ何カニ奇異ク怖シカリケム。然レドモ其レ" />
+    <LINE TYPE="本文" X="3075" Y="787" WIDTH="56" HEIGHT="1645" CONF="0.864" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ハ定メテ狐ナドノ所爲ニコウハ有ラメトゾ人云クルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3007" Y="814" WIDTH="53" HEIGHT="711" CONF="0.853" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="被呼姓名射顯野猪語第卅四。" />
+  <LINE TYPE="本文" X="2935" Y="772" WIDTH="54" HEIGHT="1708" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="今昔。□ノ國□ノ郡ニ兄弟二人ノ男住クリ。兄ハ本國ニ有テ朝夕ニ狩スルヲ役" />
+    <LINE TYPE="本文" X="2865" Y="775" WIDTH="55" HEIGHT="1705" CONF="0.869" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="トシケリ。弟ハ京ニ上テ宮仕シテ。時〻ゾ本國ニハ來ケル。而ル間其ノ兄九月ノ下" />
+    <LINE TYPE="本文" X="2796" Y="782" WIDTH="54" HEIGHT="1690" CONF="0.887" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ツ暗ノ比。燈ト云フ事ヲシテ大キナル林ノ當リヲ過ケルニ。林ノ中ニ辛ビタル音ノ" />
+    <LINE TYPE="本文" X="2725" Y="772" WIDTH="56" HEIGHT="1698" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="氣色異ナルヲ以テ。此ノ燈爲ル者ノ姓名ヲ呼クレバ。恠ト思テ馬ヲ押返シテ。其ノ" />
+    <LINE TYPE="本文" X="2657" Y="770" WIDTH="54" HEIGHT="1709" CONF="0.880" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="呼ブ音ヲ弓手樣ニ成シテ火ヲ焔串ニ懸テ行クレバ。其ノ時ニハ不呼ザリケリ。本" />
+    <SHAPE><POLYGON POINTS="2655,770,2655,2486,3765,2486,3765,770" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.983">
+    <LINE TYPE="本文" X="2154" Y="779" WIDTH="61" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ如ク女手ニ成シテ火ヲ手ニ取テ行ク時ニハ必ラズ呼クリ。然レバ樹テ此レヲ射" />
+    <LINE TYPE="本文" X="2082" Y="774" WIDTH="62" HEIGHT="1692" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="バヤト思ヒケレドモ。女手ナレバ可射キ樣モ无クテ。此樣ニシツヽ夜來ヲ過クル" />
+    <LINE TYPE="本文" X="2011" Y="767" WIDTH="65" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="程ニ。此ノ事ヲ人ニモ不 語ザリタリ。而ル間其ノ弟京ヨリ下タリクルニ。兄然〻ノ" />
+    <LINE TYPE="本文" X="1942" Y="763" WIDTH="62" HEIGHT="1700" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="事ナシ有ルト語クレバ。弟糸希有ナル事ニヨソ侍ナシ。己レ罷テ試ムト云テ燈シニ" />
+    <LINE TYPE="本文" X="1869" Y="768" WIDTH="64" HEIGHT="1705" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="行ニケリ。彼ノ林ノ當リヲ過ケルニ。其ノ弟ノ名ラバ不呼ズシテ木ノ兄ガ名ヲ呼" />
+    <LINE TYPE="本文" X="1802" Y="769" WIDTH="63" HEIGHT="1694" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ケレバ。弟其ノ夜ハ其ノ音ヲ聞ツル許ニテ返ニケリ。兄何カニゾ開給ツヤト開ケレ" />
+    <LINE TYPE="本文" X="1731" Y="768" WIDTH="66" HEIGHT="1691" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="バ。弟實ニ候ニクリ。但シヱセ者ニコソ候ヌレ。其ノ故ハ實ノ鬼神ナラバ己ガ名コ" />
+    <LINE TYPE="本文" X="1662" Y="767" WIDTH="62" HEIGHT="1690" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ソ可呼キニ。其御名ヲコソ尚呼ビ候ニツレ。其レヲ不悟ス許ノ者ナレバ。明日ノ" />
+    <LINE TYPE="本文" X="1591" Y="759" WIDTH="63" HEIGHT="1699" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="夜罷テ必ズ射顯シテ見セ奉ラムト云テ。其ノ夜ハ明ヌ。亦ノ夜夜前ノ如ク行テ火ヲ" />
+    <LINE TYPE="本文" X="1526" Y="759" WIDTH="61" HEIGHT="1696" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="燃シテ其ヲ通ケルニ。女手ナル時ニハ呼ビ。弓手ナル時ニハ不呼ザリケレバ。馬ヨ" />
+  <LINE TYPE="本文" X="1455" Y="761" WIDTH="62" HEIGHT="1693" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="リ下テ鞍ヲ下テ。馬ニ逆樣ニ置テ逆樣ニ乘テ。呼ブ者ニハ女手ト思ハセテ。我レハ" />
+    <LINE TYPE="本文" X="1381" Y="758" WIDTH="66" HEIGHT="1700" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="弓手ニ成テ火ヲ焔串ニ懸テ。箭ヲ垂ヒ儲テ過クル時ニ。女手ト思クルニヤ前ノ如ク" />
+    <LINE TYPE="本文" X="1311" Y="760" WIDTH="64" HEIGHT="1705" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="兄ガ名ヲ呼ケルヲ。管ヲ押最テ射タリケレバ尻答ヘツト思エテ。其ノ後鞍ヲ例ノ樣" />
+    <LINE TYPE="本文" X="1241" Y="766" WIDTH="61" HEIGHT="1697" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ニ置直シテ馬ニ乘テ。女手ニテ過ケレドモ音モ不爲ザリクレバ家ニ返ニクリ。兄" />
+    <LINE TYPE="本文" X="1169" Y="756" WIDTH="64" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="何ニカト岡ケレバ。弟音ニ付テ射候ツレバ尻答フル心地シツ。明テコソハ當リ不當" />
+    <LINE TYPE="本文" X="1101" Y="757" WIDTH="61" HEIGHT="1697" CONF="0.891" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ズハ行テ見ムト云テ。夜明ケルマヽニ兄弟掻列テ行テ見ケレバ。林ノ中ニ大キナル" />
+    <SHAPE><POLYGON POINTS="1101,757,1101,2477,2216,2477,2216,757" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.818">
+    <LINE TYPE="本文" X="1005" Y="892" WIDTH="52" HEIGHT="1402" CONF="0.689" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷廿七被呼姓名射顯野猪亞第卅四千二百六十九" />
+    <SHAPE><POLYGON POINTS="1005,892,1005,2293,1057,2293,1057,892" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3266" Y="2293" WIDTH="19" HEIGHT="42" CONF="0.332" />
+</PAGE>
+
+</OCRDATASET>

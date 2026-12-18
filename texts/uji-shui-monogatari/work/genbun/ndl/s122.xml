@@ -1,0 +1,65 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s122.jpg" WIDTH="2645" HEIGHT="2408">
+  <TEXTBLOCK CONF="0.874">
+    <LINE TYPE="割注" X="2066" Y="300" WIDTH="27" HEIGHT="193" CONF="0.905" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="ふくつけき―貧" />
+    <LINE TYPE="割注" X="2036" Y="297" WIDTH="26" HEIGHT="82" CONF="0.877" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="欲なる" />
+  <SHAPE><POLYGON POINTS="2035,297,2035,493,2092,493,2092,297" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.987">
+    <LINE TYPE="本文" X="2205" Y="539" WIDTH="44" HEIGHT="1605" CONF="0.929" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ゑ奉りて、えもいはず行ひて年月經るほどに、この山の麓にいみじき下種徳人ありけり。" />
+    <LINE TYPE="本文" X="2125" Y="538" WIDTH="45" HEIGHT="1609" CONF="0.948" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="そこに聖の鉢は常に飛び行きつ〻、物は入りて來けり。大なる校倉のあるをあけて物" />
+    <LINE TYPE="本文" X="2047" Y="535" WIDTH="45" HEIGHT="1608" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="取り出す程に、この鉢飛びて例の物乞ひに來たりけるを、例の鉢來にたり、ゆよしくふ" />
+    <LINE TYPE="本文" X="1966" Y="536" WIDTH="48" HEIGHT="1611" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="くつけき鉢よとて、取りて倉の隅へ投げ置きて、頓に物も入れざりければ、鉢は待ち居" />
+    <LINE TYPE="本文" X="1886" Y="536" WIDTH="49" HEIGHT="1609" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="たりける程に、物ども認めはてて、この鉢を忘れて、物も入れず取りも出さで、倉の戶" />
+    <LINE TYPE="本文" X="1810" Y="537" WIDTH="46" HEIGHT="1605" CONF="0.952" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="をさして主歸りぬる程に、とばかりありて、この倉すゞろにゆさ〳〵とゆるぐ。いかに" />
+    <LINE TYPE="本文" X="1730" Y="541" WIDTH="48" HEIGHT="1604" CONF="0.949" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="いかにと兄騷ぐ程に、霞ぎ〳〵て土より一尺ばかり震ぎあがる時に、こは如何なる事ぞ" />
+    <LINE TYPE="本文" X="1653" Y="536" WIDTH="46" HEIGHT="1609" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="と怪しがりて騷ぐ。まことにありつる鉢をわすれて、取り出でずなりぬる、それがしわ" />
+    <LINE TYPE="本文" X="1573" Y="536" WIDTH="47" HEIGHT="1611" CONF="0.954" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ざにやなどいふ程に、この鉢倉より洩り出でて、この鉢に倉乘りて、たゞのほりに空ざ" />
+    <LINE TYPE="本文" X="1495" Y="537" WIDTH="46" HEIGHT="1609" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="まに一二丈ばかり登る。さて飛び行く程に、人々見罵りあざみ騷ぎあひたり。倉の主も" />
+    <LINE TYPE="本文" X="1416" Y="538" WIDTH="47" HEIGHT="1607" CONF="0.937" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="更にすべきやうもなければ、この倉のいかん所を見んとて、後に立ちて行く、その邊の人" />
+    <LINE TYPE="本文" X="1350" Y="538" WIDTH="38" HEIGHT="1604" CONF="0.924" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="人も皆走りけり。さて見れば、やう〳〵飛びて、河內國にこの聖の行ふ山の中に飛び行" />
+  <SHAPE><POLYGON POINTS="1351,533,1351,2150,2250,2150,2250,533" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.891">
+    <LINE TYPE="割注" X="1116" Y="311" WIDTH="28" HEIGHT="195" CONF="0.911" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="紛はしく-多忙" />
+    <LINE TYPE="割注" X="1086" Y="315" WIDTH="26" HEIGHT="78" CONF="0.888" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="に紛れ" />
+  <SHAPE><POLYGON POINTS="1086,311,1086,506,1144,506,1144,311" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.987">
+    <LINE TYPE="本文" X="1248" Y="551" WIDTH="39" HEIGHT="1600" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="きて、聖の坊の傍にどうと落ちぬ。いとどあさましと思ひて、さりとてあるべきならね" />
+  <LINE TYPE="本文" X="1172" Y="550" WIDTH="46" HEIGHT="1607" CONF="0.950" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ば、この倉主聖の許に寄りて申すやう、か〻るあさましき事なん候ふ、この鉢の常にま" />
+    <LINE TYPE="本文" X="1093" Y="552" WIDTH="49" HEIGHT="1608" CONF="0.951" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="うで來れば、物入れつ〻參らするを、今日紛はしく候ひつる程に、倉にうち置きて忘れ" />
+    <LINE TYPE="本文" X="1013" Y="550" WIDTH="50" HEIGHT="1611" CONF="0.938" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="て、取りも出さで錠を鎖して候ひければ、この倉唯霞ぎに震ぎて、此所になん飛びてまう" />
+    <LINE TYPE="本文" X="937" Y="550" WIDTH="48" HEIGHT="1610" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="で落ちて候ふ、この合返し賜ひ候はんと申す時に、誠に怪しき事なれど、飛びて來にけ" />
+    <LINE TYPE="本文" X="859" Y="551" WIDTH="48" HEIGHT="1608" CONF="0.958" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="れば、倉はえ返し取らせじ、此所にかやうの物もなきに、おのづから物をも置かんによ" />
+    <LINE TYPE="本文" X="780" Y="550" WIDTH="49" HEIGHT="1612" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="し、中ならんものはさながら取れとの給へば、主のいふやう、いかにしてか忽には運び" />
+    <LINE TYPE="本文" X="700" Y="550" WIDTH="50" HEIGHT="1610" CONF="0.956" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="とり返さん、千石積みて候ふなりといへば、それはいと易き事なり、慥に我運びて取ら" />
+    <LINE TYPE="本文" X="622" Y="553" WIDTH="50" HEIGHT="1609" CONF="0.947" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="せんとて、この鉢に一俵を入れて飛ばすれば、雁などの續きたるやうに殘りの俵ども續" />
+    <LINE TYPE="本文" X="545" Y="547" WIDTH="49" HEIGHT="1608" CONF="0.945" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="きたる、群雀などのやうに飛び續きたるを見るに、いとゞあさましく尊ければ、主のい" />
+    <LINE TYPE="本文" X="467" Y="553" WIDTH="49" HEIGHT="1606" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="ふやう、暫し皆なつかはしそ、米二三百石は留めて使はせ給へといへば、聖あるまじき" />
+    <LINE TYPE="本文" X="389" Y="547" WIDTH="50" HEIGHT="1610" CONF="0.953" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="事なり、それこ〻に置きては何にかはせんといへば、唯使はせ給ふばかり、十二十をも" />
+    <SHAPE><POLYGON POINTS="388,546,388,2165,1287,2165,1287,546" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="311" Y="564" WIDTH="33" HEIGHT="217" CONF="0.900" />
+  <BLOCK TYPE="柱" X="2304" Y="551" WIDTH="41" HEIGHT="1292" CONF="0.329" />
+  <BLOCK TYPE="ノンブル" X="2304" Y="1745" WIDTH="33" HEIGHT="103" CONF="0.717" />
+  <BLOCK TYPE="ノンブル" X="304" Y="564" WIDTH="42" HEIGHT="1298" CONF="0.293" />
+  <BLOCK TYPE="ルビ" X="669" Y="929" WIDTH="18" HEIGHT="530" CONF="0.791" />
+  <BLOCK TYPE="ルビ" X="2168" Y="661" WIDTH="21" HEIGHT="1114" CONF="0.791" />
+  <BLOCK TYPE="ルビ" X="1220" Y="712" WIDTH="17" HEIGHT="85" CONF="0.774" />
+  <BLOCK TYPE="ルビ" X="2246" Y="1158" WIDTH="19" HEIGHT="801" CONF="0.774" />
+  <BLOCK TYPE="ルビ" X="1457" Y="1615" WIDTH="16" HEIGHT="472" CONF="0.772" />
+  <BLOCK TYPE="ルビ" X="587" Y="714" WIDTH="22" HEIGHT="1182" CONF="0.770" />
+  <BLOCK TYPE="ルビ" X="822" Y="1422" WIDTH="17" HEIGHT="40" CONF="0.754" />
+  <BLOCK TYPE="ルビ" X="1857" Y="707" WIDTH="17" HEIGHT="40" CONF="0.747" />
+  <BLOCK TYPE="ルビ" X="1055" Y="942" WIDTH="21" HEIGHT="865" CONF="0.737" />
+  <BLOCK TYPE="ルビ" X="904" Y="1091" WIDTH="15" HEIGHT="59" CONF="0.734" />
+  <BLOCK TYPE="ルビ" X="1776" Y="956" WIDTH="17" HEIGHT="41" CONF="0.721" />
+  <BLOCK TYPE="ルビ" X="1137" Y="1335" WIDTH="16" HEIGHT="57" CONF="0.718" />
+  <BLOCK TYPE="ルビ" X="511" Y="1372" WIDTH="16" HEIGHT="38" CONF="0.706" />
+  <BLOCK TYPE="ルビ" X="1285" Y="822" WIDTH="14" HEIGHT="80" CONF="0.405" />
+  <BLOCK TYPE="ルビ" X="585" Y="1834" WIDTH="15" HEIGHT="58" CONF="0.308" />
+  <BLOCK TYPE="ルビ" X="2011" Y="639" WIDTH="20" HEIGHT="850" CONF="0.254" />
+</PAGE>
+
+</OCRDATASET>

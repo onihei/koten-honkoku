@@ -1,0 +1,32 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s731.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.785">
+    <LINE TYPE="タイトル本文" X="3017" Y="444" WIDTH="81" HEIGHT="247" CONF="0.499" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="前、一本作札。" />
+  <SHAPE><POLYGON POINTS="3015,444,3015,694,3099,694,3099,444" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.886">
+    <LINE TYPE="キャプション" X="3823" Y="927" WIDTH="62" HEIGHT="1402" CONF="0.623" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="今昔物語卷廿九阿彌陀聖殺人情其家被敍語第九千三百九十二" />
+    <SHAPE><POLYGON POINTS="3824,927,3824,2329,3885,2329,3885,927" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="3711" Y="790" WIDTH="85" HEIGHT="1701" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="人ニ被唱テ三條ト西ノ洞院トニ有シ殿原ニ罷入テ。物フバ否不ノ取デ止ゴト旡カ" />
+    <LINE TYPE="本文" X="3641" Y="793" WIDTH="82" HEIGHT="1700" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="リシ女房ヲ質ニ取リ参テ。大宮ノ辻ニ弃テ罷過ニシ。其ノ後承ハリシカバ□死テ狗" />
+    <LINE TYPE="本文" X="3573" Y="792" WIDTH="80" HEIGHT="1692" CONF="0.923" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ニ被食給ヒニケリト云フヲ聞テ。時道喜デ其ノ男ヲ將上テ其ノ由ヲ申シ上タリシ" />
+    <LINE TYPE="本文" X="3498" Y="791" WIDTH="88" HEIGHT="1692" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="カバ。時道大夫ノ尉ニ可レ留シト世ニ云ヒ咄シカドモ。其ノ賞モ无クテ止ニキ。何ナ" />
+    <LINE TYPE="本文" X="3422" Y="786" WIDTH="86" HEIGHT="1703" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ルコトニカ有ケン。必賞可有シト仰セ被下タリシカドモ。遂ニ時道冠ヲ得テ左衞" />
+    <LINE TYPE="本文" X="3362" Y="779" WIDTH="79" HEIGHT="1711" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="門ノ大夫トデナム有シ。世ノ人皆誘リ申シヽコトナメリ。此レヲ思フニ女也トモ尚" />
+    <LINE TYPE="本文" X="3288" Y="777" WIDTH="82" HEIGHT="1706" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="寢所ナドハ枯テ可有キ也。徒ニ臥タリシカバ此ク質ニモ被取タル也トゾ。人云ケ" />
+    <LINE TYPE="本文" X="3250" Y="785" WIDTH="49" HEIGHT="584" CONF="0.870" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="ルトナム語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="3164" Y="824" WIDTH="67" HEIGHT="826" CONF="0.891" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="14" STRING="阿彌陀聖人敏人宿其家被敏語第九。" />
+    <LINE TYPE="本文" X="3077" Y="772" WIDTH="83" HEIGHT="1706" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="今昔□ノ國ノ郡ニ□寺ト云フ寺有リ。其ノ寺ニ阿彌陀ノ聖ト云フコトヲ" />
+    <LINE TYPE="本文" X="3002" Y="781" WIDTH="81" HEIGHT="1699" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="シテ行ク法師有タリ。鹿ノ角ヲ付タル杖ヲ尻ニハ金ヲ机ニシタルヲ突テ。金皷ヲ扣" />
+    <LINE TYPE="本文" X="2938" Y="779" WIDTH="82" HEIGHT="1690" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="テ万ノ所ニ阿彌陀佛ヲ勸メ行ケルニ。山ノ中ヲ過ギケル程ニ。男ノ物荷ヒタル會ヒ" />
+    <LINE TYPE="本文" X="2867" Y="773" WIDTH="83" HEIGHT="1698" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="タリ。法師相共ニ行ケルニュ男旁ニ立寄テ突居テ。些ノ物ヲ取出シテ食フニ。法師ハ" />
+    <LINE TYPE="本文" X="2795" Y="770" WIDTH="84" HEIGHT="1711" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="過ナムト爲ルヲ。男法師ヲ呼ケレバ寄ス。此レ食トテ飯ヲ取セタレバ。法師吉ク食" />
+    <LINE TYPE="本文" X="2722" Y="775" WIDTH="85" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ツ。既ニ食學ツレバ男本荷クル物ヲ取テ荷ハムト爲ル程ニ。法師ノ思ハク。此ハ忽" />
+    <LINE TYPE="本文" X="2659" Y="780" WIDTH="81" HEIGHT="1686" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="ニ人不來マジキ所也。此ノ男打殺シテ持タル物ト着タル衣共トヲ取ラムニ。誰カハ" />
+    <SHAPE><POLYGON POINTS="2660,770,2660,2493,3795,2493,3795,770" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

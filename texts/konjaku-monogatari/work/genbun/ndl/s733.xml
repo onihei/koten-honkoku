@@ -1,0 +1,33 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s733.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.831">
+    <LINE TYPE="タイトル本文" X="1226" Y="432" WIDTH="42" HEIGHT="218" CONF="0.546" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="暮、一本作明" />
+  <SHAPE><POLYGON POINTS="1226,431,1226,650,1268,650,1268,431" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.953">
+    <LINE TYPE="本文" X="2170" Y="770" WIDTH="71" HEIGHT="1706" CONF="0.928" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="惚テ寄ル者无シ。然レバ穢ノ間卅日ハ鐘槌モ寄テ不挑ズ。卅日ハ既ニ畢ヌレバ鐘" />
+    <LINE TYPE="本文" X="2104" Y="763" WIDTH="66" HEIGHT="1708" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="槌ノ法師鐘堂ノ下掃ムト思テ。行テ見レバ大鐘失ニクリ。此ハ何ニシタルコトゾト" />
+    <LINE TYPE="本文" X="2028" Y="772" WIDTH="71" HEIGHT="1700" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="テ寺ノ僧共ニ普ク告廻セバ。僧共皆集リ來テ見ルニ。盜テケレバ何ニシニカハ有ラ" />
+    <LINE TYPE="本文" X="1957" Y="775" WIDTH="73" HEIGHT="1701" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ムズル。其ノ老法師葬リシハ早々此ノ鐘ヲ盜マムトテ謀タリケル也クリト思テ。葬" />
+    <LINE TYPE="本文" X="1886" Y="771" WIDTH="73" HEIGHT="1696" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="リシ所ナラムト云テ寺ノ僧共鄕ノ者共多ク具テ彼ノ松原ニ行テ見ケレバ。大キナ" />
+    <LINE TYPE="本文" X="1819" Y="771" WIDTH="74" HEIGHT="1694" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="ル松ノ木ヲ鐘ニ切懸テ燒タリケレバ。鐘ノ碎共所〻ニ散タリ。極ク稱タリタル奴カ" />
+    <LINE TYPE="本文" X="1749" Y="768" WIDTH="72" HEIGHT="1701" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="ナト云テ限リ合タレドモ。此レ誰シタルト可」知キニモ非子バ。云フ甲斐无クテ止" />
+    <LINE TYPE="本文" X="1678" Y="769" WIDTH="72" HEIGHT="1689" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニタリ。然テ其ヨリ其ノ寺ノ鐘ハ无キ也。此レヲ思フニ搆ヘテ盜マム事ハ爲ル者モ" />
+    <LINE TYPE="本文" X="1609" Y="759" WIDTH="70" HEIGHT="1699" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="有ナム。何デカ然カ虚死ハシテ不動ズノ久クハ有ラム。亦何ブカ涙ハ心ニ任セテ" />
+    <LINE TYPE="本文" X="1539" Y="761" WIDTH="70" HEIGHT="1697" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="泛ナム。實ニ見ケルニ由无キ者モ皆悲カリケル事也。極カリケル奴原ノ辯ヘカナ" />
+    <LINE TYPE="本文" X="1466" Y="764" WIDTH="71" HEIGHT="1702" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="トナム見聞ク人云ヒ啌ケル。然レバ万ノ事ヲバ現ト思ユルコト也ト云フトモ。不。" />
+    <LINE TYPE="本文" X="1400" Y="758" WIDTH="68" HEIGHT="1700" CONF="0.878" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="見知ザラム者ノセム事ヲバ。尙吉ク思ヒ廻シテ可疑キ也トナム語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="1363" Y="761" WIDTH="34" HEIGHT="67" CONF="0.751" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="15" STRING="ヤ。" />
+  <LINE TYPE="本文" X="1268" Y="802" WIDTH="59" HEIGHT="827" CONF="0.869" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="羅城門登上層見死人盜人語第十八。" />
+    <LINE TYPE="本文" X="1183" Y="755" WIDTH="78" HEIGHT="1708" CONF="0.880" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="今昔。攝津ノ國邊ヨリ盜セムガ爲ニ京ニ上ケル男ノ。日ノ未ダ暮ザリクレバ羅城門" />
+    <LINE TYPE="本文" X="1119" Y="763" WIDTH="72" HEIGHT="1696" CONF="0.852" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ下ニ立隱シテ立アリケルニ。朱雀ノ方ニ人重ク行クレバ。人ノ靜マルマデト思テ" />
+    <SHAPE><POLYGON POINTS="1106,755,1106,2481,2241,2481,2241,755" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.803">
+    <LINE TYPE="本文" X="1026" Y="896" WIDTH="56" HEIGHT="1329" CONF="0.613" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今昔物語卷廿九 羅横門登上層見死人盜人語第十八千四百九" />
+    <SHAPE><POLYGON POINTS="1026,897,1026,2225,1082,2225,1082,897" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1169" Y="2033" WIDTH="17" HEIGHT="57" CONF="0.432" />
+</PAGE>
+
+</OCRDATASET>

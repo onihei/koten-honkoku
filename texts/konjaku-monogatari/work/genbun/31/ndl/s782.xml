@@ -1,0 +1,62 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s782.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.879">
+    <LINE TYPE="タイトル本文" X="3877" Y="894" WIDTH="37" HEIGHT="1335" CONF="0.630" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="2" STRING="今昔物語卷卅一常澄安永夢見在京妻語第九千五百四" />
+  <SHAPE><POLYGON POINTS="3877,893,3877,2229,3914,2229,3914,893" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3771" Y="767" WIDTH="51" HEIGHT="1696" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ノ具シタル女ハ。早ウ京ニ有ル我ガ不審シト思フ妻也ケリ。此ハ何カニト奇異ク思" />
+    <LINE TYPE="本文" X="3700" Y="763" WIDTH="54" HEIGHT="1697" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="フ程ニ此ノ臥タル所ニ登テ隔テ居ヌ。安永其ノ壁ノ穴ヨリ臨テ見レバ。此ノ重我ガ" />
+    <LINE TYPE="本文" X="3630" Y="755" WIDTH="51" HEIGHT="1709" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="妻ト並ビ居テ。忽ニ鍋ヲ取寄テ飯ヲ炊テ童ト共ニ食フ。安永此レヲ見テ思ハク。早" />
+    <LINE TYPE="本文" X="3560" Y="762" WIDTH="53" HEIGHT="1697" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="ウ我ガ妻ハ我ガ无カリツル間ニ此ノ孟ト夫妻ト成ニケリト思フニ。肝騷ギ心動テ" />
+    <LINE TYPE="本文" X="3489" Y="757" WIDTH="53" HEIGHT="1701" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="不安ズ思ヘドモ。然ハレ爲ム樣ヲ見ムト思テ見ルニ。物食ヒ畢テ後我ガ妻此ノ童ト" />
+    <LINE TYPE="本文" X="3422" Y="761" WIDTH="51" HEIGHT="1706" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="二人掻抱カラヒテ臥ス。然テ程モ无ク憂。安永此レヲ見ルニ惡心忽ニ發テ其コニ踊" />
+    <LINE TYPE="本文" X="3353" Y="759" WIDTH="53" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="入テ見レバ。火モ无シ人モ不見エズト思フ程ニ夢覺ヌ。早ウ夢也クリト思フニ。京" />
+    <LINE TYPE="本文" X="3281" Y="768" WIDTH="52" HEIGHT="1696" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ何ナル事ノ有ルニカト彌ヨ不審ク思ヒ臥タル程ニ。夜明スレバ急立テ。夜ヲ晝" />
+    <LINE TYPE="本文" X="3210" Y="768" WIDTH="53" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="ニ成テ京ニ返テ家ニ行タルニ。妾悉ガ无クテ有クレバ。安永喜ト思ケルニ。妻安永" />
+    <LINE TYPE="本文" X="3138" Y="765" WIDTH="52" HEIGHT="1700" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="ヲ見マヽニ咲テ云ク。昨日ノ夜ノ夢ニ。此ニ不知ヌ童ノ來テ我レヲ侶テ相具シテ。" />
+    <LINE TYPE="本文" X="3066" Y="759" WIDTH="52" HEIGHT="1696" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="何クトモ不思ヌ所ニ行シニ。夜ル火ヲ燃シテ空ナル屋ノ有シ内ニ入テ。飯ヲ炊テ" />
+    <LINE TYPE="本文" X="2994" Y="758" WIDTH="53" HEIGHT="1704" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="童ト二人食テ後。二人臥タリシ時ニ其コニ俄カニ出來タリシカバ。童モ我モ騷グト" />
+    <LINE TYPE="本文" X="2925" Y="761" WIDTH="52" HEIGHT="1708" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="思ヒシ程ニ夢覺ニキ。然テ不審ト思ヒ居タリツル程ニ。此ク御タルト云クルヲ聞" />
+    <LINE TYPE="本文" X="2857" Y="762" WIDTH="51" HEIGHT="1710" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="テ。安永我モ然〻見テ不審シト思テ。夜ヲ晝ニ成シテ急ギ來タル也ト云クレバ。妻" />
+  <LINE TYPE="本文" X="2787" Y="772" WIDTH="51" HEIGHT="1703" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="モ此ク聞テ奇異ク思ケリ。此ヲ思フニ妻モ夫モ此ク同時ニ同樣ナル事ヲ見クム。實" />
+    <LINE TYPE="本文" X="2716" Y="769" WIDTH="50" HEIGHT="1703" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ニ希有ノ事也。此レハ互ニ同樣ニ不審シト思ヘバ。此ク見ルニヤ有ラム。亦精ノ見" />
+    <SHAPE><POLYGON POINTS="2717,755,2717,2474,3823,2474,3823,755" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.590">
+    <LINE TYPE="本文" X="2052" Y="422" WIDTH="41" HEIGHT="229" CONF="0.740" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="19" STRING="句、或當作句、" />
+    <LINE TYPE="本文" X="2021" Y="423" WIDTH="34" HEIGHT="65" CONF="0.385" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="21" STRING="下同" />
+    <SHAPE><POLYGON POINTS="2020,421,2020,652,2094,652,2094,421" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.844">
+    <LINE TYPE="本文" X="1494" Y="428" WIDTH="37" HEIGHT="202" CONF="0.805" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="ド、一本作ニ" />
+    <SHAPE><POLYGON POINTS="1493,428,1493,630,1531,630,1531,428" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.965">
+    <LINE TYPE="本文" X="2264" Y="757" WIDTH="47" HEIGHT="1691" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="エクルニヤ有ラム不心得ヌ事也。然レバ物ナドヘ行ニモ。妻子ニテモ強ニ不審シト" />
+    <LINE TYPE="本文" X="2192" Y="757" WIDTH="51" HEIGHT="1692" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="ハ不思マジキ也。此ク見ユレバ極ク心ノ盡ル事ニテ有ル也トナム語リ傳ヘタルト" />
+    <LINE TYPE="本文" X="2134" Y="746" WIDTH="35" HEIGHT="65" CONF="0.734" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="27" STRING="ヤ。" />
+    <LINE TYPE="本文" X="2048" Y="792" WIDTH="53" HEIGHT="634" CONF="0.762" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="28" STRING="尾張國句經方妻事夢見語第十。" />
+    <LINE TYPE="本文" X="1977" Y="748" WIDTH="51" HEIGHT="1697" CONF="0.887" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="今昔。尾張國ニ匂ノ經方ト云フ者有キ。字ヲバ匂官首トゾ云クル。事ナド叶タル者ニ" />
+    <LINE TYPE="本文" X="1906" Y="749" WIDTH="53" HEIGHT="1706" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="テナム有ケル。其ノ經方ガ年來接ケル妻ノ上ニ。亦思フ女ノ其ノ國ニ有ケルヲ。本" />
+    <LINE TYPE="本文" X="1835" Y="753" WIDTH="51" HEIGHT="1702" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ妻女ノ事トハ云乍ラ強ニ云クレドモ。經方ノ女ノ難去ク思ケルニヤ。此樣彼樣" />
+    <LINE TYPE="本文" X="1765" Y="755" WIDTH="51" HEIGHT="1696" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ニ橋ヘツヽ忍デ行通ケルヲ。本ノ妻強ニ尋テ。經方彼ノ女ノ許ニ行スト聞付ツレ" />
+    <LINE TYPE="本文" X="1695" Y="749" WIDTH="50" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="バ色形チ失セ肝心モ迷ハシテ妬ミ狂クリ。而ル間經方京ニ可上キ要事有テ日來出" />
+    <LINE TYPE="本文" X="1627" Y="747" WIDTH="51" HEIGHT="1707" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="立ケルニ。既ニ見上ラムズル夜。彼ノ女ノ許ニ搆テ行バヤト切ニ思クルヲ。此ノ本" />
+    <LINE TYPE="本文" X="1556" Y="753" WIDTH="52" HEIGHT="1693" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="ノ妻ノ痛ク妬ムガ六倍ク思エテ。□□ニ打任セテ現ハニ否不行ズシテ。國府ニ" />
+    <LINE TYPE="本文" X="1486" Y="748" WIDTH="53" HEIGHT="1704" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="召スト云成テ經方彼ノ女ノ許ニ行ニケリ。經方女ト物語ナドメ臥タリケル程ド寢" />
+    <LINE TYPE="本文" X="1415" Y="745" WIDTH="50" HEIGHT="1711" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="入ニケリ。然テ經方夢ニ見ル樣。本ノ妻忽ニ此ニ走入テ。アラ己ハ年來許此テ二人" />
+    <LINE TYPE="本文" X="1344" Y="747" WIDTH="52" HEIGHT="1705" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="臥タリケルヲ。此テハ何デ口淨クハ云クルゾナド樣ニ。艶ス事共ヲ云次ケテ取懸リ" />
+    <LINE TYPE="本文" X="1274" Y="749" WIDTH="51" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="テ。二人臥タル中ニ入テ引妨ゲ騷グト見テ夢覺ヌ。其ノ後怖シク氣六倍ク思エテ。" />
+    <LINE TYPE="本文" X="1200" Y="748" WIDTH="54" HEIGHT="1706" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="急ギ出デヽ家ニ返リ行フ。夜明テ經方京ヘ上スル事共ナド拈メ居タルニ。今夜御舘" />
+    <SHAPE><POLYGON POINTS="1202,747,1202,2458,2311,2458,2311,747" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.816">
+    <LINE TYPE="本文" X="1109" Y="885" WIDTH="44" HEIGHT="1333" CONF="0.771" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="今昔物語卷卅一尾張國勾經方妻事夢見語第十千五百五" />
+    <SHAPE><POLYGON POINTS="1109,885,1109,2215,1153,2215,1153,885" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="1252" Y="1950" WIDTH="20" HEIGHT="57" CONF="0.513" />
+  <BLOCK TYPE="ルビ" X="2021" Y="423" WIDTH="34" HEIGHT="65" CONF="0.261" />
+</PAGE>
+
+</OCRDATASET>

@@ -1,0 +1,178 @@
+[
+ {
+  "page": "s286L",
+  "j1": 222,
+  "j2": 223,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s290L",
+  "j1": 229,
+  "j2": 236,
+  "ndl": "",
+  "opus": "、君命と僞唱へ",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s291R",
+  "j1": 136,
+  "j2": 142,
+  "ndl": "",
+  "opus": "、主命なれば",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s291L",
+  "j1": 55,
+  "j2": 64,
+  "ndl": "",
+  "opus": "約莫今番の闘戰は、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s291L",
+  "j1": 185,
+  "j2": 199,
+  "ndl": "",
+  "opus": "四個の夥兵にこゝろ得させて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s292R",
+  "j1": 183,
+  "j2": 189,
+  "ndl": "",
+  "opus": "その事なれ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s292R",
+  "j1": 229,
+  "j2": 240,
+  "ndl": "",
+  "opus": "、丶大庵主の敎を守りて",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s293L",
+  "j1": 331,
+  "j2": 335,
+  "ndl": "",
+  "opus": "、殘兵は",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s293L",
+  "j1": 387,
+  "j2": 396,
+  "ndl": "",
+  "opus": "腋挾みつゝ奮然と、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s293L",
+  "j1": 577,
+  "j2": 586,
+  "ndl": "",
+  "opus": "、事を法會に假托て",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s295R",
+  "j1": 58,
+  "j2": 64,
+  "ndl": "",
+  "opus": "、里見の家臣",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s295L",
+  "j1": 126,
+  "j2": 127,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s297L",
+  "j1": 389,
+  "j2": 402,
+  "ndl": "",
+  "opus": "意ふに再征の功はやく成て、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s298L",
+  "j1": 496,
+  "j2": 497,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s299R",
+  "j1": 166,
+  "j2": 167,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s301L",
+  "j1": 505,
+  "j2": 506,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s303R",
+  "j1": 64,
+  "j2": 70,
+  "ndl": "",
+  "opus": "。經稜素賴、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s303R",
+  "j1": 189,
+  "j2": 196,
+  "ndl": "",
+  "opus": "卸し居て、徐に",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s306R",
+  "j1": 91,
+  "j2": 92,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s306R",
+  "j1": 280,
+  "j2": 281,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s306R",
+  "j1": 554,
+  "j2": 555,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s307R",
+  "j1": 380,
+  "j2": 407,
+  "ndl": "",
+  "opus": "て、後の話說甚麽ぞや。开は下の回に、解分るを聽ねかし。",
+  "rule": "opus:ndl-drop"
+ }
+]

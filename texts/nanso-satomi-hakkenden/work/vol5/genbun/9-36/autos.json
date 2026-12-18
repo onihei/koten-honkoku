@@ -1,0 +1,74 @@
+[
+ {
+  "page": "s339L",
+  "j1": 214,
+  "j2": 215,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s341R",
+  "j1": 112,
+  "j2": 113,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s341R",
+  "j1": 180,
+  "j2": 190,
+  "ndl": "",
+  "opus": "うち乘たるを從へて、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s341R",
+  "j1": 191,
+  "j2": 195,
+  "ndl": "",
+  "opus": "の夜丑三",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s344R",
+  "j1": 435,
+  "j2": 445,
+  "ndl": "",
+  "opus": "敵に便宜あらせなば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s344L",
+  "j1": 574,
+  "j2": 575,
+  "ndl": "",
+  "opus": "「",
+  "rule": "opus:bracket"
+ },
+ {
+  "page": "s347R",
+  "j1": 339,
+  "j2": 352,
+  "ndl": "",
+  "opus": "三舍は當に九十町なるべし。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s349R",
+  "j1": 445,
+  "j2": 446,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s356R",
+  "j1": 381,
+  "j2": 382,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ }
+]

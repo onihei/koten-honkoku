@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s409.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.897">
+    <LINE TYPE="割注" X="3599" Y="457" WIDTH="44" HEIGHT="193" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="晩、押本作曉" />
+  <SHAPE><POLYGON POINTS="3599,456,3599,650,3643,650,3643,456" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.886">
+    <LINE TYPE="本文" X="2691" Y="451" WIDTH="42" HEIGHT="197" CONF="0.410" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="1" STRING="晚、押本作曉" />
+    <SHAPE><POLYGON POINTS="2691,451,2691,648,2733,648,2733,451" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.620">
+    <LINE TYPE="本文" X="3823" Y="911" WIDTH="44" HEIGHT="1062" CONF="0.600" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="今昔物語卷十四信濃守爲雖鼠寫法花語第二" />
+    <LINE TYPE="本文" X="3821" Y="2108" WIDTH="36" HEIGHT="171" CONF="0.648" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="5" STRING="七百五十二" />
+    <SHAPE><POLYGON POINTS="3821,911,3821,2266,3866,2266,3866,911" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3714" Y="774" WIDTH="63" HEIGHT="1711" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="班ナル水旱袴着タル男來ア。守ノ前ニ跪テ申シテ云ク。我ガ年來ノ怨敵ノ男既ニ御" />
+    <LINE TYPE="本文" X="3643" Y="776" WIDTH="64" HEIGHT="1709" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="衣横ノ中ニ籠居タリ。彼ノ男ヲ害セムガ爲ニ日來副ヒ奉テ來レリ。若シ彼ノ男ヲ得" />
+    <LINE TYPE="本文" X="3574" Y="777" WIDTH="64" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="テバ此ヨリ可罷返シト云ト見テ夢覺ス。夜嘆テ守此ノ夢ヲ其ノ者共ニ語テ。忽ニ" />
+    <LINE TYPE="本文" X="3504" Y="775" WIDTH="67" HEIGHT="1703" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="衣梢ヲ開テ見ルニ底ニ老鼠一有リ。極テ恐レタル氣色ニシテ。人ヲ見ルト云ヘドモ" />
+    <LINE TYPE="本文" X="3433" Y="776" WIDTH="66" HEIGHT="1708" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="不 迯ズシテ衣積ノ底ニ曲リ」居リ。其ノ者共此レテ見テ」云ク。此ノ鼠ヲ速ニ放チ亦" />
+    <LINE TYPE="本文" X="3365" Y="778" WIDTH="63" HEIGHT="1706" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テムト。守此ノ恤鼠宿世ノ怨敵也ケリト知テ。忽ニ慈ビノ心深クシテ。若シ此ノ鼠" />
+    <LINE TYPE="本文" X="3295" Y="780" WIDTH="65" HEIGHT="1700" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="13" STRING="ヲ弃テバ恤ノ爲ニ必ズ被呑ナムトス。然レバ只善根ヲ修シテ蠅鼠ヲ共ニ救ハムト" />
+    <LINE TYPE="本文" X="3225" Y="775" WIDTH="64" HEIGHT="1710" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="思フ。其ノ所ニ留テ彼等ガ爲ニ一日ノ内ニ法花經一部ヲ書寫供養シ奉ラムトス。共" />
+    <LINE TYPE="本文" X="3155" Y="781" WIDTH="63" HEIGHT="1703" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ多ノ人手每ニ書ク間ニ。一日ノ內ニ皆書キ出シ奉レバ。即チ具セル所ノ僧ヲ以" />
+    <LINE TYPE="本文" X="3085" Y="779" WIDTH="63" HEIGHT="1705" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ。專ニ彼等ガ爲ニ法ノ如クニ供養シ奉リツ。其ノ夜守ノ夢ニ。二人ノ男有リ。皆形" />
+    <LINE TYPE="本文" X="3016" Y="772" WIDTH="63" HEIGHT="1713" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="貞直クシテ咲ヲ含テ。微妙ノ衣ヲ着テ守ノ前ニ出來テ。敬ヒ畏リテ守ニ申シテ云" />
+    <LINE TYPE="本文" X="2946" Y="779" WIDTH="64" HEIGHT="1699" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ク。我等宿世ニ怨敵ノ心ヲ結テまニ毀害シ來レリ。然レバ今度沒害セムト思フ迫テ" />
+    <LINE TYPE="本文" X="2874" Y="771" WIDTH="65" HEIGHT="1712" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="來ル間。君慈心ヲ以テ我等ヲ救ガ爲メニ。一日ノ内ニ法花經ヲ書寫供養シ給ヘリ。" />
+    <LINE TYPE="本文" X="2802" Y="771" WIDTH="67" HEIGHT="1713" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="此ノ善根ノ力ニ依テ我等畜生ノ報ヲ弃テ。今切利天上ニ可生シ。此ノ廣大ノ恩德" />
+    <LINE TYPE="本文" X="2732" Y="772" WIDTH="65" HEIGHT="1699" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="世ミ生ミニモ報テ不可盡ト云テ。二人共ニ空ニ昇ス。其ノ間微妙ノ音樂ノ音空ニ" />
+  <LINE TYPE="本文" X="2664" Y="772" WIDTH="62" HEIGHT="1703" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="滿テリト見テ夢覺ヌ。夜嗟テ後見ルニ彼ノ蛹死タリ。亦衣横ノ底ヲ見ルニ鼠モ死タ" />
+    <SHAPE><POLYGON POINTS="2664,766,2664,2486,3778,2486,3778,766" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="2098" Y="771" WIDTH="61" HEIGHT="1705" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="リ。此レヲ見ル人皆貴ビ悲ム事旡限シ。實ニ守ノ心難有シ。其レモ世ミ生〻ノ善" />
+    <LINE TYPE="本文" X="2028" Y="765" WIDTH="62" HEIGHT="1708" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="知識ニコソハ有ラヌ。亦法花經ノ威力不可思議也。守ノ京ニ上テ語ルヲ開キ繼テ。" />
+    <LINE TYPE="本文" X="1970" Y="765" WIDTH="50" HEIGHT="565" CONF="0.878" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="如此ク語リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1893" Y="812" WIDTH="56" HEIGHT="822" CONF="0.880" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="26" STRING="紀伊國道成寺僧寫法花救恤語第三。" />
+    <LINE TYPE="本文" X="1811" Y="760" WIDTH="70" HEIGHT="1715" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="今昔。熊野ニ参ル二人ノ僧有ケリ。一人ハ年老タリ。一人ハ年若クシテ形只美麗也。" />
+    <LINE TYPE="本文" X="1744" Y="761" WIDTH="68" HEIGHT="1714" CONF="0.926" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="牟婁ノ郡ニ至テ人ノ屋ヲ借テ二人共ニ宿ヌ。其ノ家ノ主案ニシテ若キ女也。女從者" />
+    <LINE TYPE="本文" X="1676" Y="766" WIDTH="68" HEIGHT="1708" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="二三人許有リ。此ノ家主ノ女。宿タル若キ僧ノ美麗ナルヲ見テ。深ク愛欲ノ心ヲ穢" />
+    <LINE TYPE="本文" X="1606" Y="767" WIDTH="67" HEIGHT="1707" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="シテ懃ニ勞リ養フ。而ルニ夜ニ入テ僧共既ニ寢スル時ニ。夜半許ニ家主ノ女弱ニ此" />
+    <LINE TYPE="本文" X="1535" Y="768" WIDTH="68" HEIGHT="1699" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="ノ若キ僧ノ寢タル所ニ這ヒ至テ衣ヲ打覆テ並ビ寢テ僧テ驚カス。僧驚キ覺テ恐レ" />
+    <LINE TYPE="本文" X="1467" Y="758" WIDTH="68" HEIGHT="1715" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="迷フ。女ノ云ク。我ガ家ニハ更ニ人ヲ不 宿ズ。而ルニ今夜君ヲ宿ス事ハ。晝君ヲ見" />
+    <LINE TYPE="本文" X="1398" Y="758" WIDTH="69" HEIGHT="1711" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="始ツル時ヨリ夫ニセムト思フ心深シ。然レバ君ヲ宿シテ本意ヲ遂ムト思フニ依テ。" />
+    <LINE TYPE="本文" X="1328" Y="758" WIDTH="67" HEIGHT="1700" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="近ヅキ來ル也。我レ夫无クシテ寒也。君哀ト可レ思キ也ト。僧此レヲ聞テ大キニ驚キ" />
+    <LINE TYPE="本文" X="1261" Y="759" WIDTH="66" HEIGHT="1704" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="恐レテ。起居テ女ニ答テ云ク。我レ宿願有ルニ依テ日來身心精進ニシテ。遙ノ道ヲ" />
+    <LINE TYPE="本文" X="1188" Y="755" WIDTH="68" HEIGHT="1708" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="出立テ權現ノ寶前ニ參ルニ。忽ニ此ニシテ願ヲ破ラム乎ニ恐レ可有シ。然レバ連" />
+    <LINE TYPE="本文" X="1119" Y="768" WIDTH="64" HEIGHT="1698" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ君此ノ心ヲ可止シト云テ強ニ辞フ。女大キニ恨。終夜僧ヲ抱テ擾亂シ戯ルト云" />
+    <LINE TYPE="本文" X="1047" Y="771" WIDTH="63" HEIGHT="1687" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="ヘドモ。僧樣〻ノ言ヲ以テ女ヲ誘ヘテ云フ。我レ君ノ宣フ事辞ブルニハ非ズ。然レ" />
+    <SHAPE><POLYGON POINTS="1046,756,1046,2482,2159,2482,2159,756" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.802">
+    <LINE TYPE="本文" X="955" Y="895" WIDTH="51" HEIGHT="1371" CONF="0.568" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="今昔物語卷十四道成寺僧寫法花救蛇語第三七百五十三" />
+    <SHAPE><POLYGON POINTS="956,894,956,2266,1006,2266,1006,894" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3823" Y="911" WIDTH="44" HEIGHT="1062" CONF="0.348" />
+</PAGE>
+
+</OCRDATASET>

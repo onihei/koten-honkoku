@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s035.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.782">
+    <LINE TYPE="本文" X="3745" Y="936" WIDTH="45" HEIGHT="1226" CONF="0.563" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷一釋迦如來人界生給語第二四" />
+    <SHAPE><POLYGON POINTS="3745,936,3745,2156,3790,2156,3790,936" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.980">
+    <LINE TYPE="本文" X="3639" Y="796" WIDTH="57" HEIGHT="1711" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="取リ。梵王ハ白拂ヲ取リ左右ニ候フ。難陀蹶難陀ノ龍王ハ。虛空ノ中ニシテ淸淨水" />
+    <LINE TYPE="本文" X="3567" Y="802" WIDTH="58" HEIGHT="1703" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="ヲ吐テ。太子ノ御身ニ浴シ奉ル。一度ハ温ニ一度ハ凉シ。御身ハ金ノ色ニシテ三十" />
+    <LINE TYPE="本文" X="3497" Y="801" WIDTH="60" HEIGHT="1695" CONF="0.890" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="二相在マス。大ニ光明ヲ放テ。普ク三千大世界ヲ照シ給フ。天龍八部ハ虚空ノ中ニ" />
+    <LINE TYPE="本文" X="3425" Y="802" WIDTH="59" HEIGHT="1705" CONF="0.877" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="シテ天樂ヲ成ス。天ヨリ天衣及ビ瓔珞亂レ落ル事雨ノ如シ。其時ニ大臣有。摩訶那" />
+    <LINE TYPE="本文" X="3354" Y="794" WIDTH="61" HEIGHT="1714" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="摩ト云フ。大王ノ御許ニ參テ。太子生レ給ヘル事ヲ奏聞シ。又種々ノ希有事ヲ啓ス。" />
+    <LINE TYPE="本文" X="3287" Y="796" WIDTH="59" HEIGHT="1702" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="大王乍驚キ彼園ニ行幸シ給フ。時ニ一人ノ女有テ。大王來リ給ヘルヲ見テ。園ノ" />
+    <LINE TYPE="本文" X="3214" Y="796" WIDTH="64" HEIGHT="1708" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="内ニ入テ。太子ヲ懷奉テ大王ノ御許ニ將奉云ク。太子今父ノ王ヲ敬禮シ給フベシ" />
+    <LINE TYPE="本文" X="3143" Y="803" WIDTH="65" HEIGHT="1708" CONF="0.871" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="10" STRING="ト。王ノ宣ハク。先ヅ我ガ師ノ婆羅門ヲ禮シテ。後ニ我見ヨト。其時ニ女人太子ヲ懷" />
+  <LINE TYPE="本文" X="3074" Y="801" WIDTH="64" HEIGHT="1711" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="テ婆羅門ノ許ニ將奉ル。婆羅門太子ヲ見奉テ大王ニ申サク。此太子ハ必ズ轉輪聖王" />
+    <LINE TYPE="本文" X="3002" Y="804" WIDTH="65" HEIGHT="1700" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="12" STRING="ト成給ベシ。大王太子ヲ具シ奉リテ。迦毘羅城ニ入給フ。其城ヲ去ル事不遠シテ" />
+    <LINE TYPE="本文" X="2935" Y="812" WIDTH="61" HEIGHT="1699" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="一ノ天神有。名ヲバ僧長ト云フ。其ノ社ニハ諸ノ釋種常ニ雖デ禮拜シテ。心ニ稱シ公" />
+    <LINE TYPE="本文" X="2866" Y="795" WIDTH="62" HEIGHT="1715" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="事ヲ凡願フ社也。大王太子ヲ彼ノ天神ノ社ニ將謂給テ。諸ノ大臣ニ告テ宣ハク。我" />
+    <LINE TYPE="本文" X="2796" Y="794" WIDTH="64" HEIGHT="1700" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="今太子ニ此ノ天神ヲ拜シムベシト。乳母太子ヲ懷奉チ。天神ノ前ニ詣ザル時ニ。一" />
+    <LINE TYPE="本文" X="2721" Y="806" WIDTH="65" HEIGHT="1695" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="16" STRING="ノ女天神有リ。名ヲバ無畏ト云フ。其ノ堂ヨリ下テ太子ヲ迎奉テ。掌ヲ合セ恭敬シ" />
+    <LINE TYPE="本文" X="2654" Y="803" WIDTH="62" HEIGHT="1708" CONF="0.875" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="テ。太子ノ御足ヲ頂禮シテ。乳母ニ語テ云ク。此太子ハ人ニ勝レ給ヘリ。努々輕メ奉" />
+    <LINE TYPE="本文" X="2583" Y="807" WIDTH="63" HEIGHT="1703" CONF="0.888" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="ル哀無カレ。又太子ニ我レヲ禮セ奉ル克無カレ。我レ太子ヲ禮シ奉ルベシト。其後" />
+    <SHAPE><POLYGON POINTS="2579,795,2579,2514,3695,2514,3695,795" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.981">
+    <LINE TYPE="本文" X="2172" Y="824" WIDTH="52" HEIGHT="1704" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="大王并太子夫人城ニ返入給ヒヌ。摩耶夫人ハ太子生レ給テ後。七日有テ失給ニク" />
+    <LINE TYPE="本文" X="2101" Y="825" WIDTH="53" HEIGHT="1706" CONF="0.881" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="リ。然レバ大王ヨリ始メ國擧テ嘆キ合ヘル克無限リ。太子未幼稚ニ御マス間ニテ。" />
+    <LINE TYPE="本文" X="2031" Y="823" WIDTH="54" HEIGHT="1712" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="誰カ養ヒ奉ラムト大王思ヒ難ク。夫人父善覺長者八人ノ娘有。其第八ノ娘摩訶波闍" />
+    <LINE TYPE="本文" X="1960" Y="830" WIDTH="54" HEIGHT="1708" CONF="0.872" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="ト云フ。其人ヲ以テ太子ヲ養ヒ給フ。實ノ母ニ不 畏。太子ノ御夷母ニ御マス。太子" />
+    <LINE TYPE="本文" X="1892" Y="835" WIDTH="52" HEIGHT="1703" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="ノ御名ヲバ悉駄ト申ス。摩耶夫人ハ失給テ切利天ニ生レ給ヒニケリトナム。語リ傳" />
+    <LINE TYPE="本文" X="1827" Y="840" WIDTH="43" HEIGHT="240" CONF="0.826" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1754" Y="875" WIDTH="49" HEIGHT="540" CONF="0.866" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="25" STRING="悉達太子在城受樂語第三。" />
+    <LINE TYPE="本文" X="1681" Y="822" WIDTH="54" HEIGHT="1707" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。淨飯王ノ御子悉達太子。年十七ニ成給ヌレバ。父大王諸ノ大臣ヲ集メテ。共ニ" />
+    <LINE TYPE="本文" X="1610" Y="824" WIDTH="54" HEIGHT="1713" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="議シテ宣ハク。太子已ニ長大ニ成給ヌ。今ハ妃ヲ奉ベシ。但シ思フ如クナラム誰人" />
+    <LINE TYPE="本文" X="1536" Y="829" WIDTH="55" HEIGHT="1710" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="カ可有キト宣フ。時ニ大臣答テ云ク。一人ノ釋種ノ婆羅門有リ。名ヲバ摩那摩ト云" />
+    <LINE TYPE="本文" X="1470" Y="836" WIDTH="54" HEIGHT="1702" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="フ。娘有リ。耶輸陀羅ト云フ。形人ニ勝レテ心ニ悟有リ。太子ノ妃ニ爲ムニ足リト。" />
+    <LINE TYPE="本文" X="1401" Y="828" WIDTH="52" HEIGHT="1714" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="大王此事ヲ給テ。大キニ喜ビ給テ。彼父ノ婆羅門ノ許ニ使テ遣テ宣ハク。太子巳長" />
+    <LINE TYPE="本文" X="1330" Y="829" WIDTH="54" HEIGHT="1710" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="大ニ成テ。妃ヲ求ニ。汝ガ娘ニ當レリト。父護テ大王ノ仰ヲ奉ハル。然レバ大王諸" />
+    <LINE TYPE="本文" X="1260" Y="834" WIDTH="54" HEIGHT="1708" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ノ大臣ト吉日ヲ撰ビ定メテ。車万兩ヲ遣テ迎給テ。既ニ宮ニ入ケレバ。太子世ノ人" />
+    <LINE TYPE="本文" X="1188" Y="835" WIDTH="53" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="ノ妻夫ノ有樣ヲフルマイ給ヒヌ。父諸ノ目出タク嚴シキ女ヲ撰テ具セシメテ。夜ル" />
+    <LINE TYPE="本文" X="1119" Y="831" WIDTH="54" HEIGHT="1713" CONF="0.868" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="畫ル樂シビ遊バシメ給フ事無限。然ハ有レドモ太子妃ト常ニ相共ナル事無シ。始" />
+    <SHAPE><POLYGON POINTS="1115,822,1115,2542,2227,2542,2227,822" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.562">
+    <LINE TYPE="本文" X="1029" Y="976" WIDTH="40" HEIGHT="944" CONF="0.437" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷一 悉達太子在城受樂語第三" />
+  <SHAPE><POLYGON POINTS="1029,977,1029,1919,1068,1919,1068,977" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="1029" Y="976" WIDTH="40" HEIGHT="944" CONF="0.660" />
+  <BLOCK TYPE="柱" X="3745" Y="936" WIDTH="45" HEIGHT="1226" CONF="0.299" />
+  <BLOCK TYPE="ノンブル" X="1033" Y="2163" WIDTH="28" HEIGHT="33" CONF="0.578" />
+  <BLOCK TYPE="ノンブル" X="3749" Y="2126" WIDTH="35" HEIGHT="32" CONF="0.329" />
+  <BLOCK TYPE="ルビ" X="1379" Y="2071" WIDTH="26" HEIGHT="88" CONF="0.438" />
+  <BLOCK TYPE="ルビ" X="2010" Y="2116" WIDTH="21" HEIGHT="48" CONF="0.344" />
+  <BLOCK TYPE="ルビ" X="2082" Y="2322" WIDTH="20" HEIGHT="42" CONF="0.338" />
+  <BLOCK TYPE="ルビ" X="3268" Y="1687" WIDTH="22" HEIGHT="66" CONF="0.257" />
+</PAGE>
+
+</OCRDATASET>

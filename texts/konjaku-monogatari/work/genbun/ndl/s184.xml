@@ -1,0 +1,59 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s184.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.782">
+    <LINE TYPE="本文" X="3670" Y="947" WIDTH="58" HEIGHT="1294" CONF="0.648" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷六玄弉渡天竺傳法歸來語第六三百二" />
+    <SHAPE><POLYGON POINTS="3670,947,3670,2239,3727,2239,3727,947" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.969">
+    <LINE TYPE="本文" X="3557" Y="821" WIDTH="78" HEIGHT="1691" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="ニ。恒伽河ニ至テ船ニ乘テ。八十餘人ト共ニ乘テ河ヲ下サザマニ趣キ給ヘリ。河ノ" />
+    <LINE TYPE="本文" X="3483" Y="808" WIDTH="81" HEIGHT="1708" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="4" STRING="兩ノ岸ハ皆盛リナル林ナリ。草木茂リ生タル哀無限。而ル間林ノ中ヨリ俄ニ船十" />
+    <LINE TYPE="本文" X="3415" Y="805" WIDTH="82" HEIGHT="1712" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="餘出來ヌ。何ナル船ナルト云フ支フ不知ルニ。早ク賊船准タリ。效人ノ賊法師ノ乘" />
+    <LINE TYPE="本文" X="3349" Y="812" WIDTH="78" HEIGHT="1703" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="リ給ヘル船ニ來テ。人ヲ打衣服ヲ剝寳ヲ搜ル。而ルニ彼ノ番賊木ヨリ突伽天神ニ仕" />
+    <LINE TYPE="本文" X="3281" Y="812" WIDTH="77" HEIGHT="1697" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="へテ。毎秋に三人の形貝美麗なる人を求て殺して。其肉血を取て天神に祠に。福を" />
+    <LINE TYPE="本文" X="3209" Y="806" WIDTH="81" HEIGHT="1707" CONF="0.900" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="祈ル支有ケリ。而ルニ此ノ法師ノ形貞端正ニ在マスヲ見テ。群賊等召テ云ク。我等" />
+    <LINE TYPE="本文" X="3135" Y="803" WIDTH="85" HEIGHT="1708" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="天神ヲ祠ル期既ニ過ナムト爲ルニ心ノ如クナル人ヲ得シ。而ルニ此沙門ノ端正" />
+    <LINE TYPE="本文" X="3073" Y="809" WIDTH="77" HEIGHT="1697" CONF="0.873" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ナルヲ得タリ。此ヲ殺シテ飼ラムニ豈ニ吉カラザラムヤ。法師此レヲ聞給テ群賊ニ" />
+    <LINE TYPE="本文" X="2996" Y="799" WIDTH="83" HEIGHT="1713" CONF="0.888" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="宣ハク。我身微惡ニシテ被」殺シムニ敢テ惜ム所ニ非ズ。但シ我遠クヨリ來ル心ハ。" />
+    <LINE TYPE="本文" X="2925" Y="799" WIDTH="88" HEIGHT="1715" CONF="0.839" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="菩提樹ノ像。希隋賜由ヲ盡セム。并ニ經法ヲ請ケ聞ハムト思フ。未此ノ心不遂畢。" />
+  <LINE TYPE="本文" X="2853" Y="799" WIDTH="86" HEIGHT="1714" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="此レヲ殺サムヿ些ニ非シト宣フヲ。同船ノ諸ノ人音聞テ共ニ此レヲ免セト乞ヒ請" />
+    <LINE TYPE="本文" X="2787" Y="806" WIDTH="83" HEIGHT="1708" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ク。然ルニ敢テ不許。賊忽ニ人ヲ遣テ。水ヲ取テ林ノ中ニシテ泥ニ和シテ擅ヲ傭" />
+    <LINE TYPE="本文" X="2712" Y="803" WIDTH="86" HEIGHT="1707" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ク。其後二ノ人來テ刀ヲ拔テ。法師ヲ引テ壇ニ令」上テ既ニ殺サントス。而ルニ法師" />
+    <LINE TYPE="本文" X="2647" Y="797" WIDTH="83" HEIGHT="1712" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="聊も恐レタル氣色不在。賊皆此レヲ見て奇異也ト思へリ。法師既ニ殺シテムト爲" />
+    <LINE TYPE="本文" X="2579" Y="803" WIDTH="78" HEIGHT="1706" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ルヲ見給テ。賊ニ而テ宣ハク。願クハ少時ノ暇ヲ給ヘ。其ノ間實ル夜無カレト。賊此" />
+    <LINE TYPE="本文" X="2507" Y="806" WIDTH="79" HEIGHT="1702" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="レヲ免ス。其時ニ法師一心ニ兜李天ノ慈氏菩薩ヲ念ヲ奉テ。我レ今被殺テ即其所" />
+    <SHAPE><POLYGON POINTS="2503,798,2503,2523,3635,2523,3635,798" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.967">
+    <LINE TYPE="本文" X="2102" Y="805" WIDTH="71" HEIGHT="1688" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ニ生レテ恭敬供養シ奉ラム。法ヲ開テ返下テ此ノ群賊等ヲ敎化セムト誓フ。十方ノ" />
+    <LINE TYPE="本文" X="2032" Y="793" WIDTH="76" HEIGHT="1699" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="佛ヲ禮シ奉リ。正念ニノ慈氏菩臘ヲ念ジ奉リ給フ間。心内ニ須彌山ヲ經テ兜率天ニ" />
+    <LINE TYPE="本文" X="1961" Y="794" WIDTH="80" HEIGHT="1702" CONF="0.899" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="昇テ。慈氏菩薩妙法臺ニ坐シ給テ天衆ニ被 國逹 給ヘルヲ見ル。其間心歡喜シテ" />
+    <LINE TYPE="本文" X="1893" Y="793" WIDTH="75" HEIGHT="1709" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="垣ニ居タリト云哀ヲ忘レ。賊有ト云交ヲ不思給。只眠ル形也。其時ニ同船ノ人皆同" />
+    <LINE TYPE="本文" X="1822" Y="792" WIDTH="78" HEIGHT="1713" CONF="0.904" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="音ニ啼泣スル支無限ニ而ル間ニ忽ニ黒キ風四方ヨリ來リテ諸ノ木ヲ折リ。河ノ流" />
+    <LINE TYPE="本文" X="1755" Y="793" WIDTH="74" HEIGHT="1713" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="韻高クシテ船 賊等此ヲ見テ大ニ驚テ。同船ノ人ニ問テ云ク。沙門ハ何レノ所" />
+    <LINE TYPE="本文" X="1685" Y="801" WIDTH="77" HEIGHT="1705" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="ヨリ來レルゾ。亦名ヲ誰トカ云フト。答テ云ク。支那國ヨリ來テ法ヲ求ムル人也。此" />
+    <LINE TYPE="本文" X="1613" Y="791" WIDTH="75" HEIGHT="1712" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="人ヲ若シ殺シテハ其罪無量ナラン。暫ク風波躰ヲ見ユ。此レ天余既ニ瞋レリト。賊" />
+    <LINE TYPE="本文" X="1544" Y="788" WIDTH="76" HEIGHT="1710" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="此レヲ聞テ悔ル心有テ。手ヲ以テ法師ヲ驚スニ。法師目ヲ見開テ時ノ至リニタルカ" />
+    <LINE TYPE="本文" X="1469" Y="793" WIDTH="78" HEIGHT="1703" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="ト宣フ。賊ノ云ク。法師ヲ不可害。願クハ我等ガ懺悔ヲ受給ヘト云テ禮拜ス。法師" />
+    <LINE TYPE="本文" X="1402" Y="796" WIDTH="80" HEIGHT="1701" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="ノ宣ハク。殺盗ノ業ハ無間ノ苦ヲ可レ受。何ゾ朝ノ鱒ノ如クナル身ヲ以テ。阿僧祇刧" />
+    <LINE TYPE="本文" X="1334" Y="796" WIDTH="75" HEIGHT="1699" CONF="0.889" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="ノ業ヲ造ラム。賊等此ヲ聞テ頭ヲ叩テ悔悲テ云ク。我等今日ヨリ此惡行ヲ絶ス。願" />
+  <LINE TYPE="本文" X="1264" Y="793" WIDTH="78" HEIGHT="1702" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="クハ此ヲ證明シ給ヘト。奪ヘル所ノ衣財ヲ皆返シテ五戒ヲ受ク。其時ニ風波止ヲ靜" />
+    <LINE TYPE="本文" X="1195" Y="790" WIDTH="79" HEIGHT="1700" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ニ成ス。其ヨリ亦貪キ所々ニ詣テ返リ給ハント爲ニ。五竺ノ戒日王法師ヲ歸依シテ" />
+    <LINE TYPE="本文" X="1126" Y="780" WIDTH="77" HEIGHT="1707" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="樣々ノ財ヲ與ヘ給フ。其中ニ一ノ鍋有。入タル物取ルト云ヘ不盡。亦其入ル物ヲ" />
+    <LINE TYPE="本文" X="1054" Y="781" WIDTH="79" HEIGHT="1709" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="34" STRING="食フ人病無シ。世ノ傳ハリノ公財ニテ有ケルヲ。法師ノ徳行ヲ貴テ給フ也ケリ。法" />
+    <SHAPE><POLYGON POINTS="1046,781,1046,2507,2176,2507,2176,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.625">
+    <LINE TYPE="本文" X="966" Y="905" WIDTH="59" HEIGHT="1072" CONF="0.583" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="今昔物語卷六 玄弉渡天竺傳法歸來語第六" />
+    <SHAPE><POLYGON POINTS="967,907,967,1875,1025,1875,1025,907" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.406">
+    <LINE TYPE="本文" X="964" Y="2099" WIDTH="38" HEIGHT="108" CONF="0.304" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="37" STRING="三百三" />
+  <SHAPE><POLYGON POINTS="965,2100,965,2205,1001,2205,1001,2100" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="966" Y="905" WIDTH="59" HEIGHT="1072" CONF="0.290" />
+  <BLOCK TYPE="ノンブル" X="964" Y="2099" WIDTH="38" HEIGHT="108" CONF="0.409" />
+  <BLOCK TYPE="ノンブル" X="3674" Y="2133" WIDTH="28" HEIGHT="107" CONF="0.319" />
+  <BLOCK TYPE="ルビ" X="1827" Y="1073" WIDTH="20" HEIGHT="84" CONF="0.422" />
+</PAGE>
+
+</OCRDATASET>

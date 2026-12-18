@@ -1,0 +1,58 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s431.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.279">
+    <LINE TYPE="タイトル本文" X="3545" Y="466" WIDTH="40" HEIGHT="246" CONF="0.520" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="年、一本押本作" />
+  <LINE TYPE="本文" X="3414" Y="464" WIDTH="38" HEIGHT="245" CONF="0.432" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="3" STRING="原本頭注云、四" />
+    <LINE TYPE="本文" X="3379" Y="464" WIDTH="37" HEIGHT="246" CONF="0.415" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="6" STRING="字上恐脱文宇治" />
+    <LINE TYPE="本文" X="3344" Y="463" WIDTH="40" HEIGHT="249" CONF="0.511" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="9" STRING="拾遺物語可併見" />
+    <SHAPE><POLYGON POINTS="3341,463,3341,712,3578,712,3578,463" /></SHAPE>
+    </TEXTBLOCK>
+<TEXTBLOCK CONF="0.833">
+    <LINE TYPE="本文" X="3832" Y="933" WIDTH="58" HEIGHT="1364" CONF="0.601" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔物語卷十四大伴惡勝發顧從冥途返照第三十七百九十六" />
+    <SHAPE><POLYGON POINTS="3833,933,3833,2295,3890,2295,3890,933" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.968">
+    <LINE TYPE="本文" X="3733" Y="792" WIDTH="66" HEIGHT="1699" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="備テ。經師ニ預ケテ打チ□係サセテ書奉ラムト企ツル間。尚本ノ心色メカシク" />
+    <LINE TYPE="本文" X="3662" Y="795" WIDTH="69" HEIGHT="1688" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="テ。佛經ノ方ニ心不入ズシテ此ノ女ノ許ニ行キ。彼ノ女ヲ假借シ。古き歌ヲ讀マム" />
+    <LINE TYPE="本文" X="3589" Y="794" WIDTH="70" HEIGHT="1690" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="17" STRING="ト思フ程ニ。冥途ノ事皆忘テ此ノ經ヲ不盡奉ズシテ。其ノ受クタリケム齡ノ程ニ" />
+    <LINE TYPE="本文" X="3517" Y="794" WIDTH="69" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ヤ至ニケム遂ニ失ニケリ。其ノ後一年許ヲ隔テヽ紀ノ友則ト云フ歌讀ノ夢ニ。敏行" />
+    <LINE TYPE="本文" X="3447" Y="794" WIDTH="71" HEIGHT="1700" CONF="0.909" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="ト思シキ人ニ會ス。敏行トハ思ヘド形貝可書キ方モ无ク奇異ニ怖シ氣也。現ニ語" />
+    <LINE TYPE="本文" X="3379" Y="791" WIDTH="71" HEIGHT="1694" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="リシ事共ヲ云ヒ立テヽ。四卷經ヲ書奉ラムト云フ願ニ依テ。暫ノ命ヲ助ク返サレ" />
+    <LINE TYPE="本文" X="3306" Y="791" WIDTH="70" HEIGHT="1698" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="タリト云ヘ。尚心ノ怠ニ其ノ經ヲ不書奉奉ズノ失ニシ罪ニ依テ。可喩キ方モ无" />
+    <LINE TYPE="本文" X="3236" Y="790" WIDTH="72" HEIGHT="1694" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="キ苦ヲ受ル事量无シ。其ノ新紙ハ君ノ御許ニゾ有ラム。其ヲ尋ヲ取テ四卷經ヲ書キ" />
+    <LINE TYPE="本文" X="3166" Y="785" WIDTH="71" HEIGHT="1700" CONF="0.929" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="供養シ可レ奉シ。事ノ有權ハ君ニ問ヒ奉レトナム。大音ヲ擧テ泣〻ク宣フト見エツ" />
+    <LINE TYPE="本文" X="3094" Y="790" WIDTH="72" HEIGHT="1701" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="24" STRING="ルト語ルフ。友則聞テ亦我ガ夢ヲ語テ。二人指向テ泣ク事无限シ。其ノ後紙ヲ取出" />
+    <LINE TYPE="本文" X="3024" Y="786" WIDTH="68" HEIGHT="1703" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="テヽ僧ニ渡テ。夢ノ苦ニ依テ尋ヲ得タル由ヲ懃ニ語ル。僧紙ヲ暗ク取テ誠ノ心ヲ至" />
+    <LINE TYPE="本文" X="2953" Y="789" WIDTH="71" HEIGHT="1697" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="シテ。自ラ書寫シテ供養シ奉リツ。其ノ後亦故敏行同ク二人ノ夢ニ來テ告テ云ク。" />
+    <LINE TYPE="本文" X="2885" Y="778" WIDTH="70" HEIGHT="1714" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="我レ此ノ功德ニ依フ。難堪カリツル苦少シ免レタリト云テ。心地古氣ニ形モ初見" />
+    <LINE TYPE="本文" X="2814" Y="786" WIDTH="69" HEIGHT="1694" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="シニハ替テ。喜タル氣色ニテナム見エタル。然レバ愚ナル人ハ遊ビ戯レニ被レ引レ" />
+    <LINE TYPE="本文" X="2751" Y="787" WIDTH="62" HEIGHT="1365" CONF="0.895" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テ。罪報ヲ不知シテ如此クゾ有ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="2688" Y="824" WIDTH="56" HEIGHT="768" CONF="0.889" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="30" STRING="大伴忍勝發願從冥途返語第三十。" />
+  <SHAPE><POLYGON POINTS="2687,782,2687,2496,3804,2496,3804,782" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.978">
+    <LINE TYPE="本文" X="2034" Y="792" WIDTH="80" HEIGHT="1706" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="今昔。信濃ノ國小縣ノ郡孃ノ里ニ。大伴ノ連忍勝ト云フ者有タリ。大伴氏ノ者等心" />
+    <LINE TYPE="本文" X="1964" Y="795" WIDTH="80" HEIGHT="1701" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="ヲ問クシテ。其ノ里ノ中ニ寺ヲ造フ氏寺トシテ崇ム。而ル閻忍勝願ヲ發シテ大般若" />
+    <LINE TYPE="本文" X="1893" Y="791" WIDTH="81" HEIGHT="1700" CONF="0.916" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="經ヲ書寫シ奉ラムト思フニ依テ物ヲ集ム。而ルニ忍勝遂ニ頭ヲ剃テ僧ト成テ。戒ヲ" />
+    <LINE TYPE="本文" X="1826" Y="790" WIDTH="81" HEIGHT="1699" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="受ク袈裟ヲ着テ。心ヲ發シテ佛ノ道ヲ行フ。常ニ彼ノ氏寺ニ住スル間。寳龜五年ト" />
+    <LINE TYPE="本文" X="1757" Y="790" WIDTH="76" HEIGHT="1704" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="云ツ年ノ三月ニ。寺ノ檀越ノ屬ノ間ニ事有テ。忍勝ヲ打損シテ即チ死ス。忍勝ガ眷" />
+    <LINE TYPE="本文" X="1690" Y="785" WIDTH="84" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="36" STRING="屬等相議シテ云ク。人ヲ致セル咎ヲ忽ニ酬イムガ爲ニ。忍勝ガ身ヲ不＿ニ燒失ズシテ" />
+    <LINE TYPE="本文" X="1623" Y="786" WIDTH="79" HEIGHT="1705" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="地ヲ點シテ。墓ヲ造テ忍勝ヲ埋ミ納メテ置ツ。而ル間五日ヲ經テ忍聲活ヲ茲ヨリ出" />
+    <LINE TYPE="本文" X="1549" Y="787" WIDTH="85" HEIGHT="1698" CONF="0.930" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="38" STRING="デヽ。親シキ族ニ語テ云ク。我レ死シ時使五人我レヲ召テ將行。道ノ邊ニ甚ダ峻シ" />
+    <LINE TYPE="本文" X="1481" Y="786" WIDTH="79" HEIGHT="1702" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="39" STRING="キ坂有リ。坂ノ上ニ登リ立テ見レバ三ノ大ナル道有リ。一ハ直クシテ廣シ。一ハ草" />
+    <LINE TYPE="本文" X="1412" Y="780" WIDTH="80" HEIGHT="1701" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="40" STRING="生ヲ忘タリ。一ハ藪ニシテ暮ガレリ。術ノ中ニ王ノ便有ヲ召ス由ヲ告グ。王平カナ" />
+    <LINE TYPE="本文" X="1338" Y="789" WIDTH="81" HEIGHT="1698" CONF="0.921" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="ル道ヲ示シテ此ヨリ將行クト行フ。然レバ五人ノ使衢ニ行ク道ノ末ニ大ナル釜有" />
+    <LINE TYPE="本文" X="1266" Y="784" WIDTH="84" HEIGHT="1701" CONF="0.925" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="42" STRING="リ。湯ノ氣有リ。炎ホ涌キ上ル。浪ノ立テ鳴ガ如シ。雷ノ響ノ如シ。即チ忍勝ヲ取" />
+    <LINE TYPE="本文" X="1196" Y="786" WIDTH="79" HEIGHT="1692" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="43" STRING="テ彼ノ釜ニ投入ルニ。釜冷シクシテ破レ裂テ四ニ破レス。其ノ時ニ三人ノ僧出來テ" />
+    <LINE TYPE="本文" X="1127" Y="782" WIDTH="82" HEIGHT="1702" CONF="0.911" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="44" STRING="忍勝ニ問テ云ク。汝デ何ナル善根ヲカ造レルト。忍勝答テ云ク。我レ善ヲ造ル事无" />
+    <LINE TYPE="本文" X="1057" Y="788" WIDTH="79" HEIGHT="1690" CONF="0.901" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="45" STRING="シ。只大般若經六百卷ヲ書寫シ奉ラムト思フニ依テ。先ヅ願ヲ發シテ未ダ不遂ズ" />
+  <LINE TYPE="本文" X="988" Y="782" WIDTH="79" HEIGHT="1699" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="46" STRING="ト。其ノ時ニ三ノ蛾ノ口ヲ出シテ勘フルニ。忍勝ガ申ス所ノ如シ。僧忍勝ニ告テ云" />
+    <SHAPE><POLYGON POINTS="991,780,991,2500,2114,2500,2114,780" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.829">
+    <LINE TYPE="キャプション" X="899" Y="913" WIDTH="59" HEIGHT="1361" CONF="0.683" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="48" STRING="今昔物語卷十四大伴忍勝發願從冥途返語第三十七百九十七" />
+    <SHAPE><POLYGON POINTS="899,913,899,2275,958,2275,958,913" /></SHAPE>
+    </TEXTBLOCK>
+  </PAGE>
+
+</OCRDATASET>

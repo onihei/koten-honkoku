@@ -1,0 +1,106 @@
+[
+ {
+  "page": "s176L",
+  "j1": 106,
+  "j2": 113,
+  "ndl": "",
+  "opus": "惑ひを解きね、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s177L",
+  "j1": 280,
+  "j2": 292,
+  "ndl": "",
+  "opus": "里見の家臣に做すならば、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s181R",
+  "j1": 172,
+  "j2": 177,
+  "ndl": "",
+  "opus": "、弶也けり",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s181R",
+  "j1": 260,
+  "j2": 267,
+  "ndl": "",
+  "opus": "宍をうち啖ひ、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s181R",
+  "j1": 278,
+  "j2": 289,
+  "ndl": "",
+  "opus": "、狐の穴のあるべしとて",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s185R",
+  "j1": 181,
+  "j2": 182,
+  "ndl": "よ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s186L",
+  "j1": 320,
+  "j2": 325,
+  "ndl": "",
+  "opus": "第百十七囘",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s187R",
+  "j1": 373,
+  "j2": 374,
+  "ndl": "ょ",
+  "opus": "ゝ",
+  "rule": "opus:ゝ"
+ },
+ {
+  "page": "s187L",
+  "j1": 577,
+  "j2": 587,
+  "ndl": "",
+  "opus": "然ばとよその事なれ。",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s190R",
+  "j1": 553,
+  "j2": 576,
+  "ndl": "",
+  "opus": "埤雅にその非を辯じて、龍はおのづから龍にして、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s192R",
+  "j1": 470,
+  "j2": 475,
+  "ndl": "",
+  "opus": "姑且して、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s194L",
+  "j1": 336,
+  "j2": 349,
+  "ndl": "",
+  "opus": "开を那なるや、と訝しさに、",
+  "rule": "opus:ndl-drop"
+ },
+ {
+  "page": "s194L",
+  "j1": 355,
+  "j2": 372,
+  "ndl": "",
+  "opus": "寄て、稠人を搔分きつゝ、找み近づき",
+  "rule": "opus:ndl-drop"
+ }
+]

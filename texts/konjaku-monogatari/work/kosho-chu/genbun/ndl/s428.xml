@@ -1,0 +1,70 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s428.jpg" WIDTH="3995" HEIGHT="2661">
+  <TEXTBLOCK CONF="0.884">
+    <LINE TYPE="本文" X="3170" Y="594" WIDTH="43" HEIGHT="1742" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="0" STRING="今昔京ノ大刀帶町ノ邊ニ住ケル女有ケリ本者東國ノ人也事ノ緣有ルニ依テ京ニ上ヲ住ム也ケリ其ノ女人聊ニ善心" />
+    <LINE TYPE="本文" X="3098" Y="593" WIDTH="44" HEIGHT="1745" CONF="0.910" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="1" STRING="有テ月ノ廿四日ニ六波羅密寺ノ地藏講ニ參テ聽聞シテ地藏ノ誓願說ケ心ヲ發シテ貴ビ悲テ泣々ク家ニ返メ其" />
+    <LINE TYPE="本文" X="3024" Y="595" WIDTH="45" HEIGHT="1742" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ノ後地藏菩薩ノ像ヲ造リ奉ラス思フ心深ク付テ衣ヲ脫テ佛師ニ與ヘテ一櫟手半ノ地藏ヲ造リ奉ラ ル" />
+    <LINE TYPE="本文" X="2947" Y="594" WIDTH="46" HEIGHT="1741" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="3" STRING="程ニ女俄ニ病ヲ受テ日來惱ミ煩テ遂ニ死ヌ子共傍ラニ居テ泣キ悲ム程ニ三時許有テ活ヌ目見開テ子共ニ語テ云ク" />
+    <LINE TYPE="本文" X="2870" Y="593" WIDTH="44" HEIGHT="1731" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="我レ獨リ廣キ野ノ中ヲ行ツ間道ニ迷テ行キ方ヲ不知ズ而ル間冠官人一人出來テ我ヲ捕テ將行ク亦端正ナル一" />
+    <LINE TYPE="本文" X="2794" Y="594" WIDTH="43" HEIGHT="1741" CONF="0.926" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="5" STRING="人ノ小僧出來テ云ク此ノ女ハ此レ我ガ母也速ニ可免放シト官人此レヲ聞テ一卷ノ書ヲ取出シテ我レニ向テ云ハク" />
+    <LINE TYPE="本文" X="2719" Y="594" WIDTH="43" HEIGHT="1739" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="6" STRING="汝ガ身ニ二ノ罪有リ早ク其ノ罪ヲ可懺悔シ其ノ二ノ罪ト云フハ一ハ男姪ノ罪也泥塔造テ可供養シ二ハ講ニ參" />
+    <LINE TYPE="本文" X="2647" Y="596" WIDTH="45" HEIGHT="1735" CONF="0.900" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="7" STRING="テ法ヲ聞シ間不聞畢スシ出去レル汝デ我レヲ知レ不知ザル不知ザル由ヲ答フ小僧ノ宣ハク我レハ此レ汝ガ造ル" />
+    <LINE TYPE="本文" X="2576" Y="594" WIDTH="42" HEIGHT="1738" CONF="0.901" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="8" STRING="所ノ地藏菩薩也汝デ我ガ像ヲ造レリ其ノ故ニ我レ來テ汝ヲ助ル也速ニ本國ニ可返シト宣テ道ヲ敎テ返シ遣タル也" />
+    <LINE TYPE="本文" X="2497" Y="597" WIDTH="45" HEIGHT="1741" CONF="0.922" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="9" STRING="ト語ル其ノ後雲林院ニ有ル僧ヲ語テ泥塔ヲ造リ供養シ懺悔ヲ令行ケリ亦地藏菩薩ヲ供養シ奉テ懃ニ禮拜恭敬シ奉" />
+    <LINE TYPE="本文" X="2417" Y="598" WIDTH="52" HEIGHT="310" CONF="0.807" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="ケリト語リ傳ヘタトヤ" />
+  <SHAPE><POLYGON POINTS="2401,590,2401,2339,3220,2339,3220,590" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.658">
+    <LINE TYPE="本文" X="2343" Y="709" WIDTH="41" HEIGHT="341" CONF="0.629" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="(第三條註文ヲ見ヨ)" />
+    <SHAPE><POLYGON POINTS="2343,709,2343,1049,2385,1049,2385,709" /></SHAPE>
+    </TEXTBLOCK>
+    <TEXTBLOCK CONF="0.917">
+    <LINE TYPE="タイトル本文" X="2224" Y="746" WIDTH="53" HEIGHT="980" CONF="0.935" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="13" STRING="陸奧國女人依地藏助得活語 第廿九" />
+  <SHAPE><POLYGON POINTS="2224,746,2224,1726,2278,1726,2278,746" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.923">
+    <LINE TYPE="本文" X="2119" Y="599" WIDTH="41" HEIGHT="1737" CONF="0.912" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="14" STRING="今昔陸奧國ニ惠日寺ト云フ寺有リ此レハ興福寺ノ前ノ入唐ノ僧得一菩薩ト云フ人ノ建タル寺也其ノ寺ノ傍ニ一人" />
+    <LINE TYPE="本文" X="2054" Y="597" WIDTH="38" HEIGHT="1737" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="15" STRING="ノ尼有リ此レハ平ノ將行ト云ケル者ノ第三ノ女子也此ノ尼不出家 時形ヲ美麗シ心柔和也ケリ父母有テ度" />
+  <SHAPE><POLYGON POINTS="2053,595,2053,2337,2160,2337,2160,595" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.811">
+    <LINE TYPE="割注" X="1262" Y="365" WIDTH="30" HEIGHT="146" CONF="0.833" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="16" STRING="告ヲ一本吉" />
+    <LINE TYPE="割注" X="1234" Y="366" WIDTH="30" HEIGHT="105" CONF="0.776" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="17" STRING="クニ作ル" />
+  <SHAPE><POLYGON POINTS="1235,364,1235,515,1293,515,1293,364" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.919">
+    <LINE TYPE="本文" X="1927" Y="577" WIDTH="44" HEIGHT="1729" CONF="0.918" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="18" STRING="度夫ヲ合セ云全ク此レヲ不好ズシ寡シ年ヲ送ル而ル間此ノ女身ニ病ヲ受テ日來惱ミ煩テ遂ニ" />
+    <LINE TYPE="本文" X="1853" Y="573" WIDTH="46" HEIGHT="1745" CONF="0.916" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="行テ閻魔ノ應ニ至ル自ラ庭中ヲ見レバ多ノ罪人ヲ縛テ罪ノ輕重ヲ勘ヘ定ム罪人ノ泣キ悲ム音雷ノ響ノ如シ此レヲ見" />
+    <LINE TYPE="本文" X="1778" Y="572" WIDTH="45" HEIGHT="1741" CONF="0.917" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="聞クニ肝碎ヶ心迷テ難堪事无限シ其ノ罪人ヲ勘フル中ニ一人ノ小僧有リ其ノ形ヲ端嚴也左ノ手ニ錫杖ヲ取リ右ノ" />
+    <LINE TYPE="本文" X="1701" Y="571" WIDTH="50" HEIGHT="1747" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="手ニ一卷ノ書ヲ持テ東西ニ往返シテ罪人ノ事ヲ定ム其ノ庭ノ人皆此ノ小僧ヲ見テ地藏菩薩來リ給云フ此ノ女人" />
+    <LINE TYPE="本文" X="1626" Y="572" WIDTH="47" HEIGHT="1750" CONF="0.927" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="22" STRING="此レヲ聞テ掌ヲ合テ小僧ニ向テ地ニ跪テ泣々ク申シテ云ク南无歸命頂禮地藏菩薩ト兩三度其ノ時ニ 小僧女人ニ告" />
+    <LINE TYPE="本文" X="1550" Y="575" WIDTH="48" HEIGHT="1742" CONF="0.919" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="23" STRING="テ宣ハク汝ヂ我レリ否ヤ我レハ此レ三途ノ苦難ヲ救フ地藏菩薩也我レ汝ヲ見ルニ既ニ大善根ノ人也然レバ我レ" />
+    <LINE TYPE="本文" X="1479" Y="574" WIDTH="45" HEIGHT="1740" CONF="0.908" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="24" STRING="汝ヲ救ム思フ何ニト女人申テ云ク願クハ大悲者我ガ今度ノ命ヲ助ケ給ヘト其ノ時ニ 小僧女人ヲ引具シテ廳ノ前ニ" />
+    <LINE TYPE="本文" X="1404" Y="574" WIDTH="48" HEIGHT="1747" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="25" STRING="行キ向ヒ給テ訴ヘテ宣ハク此ノ女人ハ大キニ信有ル丈夫也女ノ形ヲ受クリ云男姪ノ業无キガ故也而ルニ今既ニ被" />
+    <LINE TYPE="本文" X="1323" Y="579" WIDTH="49" HEIGHT="1739" CONF="0.894" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="26" STRING="召タリ云速ニ返シ遣シテ彌ヨ善根ヲ令修ムト思フ何ニト王答テ宣ハク只仰セノ旨ニ可隨シト然レバ小僧女人ヲ" />
+  <LINE TYPE="本文" X="1246" Y="572" WIDTH="48" HEIGHT="1747" CONF="0.902" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="門外ニ將出デテ女人ニ敎ヘ宣ハク我レ一行ノ文ヲ持テリ汝デ此レヲ受ケ持 ム否ヤト女答テ云ク我レ告ヲ持テ不忘シ" />
+    <LINE TYPE="本文" X="1169" Y="574" WIDTH="46" HEIGHT="1742" CONF="0.909" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="小僧一行ノ文ヲ說テ宣ハク人身難受。佛敎難値。一心精進。不惜身命。ト亦宣ハク汝デ極樂ニ可往生キ緣有リ" />
+    <LINE TYPE="本文" X="1094" Y="575" WIDTH="47" HEIGHT="1746" CONF="0.906" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="29" STRING="今其ノ要句ヲ敎ヘ ム努々不忘「極樂ノ道ノシルベハ我ガ身ナル心ヒトツガナホキナリケリ。」ト如此ク聞" />
+    <LINE TYPE="本文" X="1021" Y="578" WIDTH="48" HEIGHT="1743" CONF="0.899" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="クト思フ程ニ活レリ其ノ後一人ノ僧ヲ請ジテ出家シツ名ヲバ如藏ト云フ心ヲ一シ地藏菩薩ヲ念ジ奉ル此ノ故ニ世" />
+    <LINE TYPE="本文" X="946" Y="579" WIDTH="48" HEIGHT="1741" CONF="0.904" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="ノ人此ノ尼ヲ地藏尼君ト云フ如此年來ヲ經ル間年八十ニ餘テ心不違シ坐シテ口ニ念佛ヲ唱ヘ心ニ地藏ヲ" />
+    <LINE TYPE="本文" X="868" Y="580" WIDTH="50" HEIGHT="1100" CONF="0.915" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="念ジテ入滅レテ見聞ク人不貴ズト云フ事无カリ語リ語リタトヤ" />
+    <SHAPE><POLYGON POINTS="862,570,862,2325,1974,2325,1974,570" /></SHAPE>
+    </TEXTBLOCK>
+  <LINE TYPE="本文" X="794" Y="696" WIDTH="40" HEIGHT="341" CONF="0.311" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="33" STRING="(第三條註文ヲ見ヨ)" />
+  <BLOCK TYPE="柱" X="3246" Y="680" WIDTH="31" HEIGHT="252" CONF="0.864" />
+  <BLOCK TYPE="柱" X="726" Y="663" WIDTH="32" HEIGHT="254" CONF="0.861" />
+  <BLOCK TYPE="柱" X="794" Y="696" WIDTH="40" HEIGHT="341" CONF="0.797" />
+  <BLOCK TYPE="ノンブル" X="732" Y="1947" WIDTH="31" HEIGHT="84" CONF="0.848" />
+  <BLOCK TYPE="ノンブル" X="3248" Y="1729" WIDTH="35" HEIGHT="316" CONF="0.486" />
+  <BLOCK TYPE="ルビ" X="2992" Y="1858" WIDTH="18" HEIGHT="92" CONF="0.676" />
+  <BLOCK TYPE="ルビ" X="2615" Y="2187" WIDTH="20" HEIGHT="50" CONF="0.635" />
+  <BLOCK TYPE="ルビ" X="1061" Y="766" WIDTH="19" HEIGHT="62" CONF="0.587" />
+  <BLOCK TYPE="ルビ" X="3065" Y="1685" WIDTH="16" HEIGHT="52" CONF="0.546" />
+  <BLOCK TYPE="ルビ" X="1292" Y="1316" WIDTH="20" HEIGHT="34" CONF="0.506" />
+  <BLOCK TYPE="ルビ" X="2282" Y="968" WIDTH="21" HEIGHT="20" CONF="0.436" />
+  <BLOCK TYPE="ルビ" X="1979" Y="1006" WIDTH="22" HEIGHT="20" CONF="0.331" />
+  <BLOCK TYPE="ルビ" X="1455" Y="1721" WIDTH="18" HEIGHT="26" CONF="0.306" />
+  <BLOCK TYPE="ルビ" X="2418" Y="600" WIDTH="22" HEIGHT="41" CONF="0.251" />
+</PAGE>
+
+</OCRDATASET>

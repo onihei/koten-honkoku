@@ -1,0 +1,55 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s231.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.743">
+    <LINE TYPE="本文" X="3827" Y="932" WIDTH="44" HEIGHT="1360" CONF="0.746" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="0" STRING="今昔物語卷九孟宗孝老母得冬笋語第二三百九十六" />
+    <SHAPE><POLYGON POINTS="3828,932,3828,2290,3870,2290,3870,932" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.974">
+    <LINE TYPE="本文" X="3717" Y="801" WIDTH="60" HEIGHT="1686" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="2" STRING="ニ固ク當ル物ノ有リ。石カト思テ掘リ去テムト思テ強ニ掘ル。猶責テ深ク掘テ見レ" />
+    <LINE TYPE="本文" X="3647" Y="798" WIDTH="61" HEIGHT="1699" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="3" STRING="バ。石ニハ非ズシテ一斗納許ナル黄金ノ釜有リ。益有リ。其葢ヲ開テ見レバ。蚕ノ上" />
+    <LINE TYPE="本文" X="3576" Y="796" WIDTH="62" HEIGHT="1695" CONF="0.911" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="4" STRING="ニ題シテ文有。其文ニ云。黄金ノ一ノ釜天孝子郭巨ニ賜ツト有。郭巨此ヲ見テ。我ガ" />
+    <LINE TYPE="本文" X="3508" Y="787" WIDTH="60" HEIGHT="1697" CONF="0.913" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="5" STRING="孝養ノ心ノ深ヲ以テ天ノ賜ヘル也ト喜ビ悲ムデ。母ハ子ヲ懷キ父ハ釜ヲ負テ家ニ" />
+    <LINE TYPE="本文" X="3435" Y="787" WIDTH="64" HEIGHT="1695" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="遣リヌ。其後此釜ヲ破リツヽ賣テ老母ヲ養ヒ世ヲ渡ルニ乏キ支無シテ。既ニ富貴ノ" />
+    <LINE TYPE="本文" X="3367" Y="786" WIDTH="60" HEIGHT="1710" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="7" STRING="人ト成ス。其時ニ國王此文ヲ聞キ給テ。怪ヲ成シテ郭巨ヲ召シテ彼」問ルニ。邪巨前" />
+    <LINE TYPE="本文" X="3298" Y="783" WIDTH="60" HEIGHT="1713" CONF="0.908" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="事ヲ陳ブ。國王聞テ驚キ給テ。釜ノ盖ヲ召シテ見給フニ。實ニ其文願也。國王此ヲ見" />
+    <LINE TYPE="本文" X="3229" Y="785" WIDTH="58" HEIGHT="1709" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="給テ悲ミ貴ビテ。忽ニ國ノ重キ者ト用ラル。世ノ人亦此ヲ聞テ孝養ヲ貴キ支トナ" />
+    <LINE TYPE="本文" X="3164" Y="792" WIDTH="51" HEIGHT="754" CONF="0.911" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="10" STRING="ム讚ケルトナム。語リ傳ヘタルトヤ。" />
+    <LINE TYPE="本文" X="3092" Y="834" WIDTH="52" HEIGHT="730" CONF="0.903" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="11" STRING="震旦孟宗孝老母漫冬爭語第二。" />
+    <LINE TYPE="本文" X="3014" Y="785" WIDTH="63" HEIGHT="1711" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="今昔雲且ノ□代ニ。江都ニ孟宗ト云フ人有ケリ。其父無シテ母存セリ。孝養ノ心" />
+    <LINE TYPE="本文" X="2946" Y="785" WIDTH="61" HEIGHT="1710" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="深シテ老母ヲ養フニ愚ナル吏無。此母世ヲ經テ等無レバ飮食スル支無シ。然レバ孟" />
+    <LINE TYPE="本文" X="2874" Y="787" WIDTH="62" HEIGHT="1708" CONF="0.902" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="宗年來ノ間。朝暮ノ備ヘニ等ヲ搆ヘ求メテ供給シテ關支無シ。等ノ盛ナル時ニ求メ" />
+    <LINE TYPE="本文" X="2806" Y="786" WIDTH="60" HEIGHT="1709" CONF="0.912" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="得ル支易シ。笋ノ不生ナル時ニ東西ニ馳走シテ掘出シテ母ヲ養フ。而ル間冬ノ比噂" />
+    <LINE TYPE="本文" X="2734" Y="787" WIDTH="63" HEIGHT="1709" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="高ク雨積リ。地痛ク凍リ塞テ等ヲ掘リ出ヅムニ不堪ル朝ニ。母ニ筆ヲ不備ヘ。此" />
+    <LINE TYPE="本文" X="2667" Y="796" WIDTH="58" HEIGHT="1701" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ニ依テ母食時ヲ過グルト云ヘドモ。不飮食シテ歎テ居タリ。孟宗此ヲ見テ天ニ向" />
+  <SHAPE><POLYGON POINTS="2667,782,2667,2499,3780,2499,3780,782" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.976">
+    <LINE TYPE="本文" X="2186" Y="794" WIDTH="68" HEIGHT="1704" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="テ於テ云ク。我年來ノ間母ヲ養ハムガ爲ニ。朝暮ニ等ヲ求テ供給シテ闕事無リツ。" />
+    <LINE TYPE="本文" X="2116" Y="786" WIDTH="68" HEIGHT="1713" CONF="0.919" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="19" STRING="今日ノ雪高地凍テ等ヲ求ムルニ不得。此ニ依テ母食時ヲ過ルト云ヘドモ不ニ飮食" />
+    <LINE TYPE="本文" X="2047" Y="794" WIDTH="68" HEIGHT="1702" CONF="0.892" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="20" STRING="ハ。老亂ノ身既ニ死ナムトス。悲哉今日ノ笋ヲ不備支ト云テ泣キ悲ム支無限リ。" />
+    <LINE TYPE="本文" X="1977" Y="783" WIDTH="67" HEIGHT="1714" CONF="0.914" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="21" STRING="其時ニ庭ノ中ヲ見レバ。忽ニ紫ノ色ノ等三本自然ニ生ヒ出タリ。孟宗コレヲ見テ我" />
+    <LINE TYPE="本文" X="1909" Y="788" WIDTH="63" HEIGHT="1708" CONF="0.910" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="孝養ノ心深ヲ以テ。天ノ哀ムデ給ヘル也クリト思喜ビ。取テ母ニコレヲ備ルニ。母" />
+    <LINE TYPE="本文" X="1836" Y="784" WIDTH="67" HEIGHT="1712" CONF="0.922" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="23" STRING="亦喜ビテ飮食スル事例ノ如シ。此ヲ聞ク人孝養ノ深キ事ヲ貴テ讃メタリトナム。語" />
+    <LINE TYPE="本文" X="1785" Y="787" WIDTH="49" HEIGHT="353" CONF="0.879" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="24" STRING="リ傳ヘタルトヤ。" />
+  <LINE TYPE="本文" X="1705" Y="832" WIDTH="56" HEIGHT="731" CONF="0.897" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="震旦丁蘭造木毋致孝養語第三。" />
+    <LINE TYPE="本文" X="1623" Y="781" WIDTH="68" HEIGHT="1703" CONF="0.906" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="今昔。饗旦ノ□代ニ河内ニ丁蘭ト云フ人有ケリ。幼少ナリケル時ニ其母亡セニ" />
+    <LINE TYPE="本文" X="1552" Y="786" WIDTH="69" HEIGHT="1705" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="27" STRING="ケリ。十五歳ニナル時ニ。丁菌母ノ形ヲ繼テ工ヲ語テ。本ヲ以テ母ノ形ヲ令造テ。" />
+    <LINE TYPE="本文" X="1482" Y="782" WIDTH="67" HEIGHT="1707" CONF="0.903" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="28" STRING="帳ノ内ニ置テ朝暮ニ供給スル事。生タラム時ノ如ク也。實ノ母ニ不異。朝ニ出行ト" />
+    <LINE TYPE="本文" X="1413" Y="785" WIDTH="67" HEIGHT="1702" CONF="0.907" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="テモ。帳ノ前ニ行テ出ツル由ヲ告ゲ。夕ニ還リ來テモ選レル由ヲ語ル。今日有ツル" />
+    <LINE TYPE="本文" X="1341" Y="779" WIDTH="70" HEIGHT="1713" CONF="0.917" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="30" STRING="克フ必ズ令云問」ム。惣ベテ世ノ支不」語ト云支ナシ。如此ク懃ニ孝養シテ。不。後" />
+    <LINE TYPE="本文" X="1273" Y="787" WIDTH="68" HEIGHT="1704" CONF="0.920" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="31" STRING="シテ既ニ二三年ヲ經スルニュ丁蘭ガ妻惡性ニシテ此支ヲ惜シク惡ク思ヒタリ。而開" />
+    <LINE TYPE="本文" X="1199" Y="783" WIDTH="72" HEIGHT="1707" CONF="0.918" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="32" STRING="丁蘭ガ外ニ行ル間ニ。麥火ヲ以テ木ノ母ノ形ヲ燒ク。丁蘭夜ニ入テ皈來テ。木ノ母" />
+    <LINE TYPE="本文" X="1130" Y="786" WIDTH="71" HEIGHT="1701" CONF="0.905" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="ノ顏ヲ不見。其夜丁蘭ガ夢ニ。木ノ母自ラ丁蘭ニ語テ云ク。汝ガ妻我ガ面ヲ燒ト。" />
+    <SHAPE><POLYGON POINTS="1125,776,1125,2501,2253,2501,2253,776" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.767">
+    <LINE TYPE="本文" X="1038" Y="914" WIDTH="54" HEIGHT="1374" CONF="0.713" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="今昔物語卷九、丁蘭造本母致孝養語第三百九十七" />
+    <SHAPE><POLYGON POINTS="1038,914,1038,2287,1091,2287,1091,914" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="柱" X="3829" Y="2116" WIDTH="32" HEIGHT="175" CONF="0.281" />
+  <BLOCK TYPE="柱" X="1038" Y="914" WIDTH="54" HEIGHT="1374" CONF="0.253" />
+  <BLOCK TYPE="ルビ" X="2793" Y="882" WIDTH="21" HEIGHT="49" CONF="0.478" />
+  <BLOCK TYPE="ルビ" X="3768" Y="1562" WIDTH="26" HEIGHT="36" CONF="0.351" />
+</PAGE>
+
+</OCRDATASET>

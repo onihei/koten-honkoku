@@ -1,0 +1,61 @@
+<OCRDATASET>
+<PAGE IMAGENAME="s705.jpg" WIDTH="4789" HEIGHT="2968">
+  <TEXTBLOCK CONF="0.831">
+    <LINE TYPE="本文" X="2997" Y="465" WIDTH="38" HEIGHT="246" CONF="0.413" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="0" STRING="オコシ、原關技" />
+    <LINE TYPE="本文" X="2963" Y="465" WIDTH="37" HEIGHT="175" CONF="0.365" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="2" STRING="宇治拾遺補" />
+    <SHAPE><POLYGON POINTS="2964,463,2964,711,3035,711,3035,463" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.894">
+    <LINE TYPE="タイトル本文" X="3856" Y="939" WIDTH="51" HEIGHT="1357" CONF="0.605" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="6" STRING="今昔物語卷廿八紀茂經鯛荒卷進大夫語第三十千三百四十" />
+  <SHAPE><POLYGON POINTS="3856,939,3856,2296,3907,2296,3907,939" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.971">
+    <LINE TYPE="本文" X="3762" Y="803" WIDTH="49" HEIGHT="411" CONF="0.876" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="7" STRING="ム。語傳ヘタルト也。" />
+    <LINE TYPE="本文" X="3682" Y="839" WIDTH="59" HEIGHT="828" CONF="0.862" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="8" STRING="左京屬紀茂經鯛荒卷進大夫語第三十。" />
+  <LINE TYPE="本文" X="3609" Y="791" WIDTH="66" HEIGHT="1704" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="9" STRING="今昔。左京ノ大夫□□□□ト云フ舊君達有タリ。年老テ極ク褒メカシケレバ。殊" />
+    <LINE TYPE="本文" X="3541" Y="797" WIDTH="61" HEIGHT="1691" CONF="0.877" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="10" STRING="ニ行キモ不」爲デ。下邊ナル家ニナム罷リ居タリケル。而ルニ其ノ職ノ屬ニテ紀ノ" />
+    <LINE TYPE="本文" X="3472" Y="781" WIDTH="61" HEIGHT="1715" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="11" STRING="茂經ト云フ者有クル。長岳ニナム住ケル。其ノ職ノ屬ナレバ。彼ノ大夫ノ許ニ時ミ行" />
+    <LINE TYPE="本文" X="3398" Y="789" WIDTH="63" HEIGHT="1701" CONF="0.879" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="12" STRING="テナム摧クル。而ル間茂經宇治殿ノ盛ニ御マシケル時ニ參テ。贄殿ニ居タル程ニ。" />
+    <LINE TYPE="本文" X="3329" Y="785" WIDTH="62" HEIGHT="1706" CONF="0.891" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="13" STRING="淡路ノ守源ノ賴親朝臣ノ許ヨリ鯛ノ荒卷ヲ多ク奉タリケルヲ。貴殿ニ多ク取置ケ" />
+    <LINE TYPE="本文" X="3257" Y="794" WIDTH="63" HEIGHT="1702" CONF="0.874" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="14" STRING="ルニ。贊殿ノ預□ノ義澄ト云フ者ニ。茂經其ノ荒卷ヲ三卷乞取テ。我ガ職ノ大夫" />
+    <LINE TYPE="本文" X="3190" Y="791" WIDTH="61" HEIGHT="1695" CONF="0.890" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="15" STRING="ノ君ニ此レ奉テ掘リ申サムト云テ。此ノ荒卷三卷ヲ間本ニ捧置テ。義澄ニ云。此ノ" />
+    <LINE TYPE="本文" X="3118" Y="781" WIDTH="65" HEIGHT="1711" CONF="0.893" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="16" STRING="荒卷三卷人ヲ以テ取リニ參ラム時ニ遣ハセト云置テ。茂經ハ殿ヲ出テ左京ノ大夫" />
+    <LINE TYPE="本文" X="3048" Y="788" WIDTH="61" HEIGHT="1702" CONF="0.878" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="17" STRING="ノ許ニ行テ見レバ。大夫ハ出居テ客人二三人許來タリ。大夫其ノ主セムトテ。九月" />
+    <LINE TYPE="本文" X="2978" Y="790" WIDTH="61" HEIGHT="1698" CONF="0.898" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="18" STRING="ノ下旬許ノ程ノ事ナレバ。地火爐ニ火オコシナドシテ物食ハムト爲ルニ。墓ミシ" />
+    <LINE TYPE="本文" X="2907" Y="791" WIDTH="61" HEIGHT="1699" CONF="0.893" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="19" STRING="キ魚モナシ。鯉鳥ナドモ用有氣也。其レニ茂經指出テ申ス樣。茂經ガ許ニコソ攝津" />
+    <LINE TYPE="本文" X="2836" Y="789" WIDTH="64" HEIGHT="1699" CONF="0.896" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="20" STRING="ノ國ニ候フ下人ノ。鯛ノ荒卷四五卷許今朝持來リテ候ツルヲ。一二卷ハ宿ノ童部ト" />
+    <LINE TYPE="本文" X="2771" Y="782" WIDTH="59" HEIGHT="1706" CONF="0.882" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="21" STRING="共ニ食ヘ試ミ候ツルニ。艶ス微妙ク鮮カニ候ヒツレバ。今三卷ハ穢シ候ハズシテ置" />
+    <LINE TYPE="本文" X="2701" Y="786" WIDTH="60" HEIGHT="1704" CONF="0.894" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="22" STRING="キ候ツルヲ。於キ罷リ出デ候ツルニ。下人ノ不候ノ否持參リ不 候ザリツルニ。只" />
+    <SHAPE><POLYGON POINTS="2701,781,2701,2497,3805,2497,3805,781" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.858">
+    <LINE TYPE="本文" X="1342" Y="442" WIDTH="37" HEIGHT="204" CONF="0.517" PRED_CHAR_CNT="3" PRED_MARKDOWN="0" ORDER="23" STRING="リ、一本作ツ" />
+    <SHAPE><POLYGON POINTS="1342,442,1342,646,1379,646,1379,442" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.975">
+    <LINE TYPE="本文" X="2100" Y="754" WIDTH="57" HEIGHT="1708" CONF="0.886" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="25" STRING="今取ニ遣サムハ何ニト。音ヲ捧テシダリ顏ニ云張リテ。口脇ヲ下ゲ袖踵ヲシテ延上" />
+    <LINE TYPE="本文" X="2032" Y="770" WIDTH="57" HEIGHT="1687" CONF="0.892" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="26" STRING="デ申セバ。左京ノ大夫可然キ物ノ只今无カリツルニ。糸吉キ事カナ。疾ク取ニ遺レ" />
+    <LINE TYPE="本文" X="1959" Y="764" WIDTH="59" HEIGHT="1697" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="27" STRING="ト云フ。客人共モ只今可然キ物ノ不候ザリツルニ。近來ノ美物ハ鮮ナル鯛ゾカ" />
+    <LINE TYPE="本文" X="1891" Y="764" WIDTH="55" HEIGHT="1696" CONF="0.884" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="28" STRING="シ。鳥ノ味ヒ糸弊シ。鯉ハ未ダ不出來ズ。然レバ生キ鯛ハ極キ物ナヽリト云合リ。" />
+    <LINE TYPE="本文" X="1820" Y="755" WIDTH="56" HEIGHT="1705" CONF="0.884" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="29" STRING="然レバ茂經馬引カヘタル童ヲ呼ビテ取テ。其ノ馬ヲバ御門ニ繋テ。只今走テ殿ノ" />
+    <LINE TYPE="本文" X="1750" Y="754" WIDTH="58" HEIGHT="1713" CONF="0.879" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="30" STRING="贄殿ニ行テ贄殿ノ預ノ主ニ。其ノ置ツル荒卷三卷只今遺セ給ヘト云テ取テ來ト私" />
+    <LINE TYPE="本文" X="1680" Y="756" WIDTH="58" HEIGHT="1707" CONF="0.873" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="31" STRING="語キテ。走レ走レト手掻テ遣ツ。然テ返リ參テ組洗テ持詣來ト音高ニ云テ。ヤガテ" />
+    <LINE TYPE="本文" X="1609" Y="756" WIDTH="59" HEIGHT="1710" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="32" STRING="今日包丁茂經仕ラムト云テ。魚箸削リ鞘ナル包丁ヲ取出シテ。打鋭テ遲シミシト云" />
+    <LINE TYPE="本文" X="1540" Y="759" WIDTH="57" HEIGHT="1707" CONF="0.875" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="33" STRING="居タル程ドニ。遺ツル童ハ糸疾ク本ノ枝ニ藍卷三卷ヲ結付テ。捧テ走テ持來タリ。" />
+    <LINE TYPE="本文" X="1469" Y="757" WIDTH="58" HEIGHT="1704" CONF="0.883" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="34" STRING="茂經此レヲ見テ。哀飛ガ如クニ諸來タル童カナト云テ。爼ノ上ニ荒卷ヲ置テ。事シ" />
+    <LINE TYPE="本文" X="1400" Y="766" WIDTH="57" HEIGHT="1694" CONF="0.882" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="35" STRING="モ大輕ナドヲ作ラム樣ニ。左右ノ袖ヲ引疏テ片膝ヲ立テ。今片膝ヲバ臥テ極テ月〻" />
+    <LINE TYPE="本文" X="1331" Y="767" WIDTH="57" HEIGHT="1694" CONF="0.857" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="36" STRING="シク居シテ。少高ミテ刀ヲ以テ荒卷ノ繩ヲフリ〳〵ト押切テ。刀シテ藁ヲ押披タル" />
+  <LINE TYPE="本文" X="1264" Y="763" WIDTH="55" HEIGHT="1703" CONF="0.885" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="37" STRING="ニ物共泛レ落ツ。見レバ平足駄ノ破タル。舊尻切ノ壞タル。舊藁沓ノ切タル。此樣其" />
+    <LINE TYPE="本文" X="1193" Y="764" WIDTH="56" HEIGHT="1706" CONF="0.862" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="38" STRING="ボロ〴〵ト泛レ出ヅ。茂經此レヲ見マヽニテ魚箸モ刀モ打弃テ立走テ。沓モ不履" />
+    <LINE TYPE="本文" X="1125" Y="760" WIDTH="56" HEIGHT="1712" CONF="0.883" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="39" STRING="敢ズ迯ヌ。左京ノ大夫モ客人共モ奇異ク目口開テ居タリ。前ナル侍共モ テ此" />
+    <LINE TYPE="本文" X="1056" Y="771" WIDTH="53" HEIGHT="1695" CONF="0.898" PRED_CHAR_CNT="1" PRED_MARKDOWN="0" ORDER="40" STRING="モ彼モ云フ事无シ。物食ヒ酒呑ツル遊共興モ无ク成テ皆冷シク成ヌレバ。獨立ニ立" />
+    <SHAPE><POLYGON POINTS="1050,754,1050,2474,2159,2474,2159,754" /></SHAPE>
+    </TEXTBLOCK>
+  <TEXTBLOCK CONF="0.842">
+    <LINE TYPE="本文" X="959" Y="897" WIDTH="45" HEIGHT="1393" CONF="0.624" PRED_CHAR_CNT="2" PRED_MARKDOWN="0" ORDER="41" STRING="今昔物語卷廿八紀 經經 荒卷進大夫語第三十 千三百四十一" />
+    <SHAPE><POLYGON POINTS="960,897,960,2290,1004,2290,1004,897" /></SHAPE>
+    </TEXTBLOCK>
+  <BLOCK TYPE="ルビ" X="3462" Y="932" WIDTH="20" HEIGHT="98" CONF="0.549" />
+</PAGE>
+
+</OCRDATASET>
