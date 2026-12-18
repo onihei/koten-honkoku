@@ -2,6 +2,14 @@ cff-version: 1.2.0
 title: "koten-honkoku: 国立国会図書館デジタルコレクションの画像から起こした日本古典の本文"
 message: "このデータを使ったときは、できれば次のように引用してください (義務ではありません)。"
 type: dataset
+doi: 10.5281/zenodo.25376774
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25376774
+    description: "全バージョン共通の DOI (concept DOI)"
+  - type: doi
+    value: 10.5281/zenodo.25376775
+    description: "v1.0 の DOI"
 authors:
   - name: onihei
 license: CC0-1.0
